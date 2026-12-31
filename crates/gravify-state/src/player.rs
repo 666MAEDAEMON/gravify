@@ -164,8 +164,11 @@ impl Player {
         let expected = self.position_ms(now) as f64;
         // A report from before the seek would make the knob jump back.
         self.seek = self.seek.filter(|(until, _)| same_copy && now < *until && (reported - expected).abs() > 1500.0);
-        if self.seek.is_none() {
-            self.clock = Clock { position_ms: reported, at: now };
+        let told = Clock { position_ms: reported, at: now };
+        match &mut self.seek {
+            // It may be the last one for a while, so it counts as soon as the seek is no longer trusted.
+            Some((_, before)) => *before = told,
+            None => self.clock = told,
         }
         self.playing = r.playing;
         self.context = r.context;
@@ -666,5 +669,17 @@ mod tests {
         // Immediately afterwards another device seeks to 50_000ms: must not be dropped as stale.
         p.report(Report { position_ms: 50_000, speed: 2.0, ..report() }, 2.1);
         assert_eq!(p.position_ms(2.1), 50_000);
+    }
+
+    /// The player reports only when something changes. A report that is not believed at once may be the only one.
+    #[test]
+    fn a_report_that_comes_too_soon_after_a_seek_counts_in_the_end() {
+        let mut p = Player::default();
+        p.report(report(), 0.0);
+        p.seek_to(100_000, 1.0);
+        p.report(Report { position_ms: 0, ..report() }, 1.5);
+        assert!(p.position_ms(1.5) >= 100_000);
+        p.expire(3.1);
+        assert_eq!(p.position_ms(3.5), 2_000);
     }
 }
