@@ -208,10 +208,6 @@ pub enum Message {
     SkippedEnough,
     PlaylistPublic(bool),
     CantPlay,
-    /// It was a free account that asked. The first time it says what works instead.
-    NeedsPremium {
-        first: bool,
-    },
     /// There is nothing on this computer that a song could be heard on.
     NoOutput,
     /// The part that plays did not start, for another reason.
@@ -630,7 +626,6 @@ pub struct App {
     /// The list that plays in a random order once all of it is loaded.
     pub to_shuffle: Option<Uri>,
     pub listening: crate::builtin::Listening,
-    pub(crate) free: crate::free::Free,
     /// Polite background preloads (remaining library pages, top playlists' first page).
     preload: VecDeque<Query>,
     preload_in_flight: Option<(Query, f64)>,
@@ -713,7 +708,6 @@ impl App {
             looping: None,
             to_shuffle: None,
             listening: Default::default(),
-            free: Default::default(),
             preload: VecDeque::new(),
             preload_in_flight: None,
             preload_after: f64::INFINITY,
@@ -772,7 +766,12 @@ impl App {
                 }
             }
             Action::Set(setting) => self.set_preference(setting, out),
-            Action::SettingsTask(task) => self.settings_task(task, out),
+            Action::SettingsTask(task) => {
+                if task == crate::SettingsTask::CopyLog {
+                    self.toasts.show(Message::InfoCopied, None, now);
+                }
+                self.settings_task(task, out);
+            }
             Action::EpisodeView(view) => self.episode_view = view,
             Action::Open(uri) => {
                 if let Some(route) = Route::of(&uri) {
@@ -876,7 +875,6 @@ impl App {
             Action::Player(command) => {
                 if self.may_fetch() {
                     self.note_choice(&command);
-                    self.note_file(&command);
                     if matches!(
                         command,
                         Command::PlayContext { .. }
@@ -1404,7 +1402,7 @@ impl App {
                     if self.no_output && here {
                         self.toasts.show(Message::NoOutput, Some(Action::LookForPlayer), now);
                     } else {
-                        self.tell_failure(now);
+                        self.toasts.show(Message::CantPlay, None, now);
                     }
                     // Nobody tells when headphones are pulled out or come back, and either changes what to say.
                     out.extend(here.then_some(Effect::LookForPlayer));

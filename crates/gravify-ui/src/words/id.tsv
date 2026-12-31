@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klik salah satu, lalu tekan tombol untuknya. Backspace menghapusnya.
 {0} does something else already.	{0} sudah dipakai untuk hal lain.
 Press a key	Tekan sebuah tombol
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium. Kamu bisa memilih perangkatmu yang lain.
-Music from Spotify plays on this PC only with Premium.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium.
-Show devices	Tampilkan perangkat
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium. File di PC ini bisa diputar tanpa Premium. Pilih perangkat di bawah dan gravify akan mengontrolnya, sejauh yang diizinkan Spotify.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify memutar iklan di {0}. Musik berlanjut setelahnya.
 It comes from Spotify. The music goes on afterwards.	Iklan ini dari Spotify. Musik berlanjut setelahnya.
 Queue time	Waktu antrean
@@ -1623,6 +1619,9 @@ Update channel	Saluran pembaruan
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly mendapat setiap perubahan lebih dulu dan bisa punya lebih banyak masalah.
+Log for error reports	Log untuk laporan kesalahan
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Apa yang dilakukan gravify dan apa yang gagal, tanpa nama, lagu, atau data login. Tempelkan di tempat kamu melaporkan kesalahan.
+Copy log	Salin log
 Update automatically	Perbarui otomatis
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify memberi tahu kalau ada versi yang lebih baru. Salinan ini tidak bisa mengganti dirinya sendiri, jadi kamu perlu mendownload dan memasangnya.
 This copy doesn't look for updates. Get newer versions where you got this one.	Salinan ini tidak memeriksa pembaruan. Dapatkan versi baru dari tempat kamu mendapatkan yang ini.

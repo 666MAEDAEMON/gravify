@@ -19,26 +19,16 @@ fn click(l: &mut Lab, name: &str) {
     l.wait(400);
 }
 
+/// Songs of Spotify play with a free account too, so a failure has the same reasons as with Premium.
 #[test]
-fn a_play_that_fails_says_why_and_leads_to_the_devices() {
-    for (language, button) in [("en", "Show devices"), ("tr", "Cihazları göster")] {
-        let mut l = free("/playlist/x", language);
-        click(&mut l, "play-button");
-        assert!(
-            l.effects().iter().any(|e| matches!(e, Effect::Player(Command::PlayContext { .. } | Command::Resume))),
-            "nothing is held back: {:?}",
-            l.effects()
-        );
-        l.event(Event::PlayerFailed);
-        l.wait(400);
-        assert_eq!(l.app().toasts.shown().len(), 1);
-        click(&mut l, button);
-        assert_eq!(l.app().panels.right_panel.open(), Some(RightPanel::Devices));
-        assert!(has(&l, "free-account"));
-        l.event(Event::PlayerFailed);
-        l.wait(400);
-        assert!(!has(&l, button), "said once");
-    }
+fn a_free_account_meets_nothing_of_its_own() {
+    let mut l = free("/playlist/x", "en");
+    click(&mut l, "play-button");
+    assert!(l.effects().iter().any(|e| matches!(e, Effect::Player(Command::PlayContext { .. } | Command::Resume))));
+    l.event(Event::PlayerFailed);
+    l.wait(400);
+    let shown: Vec<_> = l.app().toasts.shown().iter().map(|toast| toast.text.clone()).collect();
+    assert_eq!(shown, [gravify_state::Message::CantPlay]);
 }
 
 #[test]

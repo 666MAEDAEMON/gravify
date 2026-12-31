@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	항목을 클릭하고 사용할 키를 누르세요. Backspace를 누르면 지워져요.
 {0} does something else already.	{0} 키는 이미 다른 기능에 쓰이고 있어요.
 Press a key	키를 누르세요
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요. 대신 다른 기기를 선택할 수 있어요.
-Music from Spotify plays on this PC only with Premium.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요.
-Show devices	기기 보기
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요. 이 PC에 있는 파일은 Premium 없이도 재생돼요. 아래에서 기기를 선택하면 Spotify가 허용하는 범위에서 gravify로 조작할 수 있어요.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify가 {0}에서 광고를 재생하고 있어요. 끝나면 음악이 이어져요.
 It comes from Spotify. The music goes on afterwards.	Spotify에서 나오는 광고예요. 끝나면 음악이 이어져요.
 Queue time	대기열 시간
@@ -1623,6 +1619,9 @@ Update channel	업데이트 채널
 Stable	안정화 버전
 Nightly	나이틀리
 Nightly gets every change first and can have more faults.	나이틀리에는 모든 변경 사항이 가장 먼저 들어가지만 오류가 더 많을 수 있어요.
+Log for error reports	오류 신고용 로그
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	gravify가 한 일과 잘못된 일의 기록이며 이름, 곡, 로그인 정보는 들어 있지 않습니다. 오류를 신고하는 곳에 붙여 넣으세요.
+Copy log	로그 복사
 Update automatically	자동으로 업데이트
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	새 버전이 나오면 gravify가 알려 드려요. 이 버전은 스스로 교체할 수 없으므로 직접 다운로드해서 바꿔 주세요.
 This copy doesn't look for updates. Get newer versions where you got this one.	이 버전은 업데이트를 확인하지 않아요. 새 버전은 이 앱을 받은 곳에서 받아 주세요.

@@ -122,7 +122,11 @@ impl Updates {
     /// Looks in the background from now on. `tell` is called after each change.
     pub fn start(&self, settings: &Settings, tell: impl Fn() + Send + Sync + 'static) -> Option<Updater> {
         let updater = Updater::start(self.setup(settings));
-        updater.as_ref().map(|u| u.on_change(tell)).map_err(|e| eprintln!("Updates are not available: {e}")).ok()?;
+        updater
+            .as_ref()
+            .map(|u| u.on_change(tell))
+            .map_err(|e| gravify_log::trouble!("app", "Updates are not available: {e}"))
+            .ok()?;
         updater.ok()
     }
 
@@ -139,7 +143,7 @@ impl Updates {
                 end();
                 std::process::exit(0);
             }
-            Err(e) => eprintln!("gravify could not start again: {e}"),
+            Err(e) => gravify_log::trouble!("app", "gravify could not start again: {e}"),
         }
     }
 
@@ -196,7 +200,7 @@ impl Updates {
 
     fn open(&self, args: &[String]) {
         if let Err(e) = start(&self.exe, args, Some(AS_IT_IS)) {
-            eprintln!("gravify could not start again: {e}");
+            gravify_log::trouble!("app", "gravify could not start again: {e}");
         }
     }
 

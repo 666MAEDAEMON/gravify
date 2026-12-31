@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klik på en, og tryk på den tast, du vil bruge. Tilbage-tasten fjerner den.
 {0} does something else already.	{0} bruges allerede til noget andet.
 Press a key	Tryk på en tast
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Du skal have Premium for at afspille musik fra Spotify på denne pc. Du kan vælge en anden af dine enheder i stedet.
-Music from Spotify plays on this PC only with Premium.	Du skal have Premium for at afspille musik fra Spotify på denne pc.
-Show devices	Vis enheder
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Du skal have Premium for at afspille musik fra Spotify på denne pc. Filer på pc’en kan du afspille uden. Vælg en enhed nedenfor, så styrer gravify den, så vidt Spotify tillader det.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify afspiller den på {0}. Musikken fortsætter bagefter.
 It comes from Spotify. The music goes on afterwards.	Den kommer fra Spotify. Musikken fortsætter bagefter.
 Queue time	Tid i køen
@@ -1623,6 +1619,9 @@ Update channel	Opdateringskanal
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly får alle ændringer først og kan have flere fejl.
+Log for error reports	Log til fejlrapporter
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Hvad gravify gjorde, og hvad der gik galt, uden navne, sange eller loginoplysninger. Indsæt den dér, hvor du melder fejlen.
+Copy log	Kopiér log
 Update automatically	Opdater automatisk
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify siger til, når der er en nyere version. Denne kopi kan ikke udskifte sig selv, så du henter den nye og lægger den på plads.
 This copy doesn't look for updates. Get newer versions where you got this one.	Denne kopi søger ikke efter opdateringer. Hent nyere versioner der, hvor du fik denne.

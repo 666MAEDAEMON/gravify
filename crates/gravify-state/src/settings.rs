@@ -377,6 +377,8 @@ pub enum SettingsTask {
     LoginMethods,
     NotificationPermissions,
     LookForUpdate,
+    /// Puts the end of the log on the clipboard.
+    CopyLog,
     /// Ends the program and starts the newer one, or opens the page where it can be found.
     Update,
 }

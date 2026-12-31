@@ -95,6 +95,8 @@ async fn keep_connected(
         let began = Instant::now();
         let mut online = false;
         let end = connection(&*net, rhythm, &mut out, &tell, &mut online, &mut refreshed_for).await;
+        let why = end.as_ref().err().and_then(|refused| refused.status);
+        gravify_log::note!("connect", "the line ended after {} s, answer {why:?}", began.elapsed().as_secs());
         if online {
             tell(News::Offline);
         }

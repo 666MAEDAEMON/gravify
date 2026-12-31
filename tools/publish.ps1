@@ -88,7 +88,7 @@ try {
         ''
         if ($updates) { "gravify updates itself$($updates.Count -lt $on.Count ? " on $($updates -join ' and ')" : '')."; '' }
         '## Something is wrong?', '',
-        "Open an [issue](https://github.com/LoreanXavier/gravify/issues/new) and say which version you use$($on.Count -gt 1 ? ', which system,' : '') and what you did. After a crash also add the end of ``crash.txt``: it is in $(@(
+        "Open an [issue](https://github.com/LoreanXavier/gravify/issues/new) and say which version you use$($on.Count -gt 1 ? ', which system,' : '') and what you did. In the settings, under gravify, `"Copy log`" gives you what to paste with it. After a crash also add the end of ``crash.txt``: it is in $(@(
             if ('Windows' -in $on) { '`%LOCALAPPDATA%\gravify`' + ($on.Count -gt 1 ? ' on Windows' : '') }
             if ('macOS' -in $on) { '`~/Library/Caches/gravify`' + ($on.Count -gt 1 ? ' on macOS' : '') }
             if ('Linux' -in $on) { '`~/.cache/gravify`' + ($on.Count -gt 1 ? ' on Linux' : '') }

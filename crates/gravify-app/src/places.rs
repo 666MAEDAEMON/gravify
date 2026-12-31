@@ -94,6 +94,11 @@ impl Places {
         self.local().join("crash.txt")
     }
 
+    /// What happened lately. It stays on this computer until the user copies it.
+    pub fn log(&self) -> PathBuf {
+        self.local().join("log.txt")
+    }
+
     /// What the updater keeps between two starts.
     pub fn updates(&self) -> PathBuf {
         self.local().join("update")
@@ -144,6 +149,7 @@ impl Places {
             .into_iter()
             .chain(own.map(|name| self.settings.with_file_name(name)))
             .chain([self.settings.clone(), self.songs(), self.shell(), self.translation(), self.heard(), pictures])
+            .chain(gravify_log::files(&self.log()))
             .collect()
     }
 }
@@ -174,6 +180,7 @@ mod tests {
         }
         assert!(all.contains(&places.extensions()));
         assert!(all.contains(&places.heard()));
+        assert!(all.contains(&places.log()));
     }
 
     #[test]

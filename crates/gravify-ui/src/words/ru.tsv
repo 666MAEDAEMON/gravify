@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Нажмите на действие, а затем на клавишу для него. Backspace её убирает.
 {0} does something else already.	{0} уже делает что-то другое.
 Press a key	Нажмите клавишу
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Музыка из Spotify играет на этом компьютере только с Premium. Но можно выбрать другое своё устройство.
-Music from Spotify plays on this PC only with Premium.	Музыка из Spotify играет на этом компьютере только с Premium.
-Show devices	Показать устройства
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Музыка из Spotify играет на этом компьютере только с Premium. Файлы с компьютера играют и без него. Выберите устройство ниже, и gravify будет управлять им, насколько это позволяет Spotify.
 Spotify plays it on {0}. The music goes on afterwards.	Это от Spotify, играет на: {0}. Потом музыка продолжится.
 It comes from Spotify. The music goes on afterwards.	Это от Spotify. Потом музыка продолжится.
 Queue time	Время очереди
@@ -1623,6 +1619,9 @@ Update channel	Канал обновлений
 Stable	Стабильный
 Nightly	Ночной
 Nightly gets every change first and can have more faults.	Ночной канал первым получает все изменения, но и ошибок в нём может быть больше.
+Log for error reports	Журнал для сообщений об ошибках
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Что делал gravify и что пошло не так, без имён, треков и данных для входа. Вставьте его туда, где сообщаете об ошибке.
+Copy log	Копировать журнал
 Update automatically	Обновлять автоматически
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Когда выйдет новая версия, gravify сообщит вам. Эта копия не может заменить себя сама, поэтому новую нужно скачать и поставить вручную.
 This copy doesn't look for updates. Get newer versions where you got this one.	Эта копия не ищет обновления. Берите новые версии там же, где взяли эту.

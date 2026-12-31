@@ -207,7 +207,7 @@ impl Program {
         let patience = if start.updated { AN_ENDING } else { Duration::ZERO };
         let Some(instance) = Instance::claim_soon(&names, patience) else {
             if !instance::hand_over(&names, start.uri.as_ref(), lab.is_none()) {
-                eprintln!("gravify is running, but does not answer.");
+                gravify_log::trouble!("app", "gravify is running, but does not answer.");
             }
             return None;
         };
@@ -245,17 +245,22 @@ impl Program {
             let args = self.start.apart.map(|a| format!("--mu={a}"));
             let started = std::env::current_exe().and_then(|exe| std::process::Command::new(exe).args(args).spawn());
             if let Err(e) = started {
-                eprintln!("gravify could not start again: {e}");
+                gravify_log::trouble!("app", "gravify could not start again: {e}");
             }
         }
     }
+}
+
+/// The version of Windows, for the log.
+pub fn system() -> String {
+    format!("{} {}", std::env::consts::OS, registry::windows_build().unwrap_or_default())
 }
 
 /// For the removal of the program: links go back to whoever had them, and Windows forgets the list on the taskbar and the
 /// sender of notifications.
 pub fn unregister(exe: &Path) {
     if let Err(e) = registry::SPOTIFY_LINKS.set(false, &exe.display().to_string()) {
-        eprintln!("The links could not be given back: {e}");
+        gravify_log::trouble!("app", "The links could not be given back: {e}");
     }
     unsafe {
         let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
@@ -270,7 +275,7 @@ pub fn end_running() {
     let lab = std::env::var_os("GRAVIFY_LAB").map(PathBuf::from);
     let names = Names::new(apart(&Start::default(), lab.as_deref()).as_deref());
     if !instance::end(&names, AN_ENDING) {
-        eprintln!("The running gravify did not end.");
+        gravify_log::trouble!("app", "The running gravify did not end.");
     }
 }
 
@@ -342,7 +347,7 @@ impl Native {
             None => Thread::start(setup, ask.clone(), controls.clone()),
         };
         if let Err(e) = &thread {
-            eprintln!("Tray, taskbar and media controls are not available: {e}");
+            gravify_log::trouble!("app", "Tray, taskbar and media controls are not available: {e}");
         }
         let recents = taskbar::load(settings.extra.get(RECENTS));
         let mut native = Self {

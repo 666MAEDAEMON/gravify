@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Натисніть на дію, а потім на клавішу для неї. Backspace її прибирає.
 {0} does something else already.	{0} вже робить щось інше.
 Press a key	Натисніть клавішу
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Музика зі Spotify грає на цьому комп’ютері лише з Premium. Але можна вибрати інший свій пристрій.
-Music from Spotify plays on this PC only with Premium.	Музика зі Spotify грає на цьому комп’ютері лише з Premium.
-Show devices	Показати пристрої
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Музика зі Spotify грає на цьому комп’ютері лише з Premium. Файли з комп’ютера грають і без нього. Виберіть пристрій нижче, і gravify керуватиме ним, наскільки це дозволяє Spotify.
 Spotify plays it on {0}. The music goes on afterwards.	Це від Spotify, грає на: {0}. Потім музика продовжиться.
 It comes from Spotify. The music goes on afterwards.	Це від Spotify. Потім музика продовжиться.
 Queue time	Час черги
@@ -1623,6 +1619,9 @@ Update channel	Канал оновлень
 Stable	Стабільний
 Nightly	Нічний
 Nightly gets every change first and can have more faults.	Нічний канал першим отримує всі зміни, але й помилок у ньому може бути більше.
+Log for error reports	Журнал для повідомлень про помилки
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Що робив gravify і що пішло не так, без імен, треків і даних для входу. Встав його туди, де повідомляєш про помилку.
+Copy log	Копіювати журнал
 Update automatically	Оновлювати автоматично
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Коли вийде нова версія, gravify повідомить вам. Ця копія не може замінити себе сама, тому нову потрібно завантажити й поставити вручну.
 This copy doesn't look for updates. Get newer versions where you got this one.	Ця копія не шукає оновлень. Беріть нові версії там само, де взяли цю.

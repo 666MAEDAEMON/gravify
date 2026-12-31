@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	點選其中一項，再按下要使用的按鍵。按 Backspace 即可移除。
 {0} does something else already.	{0} 已經用於其他動作。
 Press a key	請按下按鍵
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	在這部電腦上播放 Spotify 音樂需要 Premium。你也可以改選自己的其他裝置。
-Music from Spotify plays on this PC only with Premium.	在這部電腦上播放 Spotify 音樂需要 Premium。
-Show devices	顯示裝置
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	在這部電腦上播放 Spotify 音樂需要 Premium。電腦裡的檔案不需要 Premium 也能播放。在下方選擇裝置，就能在 Spotify 允許的範圍內用 gravify 控制它。
 Spotify plays it on {0}. The music goes on afterwards.	Spotify 正在 {0} 上播放廣告。廣告結束後，音樂會繼續播放。
 It comes from Spotify. The music goes on afterwards.	這是來自 Spotify 的廣告。廣告結束後，音樂會繼續播放。
 Queue time	待播時間
@@ -1623,6 +1619,9 @@ Update channel	更新頻道
 Stable	穩定版
 Nightly	每夜版
 Nightly gets every change first and can have more faults.	每夜版會最先收到所有變更，但也可能有較多問題。
+Log for error reports	用於回報錯誤的記錄
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	記錄 gravify 做了什麼以及哪裡出錯，不含姓名、歌曲或登入資料。請貼到你回報錯誤的地方。
+Copy log	複製記錄
 Update automatically	自動更新
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	有新版本時，gravify 會通知你。這份程式無法自行更新，請自行下載新版本並取代它。
 This copy doesn't look for updates. Get newer versions where you got this one.	這份程式不會檢查更新。請到你取得它的地方下載新版本。

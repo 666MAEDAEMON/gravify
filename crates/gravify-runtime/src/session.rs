@@ -55,7 +55,7 @@ impl SessionController {
         let manager = SessionManager::new(config);
         let stored = match manager.load_session().await {
             Err(ApiError::NoSecureStorage(why)) => {
-                eprintln!("The stored session could not be read: {why}");
+                gravify_log::trouble!("runtime", "The stored session could not be read: {why}");
                 Stored::Locked
             }
             stored => stored?.map_or(Stored::Nothing, Stored::Session),
@@ -165,7 +165,7 @@ impl SessionController {
         let (manager, tokio) = (self.manager.clone(), tokio::runtime::Handle::current());
         tokio::task::spawn_blocking(move || {
             if let Err(why) = tokio.block_on(manager.name_account(sign_in, &name)) {
-                eprintln!("The next start will not know whose session this is: {why}");
+                gravify_log::trouble!("runtime", "The next start will not know whose session this is: {why}");
             }
         });
     }

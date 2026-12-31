@@ -698,10 +698,6 @@ pub fn message(m: &Message) -> Cow<'static, str> {
             "We're having trouble saving this transition. Please check your connection and try again."
         }
         Message::CantPlay => "Can't play the current song.",
-        Message::NeedsPremium { first: true } => {
-            "Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead."
-        }
-        Message::NeedsPremium { first: false } => "Music from Spotify plays on this PC only with Premium.",
         Message::NoOutput if cfg!(target_os = "linux") => {
             "No sound output found, so nothing can be heard. Start PipeWire or PulseAudio."
         }

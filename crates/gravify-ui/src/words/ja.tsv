@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	項目をクリックして、割り当てるキーを押してください。Backspaceで解除します。
 {0} does something else already.	{0}はすでに別の操作に使われています。
 Press a key	キーを押してください
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	このPCでSpotifyの音楽を再生できるのは、Premiumだけです。代わりに別のデバイスを選べます。
-Music from Spotify plays on this PC only with Premium.	このPCでSpotifyの音楽を再生できるのは、Premiumだけです。
-Show devices	デバイスを表示
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	このPCでSpotifyの音楽を再生できるのは、Premiumだけです。このPCのファイルはPremiumがなくても再生できます。下のデバイスを選ぶと、Spotifyが許す範囲でgravifyから操作できます。
 Spotify plays it on {0}. The music goes on afterwards.	Spotifyが{0}で広告を再生しています。終わると音楽が続きます。
 It comes from Spotify. The music goes on afterwards.	Spotifyからの広告です。終わると音楽が続きます。
 Queue time	キューの残り時間
@@ -1623,6 +1619,9 @@ Update channel	更新チャンネル
 Stable	安定版
 Nightly	ナイトリー
 Nightly gets every change first and can have more faults.	ナイトリーにはすべての変更がいち早く入りますが、不具合も増えます。
+Log for error reports	エラー報告用のログ
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	gravifyの動作と発生した問題の記録です。名前、曲、ログイン情報は含まれません。エラーを報告する場所に貼り付けてください。
+Copy log	ログをコピー
 Update automatically	自動でアップデート
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	新しいバージョンが出たら、gravifyがお知らせします。このコピーは自分を更新できないため、ダウンロードして入れ替えてください。
 This copy doesn't look for updates. Get newer versions where you got this one.	このコピーはアップデートを確認しません。新しいバージョンは、これを入手した場所から入手してください。

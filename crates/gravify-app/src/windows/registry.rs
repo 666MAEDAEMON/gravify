@@ -4,16 +4,25 @@
 use ::windows::core::{HSTRING, PCWSTR};
 use ::windows::Win32::Foundation::ERROR_SUCCESS;
 use ::windows::Win32::System::Registry::{
-    RegDeleteKeyValueW, RegDeleteTreeW, RegGetValueW, RegSetKeyValueW, HKEY_CURRENT_USER, REG_SZ, RRF_RT_REG_DWORD,
-    RRF_RT_REG_SZ,
+    RegDeleteKeyValueW, RegDeleteTreeW, RegGetValueW, RegSetKeyValueW, HKEY, HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE,
+    REG_SZ, RRF_RT_REG_DWORD, RRF_RT_REG_SZ,
 };
 use gravify_runtime::Autostart;
 
 pub fn read(key: &str, name: &str) -> Option<String> {
+    read_from(HKEY_CURRENT_USER, key, name)
+}
+
+/// The number that Windows goes by. The version it tells programs is an older one.
+pub fn windows_build() -> Option<String> {
+    read_from(HKEY_LOCAL_MACHINE, r"SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuildNumber")
+}
+
+fn read_from(root: HKEY, key: &str, name: &str) -> Option<String> {
     let (key, name) = (HSTRING::from(key), HSTRING::from(name));
     let mut bytes = 0u32;
     let get = |to: Option<*mut core::ffi::c_void>, bytes: &mut u32| unsafe {
-        RegGetValueW(HKEY_CURRENT_USER, &key, &name, RRF_RT_REG_SZ, None, to, Some(bytes)) == ERROR_SUCCESS
+        RegGetValueW(root, &key, &name, RRF_RT_REG_SZ, None, to, Some(bytes)) == ERROR_SUCCESS
     };
     if !get(None, &mut bytes) {
         return None;

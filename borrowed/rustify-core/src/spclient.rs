@@ -915,6 +915,7 @@ impl SpClient {
                         return Ok((format, audio));
                     }
                     Err(e) if e.status_code() == Some(429) => {
+                        gravify_log::note!("loading", "too many requests for format {}", file.format);
                         return Err(self.license_rate_limited(e.retry_after()))
                     }
                     Err(SpotifyError::Status { status: 401, .. }) if !renewed => {
@@ -923,6 +924,7 @@ impl SpClient {
                         token = self.client_token_cached().await?;
                     }
                     Err(e @ SpotifyError::Status { status: 403, .. }) => {
+                        gravify_log::note!("loading", "format {} is refused", file.format);
                         refused.push(file.format);
                         last_err = Some(e);
                         next += 1;

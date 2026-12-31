@@ -121,7 +121,8 @@ impl ApiClient {
         urls: &[String],
         give: impl FnMut(Vec<u8>) -> T,
     ) -> Result<(), SpotifyError> {
-        download(&self.files, urls, give).await.map_err(|e| match e {
+        let began = std::time::Instant::now();
+        let done = download(&self.files, urls, give).await.map_err(|e| match e {
             Failure::Busy(until) => SpotifyError::RateLimited {
                 retry_after: until.and_then(|s| parse_retry_after(&s, SystemTime::now())),
                 body: "the server of the file wants a rest".into(),
@@ -133,7 +134,10 @@ impl ApiClient {
             },
             Failure::Broken(why) => SpotifyError::Io(std::io::Error::other(why)),
             Failure::NoAddress => SpotifyError::Status { status: 404, body: "no CDN URL worked".into() },
-        })
+        });
+        let end = done.as_ref().map_or_else(|e| e.to_string(), |()| "is complete".into());
+        gravify_log::note!("loading", "the file: {end}, after {} ms", began.elapsed().as_millis());
+        done
     }
 }
 

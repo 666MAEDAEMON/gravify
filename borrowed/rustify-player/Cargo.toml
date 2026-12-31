@@ -8,6 +8,7 @@ license = "MIT"
 lab = ["rustify-audio/lab"]
 
 [dependencies]
+gravify-log.workspace = true
 rustify-core = { path = "../rustify-core" }
 rustify-audio = { path = "../rustify-audio" }
 tokio.workspace = true

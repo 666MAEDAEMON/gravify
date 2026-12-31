@@ -8,7 +8,6 @@ pub mod concerts;
 pub mod devices;
 pub mod dialogs;
 pub mod feeds;
-mod free;
 pub use devices::{DeviceControls, DeviceFeatures, DeviceRequest, DeviceStatus, Incarnation};
 pub mod history;
 pub mod jam;

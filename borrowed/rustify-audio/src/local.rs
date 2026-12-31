@@ -196,17 +196,76 @@ impl StreamDecoder {
             .map_or(&[], |buf| &buf.samples()[self.skip..])
     }
 
+    /// Goes to `frame`. `false` when the song is over before it.
     pub(crate) fn seek(&mut self, frame: u64) -> Result<bool, String> {
-        guarded(|| self.seek_frame(frame))
+        let began = std::time::Instant::now();
+        let mut landed = guarded(|| self.seek_frame(frame));
+        let place = self.packet_frame() + (self.skip / self.channels) as u64;
+        // The numbers in the file led to another part of it, however sure they are of themselves.
+        let astray = landed == Ok(true) && place > frame + self.rate as u64 / 2;
+        if astray {
+            landed = guarded(|| self.count_to(frame));
+        }
+        let ms = |frame: u64| frame * 1000 / self.rate as u64;
+        let from = match &self.growing {
+            None => "a whole file".into(),
+            Some((audio, _)) => {
+                format!("{} KiB, {}", audio.len() >> 10, if audio.is_running() { "arriving" } else { "arrived" })
+            }
+        };
+        let end = match &landed {
+            Ok(true) if astray => format!("the file said {} ms, so it was counted from the start", ms(place)),
+            Ok(true) => format!("landed at {} ms", ms(place)),
+            Ok(false) => "the song is over before it".into(),
+            Err(e) => format!("failed: {e}"),
+        };
+        gravify_log::note!("file", "to {} ms in {from}: {end}, took {} ms", ms(frame), began.elapsed().as_millis());
+        landed
+    }
+
+    /// Decodes from the start up to `frame` and trusts nothing but the number of samples. Slow, and always right.
+    fn count_to(&mut self, frame: u64) -> Result<bool, String> {
+        if let Some((audio, _)) = &self.growing {
+            let (audio, gain, duration_ms) = (audio.clone(), self.gain, self.duration_ms);
+            *self = Self::growing(audio)?;
+            (self.gain, self.duration_ms) = (gain, self.duration_ms.max(duration_ms));
+        } else {
+            let to = SeekTo::TimeStamp { ts: self.start_ts, track_id: self.track };
+            self.format.seek(SeekMode::Accurate, to).map_err(|e| format!("seek: {e}"))?;
+            self.decoder.reset();
+            if !self.advance()? {
+                return Ok(false);
+            }
+        }
+        let mut at = 0;
+        loop {
+            let count = (self.samples().len() / self.channels) as u64;
+            if frame < at + count {
+                self.skip = (frame - at) as usize * self.channels;
+                return Ok(true);
+            }
+            at += count;
+            if !self.advance()? {
+                return Ok(false);
+            }
+        }
+    }
+
+    /// The frame of the song that the packet begins with, as the file has it.
+    fn packet_frame(&self) -> u64 {
+        let (num, den) = self.frames_per_tick();
+        self.packet_ts.saturating_sub(self.start_ts).saturating_mul(num) / den
+    }
+
+    fn frames_per_tick(&self) -> (u64, u64) {
+        self.time_base.map_or((1, 1), |tb| (tb.numer as u64 * self.rate as u64, tb.denom as u64))
     }
 
     fn seek_frame(&mut self, frame: u64) -> Result<bool, String> {
         // Let codecs with overlap (Vorbis) rebuild their history before
         // the requested frame. Discard the preroll, including the packet prefix.
         let start = frame.saturating_sub(self.rate as u64 / 10);
-        let (num, den) = self.time_base.map_or((1, 1), |tb| {
-            (tb.numer as u64 * self.rate as u64, tb.denom as u64)
-        });
+        let (num, den) = self.frames_per_tick();
         let ts = self.start_ts + start.saturating_mul(den) / num;
         if let Some((audio, false)) = &self.growing {
             let (rate, channels, duration_ms) = (self.rate, self.channels, self.duration_ms);
@@ -217,7 +276,7 @@ impl StreamDecoder {
             *self = next;
             self.duration_ms = self.duration_ms.max(duration_ms);
             if start < self.rate as u64 {
-                while !self.skip_to(frame, num, den) {
+                while !self.skip_to(frame) {
                     if !self.advance()? {
                         return Ok(false);
                     }
@@ -241,20 +300,15 @@ impl StreamDecoder {
         }
         self.decoder.reset();
         while self.advance()? {
-            if self.skip_to(frame, num, den) {
+            if self.skip_to(frame) {
                 return Ok(true);
             }
         }
         Ok(false)
     }
 
-    fn skip_to(&mut self, frame: u64, num: u64, den: u64) -> bool {
-        let packet_frame = self
-            .packet_ts
-            .saturating_sub(self.start_ts)
-            .saturating_mul(num)
-            / den;
-        let skip = frame.saturating_sub(packet_frame);
+    fn skip_to(&mut self, frame: u64) -> bool {
+        let skip = frame.saturating_sub(self.packet_frame());
         let count = (self.samples().len() / self.channels) as u64;
         if skip < count {
             self.skip = skip as usize * self.channels;
@@ -444,6 +498,56 @@ mod tests {
             }
             assert!(!stream.seek(rate * 600).unwrap());
             assert!(stream.seek(0).unwrap());
+        }
+    }
+
+    /// The pages from the fourth on say that they are much later than they are.
+    fn astray() -> &'static [u8] {
+        let mut data = SWEEP_OGG.to_vec();
+        let (mut at, mut page) = (0, 0);
+        while at + 27 < data.len() {
+            let lacing = data[at + 26] as usize;
+            let end = at + 27 + lacing + data[at + 27..at + 27 + lacing].iter().map(|n| *n as usize).sum::<usize>();
+            if page > 3 {
+                let said = u64::from_le_bytes(data[at + 6..at + 14].try_into().unwrap());
+                data[at + 6..at + 14].copy_from_slice(&(said + 50_000_000).to_le_bytes());
+                data[at + 22..at + 26].fill(0);
+                let sum = data[at..end].iter().fold(0u32, |sum, byte| {
+                    let first = sum ^ u32::from(*byte) << 24;
+                    (0..8).fold(first, |c, _| if c >> 31 == 1 { c << 1 ^ 0x04c1_1db7 } else { c << 1 })
+                });
+                data[at + 22..at + 26].copy_from_slice(&sum.to_le_bytes());
+            }
+            (at, page) = (end, page + 1);
+        }
+        data.leak()
+    }
+
+    /// Without the count, the start of the song is heard after every jump and the shown time goes on from the place asked for.
+    #[test]
+    fn a_file_with_wrong_times_still_plays_from_the_place_that_was_asked_for() {
+        let whole = rest(&mut StreamDecoder::audio(Arc::new(SWEEP_OGG.to_vec())).unwrap());
+        let arriving = GrowingAudio::in_memory();
+        arriving.push(astray()).unwrap();
+        let arrived = GrowingAudio::in_memory();
+        arrived.push(astray()).unwrap();
+        arrived.finish();
+        for mut stream in [
+            StreamDecoder::audio(Arc::new(astray().to_vec())).unwrap(),
+            StreamDecoder::growing(arriving).unwrap(),
+            StreamDecoder::growing(arrived).unwrap(),
+        ] {
+            let rate = stream.rate as u64;
+            for frame in [rate * 2, rate * 4 + 7, rate / 2, 0, rate * 3] {
+                assert!(stream.seek(frame).unwrap(), "{frame}");
+                let (at, n) = (frame as usize * stream.channels, stream.samples().len());
+                // Without the packets in front of the first one a few samples are missing at most.
+                let near = (0..=512usize).any(|off| {
+                    let off = off * stream.channels;
+                    close(stream.samples(), &whole[at + off..at + off + n]) || at >= off && close(stream.samples(), &whole[at - off..at - off + n])
+                });
+                assert!(n > 0 && near, "{frame}");
+            }
         }
     }
 

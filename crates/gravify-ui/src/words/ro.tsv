@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Dă clic pe o acțiune și apasă tasta dorită. Backspace o elimină.
 {0} does something else already.	{0} face deja altceva.
 Press a key	Apasă o tastă
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Muzica din Spotify se redă pe acest computer doar cu Premium. Poți alege în schimb alt dispozitiv de-al tău.
-Music from Spotify plays on this PC only with Premium.	Muzica din Spotify se redă pe acest computer doar cu Premium.
-Show devices	Afișează dispozitivele
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Muzica din Spotify se redă pe acest computer doar cu Premium. Fișierele de pe acest computer se redau și fără. Alege un dispozitiv de mai jos și gravify îl controlează, atât cât permite Spotify.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify redă asta pe {0}. Muzica continuă după aceea.
 It comes from Spotify. The music goes on afterwards.	Vine de la Spotify. Muzica continuă după aceea.
 Queue time	Durata cozii
@@ -1623,6 +1619,9 @@ Update channel	Canal de actualizare
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly primește primul fiecare schimbare și poate avea mai multe erori.
+Log for error reports	Jurnal pentru raportarea erorilor
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Ce a făcut gravify și ce nu a mers, fără nume, melodii sau date de conectare. Lipește-l acolo unde raportezi eroarea.
+Copy log	Copiază jurnalul
 Update automatically	Actualizează automat
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify te anunță când există o versiune mai nouă. Această copie nu se poate înlocui singură, așa că descarcă tu versiunea nouă și pune-o în loc.
 This copy doesn't look for updates. Get newer versions where you got this one.	Această copie nu caută actualizări. Ia versiunile noi de unde ai luat-o pe aceasta.

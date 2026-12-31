@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Kliknij pozycję i naciśnij dla niej klawisz. Backspace go usuwa.
 {0} does something else already.	{0} ma już inne działanie.
 Press a key	Naciśnij klawisz
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Muzyka ze Spotify gra na tym komputerze tylko z Premium. Możesz wybrać inne swoje urządzenie.
-Music from Spotify plays on this PC only with Premium.	Muzyka ze Spotify gra na tym komputerze tylko z Premium.
-Show devices	Pokaż urządzenia
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Muzyka ze Spotify gra na tym komputerze tylko z Premium. Pliki z tego komputera grają też bez niego. Wybierz urządzenie poniżej, a gravify będzie nim sterować, o ile Spotify na to pozwala.
 Spotify plays it on {0}. The music goes on afterwards.	To pochodzi ze Spotify, gra na: {0}. Potem muzyka wróci.
 It comes from Spotify. The music goes on afterwards.	To pochodzi ze Spotify. Potem muzyka wróci.
 Queue time	Czas kolejki
@@ -1623,6 +1619,9 @@ Update channel	Kanał aktualizacji
 Stable	Stabilny
 Nightly	Nocny
 Nightly gets every change first and can have more faults.	Kanał nocny pierwszy dostaje każdą zmianę i może mieć więcej błędów.
+Log for error reports	Dziennik do zgłaszania błędów
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Co robił gravify i co poszło nie tak, bez nazwisk, utworów i danych logowania. Wklej go tam, gdzie zgłaszasz błąd.
+Copy log	Kopiuj dziennik
 Update automatically	Aktualizuj automatycznie
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Gdy pojawi się nowsza wersja, gravify da Ci znać. Ta kopia nie może sama się podmienić, więc nową trzeba pobrać i wstawić ręcznie.
 This copy doesn't look for updates. Get newer versions where you got this one.	Ta kopia nie szuka aktualizacji. Nowsze wersje znajdziesz tam, skąd pochodzi ta.

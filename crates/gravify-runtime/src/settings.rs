@@ -192,7 +192,7 @@ impl ProxyPassword {
         let _one = self.writing.lock().unwrap_or_else(|e| e.into_inner());
         let Some(password) = self.unsaved.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
         if let Err(e) = proxy::write_password(&self.path, &password.0) {
-            eprintln!("{e}");
+            gravify_log::trouble!("runtime", "{e}");
         }
     }
 

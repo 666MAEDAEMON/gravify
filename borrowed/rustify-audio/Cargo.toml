@@ -9,6 +9,7 @@ license = "MIT"
 lab = []
 
 [dependencies]
+gravify-log.workspace = true
 cpal = "0.18"
 gravify-beat.workspace = true
 gravify-pitch.workspace = true

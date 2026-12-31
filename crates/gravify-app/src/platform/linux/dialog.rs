@@ -43,7 +43,7 @@ impl Picker {
         match Icon::File(path.clone()).preview() {
             Ok(preview) => Some((path.into_os_string().into_string().ok()?, preview)),
             Err(e) => {
-                eprintln!("The icon cannot be used: {e}");
+                gravify_log::trouble!("app", "The icon cannot be used: {e}");
                 warn(t("This file can't be used as an icon. Choose a PNG or ICO file."));
                 None
             }
@@ -74,7 +74,7 @@ pub fn confirm(question: Question, quiet: bool) -> bool {
     {
         return status.success();
     }
-    eprintln!("Confirmation dialog unavailable (install zenity or kdialog): {text}");
+    gravify_log::trouble!("app", "Confirmation dialog unavailable (install zenity or kdialog): {text}");
     false
 }
 

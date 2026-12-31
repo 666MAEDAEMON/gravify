@@ -115,7 +115,6 @@ pub(crate) fn toasts(ctx: &mut Context, v: &mut View, above: f32) {
         let label = t(match &toast.action {
             Some(Action::Do(_)) => "Undo",
             Some(Action::Jam(_)) => "Manage",
-            Some(Action::RightButton { .. }) => "Show devices",
             Some(Action::LookForPlayer) => "Try again",
             _ => "Change",
         });

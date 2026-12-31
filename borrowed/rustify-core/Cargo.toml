@@ -5,6 +5,7 @@ edition.workspace = true
 license = "MIT"
 
 [dependencies]
+gravify-log.workspace = true
 gravify-audio.workspace = true
 rustify-audio = { path = "../rustify-audio" }
 serde_json.workspace = true

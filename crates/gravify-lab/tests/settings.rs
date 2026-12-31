@@ -255,6 +255,15 @@ fn i11_folder_pickers_and_source_toggles() {
 }
 
 #[test]
+fn the_log_goes_to_the_clipboard_and_the_page_says_so() {
+    let mut l = page();
+    search(&mut l, "error reports");
+    click(&mut l, "gravify.log");
+    assert!(asked(&l, SettingsTask::CopyLog));
+    assert_eq!(l.app().toasts.shown().last().unwrap().text, gravify_state::Message::InfoCopied);
+}
+
+#[test]
 fn i12_disabled_reason_on_hover_and_keyboard_focus() {
     let mut l = page();
     l.event(Event::SettingsInfo(Box::new(Info { explicit_locked: true, ..Default::default() })));

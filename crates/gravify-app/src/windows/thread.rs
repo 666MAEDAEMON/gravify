@@ -484,7 +484,7 @@ impl Worker {
             let run = registry::set_autostart(registry::RUN, "gravify", wishes.autostart, exe);
             let links = registry::SPOTIFY_LINKS.set(wishes.links, exe);
             for e in [run, links].into_iter().filter_map(Result::err) {
-                eprintln!("The registry could not be changed: {e}");
+                gravify_log::trouble!("app", "The registry could not be changed: {e}");
             }
         }
         if wishes.toasts {
@@ -512,7 +512,7 @@ impl Worker {
 
     fn use_icon(&mut self, icon: &Icon) {
         let ico = icon.load().or_else(|e| {
-            eprintln!("The icon {icon} cannot be used: {e}");
+            gravify_log::trouble!("app", "The icon {icon} cannot be used: {e}");
             Icon::Gravify.load()
         });
         let Ok(ico) = ico else { return };
@@ -633,7 +633,7 @@ impl Worker {
         }
         let picture = self.write_cover();
         if let Err(e) = self.toasts.show(&self.now, picture.as_deref(), &self.ask) {
-            eprintln!("The notification could not be shown: {}", e.message());
+            gravify_log::trouble!("app", "The notification could not be shown: {}", e.message());
         }
     }
 

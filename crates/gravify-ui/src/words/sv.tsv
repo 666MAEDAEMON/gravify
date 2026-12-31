@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klicka på en och tryck på tangenten du vill ha. Backsteg tar bort den.
 {0} does something else already.	{0} används redan till något annat.
 Press a key	Tryck på en tangent
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Musik från Spotify spelas bara med Premium på den här datorn. Du kan välja en annan av dina enheter i stället.
-Music from Spotify plays on this PC only with Premium.	Musik från Spotify spelas bara med Premium på den här datorn.
-Show devices	Visa enheter
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Musik från Spotify spelas bara med Premium på den här datorn. Filer på datorn spelas utan Premium. Välj en enhet nedan så styr gravify den, så långt Spotify tillåter.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify spelar det på {0}. Musiken fortsätter sedan.
 It comes from Spotify. The music goes on afterwards.	Det kommer från Spotify. Musiken fortsätter sedan.
 Queue time	Köns längd
@@ -1623,6 +1619,9 @@ Update channel	Uppdateringskanal
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly får varje ändring först och kan ha fler fel.
+Log for error reports	Logg för felrapporter
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Vad gravify gjorde och vad som gick fel, utan namn, låtar eller inloggningsuppgifter. Klistra in den där du rapporterar felet.
+Copy log	Kopiera logg
 Update automatically	Uppdatera automatiskt
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify säger till när det finns en nyare version. Den här kopian kan inte byta ut sig själv, så du laddar ner den nya och lägger den på plats.
 This copy doesn't look for updates. Get newer versions where you got this one.	Den här kopian söker inte efter uppdateringar. Hämta nyare versioner där du fick tag i den här.

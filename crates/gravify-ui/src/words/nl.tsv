@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klik op een actie en druk op de toets ervoor. Met Backspace haal je de toets weg.
 {0} does something else already.	{0} doet al iets anders.
 Press a key	Druk op een toets
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Muziek van Spotify speelt op deze pc alleen met Premium. Je kunt wel een ander apparaat van jezelf kiezen.
-Music from Spotify plays on this PC only with Premium.	Muziek van Spotify speelt op deze pc alleen met Premium.
-Show devices	Apparaten tonen
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Muziek van Spotify speelt op deze pc alleen met Premium. Bestanden op deze pc spelen ook zonder. Kies hieronder een apparaat, dan bedient gravify het, voor zover Spotify dat toestaat.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify speelt dit af op {0}. Daarna gaat de muziek verder.
 It comes from Spotify. The music goes on afterwards.	Dit komt van Spotify. Daarna gaat de muziek verder.
 Queue time	Duur van wachtrij
@@ -1623,6 +1619,9 @@ Update channel	Updatekanaal
 Stable	Stabiel
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly krijgt elke wijziging als eerste en kan meer fouten bevatten.
+Log for error reports	Logboek voor foutmeldingen
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Wat gravify deed en wat er misging, zonder namen, nummers of inloggegevens. Plak het waar je de fout meldt.
+Copy log	Logboek kopiëren
 Update automatically	Automatisch bijwerken
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify laat het weten als er een nieuwere versie is. Deze kopie kan zichzelf niet vervangen, dus je downloadt de nieuwe en zet die er zelf neer.
 This copy doesn't look for updates. Get newer versions where you got this one.	Deze kopie zoekt niet naar updates. Haal nieuwere versies waar je deze vandaan hebt.

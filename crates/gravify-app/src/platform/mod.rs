@@ -10,7 +10,7 @@ mod macos;
 mod stub;
 
 #[cfg(windows)]
-pub use crate::windows::{end_running, release_pages, screen_size, unregister, Native, Pick, Program, PRODUCT};
+pub use crate::windows::{end_running, release_pages, screen_size, system, unregister, Native, Pick, Program, PRODUCT};
 
 #[cfg(target_os = "linux")]
 pub use linux::{release_pages, unregister, Native, Pick, Program, PRODUCT};
@@ -27,7 +27,7 @@ use gravify_ui::rust_glass::{winit::window::Window, WindowPlacement};
 /// Says why the program ends before there is a window to say it in. A program without a console would only be gone.
 /// `quiet` when the version before this one waits for the end of this one: it comes back and works.
 pub fn complain(words: &str, quiet: bool) {
-    eprintln!("{words}");
+    gravify_log::trouble!("app", "{words}");
     #[cfg(all(windows, not(feature = "silent")))]
     if !quiet {
         crate::windows::complain(words);
@@ -133,6 +133,22 @@ pub fn window_placement(window: &Window) -> Option<WindowPlacement> {
             maximized: window.is_maximized(),
         })
     }
+}
+
+/// Which system this is, for the log.
+#[cfg(target_os = "macos")]
+pub fn system() -> String {
+    let version = objc2_foundation::NSProcessInfo::processInfo().operatingSystemVersion();
+    let processor = std::env::consts::ARCH;
+    format!("macOS {}.{}, {processor}", version.majorVersion, version.minorVersion)
+}
+
+/// Which system this is, for the log.
+#[cfg(not(any(windows, target_os = "macos")))]
+pub fn system() -> String {
+    let told = std::fs::read_to_string("/etc/os-release").unwrap_or_default();
+    let name = told.lines().find_map(|line| line.strip_prefix("PRETTY_NAME=")).unwrap_or(std::env::consts::OS);
+    format!("{}, {}", name.trim_matches('"'), std::env::consts::ARCH)
 }
 
 /// Ends the running program before its file is replaced. Only Windows has an installed copy and needs this.

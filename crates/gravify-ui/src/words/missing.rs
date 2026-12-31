@@ -182,6 +182,8 @@ fn names_a_part(before: &str) -> bool {
         "child(",
         "assert!(",
         "eprintln!(",
+        "note!(",
+        "trouble!(",
         "include_str!(",
         "unreachable!(",
         "HSTRING::from(",

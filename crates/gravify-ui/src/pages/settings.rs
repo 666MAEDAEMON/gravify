@@ -343,6 +343,7 @@ fn draw_row(ui: &mut Ui, v: &mut View, row: &Row, left: f32, width: f32, query: 
         Sources => Some((row.description, false, Action::SettingsTask(SettingsTask::PickSource))),
         Themes => Some(("Open", false, Action::Go(Route::Themes.into()))),
         Extensions => Some(("Open", false, Action::Go(Route::Extensions.into()))),
+        Log => Some(("Copy log", false, Action::SettingsTask(SettingsTask::CopyLog))),
         Patreon => Some(("Patreon", true, Action::OpenUrl("https://www.patreon.com/loreanxavier".into()))),
         Version if info.capabilities.renewal == Renewal::Elsewhere => None,
         Version => v.local.shell.window.release.offer().map(|(label, task)| (label, false, Action::SettingsTask(task))),

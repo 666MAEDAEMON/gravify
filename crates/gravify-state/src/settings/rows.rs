@@ -29,6 +29,7 @@ pub enum Control {
     Patreon,
     Version,
     Channel,
+    Log,
     Other,
 }
 use Control::*;
@@ -214,6 +215,7 @@ pub const SECTIONS:&[Section]=&[
         ("gravify.version","Version","Check for updates",Version),
         ("gravify.channel","Update channel","Nightly gets every change first and can have more faults.",Channel),
         ("gravify.updates","Update automatically","Checks at every start and once per hour.",Toggle(Updates)),
+        ("gravify.log","Log for error reports","What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.",Log),
         ("gravify.patreon","Support gravify","",Patreon)),
 ];
 

@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klikk på en og trykk på tasten du vil bruke. Tilbaketasten fjerner den.
 {0} does something else already.	{0} brukes allerede til noe annet.
 Press a key	Trykk på en tast
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en. Du kan velge en annen av enhetene dine i stedet.
-Music from Spotify plays on this PC only with Premium.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en.
-Show devices	Vis enheter
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en. Filer på PC-en kan du spille uten. Velg en enhet nedenfor, så styrer gravify den så langt Spotify tillater det.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify spiller den på {0}. Musikken fortsetter etterpå.
 It comes from Spotify. The music goes on afterwards.	Den kommer fra Spotify. Musikken fortsetter etterpå.
 Queue time	Tid i køen
@@ -1623,6 +1619,9 @@ Update channel	Oppdateringskanal
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly får alle endringer først og kan ha flere feil.
+Log for error reports	Logg for feilrapporter
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Hva gravify gjorde og hva som gikk galt, uten navn, sanger eller påloggingsdata. Lim den inn der du melder feilen.
+Copy log	Kopier logg
 Update automatically	Oppdater automatisk
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify sier fra når det finnes en nyere versjon. Denne kopien kan ikke erstatte seg selv, så du laster ned den nye og legger den på plass.
 This copy doesn't look for updates. Get newer versions where you got this one.	Denne kopien ser ikke etter oppdateringer. Hent nyere versjoner der du fikk denne.

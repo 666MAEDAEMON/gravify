@@ -51,6 +51,9 @@ fn main() {
     let Some(program) = platform::Program::begin() else { return };
     let places = places::Places::find(&kind, program.apart());
     gravify_ui::rust_glass::crash::watch(places.crash(), &format!("gravify {}", gravify_setup::BUILD));
+    let how = if matches!(kind, Kind::Portable(_)) { "portable" } else { "installed" };
+    let about = format!("{}, {how}, {}", gravify_setup::BUILD, platform::system());
+    gravify_log::begin(places.log(), &about);
     let updates = updates::Updates::find(&exe, &kind, &places);
     // Mostly at once. Otherwise a newer version runs now.
     let program = match &updates {
@@ -100,6 +103,8 @@ fn main() {
     }
     // The window and its scripts are gone. What one of them was just storing may still be on its way to the disk.
     gravify_ui::extensions::wait_for_stores(std::time::Duration::from_secs(2));
+    gravify_log::note!("start", "the window is closed");
+    gravify_log::flush();
     program.end(&files);
     if let Some(updates) = updates {
         updates.after();

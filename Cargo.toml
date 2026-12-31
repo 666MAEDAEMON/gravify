@@ -19,6 +19,7 @@ reqwest = { version = "0.12", features = ["json", "socks", "gzip", "native-tls-a
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
 gravify-model = { path = "crates/gravify-model" }
 gravify-beat = { path = "crates/gravify-beat" }
+gravify-log = { path = "crates/gravify-log" }
 gravify-pitch = { path = "crates/gravify-pitch" }
 gravify-audio = { path = "crates/gravify-audio" }
 gravify-api = { path = "crates/gravify-api" }

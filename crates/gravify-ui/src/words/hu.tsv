@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Kattints az egyikre, és nyomd meg a hozzá szánt billentyűt. A Backspace törli.
 {0} does something else already.	Ez már mást csinál: {0}
 Press a key	Nyomj meg egy billentyűt
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	A Spotify zenéje ezen a gépen csak Premiummal szól. Választhatsz helyette egy másik eszközödet.
-Music from Spotify plays on this PC only with Premium.	A Spotify zenéje ezen a gépen csak Premiummal szól.
-Show devices	Eszközök megjelenítése
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	A Spotify zenéje ezen a gépen csak Premiummal szól. A gépen lévő fájlok anélkül is. Válassz lent egy eszközt, és a gravify vezérli, amennyire a Spotify engedi.
 Spotify plays it on {0}. The music goes on afterwards.	Ezt a Spotify játssza le itt: {0}. Utána folytatódik a zene.
 It comes from Spotify. The music goes on afterwards.	Ez a Spotifytól jön. Utána folytatódik a zene.
 Queue time	Várólista ideje
@@ -1623,6 +1619,9 @@ Update channel	Frissítési csatorna
 Stable	Stabil
 Nightly	Éjszakai
 Nightly gets every change first and can have more faults.	Az éjszakai csatorna minden változást elsőként kap meg, és több hiba lehet benne.
+Log for error reports	Napló hibajelentéshez
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Mit csinált a gravify, és mi nem sikerült, nevek, dalok és bejelentkezési adatok nélkül. Illeszd be oda, ahol a hibát jelented.
+Copy log	Napló másolása
 Update automatically	Automatikus frissítés
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	A gravify szól, ha van újabb verzió. Ez a példány nem tudja lecserélni magát, ezért neked kell letölteni és a helyére tenni.
 This copy doesn't look for updates. Get newer versions where you got this one.	Ez a példány nem keres frissítést. Az újabb verziókat ott találod, ahonnan ezt szerezted.

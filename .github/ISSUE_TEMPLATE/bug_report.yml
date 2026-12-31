@@ -55,6 +55,14 @@ body:
       required: true
 
   - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: |
+        In the settings, under gravify, click "Copy log" soon after it happened and paste it here. It says what gravify did and what went wrong, without names, songs or sign-in data. Please read over it before you send it.
+      render: text
+
+  - type: textarea
     id: crash
     attributes:
       label: After a crash, the end of crash.txt

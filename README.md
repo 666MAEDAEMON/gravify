@@ -20,8 +20,8 @@ its window itself, without a browser inside.
 
 After a minute on Home, Task Manager shows 33 MB for gravify and 530 MB for Spotify on my PC. [All numbers](#numbers)
 
-**gravify is made for Spotify Premium.** It has not been tested with a free account yet, see
-[With a free account](#with-a-free-account).
+I use and test gravify with Spotify Premium. What is known about free accounts is
+[further down](#with-a-free-account).
 
 gravify is not affiliated with or endorsed by Spotify.
 
@@ -79,15 +79,13 @@ gravify is not affiliated with or endorsed by Spotify.
 
 ## With a free account
 
-gravify has not been tested with a free account yet. This is what I expect from how it is built:
+I use Premium myself, so most of the testing happened with it. One tester with a free account told me that songs of
+Spotify play on their PC. That is all I know so far. Files on your PC play without Premium in any case.
 
-- **Your PC:** Home, Search, your library, playlists, lyrics, themes and extensions are there. Files on your PC play, with
-  key and tempo too. I expect Spotify to refuse its own songs on this PC, but that is not confirmed. If it does, gravify
-  says so and offers to show your devices.
-- **Your phone or the Spotify app:** gravify shows what plays there and controls it as far as Spotify allows. When an
-  advertisement plays there, gravify says so. It does not skip or mute any.
+When an advertisement plays on your phone or in the Spotify app, gravify shows it as one. It does not skip or mute any.
 
-If something is different for you, please [tell me](https://github.com/LoreanXavier/gravify/issues/new/choose).
+If something does not work with your free account, please
+[tell me](https://github.com/LoreanXavier/gravify/issues/new/choose).
 
 ## Install
 
@@ -165,7 +163,7 @@ changes none of the files of that program.
 | --- | --- | --- | --- |
 | Settings, extensions, what Listening numbers counted | `%APPDATA%\gravify` | `~/.config/gravify` | `~/Library/Application Support/gravify` |
 | Your sign-in (encrypted), languages for translations | `%LOCALAPPDATA%\gravify` | `~/.local/share/gravify` | `~/Library/Application Support/gravify` |
-| Songs and pictures it loaded, the last Home and library, notes about a crash | `%LOCALAPPDATA%\gravify` | `~/.cache/gravify` | `~/Library/Caches/gravify` |
+| Songs and pictures it loaded, the last Home and library, the log, notes about a crash | `%LOCALAPPDATA%\gravify` | `~/.cache/gravify` | `~/Library/Caches/gravify` |
 
 A portable copy has all of it in the folder `data` beside the program. In the settings, under Storage, you choose how much
 room the songs may take, and "Clear cache" empties them, the pictures and the last Home. Signing out deletes the sign-in and

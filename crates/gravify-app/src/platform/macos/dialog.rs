@@ -58,7 +58,7 @@ impl Picker {
         match Icon::File(path.clone()).preview() {
             Ok(preview) => Some((path.into_os_string().into_string().ok()?, preview)),
             Err(e) => {
-                eprintln!("The icon cannot be used: {e}");
+                gravify_log::trouble!("app", "The icon cannot be used: {e}");
                 let msg = t("This file can't be used as an icon. Choose a PNG or ICO file.").to_string();
                 DispatchQueue::main().exec_sync(move || {
                     if let Some(mtm) = MainThreadMarker::new() {

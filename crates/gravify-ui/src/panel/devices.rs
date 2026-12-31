@@ -71,9 +71,6 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
         v.mark(ui, "device-picker-header", a);
         v.mark(ui, "device-picker-row-sidepanel", a);
         crate::jam::devices(ui, v);
-        if v.app.is_free() {
-            free(ui, v);
-        }
         ui.space(24.0);
         if others.is_empty() && v.app.jam.broadcast.nearby.is_empty() {
             help(ui, v);
@@ -123,16 +120,6 @@ fn heading(ui: &mut Ui, v: &mut View, title: &'static str, mark: &str) {
     let a = ui.allocate(vec2(ui.available_width(), 30.0));
     v.write(ui, a.min + vec2(SIDE + INSIDE, 0.0), t(title), Text::Body, DARK.subdued);
     v.mark(ui, mark, a);
-}
-
-/// What this list can do for an account that hears no music here.
-fn free(ui: &mut Ui, v: &mut View) {
-    let words = t("Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.");
-    let style = Text::Small.style(false).line_height(20.0).wrap(ui.available_width() - 2.0 * (SIDE + INSIDE));
-    let text = ui.layout_text(words, &style);
-    let a = ui.allocate(vec2(ui.available_width(), text.size.y + 16.0));
-    ui.painter().text(a.min + vec2(SIDE + INSIDE, 16.0), &text, DARK.subdued);
-    v.mark(ui, "free-account", a);
 }
 
 /// The ground of a row: the highlight all lists have, darker under a press.

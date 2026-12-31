@@ -305,6 +305,9 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
                 }
                 Ok(Message::News(news)) => {
                     let online = matches!(news, News::Online(_));
+                    if online {
+                        gravify_log::note!("connect", "the line is there");
+                    }
                     let now = self.now_ms();
                     let todo = self.line.as_mut().map(|l| l.link.news(news, now));
                     self.carry_out(todo);
@@ -440,6 +443,9 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
                 return;
             }
         };
+        if !matches!(command, Command::SetVolume(_)) {
+            gravify_log::note!("asked", "{}", crate::said::command(&command));
+        }
         let now = self.now_ms();
         let side = match &mut self.line {
             Some(line) => line.link.command(command, now),
@@ -448,7 +454,10 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
         match side {
             Side::Here(command) => self.do_here(Input::Command(command)),
             Side::There(todo) => self.carry_out(Some(todo)),
-            Side::Nowhere => (self.tell)(Event::PlayerFailed),
+            Side::Nowhere => {
+                gravify_log::note!("asked", "nothing plays that could do it");
+                (self.tell)(Event::PlayerFailed)
+            }
         }
     }
 
@@ -510,6 +519,7 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
                     }
                 }
                 Todo::Yield => {
+                    gravify_log::note!("connect", "another device plays now");
                     self.handle(Input::Command(Command::Pause));
                 }
                 Todo::Remote => self.show_player(),
@@ -527,6 +537,7 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
 
     /// Does what another device asks of our player.
     fn obey(&mut self, order: Order) -> bool {
+        gravify_log::note!("connect", "another device asks: {}", crate::said::order(&order));
         match order {
             Order::Command(Command::Resume) => {
                 let ok = self.handle(Input::Command(Command::Resume));

@@ -22,7 +22,7 @@ pub fn load_key_tempo(path: &Path) -> KeyTempoStore {
     let Ok(about) = fs::metadata(path) else { return KeyTempoStore::default() };
     let read = || serde_json::from_slice(&fs::read(path).ok()?).ok();
     let Some(serde_json::Value::Object(mut file)) = (about.len() <= MOST_BYTES).then(read).flatten() else {
-        eprintln!("The key and tempo settings cannot be read and start anew");
+        gravify_log::trouble!("runtime", "The key and tempo settings cannot be read and start anew");
         let _ = fs::rename(path, path.with_file_name("key-tempo.damaged.json"));
         return KeyTempoStore::default();
     };

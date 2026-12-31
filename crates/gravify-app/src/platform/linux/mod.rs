@@ -112,7 +112,7 @@ impl Program {
         let patience = if start.updated { AN_ENDING } else { Duration::ZERO };
         let Some(instance) = Instance::claim_soon(&paths, patience) else {
             if !instance::hand_over(&paths, start.uri.as_ref()) {
-                eprintln!("gravify is running, but does not answer.");
+                gravify_log::trouble!("app", "gravify is running, but does not answer.");
             }
             return None;
         };
@@ -143,7 +143,7 @@ impl Program {
             let args = self.start.apart.map(|a| format!("--mu={a}"));
             let started = std::env::current_exe().and_then(|exe| std::process::Command::new(exe).args(args).spawn());
             if let Err(e) = started {
-                eprintln!("gravify could not start again: {e}");
+                gravify_log::trouble!("app", "gravify could not start again: {e}");
             }
         }
     }
@@ -505,10 +505,10 @@ async fn run_dbus_worker(
                 }
                 if registers && prev.as_ref().map(|p| (p.autostart, p.links)) != Some((next.autostart, next.links)) {
                     if let Err(e) = desktop::set_autostart(next.autostart, &exe) {
-                        eprintln!("Autostart desktop file could not be updated: {e}");
+                        gravify_log::trouble!("app", "Autostart desktop file could not be updated: {e}");
                     }
                     if let Err(e) = desktop::set_spotify_links(next.links, &exe, icon_file.as_deref()) {
-                        eprintln!("Spotify link handler could not be updated: {e}");
+                        gravify_log::trouble!("app", "Spotify link handler could not be updated: {e}");
                     }
                 }
                 if next.controls && mpris.is_none() {

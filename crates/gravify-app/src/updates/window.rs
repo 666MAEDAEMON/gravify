@@ -88,7 +88,7 @@ pub fn open(updates: &Updates, settings: &Settings, mut setup: Setup, program: P
         app.exchange(ready);
     }
     if let Err(e) = run(options, app) {
-        eprintln!("The window of the update could not open: {e}");
+        gravify_log::trouble!("app", "The window of the update could not open: {e}");
     }
     // The program is let go of by now.
     let exchange = exchange.lock().unwrap_or_else(|e| e.into_inner()).take();

@@ -979,7 +979,7 @@ fn ends_stream(kind: cpal::ErrorKind) -> bool {
 fn on_stream_error(lost: &Arc<AtomicBool>) -> impl FnMut(cpal::Error) + Send + 'static {
     let lost = lost.clone();
     move |err| {
-        eprintln!("audio stream error: {err}");
+        gravify_log::trouble!("output", "{err} ({:?})", err.kind());
         if ends_stream(err.kind()) {
             lost.store(true, Ordering::Relaxed);
         }
@@ -1586,6 +1586,9 @@ impl Player {
         let output = Output::find(id, alone)?;
         let (out_rate, out_channels) = output.format(reader.rate);
         let out_ch = out_channels.max(1) as usize;
+        let device = if id.is_some() { "a chosen device" } else { "the usual device" };
+        let whose = if alone { ", for gravify alone" } else { "" };
+        gravify_log::note!("output", "{device}{whose}: {out_rate} Hz, {out_ch} channels, way {way:?}");
         let beat = eq.beat.clone();
         let song = Arc::new(Song::new(out_rate, out_ch, duration_ms, reader.gain, way).heard_by(beat.ear()));
         let shared = Arc::new(StreamShared {

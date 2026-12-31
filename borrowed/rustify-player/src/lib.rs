@@ -11,6 +11,7 @@ pub use loader::{LabOpen, LabStream};
 use loader::{Load, Loaded, Loader};
 pub use rustify_audio::Tune;
 use rustify_audio::{Blend, EqShared, Player as AudioOutput, StreamDecoder, Way, EQ_BANDS};
+use gravify_log::{note, trouble};
 use rustify_core::catalog::Track;
 use rustify_core::{
     loudness::Levels, ApiClient, AudioCache, AuthSession, Loudness, SongLoudness, SpClient,
@@ -290,7 +291,7 @@ impl Player {
             let loader = match Loader::new(ApiClient::from_session(&session), cache.clone(), device_id) {
                 Ok(loader) => loader,
                 Err(e) => {
-                    eprintln!("player runtime: {e}");
+                    trouble!("player", "no runtime: {e}");
                     return;
                 }
             };
@@ -332,7 +333,7 @@ impl Player {
             let mut loader = match Loader::new(ApiClient::from_session(&session), cache.clone(), device_id) {
                 Ok(loader) => loader,
                 Err(e) => {
-                    eprintln!("player runtime: {e}");
+                    trouble!("player", "no runtime: {e}");
                     return;
                 }
             };
@@ -747,7 +748,7 @@ impl Engine {
         match StreamDecoder::cached(file) {
             Ok(decoder) => Some((format, decoder)),
             Err(e) => {
-                eprintln!("dropping broken cache entry {uri}: {e}");
+                trouble!("player", "a kept file does not play and goes: {uri}: {e}");
                 self.cache.remove(uri);
                 None
             }
@@ -802,7 +803,7 @@ impl Engine {
             match rx.recv_timeout(Duration::from_millis(15)) {
                 Ok(Ok(found)) => return Some(Some(found)),
                 Ok(Err(e)) => {
-                    eprintln!("a local file does not play: {e}");
+                    trouble!("player", "a local file does not play: {e}");
                     return Some(None);
                 }
                 Err(RecvTimeoutError::Timeout) => {}
@@ -975,6 +976,7 @@ impl Engine {
         self.state.mixing = mixing;
         let handed_over = coming.is_some();
         if let Some(ComingSong { track, stage: ComingStage::Ready(format, sample_rate), .. }) = coming {
+            note!("player", "{} takes over, format {format}, {sample_rate} Hz", track.uri);
             self.queue.advance_to(&track.uri);
             self.auto_skips = 0;
             self.state.playback_generation = self.state.playback_generation.wrapping_add(1);
@@ -1000,6 +1002,7 @@ impl Engine {
         handed_over
     }
     fn fail(&mut self, message: String) {
+        note!("player", "stopped at {} ms: {message}", self.state.position_ms);
         self.state.audio_loading = false;
         self.state.playing = false;
         self.state.paused = false;
@@ -1121,6 +1124,8 @@ impl Engine {
     fn play_stream(&mut self, track: Track, format: u32, audio: StreamDecoder) {
         let sample_rate = audio.sample_rate();
         self.measure(&track.uri);
+        let from = if self.active.is_some() { "the download" } else { "the disk" };
+        note!("player", "{} opens from {from}: format {format}, {sample_rate} Hz, {} ms", track.uri, audio.duration_ms());
         let output = AudioOutput::play_on(
             (self.output.0.as_deref(), self.output.1),
             audio.levelled(self.gain(&track.uri)),
@@ -1181,6 +1186,8 @@ impl Engine {
     }
 
     fn begin_track(&mut self, track: Track) -> Track {
+        let at = self.pending_seek.unwrap_or_default();
+        note!("player", "{} is to play from {at} ms, {} ms long", track.uri, track.duration_ms);
         self.state.playback_generation = self.state.playback_generation.wrapping_add(1);
         self.state.now_playing = Some(track.clone());
         self.state.audio_loading = true;
@@ -1495,6 +1502,7 @@ impl Engine {
                         let Some(player) = self.player.as_ref() else {
                             continue;
                         };
+                        note!("player", "jump from {} to {target} ms", player.position_ms());
                         let result = player.seek_ms(target);
                         if !self.accept_seek(target, result, true) {
                             continue;
@@ -1581,6 +1589,7 @@ impl Engine {
                     self.defer_seek(Some(pos), false);
                     return;
                 }
+                note!("player", "over at {pos} of {duration_ms} ms, {gaps} gaps");
                 let next = self.queue.next_track();
                 self.state.playing = false;
                 self.state.paused = false;
@@ -1610,6 +1619,10 @@ impl Engine {
                 stands = (pos, Instant::now());
             }
             let waits = stands.1.elapsed() >= STANDS;
+            if waits != self.state.audio_loading {
+                let what = if waits { "stands still" } else { "goes on" };
+                note!("player", "{what} at {pos} ms, {} gaps so far", player.underruns());
+            }
             let mut changed = self.state.position_ms != pos || self.state.audio_loading != waits;
             self.state.position_ms = pos;
             self.state.audio_loading = waits;
@@ -1644,6 +1657,7 @@ impl Engine {
     /// or reconfigured, while refusing to loop on a device that keeps vanishing.
     fn reopen_output(&mut self, position_ms: u64) {
         const WINDOW: Duration = Duration::from_secs(15);
+        note!("player", "the output is gone at {position_ms} ms");
         self.player = None;
         self.defer_seek(Some(position_ms), false);
         self.device_losses.retain(|at| at.elapsed() < WINDOW);

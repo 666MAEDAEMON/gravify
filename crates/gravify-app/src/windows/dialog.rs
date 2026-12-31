@@ -94,7 +94,7 @@ impl Picker {
             Ok(path) => Some(path),
             Err(e) if e.code() == ERROR_CANCELLED.to_hresult() => None,
             Err(e) => {
-                eprintln!("The file dialog did not open: {}", e.message());
+                gravify_log::trouble!("app", "The file dialog did not open: {}", e.message());
                 None
             }
         }
@@ -106,7 +106,7 @@ impl Picker {
         match Icon::File(path.clone()).preview() {
             Ok(preview) => Some((path.into_os_string().into_string().ok()?, preview)),
             Err(e) => {
-                eprintln!("The icon cannot be used: {e}");
+                gravify_log::trouble!("app", "The icon cannot be used: {e}");
                 let text = HSTRING::from(t("This file can't be used as an icon. Choose a PNG or ICO file."));
                 unsafe { MessageBoxW(self.owner(), &text, w!("gravify"), MB_OK | MB_ICONWARNING) };
                 None

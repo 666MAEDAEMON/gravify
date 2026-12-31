@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Nhấn vào một mục rồi bấm phím muốn dùng. Backspace để xóa phím.
 {0} does something else already.	{0} đã được dùng cho việc khác.
 Press a key	Hãy bấm một phím
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Cần có Premium để phát nhạc của Spotify trên PC này. Bạn cũng có thể chọn một thiết bị khác của mình.
-Music from Spotify plays on this PC only with Premium.	Cần có Premium để phát nhạc của Spotify trên PC này.
-Show devices	Hiện thiết bị
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Cần có Premium để phát nhạc của Spotify trên PC này. Các tệp trên PC này vẫn phát được mà không cần Premium. Hãy chọn một thiết bị bên dưới và gravify sẽ điều khiển thiết bị đó trong phạm vi Spotify cho phép.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify đang phát quảng cáo trên {0}. Nhạc sẽ tiếp tục sau đó.
 It comes from Spotify. The music goes on afterwards.	Quảng cáo này là của Spotify. Nhạc sẽ tiếp tục sau đó.
 Queue time	Thời lượng danh sách chờ
@@ -1623,6 +1619,9 @@ Update channel	Kênh cập nhật
 Stable	Ổn định
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly nhận mọi thay đổi trước tiên và có thể có nhiều lỗi hơn.
+Log for error reports	Nhật ký để báo lỗi
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Những gì gravify đã làm và những gì bị lỗi, không có tên, bài hát hay dữ liệu đăng nhập. Hãy dán vào nơi bạn báo lỗi.
+Copy log	Sao chép nhật ký
 Update automatically	Tự động cập nhật
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify báo cho bạn khi có phiên bản mới hơn. Bản này không thể tự thay thế, nên bạn cần tải bản mới về và thay vào.
 This copy doesn't look for updates. Get newer versions where you got this one.	Bản này không kiểm tra bản cập nhật. Hãy lấy phiên bản mới ở nơi bạn đã lấy bản này.

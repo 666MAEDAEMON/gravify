@@ -1556,6 +1556,7 @@ dependencies = [
  "futures-util",
  "gravify-api",
  "gravify-engine",
+ "gravify-log",
  "gravify-model",
  "gravify-runtime",
  "gravify-setup",
@@ -1618,6 +1619,7 @@ dependencies = [
  "gravify-api",
  "gravify-audio",
  "gravify-beat",
+ "gravify-log",
  "gravify-model",
  "gravify-state",
  "libc",
@@ -1677,6 +1679,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "gravify-log"
+version = "0.9.1"
+dependencies = [
+ "tempfile",
+]
+
+[[package]]
 name = "gravify-model"
 version = "0.9.1"
 dependencies = [
@@ -1711,6 +1720,7 @@ dependencies = [
  "gravify-api",
  "gravify-audio",
  "gravify-beat",
+ "gravify-log",
  "gravify-model",
  "gravify-state",
  "gravify-translate",
@@ -3833,6 +3843,7 @@ dependencies = [
  "futures",
  "gravify-audio",
  "gravify-beat",
+ "gravify-log",
  "gravify-pitch",
  "pulseaudio",
  "symphonia",
@@ -3844,6 +3855,7 @@ version = "0.9.1"
 dependencies = [
  "flate2",
  "gravify-audio",
+ "gravify-log",
  "reqwest",
  "rustify-audio",
  "serde_json",
@@ -3854,6 +3866,7 @@ dependencies = [
 name = "rustify-player"
 version = "0.9.1"
 dependencies = [
+ "gravify-log",
  "rustify-audio",
  "rustify-core",
  "tokio",

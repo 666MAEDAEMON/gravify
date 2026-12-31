@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Clique em uma ação e pressione a tecla desejada. Backspace remove a tecla.
 {0} does something else already.	{0} já faz outra coisa.
 Press a key	Pressione uma tecla
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Músicas do Spotify só tocam neste computador com o Premium. Se preferir, escolha outro dispositivo seu.
-Music from Spotify plays on this PC only with Premium.	Músicas do Spotify só tocam neste computador com o Premium.
-Show devices	Mostrar dispositivos
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Músicas do Spotify só tocam neste computador com o Premium. Os arquivos deste computador tocam sem ele. Escolha um dispositivo abaixo e o gravify vai controlá-lo, até onde o Spotify permitir.
 Spotify plays it on {0}. The music goes on afterwards.	O Spotify está tocando isto em {0}. A música continua em seguida.
 It comes from Spotify. The music goes on afterwards.	Isto vem do Spotify. A música continua em seguida.
 Queue time	Duração da fila
@@ -1623,6 +1619,9 @@ Update channel	Canal de atualização
 Stable	Estável
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	O Nightly recebe todas as mudanças primeiro e pode ter mais falhas.
+Log for error reports	Registro para relatar erros
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	O que o gravify fez e o que deu errado, sem nomes, músicas ou dados de login. Cole onde você relatar o erro.
+Copy log	Copiar registro
 Update automatically	Atualizar automaticamente
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	O gravify avisa quando há uma versão mais recente. Esta cópia não consegue se substituir sozinha: baixe a nova versão e coloque no lugar.
 This copy doesn't look for updates. Get newer versions where you got this one.	Esta cópia não busca atualizações. Baixe as versões novas de onde você baixou esta.

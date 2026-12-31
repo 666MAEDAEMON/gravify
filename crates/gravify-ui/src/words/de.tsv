@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klicke auf eine Aktion und drücke die Taste dafür. Mit der Rücktaste entfernst du sie wieder.
 {0} does something else already.	{0} hat schon eine andere Funktion.
 Press a key	Taste drücken
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Musik von Spotify läuft auf diesem PC nur mit Premium. Du kannst stattdessen ein anderes deiner Geräte auswählen.
-Music from Spotify plays on this PC only with Premium.	Musik von Spotify läuft auf diesem PC nur mit Premium.
-Show devices	Geräte anzeigen
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Musik von Spotify läuft auf diesem PC nur mit Premium. Dateien auf diesem PC laufen auch ohne. Wähle unten ein Gerät, dann steuert gravify es, soweit Spotify das erlaubt.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify spielt das auf {0} ab. Danach geht die Musik weiter.
 It comes from Spotify. The music goes on afterwards.	Das kommt von Spotify. Danach geht die Musik weiter.
 Queue time	Warteschlangendauer
@@ -1623,6 +1619,9 @@ Update channel	Update-Kanal
 Stable	Stabil
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly bekommt jede Änderung zuerst und kann mehr Fehler haben.
+Log for error reports	Protokoll für Fehlermeldungen
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Was gravify getan hat und was schiefging, ohne Namen, Songs oder Anmeldedaten. Füge es dort ein, wo du den Fehler meldest.
+Copy log	Protokoll kopieren
 Update automatically	Automatisch aktualisieren
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify sagt dir, wenn es eine neuere Version gibt. Diese Kopie kann sich nicht selbst ersetzen, also lädst du die neue herunter und tauschst sie aus.
 This copy doesn't look for updates. Get newer versions where you got this one.	Diese Kopie sucht nicht nach Updates. Neuere Versionen bekommst du dort, wo du diese herhast.

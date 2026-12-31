@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Klikni na položku a stiskni pro ni klávesu. Backspace ji odebere.
 {0} does something else already.	{0} už dělá něco jiného.
 Press a key	Stiskni klávesu
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Hudba ze Spotify na tomto počítači hraje jen s Premium. Můžeš místo něj vybrat jiné své zařízení.
-Music from Spotify plays on this PC only with Premium.	Hudba ze Spotify na tomto počítači hraje jen s Premium.
-Show devices	Zobrazit zařízení
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Hudba ze Spotify na tomto počítači hraje jen s Premium. Soubory z tohoto počítače hrají i bez něj. Vyber zařízení níže a gravify ho bude ovládat, pokud to Spotify dovolí.
 Spotify plays it on {0}. The music goes on afterwards.	Tohle je od Spotify a hraje na: {0}. Hudba bude pokračovat potom.
 It comes from Spotify. The music goes on afterwards.	Tohle je od Spotify. Hudba bude pokračovat potom.
 Queue time	Čas fronty
@@ -1623,6 +1619,9 @@ Update channel	Kanál aktualizací
 Stable	Stabilní
 Nightly	Noční
 Nightly gets every change first and can have more faults.	Noční kanál dostává každou změnu jako první a může mít víc chyb.
+Log for error reports	Záznam pro hlášení chyb
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Co gravify dělal a co se nepovedlo, bez jmen, skladeb a přihlašovacích údajů. Vlož ho tam, kde chybu hlásíš.
+Copy log	Kopírovat záznam
 Update automatically	Aktualizovat automaticky
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Až bude novější verze, gravify ti dá vědět. Tato kopie se nemůže nahradit sama, takže novou stáhneš a dáš na její místo ručně.
 This copy doesn't look for updates. Get newer versions where you got this one.	Tato kopie aktualizace nehledá. Novější verze najdeš tam, odkud je tato.

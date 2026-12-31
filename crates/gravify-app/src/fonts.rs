@@ -107,7 +107,7 @@ pub fn load(cache: &Path) -> Vec<PathBuf> {
     let apps = std::env::var_os("GRAVIFY_FONTS").map(PathBuf::from).or_else(installed);
     let Some(apps) = apps else { return Vec::new() };
     unpack(&apps, cache).unwrap_or_else(|e| {
-        eprintln!("The fonts could not be unpacked: {e}");
+        gravify_log::trouble!("app", "The fonts could not be unpacked: {e}");
         Vec::new()
     })
 }

@@ -28,7 +28,7 @@ impl NumbersFile {
         let Ok(about) = std::fs::metadata(&self.path) else { return AllNumbers::default() };
         let read = |path: &Path| serde_json::from_slice(&std::fs::read(path).ok()?).ok();
         (about.len() <= MOST_BYTES).then(|| read(&self.path)).flatten().unwrap_or_else(|| {
-            eprintln!("The listening numbers cannot be read and start anew");
+            gravify_log::trouble!("runtime", "The listening numbers cannot be read and start anew");
             let _ = std::fs::rename(&self.path, self.damaged());
             AllNumbers::default()
         })
@@ -51,7 +51,7 @@ impl NumbersFile {
         let Some(numbers) = self.next.lock().unwrap_or_else(|e| e.into_inner()).take() else { return };
         let written = serde_json::to_vec(&*numbers).map_err(Into::into).and_then(|b| write_file_atomic(&self.path, &b));
         if let Err(error) = written {
-            eprintln!("The listening numbers cannot be written: {error}");
+            gravify_log::trouble!("runtime", "The listening numbers cannot be written: {error}");
         }
         if self.forget.swap(false, Relaxed) {
             let _ = std::fs::remove_file(self.damaged());

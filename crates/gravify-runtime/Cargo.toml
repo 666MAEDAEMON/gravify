@@ -5,6 +5,7 @@ edition.workspace = true
 license.workspace = true
 
 [dependencies]
+gravify-log.workspace = true
 async-trait = "0.1"
 base64 = "0.22"
 gravify-api.workspace = true

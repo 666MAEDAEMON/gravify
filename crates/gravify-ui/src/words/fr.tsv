@@ -1551,10 +1551,6 @@ Keys you choose for play, skip, volume, like and more. They work while gravify i
 Click on one and press the key for it. Backspace takes it away.	Cliquez sur une action et appuyez sur la touche voulue. Retour arrière la supprime.
 {0} does something else already.	{0} sert déjà à autre chose.
 Press a key	Appuyez sur une touche
-Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	La musique de Spotify n’est lue sur cet ordinateur qu’avec Premium. Vous pouvez aussi choisir un autre de vos appareils.
-Music from Spotify plays on this PC only with Premium.	La musique de Spotify n’est lue sur cet ordinateur qu’avec Premium.
-Show devices	Afficher les appareils
-Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	La musique de Spotify n’est lue sur cet ordinateur qu’avec Premium. Les fichiers de cet ordinateur sont lus sans Premium. Choisissez un appareil ci-dessous et gravify le contrôlera, dans la mesure où Spotify le permet.
 Spotify plays it on {0}. The music goes on afterwards.	Spotify lit ceci sur {0}. La musique reprend ensuite.
 It comes from Spotify. The music goes on afterwards.	Cela vient de Spotify. La musique reprend ensuite.
 Queue time	Durée de la file d’attente
@@ -1623,6 +1619,9 @@ Update channel	Canal de mise à jour
 Stable	Stable
 Nightly	Nightly
 Nightly gets every change first and can have more faults.	Nightly reçoit chaque nouveauté en premier et peut contenir plus d’erreurs.
+Log for error reports	Journal pour signaler une erreur
+What gravify did and what went wrong, without names, songs or sign-in data. Paste it where you report the fault.	Ce que gravify a fait et ce qui a échoué, sans noms, titres ni données de connexion. Collez-le là où vous signalez l’erreur.
+Copy log	Copier le journal
 Update automatically	Mettre à jour automatiquement
 gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify vous prévient quand une version plus récente existe. Cette copie ne peut pas se remplacer elle-même : téléchargez la nouvelle version et mettez-la à sa place.
 This copy doesn't look for updates. Get newer versions where you got this one.	Cette copie ne cherche pas de mises à jour. Récupérez les nouvelles versions là où vous avez obtenu celle-ci.

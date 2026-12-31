@@ -310,7 +310,14 @@ impl Host {
                     page = kept.as_ref().and_then(|k| gravify_state::Location::parse(k["page"].as_str()?));
                     self.start_player(kept.as_ref().and_then(|k| Session::from_json(&k["session"])));
                 }
+                Event::Answer(
+                    gravify_state::Query::Account,
+                    Ok(gravify_state::store::Answer::Account(ref account)),
+                ) => {
+                    gravify_log::note!("app", "the account is {:?}", account.product.as_deref().unwrap_or("unknown"));
+                }
                 Event::SignedOut => {
+                    gravify_log::note!("app", "signed out");
                     self.engine = None;
                     self.canvas.suspend();
                     self.mini = false;
@@ -446,6 +453,7 @@ impl Host {
                     self.follow_updates();
                     if let Some(engine) = &self.engine {
                         if changed {
+                            note_options(&self.settings, &options);
                             engine.options(options);
                         }
                         if explicit {
@@ -507,6 +515,9 @@ impl Host {
                             wake();
                         },
                     );
+                }
+                Effect::SettingsTask(gravify_state::SettingsTask::CopyLog) => {
+                    self.clipboard = Some(gravify_log::text());
                 }
                 Effect::SettingsTask(gravify_state::SettingsTask::LookForUpdate) => {
                     if let Some(updater) = &self.updater {
@@ -622,6 +633,7 @@ impl Host {
             let _ = tx.send(event);
             wake();
         });
+        note_options(&self.settings, &(&self.settings).into());
         match started {
             Ok(engine) => {
                 if self.settings.muted {
@@ -643,7 +655,7 @@ impl Host {
                 self.engine = Some(engine);
             }
             Err(e) => {
-                eprintln!("{e}");
+                gravify_log::trouble!("app", "{e}");
                 self.no_output = e.no_output;
                 let _ = self.to_us.send(Event::PlayerMissing { output: e.no_output });
             }
@@ -946,6 +958,27 @@ impl Host {
             }
         }
     }
+}
+
+/// How songs are played, for the log. The name of the device and the folders are nobody's business.
+fn note_options(settings: &Settings, options: &gravify_engine::Options) {
+    let p = &options.playback;
+    let yes = |on, what| if on { what } else { "" };
+    let output = if p.output.is_some() { "a chosen device" } else { "the usual device" };
+    let on: Vec<_> = gravify_state::BuiltIn::ALL.iter().filter(|b| settings.built_in.has(**b)).collect();
+    gravify_log::note!(
+        "app",
+        "quality {:?}{}, {output}{}{}, level {:?}{}, crossfade {} ms{}{}, extensions {on:?}",
+        p.quality,
+        yes(p.auto_quality, " or lower"),
+        yes(p.exclusive, " alone"),
+        yes(p.mono, " in mono"),
+        p.level,
+        yes(p.equalizer.is_some(), " with equalizer"),
+        p.crossfade_ms,
+        yes(p.gapless, ", gapless"),
+        yes(p.automix, ", automix"),
+    );
 }
 
 #[cfg(test)]
