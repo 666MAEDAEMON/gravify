@@ -451,11 +451,27 @@ fn the_sheet_gets_covers_pins_counts_and_the_order_with_its_first_answer() {
     assert_eq!(names(&ask(DestinationOrder::Added)), ["Beta", "Pinned one", "Alpha", "Trips"]);
     assert_eq!(lab.names(), ["libraryV3"]);
 
-    // Without the library the sheet has no covers, but it opens.
+    // A library that cannot describe its playlists, or does not answer, takes no cover away.
+    *lab.server.nameless.lock().unwrap() = true;
+    for broken in [None, Some(("libraryV3", 500))] {
+        *lab.server.broken.lock().unwrap() = broken;
+        lab.change(Change::Exclude { uri: Uri::track("x"), to: true }).unwrap();
+        let page = ask(DestinationOrder::Updated);
+        assert_eq!(names(&page), ["Beta", "Pinned one", "Alpha", "Trips"]);
+        assert!(page.rows[0].holds && page.rows[1].pinned);
+        assert!(page.rows[0].images.largest().is_some_and(|url| url.ends_with("playlist:b")), "{broken:?}");
+        assert_eq!(page.own.unwrap().songs, Some(7));
+    }
+}
+
+#[test]
+fn the_sheet_opens_without_the_library() {
+    let lab = Lab::new();
+    lab.lines(&[("playlist:a", "Alpha", true, 3)]);
     *lab.server.broken.lock().unwrap() = Some(("libraryV3", 500));
-    lab.change(Change::Exclude { uri: Uri::track("x"), to: true }).unwrap();
-    let page = ask(DestinationOrder::Updated);
-    assert!(page.rows.len() == 4 && page.rows[0].holds && page.rows[0].images.largest().is_none());
+    let view = Destinations { item: Some(Uri::track("x")), ..Default::default() };
+    let Ok(Answer::Destinations(page)) = lab.ask(Query::Destinations(view, 0)) else { panic!() };
+    assert!(page.rows.len() == 1 && page.rows[0].images.largest().is_none());
 }
 
 #[test]

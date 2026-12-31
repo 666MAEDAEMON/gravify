@@ -13,7 +13,7 @@ use gravify_engine::engine::{Answer, Source};
 use gravify_engine::local::LocalFiles;
 use gravify_engine::own::{Hosted, Offers, OwnDeck, Shelf};
 use gravify_engine::{Engine, Options, Playback, Songs};
-use gravify_model::{PlaylistItemContent, Uri};
+use gravify_model::{PlaylistItemContent, Track, Uri};
 use gravify_state::{Command, Event, Report};
 use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::mpsc::{channel, Receiver};
@@ -36,6 +36,26 @@ impl Source for Nobody {
     }
     fn names(&self, _: Vec<Uri>) -> Answer<Vec<PlaylistItemContent>> {
         Box::pin(async { None })
+    }
+}
+
+/// Has every song and can describe none of them. Counts how often it is asked.
+struct Speechless(Arc<AtomicUsize>);
+
+impl Source for Speechless {
+    fn resolve(&self, _: Uri) -> Answer<Songs> {
+        Box::pin(async { None })
+    }
+    fn page(&self, _: Arc<str>) -> Answer<Songs> {
+        Box::pin(async { None })
+    }
+    fn similar(&self, _: Uri, _: Vec<Uri>) -> Answer<Vec<Uri>> {
+        Box::pin(async { None })
+    }
+    fn names(&self, uris: Vec<Uri>) -> Answer<Vec<PlaylistItemContent>> {
+        self.0.fetch_add(1, Ordering::SeqCst);
+        let blank = |uri| PlaylistItemContent::Track(Box::new(Track { uri, incomplete: true, ..Track::default() }));
+        Box::pin(async move { Some(uris.into_iter().map(blank).collect()) })
     }
 }
 
@@ -66,6 +86,10 @@ impl Stage {
     }
 
     fn with(server: &Server, output: impl FnOnce(Feed) -> Box<dyn Output>) -> Self {
+        Self::asking(server, Arc::new(Nobody), output)
+    }
+
+    fn asking(server: &Server, source: Arc<dyn Source>, output: impl FnOnce(Feed) -> Box<dyn Output>) -> Self {
         let dir = tempfile::tempdir().unwrap();
         let hosted = Hosted {
             offers: Arc::new(Maker { url: server.url.clone() }),
@@ -92,7 +116,7 @@ impl Stage {
         let tell = move |event| {
             let _ = tx.send(event);
         };
-        let engine = Engine::start(Arc::new(Nobody), tokio, deck, None, tell).unwrap();
+        let engine = Engine::start(source, tokio, deck, None, tell).unwrap();
         Self { engine, told, last: Mutex::default(), failed: AtomicUsize::new(0), _dir: dir }
     }
 
@@ -263,4 +287,21 @@ async fn key_and_tempo_changes_a_local_song_speed_and_returns_to_normal_when_dis
     s.engine.key_tempo(false, store);
     let back = s.until("back to 1x", |_, r| (r.speed - 1.0).abs() < 0.01);
     assert!((back.speed - 1.0).abs() < 0.01);
+}
+
+/// The time to ask again comes also while nothing plays and nobody does anything.
+#[tokio::test(flavor = "multi_thread")]
+async fn a_name_that_did_not_come_is_asked_for_again_while_nothing_plays() {
+    let server = Server::start(Vec::new(), |_, _| Reply::Status(404)).await;
+    let asked = Arc::new(AtomicUsize::new(0));
+    let s = Stage::asking(&server, Arc::new(Speechless(asked.clone())), Silent::start);
+    let began = Instant::now();
+    // It cannot be loaded, so it stands there paused.
+    s.play_all([Uri::track("a")].into());
+    s.until("it stands there", |id, r| id == "a" && !r.is_playing && !r.is_buffering);
+    while asked.load(Ordering::SeqCst) < 2 {
+        assert!(began.elapsed() < Duration::from_secs(12), "asked {} times", asked.load(Ordering::SeqCst));
+        std::thread::sleep(Duration::from_millis(50));
+    }
+    assert!(began.elapsed() > Duration::from_secs(4), "it waits first");
 }

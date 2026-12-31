@@ -44,6 +44,8 @@ const RESTORE_TRIES: u8 = 6;
 /// Seconds to wait after a request that failed. Doubles up to the longest.
 const WAIT: f64 = 5.0;
 const LONGEST_WAIT: f64 = 300.0;
+/// So often a song that could not be described is asked for again. That takes five minutes.
+const UNCLEAR_TRIES: u8 = 6;
 
 /// One row of a context: what it is and the id of the row, if the context has ids.
 pub type Song = (Uri, Option<Arc<str>>);
@@ -308,6 +310,9 @@ pub struct Core {
     names_revision: u64,
     /// Songs that Spotify has no name for.
     gone: HashSet<Uri>,
+    /// Songs that Spotify has and could not describe, with how often that was so, and when they are asked for again.
+    unclear: HashMap<Uri, u8>,
+    unclear_until: Option<f64>,
     asked: HashSet<Uri>,
     watched: Vec<Uri>,
     context_name: Arc<str>,
@@ -373,6 +378,8 @@ impl Core {
             names: HashMap::new(),
             names_revision: 0,
             gone: HashSet::new(),
+            unclear: HashMap::new(),
+            unclear_until: None,
             asked: HashSet::new(),
             watched: Vec::new(),
             context_name: "".into(),
@@ -596,7 +603,11 @@ impl Core {
                 self.names_revision += 1;
                 if let Some(names) = answer {
                     self.answered();
+                    let lost = |item: &PlaylistItemContent| item.as_track().is_some_and(|track| track.incomplete);
+                    let (lost, names): (Vec<_>, Vec<_>) = names.into_iter().partition(lost);
                     self.names.extend(names.into_iter().map(|item| (item.uri().clone(), item)));
+                    self.unclear.retain(|uri, _| !self.names.contains_key(uri));
+                    let asked = self.set_aside(asked, lost);
                     self.gone.extend(asked.into_iter().filter(|uri| !self.names.contains_key(uri)));
                 } else {
                     self.failed();
@@ -642,7 +653,33 @@ impl Core {
 
     /// When [`Self::tick`] or a request that failed has to be looked after.
     pub fn wakes_at(&self) -> Option<f64> {
-        self.sleeps_at().into_iter().chain(self.retry_at).min_by(f64::total_cmp)
+        self.sleeps_at().into_iter().chain(self.retry_at).chain(self.unclear_until).min_by(f64::total_cmp)
+    }
+
+    /// Remembers which songs are asked for again after a while. The others come back, also those that were tried enough.
+    fn set_aside(&mut self, asked: Vec<Uri>, lost: Vec<PlaylistItemContent>) -> Vec<Uri> {
+        let lost: HashSet<&Uri> = lost.iter().map(|item| item.uri()).collect();
+        let (lost, mut rest): (Vec<_>, Vec<_>) =
+            asked.into_iter().partition(|uri| lost.contains(uri) && !self.names.contains_key(uri));
+        for uri in lost {
+            let tries = self.unclear.get(&uri).copied().unwrap_or_default();
+            if tries >= UNCLEAR_TRIES {
+                self.unclear.remove(&uri);
+                rest.push(uri);
+                continue;
+            }
+            let at = self.now + (WAIT * f64::from(1u32 << tries)).min(LONGEST_WAIT);
+            self.unclear_until = Some(self.unclear_until.map_or(at, |until| until.max(at)));
+            self.unclear.insert(uri, tries + 1);
+        }
+        rest
+    }
+
+    /// The connection is back. What had no name may have one now.
+    pub fn asks_again(&mut self) {
+        self.gone.retain(|uri| uri.kind() == UriKind::Local);
+        self.unclear.clear();
+        self.unclear_until = None;
     }
 
     fn answered(&mut self) {
@@ -1189,6 +1226,7 @@ impl Core {
         }
         self.look_for_suggestions(out);
         self.look_for_similar(out);
+        self.unclear_until.take_if(|at| *at <= self.now);
         if self.retry_at.take_if(|at| *at <= self.now).is_none() && self.retry_at.is_some() {
             return;
         }
@@ -1231,7 +1269,8 @@ impl Core {
         let mut missing: Vec<Uri> = Vec::new();
         for uri in &near {
             let known = self.names.contains_key(*uri) || self.asked.contains(*uri) || missing.contains(uri);
-            if !known && !self.gone.contains(*uri) {
+            let waits = self.unclear_until.is_some() && self.unclear.contains_key(*uri);
+            if !known && !waits && !self.gone.contains(*uri) {
                 missing.push((*uri).clone());
             }
         }
@@ -1239,6 +1278,7 @@ impl Core {
             let near: HashSet<Uri> = near.into_iter().cloned().collect();
             self.names.retain(|uri, _| near.contains(uri));
             self.gone.clear();
+            self.unclear.retain(|uri, _| near.contains(uri));
         }
         for part in missing.chunks(LOOK_AHEAD) {
             self.asked.extend(part.iter().cloned());
@@ -2542,6 +2582,53 @@ mod tests {
         let shown = b.core.report(9.0).unwrap().playing.unwrap();
         assert_eq!(&*shown.item.as_track().unwrap().name, "s0");
         assert_eq!(b.core.wakes_at(), None);
+    }
+
+    #[test]
+    fn a_name_that_spotify_could_not_give_is_asked_for_again_but_not_for_ever() {
+        let asked = |out: &[Output]| {
+            let names = out.iter().filter_map(|o| if let Output::Names(n) = o { Some(n.clone()) } else { None });
+            names.flatten().collect::<Vec<_>>()
+        };
+        let lost = |id: &str| {
+            PlaylistItemContent::Track(Box::new(Track { uri: Uri::track(id), incomplete: true, ..Track::default() }))
+        };
+        let next = |b: &mut Bench| {
+            b.core.tick(b.core.wakes_at().unwrap(), &mut b.deck);
+            let state = b.deck.state();
+            asked(&b.give(Input::Deck(state)))
+        };
+        let songs = |ids: &[&str]| ids.iter().map(|id| Uri::track(id)).collect::<Vec<_>>();
+        let mut b = Bench::play(3, None);
+        let out =
+            b.give(Input::Names { asked: songs(&["s0", "s1", "s2"]), answer: Some(vec![named("s0"), lost("s1")]) });
+        assert_eq!(asked(&out), [], "it waits first");
+        assert!(b.core.name_or_blank(&Uri::track("s1")).as_track().is_some_and(|t| t.playable && !t.incomplete));
+        // The third one is gone.
+        assert_eq!(next(&mut b), songs(&["s1"]));
+        b.give(Input::Names { asked: songs(&["s1"]), answer: Some(vec![named("s1")]) });
+        assert_eq!(&*b.core.name_or_blank(&Uri::track("s1")).as_track().unwrap().name, "s1");
+        assert_eq!(b.core.wakes_at(), None);
+        // A name that is known does not go away.
+        b.give(Input::Names { asked: songs(&["s1"]), answer: Some(vec![lost("s1")]) });
+        assert_eq!(
+            (&*b.core.name_or_blank(&Uri::track("s1")).as_track().unwrap().name, b.core.wakes_at()),
+            ("s1", None)
+        );
+
+        let mut b = Bench::play(1, None);
+        b.give(Input::Names { asked: songs(&["s0"]), answer: Some(vec![lost("s0")]) });
+        let mut rounds = 0;
+        while b.core.wakes_at().is_some() {
+            rounds += 1;
+            assert!(rounds < 20, "it asks without end");
+            assert_eq!(next(&mut b), songs(&["s0"]));
+            b.give(Input::Names { asked: songs(&["s0"]), answer: Some(vec![lost("s0")]) });
+        }
+        assert_eq!(rounds, usize::from(UNCLEAR_TRIES));
+        b.core.asks_again();
+        let state = b.deck.state();
+        assert_eq!(asked(&b.give(Input::Deck(state))), songs(&["s0"]), "the connection is back");
     }
 
     #[test]

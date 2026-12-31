@@ -19,6 +19,7 @@ pub const DEFAULT_API_PARTNER_BASE: &str = "https://api-partner.spotify.com";
 pub const DEFAULT_SPCLIENT_BASE: &str = "https://spclient.wg.spotify.com";
 pub const DEFAULT_IMAGE_UPLOAD_BASE: &str = "https://image-upload.spotify.com";
 
+const TOP_RESULTS: [&str; 2] = ["/data/searchV2/topResultsV2/itemsV2", "/data/searchV2/topResults/itemsV2"];
 const PATH_SEGMENT_ENCODE: &AsciiSet = &CONTROLS
     .add(b' ')
     .add(b'"')
@@ -192,6 +193,10 @@ impl SpotifyClient {
             "includeEpisodeContentRatingsV2": true
         });
         let v = self.graphql(OP_HOME_SECTION, vars).await?;
+        parsers::has_rows(
+            &v,
+            &["/data/homeSections/sections/0/sectionItems/items", "/data/homeSection/sectionItems/items"],
+        )?;
         Ok(parsers::parse_home_section(&v, cursor))
     }
 
@@ -284,6 +289,23 @@ impl SpotifyClient {
             }
         };
         let v = self.graphql(op, vars).await?;
+        let list = match tab {
+            SearchTab::All => {
+                parsers::has_rows(&v, &TOP_RESULTS)?;
+                return Ok(parsers::parse_search(&v, query, cursor));
+            }
+            SearchTab::Tracks => "tracksV2",
+            SearchTab::Albums => "albumsV2",
+            SearchTab::Artists => "artists",
+            SearchTab::Playlists => "playlists",
+            SearchTab::Profiles => "users",
+            SearchTab::Podcasts => "podcasts",
+            SearchTab::Audiobooks => "audiobooks",
+            SearchTab::Episodes => "episodes",
+            SearchTab::Authors => "authors",
+            SearchTab::Genres => "genres",
+        };
+        parsers::has_rows(&v, &[&format!("/data/searchV2/{list}/items")])?;
         Ok(parsers::parse_search(&v, query, cursor))
     }
 
@@ -298,6 +320,7 @@ impl SpotifyClient {
             "includeEpisodeContentRatingsV2": true
         });
         let v = self.graphql(OP_SEARCH_SUGGESTIONS, vars).await?;
+        parsers::has_rows(&v, &TOP_RESULTS)?;
         Ok(parsers::parse_search_suggestions(&v, query))
     }
 
@@ -308,6 +331,7 @@ impl SpotifyClient {
             "includeEpisodeContentRatingsV2": true
         });
         let v = self.graphql(OP_RECENT_SEARCHES, vars).await?;
+        parsers::has_rows(&v, &["/data/recentSearches/recentSearchesItems/items"])?;
         Ok(parsers::parse_recent_searches(&v))
     }
 
@@ -339,6 +363,7 @@ impl SpotifyClient {
             "browseEndUserIntegration": "INTEGRATION_DESKTOP"
         });
         let v = self.graphql(OP_BROWSE_ALL, vars).await?;
+        parsers::has_rows(&v, &["/data/browseStart/sections/items"])?;
         Ok(parsers::parse_browse_categories(&v))
     }
 
@@ -361,6 +386,7 @@ impl SpotifyClient {
             "includeEpisodeContentRatingsV2": true
         });
         let v = self.graphql(OP_BROWSE_PAGE, vars).await?;
+        parsers::has_rows(&v, &["/data/browse/sections/items"])?;
         Ok(parsers::parse_browse_page(&v, uri, cursor))
     }
 
@@ -372,6 +398,7 @@ impl SpotifyClient {
             "includeEpisodeContentRatingsV2": true
         });
         let v = self.graphql(OP_BROWSE_SECTION, vars).await?;
+        parsers::has_rows(&v, &["/data/browseSection/sectionItems/items"])?;
         Ok(parsers::parse_browse_section(&v, cursor))
     }
 
@@ -478,6 +505,9 @@ impl SpotifyClient {
             "includeMusicVideoPreviews": false
         });
         let v = self.graphql_with_headers(OP_ARTIST_OVERVIEW, vars, &[("spotify-app-version", "896000000")]).await?;
+        let part = |name: &str| format!("/data/artistUnion/{name}");
+        let parts = ["profile", "discography", "discography/topTracks", "relatedContent"].map(part);
+        parsers::no_errors(&v, &parts.each_ref().map(String::as_str))?;
         parsers::artist_details(&v, now_unix_ms())
     }
 
@@ -515,6 +545,8 @@ impl SpotifyClient {
             "order": order.as_api_str()
         });
         let v = self.graphql(op, vars).await?;
+        let list = parsers::discography_field(kind);
+        parsers::has_rows(&v, &[&format!("/data/artistUnion/discography/{list}/items")])?;
         Ok(parsers::parse_artist_discography(&v, kind, cursor))
     }
 
@@ -525,6 +557,7 @@ impl SpotifyClient {
             ArtistShelfKind::Featuring => OP_ARTIST_FEATURING,
         };
         let v = self.graphql(op, json!({ "uri": uri.as_str() })).await?;
+        parsers::has_rows(&v, &[parsers::shelf_items(shelf)])?;
         Ok(parsers::parse_artist_shelf(&v, shelf))
     }
 
@@ -762,6 +795,7 @@ impl SpotifyClient {
             }
         });
         let v = self.graphql(OP_USER_TOP_CONTENT, vars).await?;
+        parsers::no_errors(&v, &["/data/me/profile", "/data/me/profile/topArtists", "/data/me/profile/topTracks"])?;
         Ok(parsers::parse_user_top_content(&v, artists_cursor, tracks_cursor))
     }
 
@@ -977,6 +1011,8 @@ impl SpotifyClient {
             .ok_or_else(invalid)?;
         users
             .iter()
+            // The others still count, like in the library.
+            .filter(|user| user["__typename"] != "GenericError" && user["__typename"] != "NotFound")
             .map(|user| {
                 let uri = user.get("uri").and_then(Value::as_str).and_then(Uri::from_api).ok_or_else(invalid)?;
                 let following = user.get("following").and_then(Value::as_bool).ok_or_else(invalid)?;

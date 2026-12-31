@@ -62,7 +62,12 @@ struct Entry<V> {
     /// How often in a row a part of the answer was missing, and when that was last so.
     short: u32,
     short_at: f64,
+    /// The missing part was asked for so often that only a new reason helps.
+    given_up: bool,
 }
+
+/// So often a missing part is asked for again by itself, which takes three minutes.
+pub(crate) const PART_TRIES: u32 = 7;
 
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub enum View<'a, V> {
@@ -101,9 +106,13 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
         }
     }
 
-    /// What is there is what the server said a moment ago, and nothing has changed since as far as anybody knows.
+    /// What is there is what the server said a moment ago, and nothing has changed since as far as anybody knows. Also when
+    /// it could not describe a part of it: nobody can wait for that.
     pub fn is_fresh(&self, key: &K, now: f64) -> bool {
-        self.entries.get(key).is_some_and(|e| e.value.is_some() && !e.loading && now - e.loaded_at < self.keep.fresh)
+        self.entries.get(key).filter(|e| e.value.is_some() && !e.loading).is_some_and(|e| {
+            let half = e.error.is_none() && e.retry_at > now && (e.given_up || now - e.short_at < self.keep.fresh);
+            half || now - e.loaded_at < self.keep.fresh
+        })
     }
 
     pub fn contains(&self, key: &K) -> bool {
@@ -143,6 +152,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
             retry_at: f64::NEG_INFINITY,
             short: 0,
             short_at: f64::NEG_INFINITY,
+            given_up: false,
         });
         e.used_at = now;
         let send = !e.loading && now - e.loaded_at >= self.keep.fresh && now >= e.retry_at;
@@ -205,6 +215,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
                 retry_at: f64::NEG_INFINITY,
                 short: 0,
                 short_at: f64::NEG_INFINITY,
+                given_up: false,
             },
         );
     }
@@ -233,7 +244,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
         if !e.loading {
             return;
         }
-        e.loading = false;
+        (e.loading, e.given_up) = (false, false);
         let dirty = std::mem::take(&mut e.dirty);
         match answer {
             Ok(new) => {
@@ -264,16 +275,38 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
     }
 
     /// The answer came, but the server could not fill a part of it. It is asked for again: after two seconds, and then
-    /// each time later. An old one that is due at once stays so: something has changed since.
+    /// each time later, until it is given up. An old one that is due at once stays so: something has changed since.
     pub(crate) fn lacks_a_part(&mut self, key: &K, now: f64) {
-        let due = |e: &&mut Entry<V>| !e.loading && e.retry_at <= now && e.loaded_at > f64::NEG_INFINITY;
-        let Some(e) = self.entries.get_mut(key).filter(due) else { return };
+        // Of some answers nothing is left without that part, and they count as failed. After any other failure the server
+        // may want more rest than this.
+        let due = |e: &&mut Entry<V>| match e.error {
+            Some(Failure::Other) => e.retry_at > now,
+            Some(_) => false,
+            None => e.retry_at <= now && e.loaded_at > f64::NEG_INFINITY,
+        };
+        let Some(e) = self.entries.get_mut(key).filter(|e| !e.loading).filter(due) else { return };
         if now - e.short_at > 5. * 60. {
             e.short = 0;
         }
         (e.short, e.short_at) = (e.short.saturating_add(1), now);
         e.loaded_at = f64::NEG_INFINITY;
-        e.retry_at = now + pause(Failure::Other, e.short);
+        e.given_up = e.short > PART_TRIES;
+        e.retry_at = if e.given_up { f64::INFINITY } else { now + pause(Failure::Other, e.short) };
+    }
+
+    /// A page is opened. What was given up gets one more try, or all of them if it was not shown for a while. With `ago`
+    /// not so what was given up less than so many seconds before it was shown last.
+    pub(crate) fn opened(&mut self, ago: Option<f64>) {
+        // The last answer may have come when its page was closed already.
+        let old = |e: &&mut Entry<V>| e.given_up && ago.is_none_or(|ago| e.used_at - e.short_at >= ago);
+        for e in self.entries.values_mut().filter(old) {
+            (e.given_up, e.retry_at, e.short_at) = (false, f64::NEG_INFINITY, e.used_at);
+        }
+    }
+
+    /// All values, with the time at which each was shown last.
+    pub(crate) fn shown_mut(&mut self) -> impl Iterator<Item = (f64, &mut V)> {
+        self.entries.values_mut().filter_map(|e| Some((e.used_at, e.value.as_mut()?)))
     }
 
     /// The next `want` fetches it again. What is there stays visible.
@@ -307,7 +340,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
     /// The connection is back, or the user pressed "Try again".
     pub fn retry(&mut self) {
         for e in self.entries.values_mut() {
-            e.retry_at = f64::NEG_INFINITY;
+            (e.retry_at, e.short, e.given_up) = (f64::NEG_INFINITY, 0, false);
         }
     }
 
@@ -478,5 +511,55 @@ mod tests {
         c.fill(&1, Err(Failure::NotFound), 1.2);
         assert_eq!(c.view(&1), View::Ready(&"fresh"));
         assert!(c.want(&1, 11.0), "duplicate error must not block future refreshes");
+    }
+
+    /// Asks as a window would that draws only when it has to, and never gets the whole answer. Returns how often.
+    fn asks(c: &mut Cache<u32, &'static str>, now: &mut f64) -> usize {
+        for count in 0..100 {
+            if !c.want(&1, *now) {
+                return count;
+            }
+            c.fill(&1, Ok("half"), *now);
+            c.lacks_a_part(&1, *now);
+            c.want(&1, *now);
+            *now = Some(c.take_due()).filter(|at| at.is_finite()).unwrap_or(*now + 1000.);
+        }
+        panic!("it asks without end");
+    }
+
+    #[test]
+    fn what_can_never_be_described_is_given_up() {
+        let (mut c, mut now) = (cache(9), 0.);
+        assert_eq!(asks(&mut c, &mut now), 8);
+        assert_eq!(c.view(&1), View::Ready(&"half"));
+        assert!(c.is_fresh(&1, now), "there will be no better one");
+        assert!(!c.want(&1, 1e6), "an hour in front of it changes nothing");
+        // The page is opened anew: once more, and that is it.
+        now = 1e6;
+        c.opened(None);
+        assert_eq!(asks(&mut c, &mut now), 1);
+        // Something is always on the screen and other pages are opened beside it.
+        now += 10.;
+        assert!(!c.want(&1, now));
+        c.opened(Some(5000.));
+        assert_eq!(asks(&mut c, &mut now), 0);
+        // The connection was gone. That may have been the reason.
+        c.retry();
+        assert_eq!(asks(&mut c, &mut now), 8);
+        // It was well for a while.
+        c.outdate(&1);
+        assert!(c.want(&1, now));
+        c.fill(&1, Ok("whole"), now);
+        now += 1000.;
+        assert_eq!(asks(&mut c, &mut now), 8);
+    }
+
+    #[test]
+    fn a_page_that_is_gone_is_not_asked_for_again_because_another_one_opens() {
+        let mut c = cache(9);
+        c.want(&1, 0.);
+        c.fill(&1, Err(Failure::NotFound), 0.);
+        c.opened(None);
+        assert!(!c.want(&1, 1.));
     }
 }

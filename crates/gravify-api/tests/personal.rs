@@ -109,6 +109,13 @@ async fn clearing_the_searches_removes_what_is_listed() {
     assert_eq!(asked[1].operation.as_deref(), Some("removeRecentSearches"));
     assert_eq!(asked[1].variables, Some(json!({ "uris": ["spotify:artist:a", "spotify:artist:b"] })));
 
+    // What the server cannot describe goes too, but not without an address.
+    let odd = |address: Value| json!({ "_uri": address, "data": { "__typename": "GenericError" } });
+    let removed = json_body(json!({ "data": { "removeFromRecentSearches": { "__typename": "EmptyResponse" } } }));
+    let (client, asked) = script([list(json!([odd(Value::Null), odd(json!("spotify:artist:c"))])), removed]);
+    client.clear_recent_searches(50).await.unwrap();
+    assert_eq!(asked.asked()[1].variables, Some(json!({ "uris": ["spotify:artist:c"] })));
+
     let (client, asked) = script([list(json!([]))]);
     client.clear_recent_searches(50).await.unwrap();
     assert_eq!(asked.asked().len(), 1);

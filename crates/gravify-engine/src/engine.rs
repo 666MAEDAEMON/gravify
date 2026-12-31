@@ -313,6 +313,8 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
                     self.carry_out(todo);
                     if online {
                         self.flush_plays();
+                        self.core.asks_again();
+                        self.look();
                     }
                 }
                 Ok(Message::Answered(purpose, answer)) => {
@@ -367,8 +369,8 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
                 let todo = self.line.as_mut().map(|l| l.link.tick(now));
                 self.carry_out(todo);
             }
-            let sleepy = self.core.sleeps_at().is_some_and(|at| at <= self.began.elapsed().as_secs_f64());
-            if sleepy || (self.core.is_playing() && self.looked.elapsed() >= Duration::from_secs(1)) {
+            let due = self.core.wakes_at().is_some_and(|at| at <= self.began.elapsed().as_secs_f64());
+            if due || (self.core.is_playing() && self.looked.elapsed() >= Duration::from_secs(1)) {
                 self.look();
             }
         }

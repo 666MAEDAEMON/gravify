@@ -37,8 +37,9 @@ On the last album track, Queue showed *Next up* with 50 autoplay entries. Resumi
 - `POST context-resolve/v1/autoplay`, protobuf body: field 1 the context, field 2 repeated, the songs played last.
   Answer as above.
 - The two decorating queries take `uris` (and `includeEpisodeContentRatingsV2` for episodes) and answer with
-  `data.tracks[]` or `data.episodes[]`. Items that are gone have the type `NotFound`, `GenericError` or
-  `RestrictedContent` and are skipped.
+  `data.tracks[]` or `data.episodes[]`. Items that are gone have the type `NotFound` or `RestrictedContent` and are
+  skipped. `GenericError` means that Spotify could not describe the item this time. Our own choice: it is asked for again
+  after 5, 10, 20 up to 160 seconds, and then only when the connection comes back.
 
 ## The two decks
 

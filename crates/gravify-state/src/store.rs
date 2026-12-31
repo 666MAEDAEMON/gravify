@@ -375,6 +375,36 @@ fn fill_part<K: Eq + std::hash::Hash + Clone, I, T: Clone + PartialEq>(
     fill_list(cache, key, query, answer, now, None)
 }
 
+/// Like [`fill_part`], for an answer in which the server could not describe something if it `lacks` a part. It is asked for
+/// again, but not without end.
+fn fill_lacking<K: Eq + std::hash::Hash + Clone, I, T: Clone + PartialEq>(
+    cache: &mut Listings<K, I, T>,
+    key: &K,
+    query: &Query,
+    part: Result<Part<I, T>, Failure>,
+    now: f64,
+    lacks: bool,
+) {
+    let nothing = part.is_err();
+    fill_part(cache, key, query, part, now);
+    if lacks && nothing && query.offset() > 0 {
+        // Only this page is asked for again. The others are well.
+        if let Some(list) = cache.get_mut(key) {
+            list.rows.lacks_all(query.offset(), now);
+        }
+    } else if lacks {
+        cache.lacks_a_part(key, now);
+    }
+}
+
+/// Without a row an answer would be the end of the list.
+fn something_left<I, T>(part: Part<I, T>, lacks: bool) -> Result<Part<I, T>, Failure> {
+    match lacks && part.items.is_empty() {
+        true => Err(Failure::Other),
+        false => Ok(part),
+    }
+}
+
 fn fill_list<K: Eq + std::hash::Hash + Clone, I, T: Clone + PartialEq>(
     cache: &mut Listings<K, I, T>,
     key: &K,
@@ -698,6 +728,13 @@ macro_rules! each_cache {
     (@ $s:ident, $c:ident => $do:expr; $($name:ident)*) => { $({ let $c = &mut $s.$name; $do; })* };
 }
 
+macro_rules! opened {
+    ($store:expr; $($name:ident)*) => { $($store.$name.opened(None);)* };
+}
+
+/// Seconds until the rows of the library that were given up get another try because a page is opened.
+const OPENED_AGAIN: f64 = 300.;
+
 impl Store {
     pub fn was_added(&self, playlist: &Uri, song: &Uri) -> bool {
         self.added.get(playlist).is_some_and(|songs| songs.contains(song))
@@ -816,12 +853,12 @@ impl Store {
     pub fn seed(&mut self, query: &Query, answer: Answer, now: f64) {
         match (query, answer) {
             (Query::Home(facet), Answer::Home(page)) => self.home.seed(facet, page, now),
-            (Query::Library(view, 0), Answer::Library(page)) => {
+            (Query::Library(view, 0), Answer::Library(mut page)) => {
+                self.library_known.seed(&mut page.items);
                 let total = page.total_count as usize;
                 let page_size = query.page();
                 let mut rows = Rows::new(total, page_size).with_gaps();
                 self.release_kinds.learn(&page.items);
-                self.library_known.learn(&page.items);
                 rows.arrived(0, total, page.items);
                 self.library.seed(view, Listing { info: page.available_filters, rows }, now);
             }
@@ -910,17 +947,21 @@ impl Store {
                 fill_part(&mut self.$cache, $key, query, part, now)
             }};
         }
+        // `$complete` fills what the server could not describe from the old value, and tells whether something is missing.
+        macro_rules! completed {
+            ($cache:ident, $key:expr, $answer:expr, $complete:expr) => {{
+                let mut new = $answer;
+                let before = self.$cache.view($key).ready();
+                let lacks = new.as_mut().is_ok_and(|new| $complete(new, before));
+                self.$cache.fill($key, new, now);
+                if lacks {
+                    self.$cache.lacks_a_part($key, now);
+                }
+            }};
+        }
         match query {
             Query::Account => self.account.fill(&(), take!(Account), now),
-            Query::Home(f) => {
-                let mut page = take!(Home);
-                let before = self.home.view(f).ready();
-                let lacks = page.as_mut().is_ok_and(|page| complete_home(page, before));
-                self.home.fill(f, page, now);
-                if lacks {
-                    self.home.lacks_a_part(f, now);
-                }
-            }
+            Query::Home(f) => completed!(home, f, take!(Home), complete_home),
             Query::HomePreviews(items) => {
                 let mut entries = take!(HomePreviews)
                     .map(|rows| rows.into_iter().map(|row| (row.uri, row.preview_items)).collect::<HashMap<_, _>>());
@@ -930,24 +971,56 @@ impl Store {
                 }
             }
             Query::HomeSection(u, _) => {
-                let part = take!(HomeSection).map(|mut s| {
-                    let items = std::mem::take(&mut s.items);
+                let mut lacks = false;
+                let part = take!(HomeSection).and_then(|mut s| {
+                    put_missing(&mut s);
+                    let mut items = std::mem::take(&mut s.items);
+                    lacks = complete_rows(&mut items, self.home_sections.view(u).ready());
                     // The desktop section view ends at the first answer, even when totalCount is larger.
-                    Part { total: items.len().min(query.page()), info: s, items }
+                    let part = Part { total: items.len().min(query.page()), info: s, items };
+                    something_left(part, lacks)
                 });
-                fill_part(&mut self.home_sections, u, query, part, now)
+                fill_lacking(&mut self.home_sections, u, query, part, now, lacks)
             }
-            Query::Browse => self.browse.fill(&(), take!(Browse), now),
-            Query::BrowsePage(u) => self.browse_pages.fill(u, take!(BrowsePage), now),
-            Query::Suggestions(t) => self.suggestions.fill(t, take!(Suggestions), now),
-            Query::RecentSearches => self.recent_searches.fill(&(), take!(RecentSearches), now),
-            Query::SearchAll(t) => self.search_all.fill(t, take!(Search).map(|r| *r), now),
-            Query::Search(t, tab, _) => {
-                let part = take!(Search).map(|r| {
-                    let (total, items) = tab_rows(*r, *tab);
-                    Part { info: (), total: paged(total, items.len()), items }
+            Query::Browse => completed!(browse, &(), take!(Browse), complete_list),
+            Query::BrowsePage(u) => completed!(browse_pages, u, take!(BrowsePage), complete_browse),
+            Query::Suggestions(t) => {
+                completed!(
+                    suggestions,
+                    t,
+                    take!(Suggestions),
+                    |new: &mut SearchSuggestions, old: Option<&SearchSuggestions>| {
+                        complete_list(&mut new.entities, old.map(|old| &old.entities))
+                    }
+                )
+            }
+            Query::RecentSearches => completed!(recent_searches, &(), take!(RecentSearches), complete_list),
+            Query::SearchAll(t) => {
+                let mut lacks = false;
+                let found = take!(Search).and_then(|mut r| {
+                    lacks = complete_search(&mut r, self.search_all.view(t).ready());
+                    // Without anything the page would say that nothing was found.
+                    let nothing = lacks && r.top_results.is_empty() && r.sections.is_empty();
+                    if nothing {
+                        Err(Failure::Other)
+                    } else {
+                        Ok(*r)
+                    }
                 });
-                fill_part(&mut self.search, &(t.clone(), *tab), query, part, now)
+                self.search_all.fill(t, found, now);
+                if lacks {
+                    self.search_all.lacks_a_part(t, now);
+                }
+            }
+            Query::Search(t, tab, _) => {
+                let (key, mut lacks) = ((t.clone(), *tab), false);
+                let part = take!(Search).and_then(|r| {
+                    let (total, mut items) = tab_rows(*r, *tab);
+                    let total = paged(total, items.len());
+                    lacks = complete_rows(&mut items, self.search.view(&key).ready());
+                    something_left(Part { info: (), total, items }, lacks)
+                });
+                fill_lacking(&mut self.search, &key, query, part, now, lacks)
             }
             Query::Track(u) => self.tracks.fill(u, take!(Track).map(|t| *t), now),
             Query::Album(u, _) => {
@@ -957,16 +1030,20 @@ impl Store {
                     Ok(_) => Err(Failure::Other),
                     Err(e) => Err(e),
                 };
+                let before = self.albums.view(u).ready();
+                let mut lacks = false;
                 let part = page.map(|mut a| {
-                    let items = std::mem::take(&mut a.album.tracks);
+                    let mut items = std::mem::take(&mut a.album.tracks);
+                    let rows = before.map(|list| &list.rows);
+                    lacks = complete_songs(&mut items, rows, |s| s.uri.clone(), song_itself, |s, old| *s = old.clone());
+                    lacks |= complete_list(&mut a.more, before.map(|list| &list.info.more));
                     a.release = a.release.map(|remaining| now + remaining);
                     Part { total: a.total_tracks as usize, info: a, items }
                 });
-                fill_part(&mut self.albums, u, query, part, now)
+                fill_lacking(&mut self.albums, u, query, part, now, lacks)
             }
-            Query::Artist(u) => self.artists.fill(
-                u,
-                match answer {
+            Query::Artist(u) => {
+                let page = match answer {
                     Ok(Answer::Artist(a)) => Ok(crate::music::ArtistDetails {
                         artist: *a,
                         banned: self.hidden.view(&()).ready().is_some_and(|h| h.artists.contains(u)),
@@ -975,9 +1052,9 @@ impl Store {
                     Ok(Answer::ArtistDetails(a)) => Ok(*a),
                     Ok(_) => Err(Failure::Other),
                     Err(e) => Err(e),
-                },
-                now,
-            ),
+                };
+                completed!(artists, u, page, complete_artist)
+            }
             Query::ArtistSaved(u) => {
                 let saved = take!(ArtistSaved).map(|s| *s);
                 let before = self.artist_saved.view(u).ready().map(|s| &s.tracks);
@@ -986,9 +1063,11 @@ impl Store {
                 }
                 self.artist_saved.fill(u, saved, now)
             }
-            Query::ArtistSavedSongs(u, _) => self.artist_saved_songs.fill(u, take!(Tracks).map(|page| page.items), now),
+            Query::ArtistSavedSongs(u, _) => {
+                completed!(artist_saved_songs, u, take!(Tracks).map(|page| page.items), complete_list)
+            }
             Query::Discography(u, k, _) => page!(Discography, discographies, &(u.clone(), *k)),
-            Query::Shelf(u, k) => self.shelves.fill(&(u.clone(), *k), take!(Cards), now),
+            Query::Shelf(u, k) => completed!(shelves, &(u.clone(), *k), take!(Cards), complete_list),
             Query::Playlist(u, _) => {
                 let mut lacks = false;
                 let part = take!(Playlist).map(|mut p| {
@@ -1083,10 +1162,7 @@ impl Store {
                         part = Err(Failure::Other);
                     }
                 }
-                fill_part(&mut self.library, v, query, part, now);
-                if lacks {
-                    self.library.lacks_a_part(v, now);
-                }
+                fill_lacking(&mut self.library, v, query, part, now, lacks)
             }
             Query::Profile(n) => self.profiles.fill(n, take!(Profile).map(|p| *p), now),
             Query::Followers(n, _) => page!(People, followers, n),
@@ -1116,7 +1192,7 @@ impl Store {
                 }
             }
             Query::PublicPlaylists(n, _) => page!(Playlists, public_playlists, n),
-            Query::TopContent(r) => self.top_content.fill(r, take!(TopContent), now),
+            Query::TopContent(r) => completed!(top_content, r, take!(TopContent), complete_top),
             Query::ShowEpisodes(u, view, _) => page!(ShowEpisodes, show_episodes, &(u.clone(), view.clone())),
             Query::Show(u, _) => {
                 let part = take!(Show).map(|mut s| {
@@ -1351,6 +1427,17 @@ impl Store {
         self.concerts.retry();
     }
 
+    /// A page is opened. What was given up because the server could not describe it gets another try. The library is there
+    /// on every page, so it gets one now and then.
+    pub(crate) fn opened(&mut self) {
+        self.library.opened(Some(OPENED_AGAIN));
+        self.library.shown_mut().for_each(|(at, l)| l.rows.opened(at - OPENED_AGAIN));
+        self.search.values_mut().for_each(|l| l.rows.opened(f64::INFINITY));
+        opened!(self; home home_sections browse browse_pages suggestions recent_searches search_all search albums artists
+            artist_saved_songs shelves playlists liked top_content);
+        self.saved.retry();
+    }
+
     /// The next time something is shown, it is fetched again.
     pub fn outdate_all(&mut self) {
         each_cache!(self, c => c.outdate_all());
@@ -1373,31 +1460,174 @@ impl Store {
     }
 }
 
+/// Something that the server may have and not be able to describe.
+trait Described: Clone {
+    fn uri(&self) -> &Uri;
+    fn is_incomplete(&self) -> bool;
+}
+
+macro_rules! described {
+    ($($kind:ty)*) => { $(impl Described for $kind {
+        fn uri(&self) -> &Uri {
+            &self.uri
+        }
+        fn is_incomplete(&self) -> bool {
+            self.incomplete
+        }
+    })* };
+}
+described!(EntityCard BrowseCategory RecentSearchItem Track);
+
+impl Described for SearchTopResult {
+    fn uri(&self) -> &Uri {
+        match self {
+            Self::Track(track) => &track.uri,
+            Self::Entity(card) => &card.uri,
+        }
+    }
+    fn is_incomplete(&self) -> bool {
+        match self {
+            Self::Track(track) => track.incomplete,
+            Self::Entity(card) => card.incomplete,
+        }
+    }
+}
+
+type Known<'a, T> = HashMap<&'a Uri, &'a T>;
+
+fn known<'a, T: Described + 'a>(rows: impl IntoIterator<Item = &'a T>) -> Known<'a, T> {
+    rows.into_iter().filter(|row| !row.is_incomplete()).map(|row| (row.uri(), row)).collect()
+}
+
+/// Puts what is `known` in place of what the server could not describe, and drops the rest. When nothing is left the
+/// list stays as it was `before`. True when something was dropped.
+fn complete<T: Described>(rows: &mut Vec<T>, known: &Known<T>, before: &[T]) -> bool {
+    let count = rows.len();
+    rows.retain_mut(|row| {
+        if row.is_incomplete() {
+            let Some(old) = known.get(row.uri()) else { return false };
+            *row = (*old).clone();
+        }
+        true
+    });
+    let lost = rows.len() < count;
+    if lost && rows.is_empty() {
+        rows.extend_from_slice(before);
+    }
+    lost
+}
+
+/// Like [`complete`], for a list that is known from its own last answer.
+fn complete_list<T: Described>(rows: &mut Vec<T>, before: Option<&Vec<T>>) -> bool {
+    let before = before.map(Vec::as_slice).unwrap_or_default();
+    rows.iter().any(T::is_incomplete) && complete(rows, &known(before), before)
+}
+
+fn complete_rows<I, T: Described>(rows: &mut Vec<T>, before: Option<&Listing<I, T>>) -> bool {
+    let before = before.into_iter().flat_map(|list| list.rows.loaded()).map(|(_, row)| row);
+    rows.iter().any(T::is_incomplete) && complete(rows, &known(before), &[])
+}
+
+/// Gives the cards that are missing their places among the others.
+fn put_missing(section: &mut HomeSection) {
+    for (at, uri) in std::mem::take(&mut section.missing) {
+        let card = EntityCard { uri, incomplete: true, ..Default::default() };
+        section.items.insert(at.min(section.items.len()), card);
+    }
+}
+
 /// Puts the cards that the server could not describe back in their places, as the page before had them. True when one
 /// of them is nowhere.
 fn complete_home(page: &mut HomePage, before: Option<&HomePage>) -> bool {
     if page.sections.iter().all(|s| s.missing.is_empty()) {
         return false;
     }
-    let cards = before.into_iter().flat_map(|b| &b.sections).flat_map(|s| &s.items);
-    let known: HashMap<&Uri, &EntityCard> = cards.map(|card| (&card.uri, card)).collect();
-    let mut lost = 0;
+    let sections = before.map(|b| b.sections.as_slice()).unwrap_or_default();
+    let known = known(sections.iter().flat_map(|s| &s.items));
+    let mut lost = false;
     for section in &mut page.sections {
-        let mut here = 0;
-        for (at, uri) in std::mem::take(&mut section.missing) {
-            match known.get(&uri) {
-                Some(card) => section.items.insert((at - here).min(section.items.len()), (*card).clone()),
-                None => here += 1,
-            }
-        }
-        let same = |old: &&HomeSection| old.uri.is_some() && old.uri == section.uri;
-        if let Some(old) = before.filter(|_| here > 0 && section.items.is_empty()) {
-            // Other cards than before, and none of them can be shown.
-            section.items = old.sections.iter().find(same).map(|old| old.items.clone()).unwrap_or_default();
-        }
-        lost += here;
+        put_missing(section);
+        let same = sections.iter().find(|old| old.uri.is_some() && old.uri == section.uri);
+        lost |= complete(&mut section.items, &known, same.map(|old| old.items.as_slice()).unwrap_or_default());
     }
-    lost > 0
+    lost
+}
+
+fn complete_browse(page: &mut BrowsePage, before: Option<&BrowsePage>) -> bool {
+    let sections = before.map(|b| b.sections.as_slice()).unwrap_or_default();
+    let cards = known(sections.iter().flat_map(|s| &s.items));
+    let tiles = known(sections.iter().flat_map(|s| &s.subcategories));
+    let mut lost = false;
+    for section in &mut page.sections {
+        let same = sections.iter().find(|old| old.uri.is_some() && old.uri == section.uri);
+        lost |= complete(&mut section.items, &cards, same.map(|s| s.items.as_slice()).unwrap_or_default());
+        lost |=
+            complete(&mut section.subcategories, &tiles, same.map(|s| s.subcategories.as_slice()).unwrap_or_default());
+    }
+    lost
+}
+
+fn complete_search(found: &mut SearchResults, before: Option<&SearchResults>) -> bool {
+    fn groups(r: &SearchResults) -> [&Vec<EntityCard>; 9] {
+        [
+            &r.albums,
+            &r.artists,
+            &r.playlists,
+            &r.profiles,
+            &r.podcasts,
+            &r.audiobooks,
+            &r.episodes,
+            &r.authors,
+            &r.genres,
+        ]
+        .map(|page| &page.items)
+    }
+    fn all(r: &SearchResults) -> impl Iterator<Item = &EntityCard> {
+        let shelves = r.sections.iter().flat_map(|s| &s.items);
+        r.top_results.iter().chain(shelves).chain(groups(r).into_iter().flatten())
+    }
+    if !all(found).any(|card| card.incomplete) && !found.tracks.items.iter().any(|song| song.incomplete) {
+        return false;
+    }
+    let cards = known(before.into_iter().flat_map(all));
+    // A shelf stands behind so many results, and some of those may go. If all do, the ones from before take their place.
+    let stays: Vec<bool> = found.top_results.iter().map(|c| !c.incomplete || cards.contains_key(&c.uri)).collect();
+    for section in found.sections.iter_mut().filter(|_| stays.contains(&true)) {
+        section.after = stays[..section.after.min(stays.len())].iter().filter(|stays| **stays).count();
+    }
+    let top = before.map(|b| b.top_results.as_slice()).unwrap_or_default();
+    let mut lost = complete(&mut found.top_results, &cards, top);
+    found.top_result = found.top_results.first().map(SearchTopResult::from);
+    for section in &mut found.sections {
+        let shelves = before.map(|b| b.sections.as_slice()).unwrap_or_default();
+        let same = |old: &&SearchSection| old.section_type == section.section_type && old.title == section.title;
+        let old = shelves.iter().find(same).map(|old| old.items.as_slice()).unwrap_or_default();
+        lost |= complete(&mut section.items, &cards, old);
+    }
+    found.sections.retain(|section| !section.items.is_empty());
+    lost |= complete_list(&mut found.tracks.items, before.map(|b| &b.tracks.items));
+    let old = before.map(groups);
+    let SearchResults { albums, artists, playlists, profiles, podcasts, audiobooks, episodes, authors, genres, .. } =
+        found;
+    let new = [albums, artists, playlists, profiles, podcasts, audiobooks, episodes, authors, genres];
+    for (i, page) in new.into_iter().enumerate() {
+        lost |= complete(&mut page.items, &cards, old.map(|old| old[i].as_slice()).unwrap_or_default());
+    }
+    lost
+}
+
+fn complete_top(top: &mut TopContent, before: Option<&TopContent>) -> bool {
+    let songs = complete_list(&mut top.tracks.items, before.map(|b| &b.tracks.items));
+    complete_list(&mut top.artists.items, before.map(|b| &b.artists.items)) || songs
+}
+
+fn complete_artist(artist: &mut crate::music::ArtistDetails, before: Option<&crate::music::ArtistDetails>) -> bool {
+    let mut lost = complete_list(&mut artist.artist.top_tracks, before.map(|b| &b.artist.top_tracks));
+    macro_rules! cards {
+        ($($($list:ident).+),*) => { $(lost |= complete_list(&mut artist.$($list).+, before.map(|b| &b.$($list).+));)* };
+    }
+    cards!(artist.appears_on, artist.featuring, artist.related_artists, discovered, playlists, videos, other_videos);
+    lost
 }
 
 fn song_of_row(row: &PlaylistItem) -> Option<&Track> {
@@ -1548,6 +1778,15 @@ impl LibraryKnown {
         }
     }
 
+    /// The rows of the last start. Those without a name are of no use, and of the others nobody knows more so far.
+    fn seed(&mut self, items: &mut Vec<LibraryItem>) {
+        self.complete(items);
+        for item in items.iter_mut().filter(|i| i.incomplete) {
+            item.incomplete = false;
+            self.0.entry(item.uri.clone()).or_insert_with(|| item.clone());
+        }
+    }
+
     /// Fills the rows the server could not describe with what it said before. True if there was such a row.
     fn complete(&mut self, items: &mut Vec<LibraryItem>) -> bool {
         self.learn(items);
@@ -1612,6 +1851,8 @@ impl ReleaseKinds {
 #[derive(Clone, Debug, Default)]
 pub struct Saved {
     known: HashMap<Uri, (bool, u64)>,
+    /// What was known before something changed. It is shown until the new answer is here.
+    before: HashMap<Uri, (bool, u64)>,
     /// Set here and not confirmed by the server yet, with the number of changes on their way.
     changing: HashMap<Uri, (bool, u32)>,
     wanted: Vec<Uri>,
@@ -1933,7 +2174,8 @@ fn trim_oldest<V>(map: &mut HashMap<Uri, V>, seq_of: impl Fn(&V) -> u64) {
 
 impl Saved {
     pub fn get(&self, uri: &Uri) -> Option<bool> {
-        self.changing.get(uri).map(|(v, _)| *v).or_else(|| self.known.get(uri).map(|(v, _)| *v))
+        let known = || self.known.get(uri).or_else(|| self.before.get(uri)).map(|(v, _)| *v);
+        self.changing.get(uri).map(|(v, _)| *v).or_else(known)
     }
 
     pub fn want(&mut self, uris: &[Uri]) {
@@ -1958,6 +2200,7 @@ impl Saved {
         if !self.known.contains_key(&uri) {
             trim_oldest(&mut self.known, |(_, s)| *s);
         }
+        self.before.remove(&uri);
         self.known.insert(uri, (value, self.seq));
     }
 
@@ -2019,9 +2262,19 @@ impl Saved {
         }
     }
 
-    /// The library changed on another device.
+    /// The library changed on another device. The marks stay until the server has said what is different.
+    pub(crate) fn outdate(&mut self) {
+        let mut before = std::mem::take(&mut self.before);
+        before.extend(self.known.drain());
+        trim_oldest(&mut before, |(_, s)| *s);
+        self.forget();
+        self.before = before;
+    }
+
+    /// Nobody can say what is true now.
     pub fn forget(&mut self) {
         self.known.clear();
+        self.before.clear();
         self.failed.clear();
         self.generation = self.generation.wrapping_add(1);
         for u in &self.wanted {

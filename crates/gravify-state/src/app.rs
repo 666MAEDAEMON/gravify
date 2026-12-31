@@ -1442,7 +1442,7 @@ impl App {
                     out.push(Effect::LibraryNews);
                     self.store.collections.outdate_all();
                     self.store.profiles.outdate_all();
-                    self.store.saved.forget();
+                    self.store.saved.outdate();
                     self.store.destinations.outdate_all();
                     self.store.placed.ask_at(now + PLACED_AFTER_NEWS);
                 }
@@ -1674,6 +1674,7 @@ impl App {
         self.panels.library_fullscreen = false;
         self.music.leave_page();
         self.store.audio.let_go();
+        self.store.opened();
         self.fresh_releases &= self.page().route != Route::WhatsNew;
         // These belong to the page they were opened on.
         if matches!(self.dialog, Some(Dialog::Credits(_) | Dialog::Artwork(..) | Dialog::Artist(_))) {

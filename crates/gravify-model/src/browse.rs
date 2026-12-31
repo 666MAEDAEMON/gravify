@@ -42,6 +42,9 @@ pub struct EntityCard {
     /// What a card about live events shows beyond that.
     #[serde(default)]
     pub event: Option<Box<crate::EventCard>>,
+    /// The service has it and could not describe it this time. Such a card has an address at most, and no page shows it.
+    #[serde(skip)]
+    pub incomplete: bool,
 }
 
 impl EntityCard {
@@ -117,6 +120,9 @@ pub struct BrowseCategory {
     pub title: Arc<str>,
     pub color: Option<RgbColor>,
     pub images: ImageSet,
+    /// See [`EntityCard::incomplete`].
+    #[serde(skip)]
+    pub incomplete: bool,
 }
 
 /// One section inside a Browse/genre page.

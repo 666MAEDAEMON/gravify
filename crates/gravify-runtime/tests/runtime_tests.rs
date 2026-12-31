@@ -226,7 +226,7 @@ impl Transport for MockSpotifyTransport {
                 "data": { "recentSearches": { "recentSearchesItems": { "items": [] } } }
             }),
             Some(name) if name.starts_with("search") => json!({
-                "data": { "searchV2": { "tracksV2": { "totalCount": 1, "items": [{ "item": { "data": sample_track_json("t1", "Song") } }] } } }
+                "data": { "searchV2": { "topResultsV2": { "itemsV2": [] }, "tracksV2": { "totalCount": 1, "items": [{ "item": { "data": sample_track_json("t1", "Song") } }] } } }
             }),
             Some("getTrack") => json!({
                 "data": { "trackUnion": sample_track_json("t1", "Song") }
@@ -241,7 +241,7 @@ impl Transport for MockSpotifyTransport {
                 "data": { "artistUnion": { "discography": { "all": { "totalCount": 0, "items": [] }, "albums": { "totalCount": 0, "items": [] }, "singles": { "totalCount": 0, "items": [] }, "compilations": { "totalCount": 0, "items": [] } } } }
             }),
             Some("queryArtistAppearsOn") | Some("queryArtistRelated") | Some("queryArtistFeaturing") => json!({
-                "data": { "artistUnion": { "relatedContent": {} } }
+                "data": { "artistUnion": { "relatedContent": { "appearsOn": { "items": [] }, "relatedArtists": { "items": [] }, "featuringV2": { "items": [] } } } }
             }),
             Some("fetchPlaylist") => json!({
                 "data": { "playlistV2": { "__typename": "Playlist", "uri": "spotify:playlist:p1", "name": "Mix", "content": { "totalCount": 0, "items": [] } } }

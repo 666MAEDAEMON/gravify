@@ -5,7 +5,7 @@
 //! written atomically without fsync, and deleted on sign-out or cache clear.
 
 use crate::settings::write_cache_file;
-use gravify_model::{HomePage, LibraryPage, LibrarySortOrder, ReleaseKind, Uri};
+use gravify_model::{HomePage, LibraryItem, LibraryPage, LibrarySortOrder, ReleaseKind, Uri};
 use gravify_state::LibraryView;
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
@@ -104,8 +104,14 @@ impl StartupCache {
         });
     }
 
+    /// Rows that the server could not describe are written as they were before, or not at all. When there are more than a
+    /// few of them the page is not kept.
     pub fn save_library(&self, account: &str, view: &LibraryView, mut page: LibraryPage) {
         if !view.filters.is_empty() || !view.text.is_empty() || view.folder.is_some() {
+            return;
+        }
+        let odd = page.items.iter().filter(|item| item.incomplete).count();
+        if odd * 10 > page.items.len() {
             return;
         }
         page.items.truncate(MAX_LIBRARY_ITEMS);
@@ -116,6 +122,17 @@ impl StartupCache {
             file.library_expanded = view.expanded.to_vec();
             // The page does not say what kind of release an album is. That was asked for on the side last time.
             let before = file.library.take().map(|page| page.items).unwrap_or_default();
+            if odd > 0 {
+                let known: HashMap<&Uri, &LibraryItem> = before.iter().map(|item| (&item.uri, item)).collect();
+                page.items.retain_mut(|item| {
+                    if item.incomplete {
+                        let Some(known) = known.get(&item.uri).filter(|known| !known.incomplete) else { return false };
+                        *item =
+                            LibraryItem { pinned: item.pinned, folder_depth: item.folder_depth, ..(*known).clone() };
+                    }
+                    true
+                });
+            }
             let kinds = before.into_iter().filter_map(|item| Some((item.uri, item.release_kind?))).collect();
             put_kinds(&mut page, &kinds);
             file.library = Some(page);
@@ -212,7 +229,7 @@ fn new_file(account: String) -> SnapshotFile {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use gravify_model::{HomeSection, LibraryItem};
+    use gravify_model::HomeSection;
 
     fn home(title: &str) -> HomePage {
         HomePage { sections: vec![HomeSection { title: title.into(), ..Default::default() }], ..Default::default() }
@@ -267,6 +284,36 @@ mod tests {
 
         assert!(known(&start(), "bob").home.is_none());
         assert!(!dir.path().join(SNAPSHOT_FILE).exists(), "nothing of the other account stays");
+    }
+
+    #[test]
+    fn one_row_that_cannot_be_described_does_not_keep_the_library_of_the_last_start_old() {
+        let dir = tempfile::tempdir().unwrap();
+        let view = LibraryView::default();
+        let page = |names: &[&str]| {
+            let row = |(i, name): (usize, &&str)| LibraryItem {
+                uri: Uri::playlist(&i.to_string()),
+                name: (*name).into(),
+                incomplete: name.is_empty(),
+                ..Default::default()
+            };
+            let items: Vec<_> = names.iter().enumerate().map(row).collect();
+            LibraryPage { total_count: items.len() as u64, items, ..Default::default() }
+        };
+        let names = || {
+            let (_, page) = known(&StartupCache::in_dir(dir.path()), "alice").library.unwrap();
+            assert!(page.items.iter().all(|item| !item.incomplete));
+            page.items.iter().map(|item| item.name.to_string()).collect::<Vec<_>>().join(" ")
+        };
+        let cache = StartupCache::in_dir(dir.path());
+        known(&cache, "alice");
+        cache.save_library("alice", &view, page(&["a", "b", "c", "d", "e", "f", "g", "h", "i", ""]));
+        assert_eq!(names(), "a b c d e f g h i", "the last one was never known");
+        cache.save_library("alice", &view, page(&["", "B", "C", "D", "E", "F", "G", "H", "I", "J"]));
+        assert_eq!(names(), "a B C D E F G H I J");
+        // A server in trouble has nothing for the next start.
+        cache.save_library("alice", &view, page(&["", "", "x", "x", "x", "x", "x", "x", "x", "x"]));
+        assert_eq!(names(), "a B C D E F G H I J");
     }
 
     #[test]

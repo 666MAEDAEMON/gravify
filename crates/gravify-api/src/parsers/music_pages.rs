@@ -49,7 +49,7 @@ fn cards(node: &Value, path: &str) -> Vec<EntityCard> {
     array(node, path)
         .filter_map(|entry| {
             let data = entry.get("data").unwrap_or(entry);
-            parse_entity_card(data).or_else(|| {
+            let plain = || {
                 let title = data.pointer("/identityTrait/name")?.as_str()?;
                 let uri = Uri::from_api(data["uri"].as_str()?)?;
                 Some(EntityCard {
@@ -59,7 +59,8 @@ fn cards(node: &Value, path: &str) -> Vec<EntityCard> {
                     images: parse_images(&data["visualIdentityTrait"]["sixteenByNineCoverImage"]["image"]["data"]),
                     ..Default::default()
                 })
-            })
+            };
+            parse_entity_card(data).or_else(plain).or_else(|| place(entry))
         })
         .collect()
 }
@@ -162,7 +163,7 @@ pub fn album_page(v: &Value, cursor: PageCursor, now_ms: u64) -> Result<AlbumPag
         .collect();
     let more = array(a, "/moreAlbumsByArtist/items")
         .flat_map(|artist| flatten_releases(artist.pointer("/discography/popularReleasesAlbums/items")))
-        .filter_map(parse_entity_card)
+        .filter_map(card_or_place)
         .filter(|c| c.uri != album.uri)
         .collect();
     let release = if a["isPreRelease"] == true { remaining(&a["preReleaseEndDateTime"], now_ms) } else { None };

@@ -926,6 +926,7 @@ pub(crate) fn answer_with_library(query: &Query, count: usize) -> Answer {
                     title: of(&TITLES, i).into(),
                     color: color(&i.to_string()),
                     images: images(&i.to_string(), false),
+                    ..Default::default()
                 })
                 .collect(),
         ),
@@ -946,6 +947,7 @@ pub(crate) fn answer_with_library(query: &Query, count: usize) -> Answer {
                                 title: TITLES[n].into(),
                                 color: color(TITLES[n]),
                                 images: images(TITLES[n], false),
+                                ..Default::default()
                             })
                             .collect()
                     } else {
@@ -999,11 +1001,13 @@ pub(crate) fn answer_with_library(query: &Query, count: usize) -> Answer {
                         color: c.color,
                         duration_ms: c.duration_ms,
                         release: c.release,
+                        ..Default::default()
                     }
                 })
                 .collect(),
         ),
-        Query::SearchAll(text) => Answer::Search(Box::new(search(text, 0, 10))),
+        // Spotify answers with the best results and only counts the rest.
+        Query::SearchAll(text) => Answer::Search(Box::new(search(text, 0, 0))),
         Query::Search(text, _, at) => Answer::Search(Box::new(search(text, *at, rows))),
         Query::Track(uri) => {
             let mut song = track(uri.clone(), 0);

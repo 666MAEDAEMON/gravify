@@ -237,7 +237,9 @@ impl SpotifyClient {
 
     /// There is no request that clears the list, so this removes what it shows, at most `limit` entries.
     pub async fn clear_recent_searches(&self, limit: u64) -> Result<(), ApiError> {
-        let shown: Vec<Uri> = self.recent_searches(limit).await?.into_iter().map(|item| item.uri).collect();
+        let shown = self.recent_searches(limit).await?.into_iter().map(|item| item.uri);
+        // An entry that the server cannot describe may come without its address.
+        let shown: Vec<Uri> = shown.filter(|uri| *uri != Uri::default()).collect();
         self.remove_recent_searches(&shown).await
     }
 

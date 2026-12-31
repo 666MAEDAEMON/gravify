@@ -1028,7 +1028,9 @@ fn curation(ui: &mut Ui, v: &mut View, p: &Playlist, empty: bool) {
             let key: Arc<str> = v.local.music.find.trim().into();
             v.act(Action::Want(Query::SearchAll(key.clone())));
             if let Some(results) = v.app.store.search_all.view(&key).ready() {
-                suggestions(ui, v, p, &results.tracks.items)
+                // The songs are among the best results. Of the list of songs this answer has only the count.
+                let songs: Vec<_> = results.top_results.iter().filter_map(|card| card.track.as_deref()).collect();
+                suggestions(ui, v, p, &songs)
             }
             return;
         }
@@ -1059,7 +1061,7 @@ fn curation(ui: &mut Ui, v: &mut View, p: &Playlist, empty: bool) {
         // Not again when the answer brought nothing new: the next one could be the same.
         let news = tracks.iter().any(|s| !v.app.store.was_added(&p.uri, &s.uri));
         let short = left.len() < 10 && all().count() >= 10 && news;
-        suggestions(ui, v, p, &left);
+        suggestions(ui, v, p, &left.iter().collect::<Vec<_>>());
         let area = ui.allocate(vec2(ui.available_width(), 48.));
         let wide = widgets::button_size(ui, v, t("Refresh"), Fill::Plain, Size::Small);
         // Below the buttons of the rows.
@@ -1081,7 +1083,7 @@ fn curation(ui: &mut Ui, v: &mut View, p: &Playlist, empty: bool) {
     }
 }
 /// Rows like those of the playlist, with a button to add the song. They have a selection and an order of their own.
-fn suggestions(ui: &mut Ui, v: &mut View, p: &Playlist, tracks: &[Track]) {
+fn suggestions(ui: &mut Ui, v: &mut View, p: &Playlist, tracks: &[&Track]) {
     let tracks = &tracks[..tracks.len().min(10)];
     let name = p.uri.as_str().replacen("spotify:", "spotify:internal:recs:", 1);
     let Some(context) = Uri::from_api(&name).filter(|_| !tracks.is_empty()) else { return };
@@ -1103,7 +1105,7 @@ fn suggestions(ui: &mut Ui, v: &mut View, p: &Playlist, tracks: &[Track]) {
     };
     let (own, row_focused) = (v.local.selection.take(), v.local.music.row_focused);
     v.local.selection = v.local.music.offered.selection.take();
-    widgets::track_list(ui, v, &list, |i| tracks.get(i).map(|t| widgets::Song { added_at: None, ..t.into() }));
+    widgets::track_list(ui, v, &list, |i| tracks.get(i).map(|t| widgets::Song { added_at: None, ..(*t).into() }));
     v.local.music.offered.selection = std::mem::replace(&mut v.local.selection, own);
     v.local.music.row_focused |= row_focused;
     // A double click must not add it twice.

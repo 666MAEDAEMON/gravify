@@ -2294,6 +2294,47 @@ async fn one_restricted_item_does_not_hide_the_marks_of_the_others() {
     assert_eq!(marks, [(Uri::track("a"), true), (Uri::track("b"), false)]);
 }
 
+/// An answer whose list is an error is none, so that what is on the screen stays there.
+#[tokio::test]
+async fn a_list_that_is_an_error_is_no_empty_list() {
+    let (first, artist) = (PageCursor::first(10), Uri::artist("a"));
+    let (page, section) = (Uri::from_api("spotify:page:p").unwrap(), Uri::from_api("spotify:section:s").unwrap());
+    for (hollow, fine) in [(json!({ "__typename": "GenericError" }), false), (json!({ "items": [] }), true)] {
+        let of = |data: Value| client_returning(json!({ "data": data }));
+        let shelf = json!({ "sectionItems": hollow });
+        assert_eq!(of(json!({"browseStart":{"sections":hollow}})).browse_categories().await.is_ok(), fine);
+        assert_eq!(of(json!({"browse":{"sections":hollow}})).browse_page(&page, first.clone()).await.is_ok(), fine);
+        assert_eq!(of(json!({"browseSection":shelf})).browse_page(&section, first.clone()).await.is_ok(), fine);
+        let home = of(json!({"homeSections":{"sections":[shelf]}}));
+        assert_eq!(home.home_section(&section, "UTC", first.clone()).await.is_ok(), fine);
+        let albums = of(json!({"searchV2":{"albumsV2":hollow}}));
+        assert_eq!(albums.search("x", SearchTab::Albums, first.clone()).await.is_ok(), fine);
+        let top = if fine { json!({ "itemsV2": [] }) } else { hollow.clone() };
+        let all = of(json!({"searchV2":{"topResultsV2":top}}));
+        assert_eq!(all.search("x", SearchTab::All, first.clone()).await.is_ok(), fine);
+        assert_eq!(all.search_suggestions("x").await.is_ok(), fine);
+        let recent = of(json!({"recentSearches":{"recentSearchesItems":hollow}}));
+        assert_eq!(recent.recent_searches(10).await.is_ok(), fine);
+        let related = json!({"artistUnion":{"__typename":"Artist","uri":"spotify:artist:a","profile":{"name":"A"},
+            "discography":{"all":hollow,"topTracks":hollow},"relatedContent":{"relatedArtists":hollow}}});
+        let client = of(related);
+        assert_eq!(client.artist_shelf(&artist, ArtistShelfKind::Related).await.is_ok(), fine);
+        assert_eq!(client.artist_discography(&artist, DiscographyKind::All, first.clone()).await.is_ok(), fine);
+        assert_eq!(client.artist_details(&artist).await.is_ok(), fine);
+        let top = of(json!({"me":{"profile":{"topArtists":hollow,"topTracks":hollow}}}));
+        let top = top.user_top_content(true, first.clone(), true, first.clone(), TimeRange::default()).await;
+        assert_eq!(top.is_ok(), fine);
+    }
+}
+
+#[tokio::test]
+async fn one_person_who_cannot_be_described_does_not_hide_the_marks_of_the_others() {
+    let bob = json!({"__typename":"User","uri":"spotify:user:bob","following":true});
+    let client = client_returning(json!({"data":{"users":[{"__typename":"GenericError"}, bob]}}));
+    let marks = client.is_following_users(&[Uri::user("eve"), Uri::user("bob")]).await.unwrap();
+    assert_eq!(marks, [(Uri::user("bob"), true)]);
+}
+
 #[tokio::test]
 async fn graphql_never_invents_membership_for_missing_rows() {
     let client = client_returning(json!({"data":{"lookup":[{"data":{"saved":true}}]}}));

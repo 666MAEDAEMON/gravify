@@ -571,7 +571,7 @@ pub async fn fetch(
         Query::Lyrics(uri) => {
             // The colors come from the cover, so the request names it. Without it they are the usual ones.
             let track = client.decorate(std::slice::from_ref(uri)).await.unwrap_or_default().into_iter().next();
-            let track = track.as_ref().and_then(|i| i.as_track());
+            let track = track.as_ref().and_then(|i| i.as_track()).filter(|t| !t.incomplete);
             let cover = track.and_then(|t| t.images.largest()).unwrap_or_default();
             let known = client.lyrics_with_options(uri, cover, false, Some("all")).await;
             // Without an answer from Spotify nobody knows whether there is something better.

@@ -39,7 +39,9 @@ struct Known<T> {
 /// What the library says about the places, in one of its orders.
 struct Shelf {
     order: LibrarySortOrder,
-    items: HashMap<Uri, (usize, LibraryItem)>,
+    items: Arc<HashMap<Uri, (usize, LibraryItem)>>,
+    /// The library did not answer, and this is what it said before.
+    old: bool,
 }
 
 /// What was read before. Belongs to one account.
@@ -262,7 +264,7 @@ impl DestinationCache {
         let change = self.changes.load(Ordering::Acquire);
         let fits = |k: &&Known<Option<Arc<Shelf>>>| {
             let order = k.list.as_ref().is_none_or(|s| wanted.is_none_or(|w| w == s.order));
-            let fresh = if k.list.is_some() { SHELF_FRESH } else { FRESH };
+            let fresh = if k.list.as_ref().is_some_and(|s| !s.old) { SHELF_FRESH } else { FRESH };
             order && k.change == change && k.at.elapsed() < fresh
         };
         if let Some(known) = known.as_ref().filter(fits) {
@@ -276,10 +278,20 @@ impl DestinationCache {
             cursor: PageCursor::first(WHOLE),
             ..Default::default()
         };
-        let list = client.library(&query).await.ok().map(|page| {
-            let items = page.items.into_iter().enumerate().map(|(i, item)| (item.uri.clone(), (i, item))).collect();
-            Arc::new(Shelf { order, items })
-        });
+        let before = known.as_ref().and_then(|k| k.list.clone());
+        let list = match client.library(&query).await {
+            Ok(page) => {
+                // What it could not describe looks like it did before.
+                let looks = |item: LibraryItem| match before.as_ref().and_then(|b| b.items.get(&item.uri)) {
+                    Some((_, old)) if item.incomplete => LibraryItem { pinned: item.pinned, ..old.clone() },
+                    _ => item,
+                };
+                let rows = page.items.into_iter().map(looks).enumerate();
+                let items = Arc::new(rows.map(|(i, item)| (item.uri.clone(), (i, item))).collect());
+                Some(Arc::new(Shelf { order, items, old: false }))
+            }
+            Err(_) => before.map(|b| Arc::new(Shelf { order, items: b.items.clone(), old: true })),
+        };
         *known = Some(Known { at: Instant::now(), change, list: list.clone() });
         list
     }
@@ -576,7 +588,7 @@ mod tests {
     fn the_sheet_starts_with_pins_and_sorts_like_the_library() {
         let on_shelf = |id: &str, at, pinned| (Uri::playlist(id), (at, LibraryItem { pinned, ..Default::default() }));
         let items = [on_shelf("new", 2, false), on_shelf("old", 7, true)].into();
-        let shelf = Shelf { order: LibrarySortOrder::Recents, items };
+        let shelf = Shelf { order: LibrarySortOrder::Recents, items: Arc::new(items), old: false };
         let shown = |order, holds: &[&str]| -> Vec<String> {
             let view = Destinations { item: Some(Uri::track("t")), order, ..Default::default() };
             let holds = holds.iter().map(|id| Uri::playlist(id)).collect();

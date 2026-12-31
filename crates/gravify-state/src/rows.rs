@@ -1,7 +1,7 @@
 //! A long list of which only some parts are loaded. A playlist with 10,000 songs has 10,000 rows at once, and asks for the
 //! ones that come into view.
 
-use crate::cache::{pause, Failure};
+use crate::cache::{pause, Failure, PART_TRIES};
 use std::collections::{BTreeMap, BTreeSet};
 use std::ops::Range;
 use std::sync::atomic::{AtomicU64, Ordering};
@@ -33,6 +33,8 @@ pub struct Rows<T> {
     asked: BTreeMap<usize, Asked>,
     /// How often a page has failed in a row, and until when it is left alone.
     pauses: BTreeMap<usize, (u32, f64)>,
+    /// When a page was last given up because the server could describe no row of it.
+    gave_up: f64,
     /// Pages that are still shown but have to be fetched again.
     outdated: BTreeSet<usize>,
     /// Pages that are right as far as anybody knows. Who looks at one of them fetches it again, but the list is complete.
@@ -70,6 +72,7 @@ impl<T> Rows<T> {
             revision: revision(),
             asked: BTreeMap::new(),
             pauses: BTreeMap::new(),
+            gave_up: f64::NEG_INFINITY,
             outdated: BTreeSet::new(),
             aged: BTreeSet::new(),
             kept: None,
@@ -408,6 +411,28 @@ impl<T> Rows<T> {
         let (tries, until) = self.pauses.entry(p).or_default();
         *tries = tries.saturating_add(1);
         *until = now + pause(why, *tries);
+    }
+
+    /// Called after `failed` when the server did answer and could describe no row of the page. That has an end.
+    pub(crate) fn lacks_all(&mut self, offset: usize, now: f64) {
+        if let Some((_, until)) = self.pauses.get_mut(&(offset / self.page)).filter(|(tries, _)| *tries > PART_TRIES) {
+            *until = f64::INFINITY;
+            self.gave_up = now;
+        }
+    }
+
+    /// The list is opened anew. Pages that were given up after many tries, the last of them not after `before`, get
+    /// another one.
+    pub(crate) fn opened(&mut self, before: f64) {
+        if self.gave_up > before {
+            return;
+        }
+        for (p, (tries, until)) in &mut self.pauses {
+            if *until == f64::INFINITY && *tries > PART_TRIES {
+                *until = f64::NEG_INFINITY;
+                self.asked.remove(p);
+            }
+        }
     }
 
     /// Like `has_failed`, and also while the page is asked for once more by itself.

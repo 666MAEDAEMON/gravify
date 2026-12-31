@@ -4,7 +4,7 @@ use crate::client::ensure_http_ok;
 use crate::error::ApiError;
 use crate::operations::{OperationKind, PersistedOperation};
 use crate::{parsers, wire, SpotifyClient, TransportRequest};
-use gravify_model::{PlaylistItemContent, Uri, UriKind};
+use gravify_model::{PlaylistItemContent, Track, Uri, UriKind};
 use serde_json::{json, Value};
 use std::collections::HashSet;
 use std::sync::Arc;
@@ -77,6 +77,20 @@ pub fn parse_decorated(v: &Value) -> Vec<PlaylistItemContent> {
     tracks.chain(episodes).collect()
 }
 
+/// The rows, and a place for each that may be behind an error. An error does not say what it is about, so with one in the
+/// answer that is everything that did not come.
+fn with_places(v: &Value, list: &str, asked: &[&str]) -> Vec<PlaylistItemContent> {
+    let mut found = parse_decorated(v);
+    let rows = v.pointer(list).and_then(Value::as_array);
+    if rows.is_none_or(|rows| rows.iter().any(|row| row["__typename"] == "GenericError")) {
+        let here: HashSet<Uri> = found.iter().map(|item| item.uri().clone()).collect();
+        let lost = asked.iter().filter_map(|uri| Uri::from_api(uri)).filter(|uri| !here.contains(uri));
+        let place = |uri| PlaylistItemContent::Track(Box::new(Track { uri, incomplete: true, ..Track::default() }));
+        found.extend(lost.map(place));
+    }
+    found
+}
+
 impl SpotifyClient {
     async fn context(&self, path: &str) -> Result<ContextSongs, ApiError> {
         let base = self.endpoints().spclient_base.trim_end_matches('/');
@@ -116,7 +130,9 @@ impl SpotifyClient {
         Ok(parse_context(&response.json()?))
     }
 
-    /// Names, covers and lengths of songs and episodes from anywhere. The answer has its own order.
+    /// Names, covers and lengths of songs and episodes from anywhere. The answer has its own order. What Spotify does not
+    /// have is left out, and what it could not describe this time comes as a [`Track::incomplete`] with nothing but its
+    /// address, episodes too.
     pub async fn decorate(&self, uris: &[Uri]) -> Result<Vec<PlaylistItemContent>, ApiError> {
         let of = |wanted: fn(UriKind) -> bool| -> Vec<&str> {
             uris.iter().filter(|u| wanted(u.kind())).map(Uri::as_str).collect()
@@ -125,11 +141,13 @@ impl SpotifyClient {
         let episodes = of(|k| matches!(k, UriKind::Episode | UriKind::Chapter));
         let mut out = Vec::new();
         if !tracks.is_empty() {
-            out.extend(parse_decorated(&self.graphql(OP_DECORATE_TRACKS, json!({ "uris": tracks })).await?));
+            let answer = self.graphql(OP_DECORATE_TRACKS, json!({ "uris": tracks })).await?;
+            out.extend(with_places(&answer, "/data/tracks", &tracks));
         }
         if !episodes.is_empty() {
             let asked = json!({ "uris": episodes, "includeEpisodeContentRatingsV2": true });
-            out.extend(parse_decorated(&self.graphql(OP_DECORATE_EPISODES, asked).await?));
+            let answer = self.graphql(OP_DECORATE_EPISODES, asked).await?;
+            out.extend(with_places(&answer, "/data/episodes", &episodes));
         }
         Ok(out)
     }
@@ -170,5 +188,18 @@ mod tests {
         ]}}));
         assert_eq!(found.len(), 1);
         assert_eq!(found[0].uri(), &Uri::track("a"));
+    }
+
+    #[test]
+    fn a_song_that_could_not_be_described_is_told_from_one_that_is_gone() {
+        let song = json!({"__typename": "Track", "uri": "spotify:track:a", "name": "A"});
+        let read = |other: &str| {
+            let answer = json!({"data": {"tracks": [{"__typename": other}, song]}});
+            let asked = ["spotify:track:b", "spotify:track:a"];
+            let rows = with_places(&answer, "/data/tracks", &asked);
+            rows.iter().map(|i| (i.uri().clone(), i.as_track().unwrap().incomplete)).collect::<Vec<_>>()
+        };
+        assert_eq!(read("NotFound"), [(Uri::track("a"), false)]);
+        assert_eq!(read("GenericError"), [(Uri::track("a"), false), (Uri::track("b"), true)]);
     }
 }

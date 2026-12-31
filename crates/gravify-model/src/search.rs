@@ -57,6 +57,15 @@ pub enum SearchTopResult {
     Entity(Box<EntityCard>),
 }
 
+impl From<&EntityCard> for SearchTopResult {
+    fn from(card: &EntityCard) -> Self {
+        match &card.track {
+            Some(track) => Self::Track(track.clone()),
+            None => Self::Entity(Box::new(card.clone())),
+        }
+    }
+}
+
 /// Embedded shelf returned inside `searchTopResultsList` (`SearchSectionEntity`).
 #[derive(Clone, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SearchSection {
@@ -114,4 +123,7 @@ pub struct RecentSearchItem {
     /// Of an album: whether it is an album, a single or an EP.
     #[serde(default)]
     pub release: Option<crate::ReleaseKind>,
+    /// See [`EntityCard::incomplete`].
+    #[serde(skip)]
+    pub incomplete: bool,
 }

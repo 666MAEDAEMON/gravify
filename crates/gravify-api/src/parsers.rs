@@ -238,6 +238,16 @@ fn undescribed(wrapper: &Value) -> Option<Uri> {
     (entity["__typename"] == "GenericError").then(|| uri.and_then(Uri::from_api).unwrap_or_default())
 }
 
+/// A card for a list that is completed from what was there before, or an incomplete one for what the service cannot
+/// describe now. What is gone has none.
+fn card_or_place(wrapper: &Value) -> Option<EntityCard> {
+    parse_entity_card(wrapper).or_else(|| place(wrapper))
+}
+
+fn place(wrapper: &Value) -> Option<EntityCard> {
+    undescribed(wrapper).map(|uri| EntityCard { kind: uri.kind(), uri, incomplete: true, ..Default::default() })
+}
+
 fn unwrap_entity(wrapper: &Value) -> (&Value, &Value) {
     let w = wrapper.get("content").or_else(|| wrapper.get("item")).unwrap_or(wrapper);
     let mut entity = w.get("data").filter(|d| d.get("__typename").is_some()).unwrap_or(w);
@@ -613,6 +623,24 @@ pub fn parse_home(v: &Value) -> HomePage {
     HomePage { greeting: arc_str(greeting), chips, sections }
 }
 
+/// The rows of an answer. In all recorded answers the list that was asked for is there, `[]` when it has no rows, so a
+/// missing one is a bad answer. A part of an answer can be an error like the whole.
+pub(crate) fn has_rows(v: &Value, places: &[&str]) -> Result<(), ApiError> {
+    match places.iter().any(|place| v.pointer(place).is_some_and(Value::is_array)) {
+        true => Ok(()),
+        false => Err(ApiError::Decode("a list is missing in the answer".into())),
+    }
+}
+
+/// None of these parts is an error. They may be missing.
+pub(crate) fn no_errors(v: &Value, places: &[&str]) -> Result<(), ApiError> {
+    let failed = |place: &&str| v.pointer(place).is_some_and(|part| part["__typename"] == "GenericError");
+    match places.iter().any(failed) {
+        true => Err(ApiError::Decode("a part of the answer is an error".into())),
+        false => Ok(()),
+    }
+}
+
 pub fn parse_home_section(v: &Value, cursor: PageCursor) -> HomeSection {
     let sec =
         v.pointer("/data/homeSections/sections/0").or_else(|| v.pointer("/data/homeSection")).unwrap_or(&Value::Null);
@@ -703,9 +731,7 @@ pub fn parse_browse_categories(v: &Value) -> Vec<BrowseCategory> {
         }
         let items = sec.pointer("/sectionItems/items").and_then(Value::as_array).map(Vec::as_slice).unwrap_or(&[]);
         for it in items {
-            if let Some(cat) = parse_browse_category_item(it) {
-                out.push(cat);
-            }
+            out.extend(parse_browse_category_item(it).or_else(|| undescribed_category(it)));
         }
     }
     out
@@ -722,7 +748,11 @@ fn parse_browse_category_item(it: &Value) -> Option<BrowseCategory> {
     let title = data.pointer("/title/transformedLabel").and_then(Value::as_str)?;
     let color = data.pointer("/backgroundColor/hex").and_then(Value::as_str).and_then(RgbColor::from_hex);
     let images = data.get("artwork").map(parse_images).unwrap_or_default();
-    Some(BrowseCategory { uri: Uri::from_api(uri_str)?, title: arc_str(title), color, images })
+    Some(BrowseCategory { uri: Uri::from_api(uri_str)?, title: arc_str(title), color, images, incomplete: false })
+}
+
+fn undescribed_category(it: &Value) -> Option<BrowseCategory> {
+    undescribed(it).map(|uri| BrowseCategory { uri, incomplete: true, ..Default::default() })
 }
 
 pub fn parse_browse_page(v: &Value, uri: &Uri, cursor: PageCursor) -> BrowsePage {
@@ -764,10 +794,12 @@ fn parse_browse_section_node(sec: &Value, cursor: PageCursor) -> BrowseSection {
     let mut items = Vec::new();
     let mut subcategories = Vec::new();
     for it in raw_items {
-        if let Some(cat) = parse_browse_category_item(it) {
+        // The tile of a page has no kind of its own, and only its address tells it from a card.
+        let tile = |c: &BrowseCategory| matches!(c.uri.kind(), UriKind::Genre | UriKind::Section | UriKind::Other);
+        if let Some(cat) = parse_browse_category_item(it).or_else(|| undescribed_category(it).filter(tile)) {
             subcategories.push(cat);
-        } else if let Some(card) = parse_entity_card(it) {
-            items.push(card);
+        } else {
+            items.extend(card_or_place(it));
         }
     }
     BrowseSection {
@@ -782,7 +814,7 @@ fn parse_browse_section_node(sec: &Value, cursor: PageCursor) -> BrowseSection {
 
 /// Search names the owner of a playlist and leaves its description out.
 fn parse_search_card(entry: &Value) -> Option<EntityCard> {
-    parse_entity_card(entry).map(|card| EntityCard { description: Default::default(), ..card })
+    card_or_place(entry).map(|card| EntityCard { description: Default::default(), ..card })
 }
 
 fn parse_card_page(group: &Value, cursor: PageCursor) -> Page<EntityCard> {
@@ -842,13 +874,7 @@ pub fn parse_search(v: &Value, query: &str, cursor: PageCursor) -> SearchResults
         }
     }
 
-    let top_result = top_results.first().map(|first| {
-        if let Some(track) = &first.track {
-            SearchTopResult::Track(track.clone())
-        } else {
-            SearchTopResult::Entity(Box::new(first.clone()))
-        }
-    });
+    let top_result = top_results.iter().find(|card| !card.incomplete).map(SearchTopResult::from);
 
     let chip_order = s
         .pointer("/chipOrder/items")
@@ -917,7 +943,7 @@ pub fn parse_search_suggestions(v: &Value, query: &str) -> SearchSuggestions {
                     completions.push(arc_str(w));
                 }
             }
-        } else if let Some(card) = parse_entity_card(entry) {
+        } else if let Some(card) = card_or_place(entry) {
             if seen_uris.insert(card.uri.clone()) {
                 entities.push(card);
             }
@@ -935,7 +961,7 @@ pub fn parse_recent_searches(v: &Value) -> Vec<RecentSearchItem> {
         .unwrap_or(&[]);
     raw.iter()
         .filter_map(|it| {
-            let card = parse_entity_card(it)?;
+            let card = card_or_place(it)?;
             Some(RecentSearchItem {
                 uri: card.uri,
                 kind: card.kind,
@@ -945,6 +971,7 @@ pub fn parse_recent_searches(v: &Value) -> Vec<RecentSearchItem> {
                 color: card.color,
                 duration_ms: card.duration_ms,
                 release: card.release,
+                incomplete: card.incomplete,
             })
         })
         .collect()
@@ -979,7 +1006,7 @@ pub fn parse_album(v: &Value, cursor: PageCursor) -> Result<Album, ApiError> {
     let mut tracks = Vec::with_capacity(raw_items.len());
     for item in raw_items {
         let t_val = item.get("track").unwrap_or(item);
-        let mut tr = parse_track(t_val, None);
+        let mut tr = track_row(t_val);
         if tr.album.is_none() {
             tr.album = Some(album_ref.clone());
         }
@@ -1206,7 +1233,7 @@ pub fn parse_artist(v: &Value) -> Result<Artist, ApiError> {
     let top_tracks = a
         .pointer("/discography/topTracks/items")
         .and_then(Value::as_array)
-        .map(|arr| arr.iter().map(|it| parse_track(it.get("track").unwrap_or(it), None)).collect())
+        .map(|arr| arr.iter().map(|it| track_row(it.get("track").unwrap_or(it))).collect())
         .unwrap_or_default();
 
     let latest_release = a.pointer("/discography/latest").and_then(|r| parse_album_summary(r, Some(&artist_ref)));
@@ -1227,19 +1254,17 @@ pub fn parse_artist(v: &Value) -> Result<Artist, ApiError> {
         .filter_map(|r| parse_album_summary(r, Some(&artist_ref)))
         .collect();
 
-    let appears_on = flatten_releases(a.pointer("/relatedContent/appearsOn/items"))
-        .into_iter()
-        .filter_map(parse_entity_card)
-        .collect();
+    let appears_on =
+        flatten_releases(a.pointer("/relatedContent/appearsOn/items")).into_iter().filter_map(card_or_place).collect();
     let featuring = a
         .pointer("/relatedContent/featuringV2/items")
         .and_then(Value::as_array)
-        .map(|arr| arr.iter().filter_map(parse_entity_card).collect())
+        .map(|arr| arr.iter().filter_map(card_or_place).collect())
         .unwrap_or_default();
     let related_artists = a
         .pointer("/relatedContent/relatedArtists/items")
         .and_then(Value::as_array)
-        .map(|arr| arr.iter().filter_map(parse_entity_card).collect())
+        .map(|arr| arr.iter().filter_map(card_or_place).collect())
         .unwrap_or_default();
     let saved = a.get("saved").and_then(Value::as_bool);
 
@@ -1274,13 +1299,17 @@ pub fn parse_artist(v: &Value) -> Result<Artist, ApiError> {
     })
 }
 
-pub fn parse_artist_discography(v: &Value, kind: DiscographyKind, cursor: PageCursor) -> Page<AlbumSummary> {
-    let field = match kind {
+pub(crate) fn discography_field(kind: DiscographyKind) -> &'static str {
+    match kind {
         DiscographyKind::All => "all",
         DiscographyKind::Albums => "albums",
         DiscographyKind::Singles => "singles",
         DiscographyKind::Compilations => "compilations",
-    };
+    }
+}
+
+pub fn parse_artist_discography(v: &Value, kind: DiscographyKind, cursor: PageCursor) -> Page<AlbumSummary> {
+    let field = discography_field(kind);
     let node = v.pointer(&format!("/data/artistUnion/discography/{field}")).unwrap_or(&Value::Null);
     let total = node.get("totalCount").and_then(Value::as_u64);
     let raw_count = node.get("items").and_then(Value::as_array).map(Vec::len).unwrap_or(0);
@@ -1295,18 +1324,22 @@ pub fn parse_artist_discography(v: &Value, kind: DiscographyKind, cursor: PageCu
     }
 }
 
-pub fn parse_artist_shelf(v: &Value, shelf: ArtistShelfKind) -> Vec<EntityCard> {
-    let pointer = match shelf {
+pub(crate) fn shelf_items(shelf: ArtistShelfKind) -> &'static str {
+    match shelf {
         ArtistShelfKind::AppearsOn => "/data/artistUnion/relatedContent/appearsOn/items",
         ArtistShelfKind::Related => "/data/artistUnion/relatedContent/relatedArtists/items",
         ArtistShelfKind::Featuring => "/data/artistUnion/relatedContent/featuringV2/items",
-    };
+    }
+}
+
+pub fn parse_artist_shelf(v: &Value, shelf: ArtistShelfKind) -> Vec<EntityCard> {
+    let pointer = shelf_items(shelf);
     if shelf == ArtistShelfKind::AppearsOn {
-        flatten_releases(v.pointer(pointer)).into_iter().filter_map(parse_entity_card).collect()
+        flatten_releases(v.pointer(pointer)).into_iter().filter_map(card_or_place).collect()
     } else {
         v.pointer(pointer)
             .and_then(Value::as_array)
-            .map(|arr| arr.iter().filter_map(parse_entity_card).collect())
+            .map(|arr| arr.iter().filter_map(card_or_place).collect())
             .unwrap_or_default()
     }
 }
@@ -1689,6 +1722,10 @@ fn parse_profile_playlist_msg(bytes: &[u8]) -> Option<PlaylistSummary> {
 }
 
 pub fn parse_profile_view_proto(bytes: &[u8], fallback_username: &str) -> Result<Profile, ApiError> {
+    if bytes.is_empty() {
+        // Somebody without a name, a picture and a list would take the place of the profile.
+        return Err(ApiError::Decode("empty profile".into()));
+    }
     let fields = decode_fields(bytes)?;
     let uri_raw = first_string(&fields, 1);
     let uri = Uri::from_api(&uri_raw).unwrap_or_else(|| Uri::user(fallback_username));
@@ -1764,7 +1801,7 @@ pub fn parse_user_top_content(v: &Value, artists_cursor: PageCursor, tracks_curs
         .map(|node| {
             let total = node.get("totalCount").and_then(Value::as_u64);
             let raw = node.get("items").and_then(Value::as_array).map(Vec::as_slice).unwrap_or(&[]);
-            let items: Vec<EntityCard> = raw.iter().filter_map(parse_entity_card).collect();
+            let items: Vec<EntityCard> = raw.iter().filter_map(card_or_place).collect();
             let next = next_offset_cursor(artists_cursor.offset, artists_cursor.limit, raw.len(), total);
             Page { items, offset: artists_cursor.offset, limit: artists_cursor.limit, total, next }
         })
@@ -2289,7 +2326,7 @@ pub fn parse_album_tracks(v: &Value, cursor: PageCursor) -> Result<Page<Track>, 
     let mut items = Vec::with_capacity(raw_items.len());
     for row in raw_items {
         let t_val = row.get("track").unwrap_or(row);
-        items.push(parse_track(t_val, None));
+        items.push(track_row(t_val));
     }
     let next = next_offset_cursor(cursor.offset, cursor.limit, raw_items.len(), total);
     Ok(Page { items, offset: cursor.offset, limit: cursor.limit, total, next })
@@ -2809,6 +2846,62 @@ mod discover_tests {
         let rows: Vec<_> = list.items.iter().map(|i| i.content.as_track().unwrap()).collect();
         assert!(rows[0].incomplete && !rows[1].incomplete && !rows[0].playable);
         assert_eq!(rows[0].uri, Uri::track("a"));
+    }
+
+    #[test]
+    fn every_list_of_cards_has_a_place_for_what_could_not_be_described() {
+        let first = PageCursor::first(10);
+        let card =
+            |id: &str| json!({"data":{"__typename":"Playlist","uri":format!("spotify:playlist:{id}"),"name":id}});
+        let odd = |uri: &str, why: &str| json!({"_uri":uri,"data":{"__typename":why}});
+        let rows =
+            || json!([odd("spotify:playlist:x", "GenericError"), card("a"), odd("spotify:playlist:y", "NotFound")]);
+        let wrap = |key: &str| -> Value { rows().as_array().unwrap().iter().map(|row| json!({ key: row })).collect() };
+        let expected = [(Uri::playlist("x"), true), (Uri::playlist("a"), false)];
+        let told = |cards: &[EntityCard]| cards.iter().map(|c| (c.uri.clone(), c.incomplete)).collect::<Vec<_>>();
+
+        let found = json!({"data":{"searchV2":{"topResultsV2":{"itemsV2":wrap("item")},"playlists":{"items":rows()}}}});
+        let results = parse_search(&found, "x", first.clone());
+        assert_eq!(told(&results.top_results), expected);
+        assert_eq!(told(&results.playlists.items), expected);
+        let Some(SearchTopResult::Entity(top)) = results.top_result else { panic!() };
+        assert_eq!(top.uri, Uri::playlist("a"), "the best result is one that can be shown");
+        assert_eq!(told(&parse_search_suggestions(&found, "x").entities), expected);
+
+        let recent = json!({"data":{"recentSearches":{"recentSearchesItems":{"items":rows()}}}});
+        let recent = parse_recent_searches(&recent).into_iter().map(|i| (i.uri, i.incomplete)).collect::<Vec<_>>();
+        assert_eq!(recent, expected);
+
+        let mut items = wrap("content");
+        let tile = json!({"uri":"spotify:page:t","content":{"__typename":"BrowseSectionContainerWrapper",
+            "data":{"__typename":"GenericError"}}});
+        items.as_array_mut().unwrap().push(tile);
+        let section = json!({"data":{"__typename":"BrowseGridSectionData"},"sectionItems":{"items":items}});
+        let page =
+            json!({"data":{"browse":{"sections":{"items":[section]}},"browseStart":{"sections":{"items":[section]}}}});
+        let read = &parse_browse_page(&page, &Uri::default(), first.clone()).sections[0];
+        assert_eq!(told(&read.items), expected);
+        assert!(read.subcategories[0].incomplete && read.subcategories[0].uri.as_str() == "spotify:page:t");
+        assert!(parse_browse_categories(&page).iter().any(|c| c.incomplete && c.uri.as_str() == "spotify:page:t"));
+
+        let artist = json!({"data":{"artistUnion":{"__typename":"Artist","uri":"spotify:artist:a","profile":{"name":"A",
+            "playlistsV2":{"items":rows()}},"relatedContent":{"relatedArtists":{"items":rows()}},
+            "discography":{"topTracks":{"items":[{"track":{"__typename":"GenericError","uri":"spotify:track:t"}}]}}}}});
+        let read = music_pages::artist_details(&artist, 0).unwrap();
+        assert_eq!(told(&read.artist.related_artists), expected);
+        assert_eq!(told(&read.playlists), expected);
+        assert!(read.artist.top_tracks[0].incomplete);
+        assert_eq!(told(&parse_artist_shelf(&artist, ArtistShelfKind::Related)), expected);
+
+        let tracks =
+            json!({"totalCount":1,"items":[{"uid":"1","track":{"__typename":"GenericError","uri":"spotify:track:t"}}]});
+        let album = json!({"data":{"albumUnion":{"uri":"spotify:album:a","name":"A","tracksV2":tracks}}});
+        assert!(parse_album(&album, first.clone()).unwrap().tracks[0].incomplete);
+        assert!(parse_album_tracks(&album, first.clone()).unwrap().items[0].incomplete);
+
+        let top = json!({"data":{"me":{"profile":{"topArtists":{"items":rows()}}}}});
+        assert_eq!(told(&parse_user_top_content(&top, first.clone(), first).artists.items), expected);
+        assert!(parse_profile_view_proto(&[], "alice").is_err(), "nobody has an empty profile");
     }
 
     #[test]

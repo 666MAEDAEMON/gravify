@@ -619,10 +619,7 @@ impl Dispatcher {
                 self.unsaved.home = Some(page.clone())
             }
             Event::Answer(Query::Library(view, 0), Ok(Answer::Library(page)))
-                if view.filters.is_empty()
-                    && view.text.is_empty()
-                    && view.folder.is_none()
-                    && !page.items.iter().any(|i| i.incomplete) =>
+                if view.filters.is_empty() && view.text.is_empty() && view.folder.is_none() =>
             {
                 self.unsaved.library = Some((view.clone(), page.clone()))
             }
