@@ -113,3 +113,8 @@ nothing changes. It compares the current values with those of its previous run.
    already there in the last run, the change came from the user: forget the remembered value.
 5. **Shrink.** If pressure is left and both slacks together cover it, take it one pixel at a time: from the left sidebar if
    it is wider than the right one and has slack, otherwise from the right one if it has slack, otherwise nothing.
+
+**gravify differs here on purpose.** In the official client a window that is narrow for a moment (a monitor that sleeps, a
+game with another resolution) leaves the sidebars narrow for good, because rule 5 asks for the same screen. gravify counts
+what the sidebars give from the widths they had in the widest window since the user last dragged them, and gives them back
+with the room, on any screen. Only those widths are saved.
