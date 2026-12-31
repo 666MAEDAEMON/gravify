@@ -91,9 +91,8 @@ If something is different for you, please [tell us](https://github.com/LoreanXav
 
 ## Install
 
-The downloads are on the [releases page](https://github.com/LoreanXavier/gravify/releases). For Windows and Linux
-they are ready. The one for macOS is coming, and until then you are welcome to
-[build gravify there yourself](#build-on-macos): it takes a few commands. At the first start you sign in with your Spotify account in the browser.
+The downloads for Windows, Linux and macOS are on the [releases page](https://github.com/LoreanXavier/gravify/releases).
+At the first start you sign in with your Spotify account in the browser.
 
 ### Windows
 
@@ -118,9 +117,10 @@ Without a keyring you sign in again at each start.
 
 ### macOS
 
-macOS 12 or newer, Intel and Apple silicon. For now you [build it yourself](#build-on-macos). The script there makes a disk image:
-open it and drag gravify into Applications. gravify is not signed by Apple. If macOS blocks the first start, allow it under
-System Settings > Privacy & Security. Your sign-in is stored encrypted, with the key in the Keychain.
+macOS 12 or newer, Intel and Apple silicon. Open `gravify-0.9.0-universal-macos.dmg` and drag gravify into Applications.
+
+gravify is not signed by Apple, so macOS blocks the first start. Allow it under System Settings > Privacy & Security with
+"Open Anyway". Your sign-in is stored encrypted, with the key in the Keychain.
 
 gravify is new on Linux and macOS and has been tried much less there than on Windows.
 
