@@ -21,7 +21,8 @@ pub struct State {
     pub attempt: Option<Version>,
     /// It did not come up. Nobody gets it a second time without asking for it.
     pub refused: Option<Version>,
-    /// The SHA-256 of a file that arrived whole and is still not one of ours. It is not loaded again by itself.
+    /// The SHA-256 of a `feed.json` that arrived whole and led to nothing of ours. Nothing is loaded by it again by itself.
+    /// A corrected one has another.
     pub unusable: Option<String>,
     /// A start has waited for it once and did not get it. The next ones do not wait.
     pub waited: Option<Version>,
@@ -31,8 +32,17 @@ pub struct State {
 #[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
 pub struct Seen {
     pub channel: Channel,
+    /// The copies of a user share the folder, and each needs another file.
+    #[serde(default)]
+    pub platform: Option<String>,
     pub tag: Option<String>,
     pub release: Option<Release>,
+}
+
+impl Seen {
+    pub(crate) fn is_for(&self, channel: Channel, platform: Option<&str>) -> bool {
+        self.channel == channel && self.platform.as_deref() == platform
+    }
 }
 
 #[derive(Clone, Debug)]
@@ -103,16 +113,15 @@ impl Folder {
     pub(crate) fn stage(
         &self,
         part: &Path,
+        seal: &[u8],
+        manifest: &Manifest,
         exe: &Path,
-        key: &[u8; 32],
-        version: &Version,
-        platform: &str,
         stop: &AtomicBool,
     ) -> Result<Ready, Refused> {
         let (fresh, program) = (unstaged_beside(exe), staged_beside(exe));
-        let written = (|| {
+        let written = (|| -> Result<(), Refused> {
             let mut out = Until { out: fs::File::create(&fresh)?, stop };
-            let seal = package::unpack(&mut fs::File::open(part)?, &mut out, key, version, platform)?;
+            package::unpack(&mut fs::File::open(part)?, &mut out, manifest)?;
             // It has to be on the disk before the old program gives way to it.
             out.out.sync_all()?;
             out.flush()?;
@@ -121,18 +130,19 @@ impl Folder {
             // Without the seal nobody uses what lies there, so it goes first and comes last.
             let _ = fs::remove_file(self.0.join("ready"));
             fs::rename(&fresh, &program)?;
-            self.write("ready", &seal)?;
-            Ok(Manifest::open(&seal, key)?.0.program)
+            self.write("ready", seal)?;
+            Ok(())
         })();
         if written.is_err() {
             let _ = fs::remove_file(&fresh);
         }
-        written.map(|signed| Ready { version: version.clone(), program, signed })
+        let Manifest { version, program: signed, .. } = manifest.clone();
+        written.map(|()| Ready { version, program, signed })
     }
 
     /// The program that waits, if it is still the one that was signed.
     pub fn ready(&self, exe: &Path, key: &[u8; 32], platform: &str) -> Option<Ready> {
-        let (manifest, _) = Manifest::open(&fs::read(self.0.join("ready")).ok()?, key).ok()?;
+        let manifest = Manifest::open(&fs::read(self.0.join("ready")).ok()?, key).ok()?;
         let program = staged_beside(exe);
         let mut file = fs::File::open(&program).ok()?;
         let same = manifest.platform == platform && file.metadata().ok()?.len() == manifest.program.size;
@@ -175,7 +185,18 @@ mod tests {
     use super::*;
 
     static GO: AtomicBool = AtomicBool::new(false);
-    use crate::package::tests::{package, public};
+    use crate::package::tests::{made, public};
+    use crate::package::Feed;
+
+    const PLATFORM: &str = "windows-x86_64";
+
+    /// Puts `program` into the folder as an update that was signed with key 1.
+    fn stage(folder: &Folder, exe: &Path, program: &[u8], version: &str, stop: &AtomicBool) -> Result<Ready, Refused> {
+        let (part, (file, feed)) = (folder.path().join("x.part"), made(program, version, PLATFORM, 1));
+        fs::write(&part, file).unwrap();
+        let seal = Feed::seal(&feed, PLATFORM)?;
+        folder.stage(&part, &seal, &Manifest::open(&seal, &public(1))?, exe, stop)
+    }
 
     #[test]
     fn a_waiting_program_is_checked_again_before_it_is_used() {
@@ -183,10 +204,7 @@ mod tests {
         let (folder, exe) = (Folder::new(dir.path().join("update")), dir.path().join("gravify.exe"));
         fs::write(&exe, "old").unwrap();
         fs::create_dir_all(folder.path()).unwrap();
-        let part = folder.path().join("x.part");
-        fs::write(&part, package(b"new", "0.2.0", "windows-x86_64", 1)).unwrap();
-        let version = Version::parse("0.2.0").unwrap();
-        let ready = folder.stage(&part, &exe, &public(1), &version, "windows-x86_64", &GO).unwrap();
+        let ready = stage(&folder, &exe, b"new", "0.2.0", &GO).unwrap();
         let look = || folder.ready(&exe, &public(1), "windows-x86_64");
         assert_eq!(look(), Some(ready.clone()));
         let since = |least| folder.ready_since(&Version::parse(least).unwrap(), &exe, &public(1), "windows-x86_64");
@@ -202,15 +220,17 @@ mod tests {
     }
 
     #[test]
-    fn a_bad_package_leaves_no_program_behind() {
+    fn a_bad_file_leaves_no_program_behind() {
         let dir = tempfile::tempdir().unwrap();
         let (folder, exe) = (Folder::new(dir.path().join("update")), dir.path().join("gravify.exe"));
         fs::write(&exe, "old").unwrap();
         fs::create_dir_all(folder.path()).unwrap();
         let part = folder.path().join("x.part");
-        fs::write(&part, package(b"new", "0.2.0", "windows-x86_64", 2)).unwrap();
-        let version = Version::parse("0.2.0").unwrap();
-        assert!(folder.stage(&part, &exe, &public(1), &version, "windows-x86_64", &GO).is_err());
+        let (mut file, feed) = made(b"new", "0.2.0", PLATFORM, 1);
+        file[0] ^= 1;
+        fs::write(&part, file).unwrap();
+        let seal = Feed::seal(&feed, PLATFORM).unwrap();
+        assert!(folder.stage(&part, &seal, &Manifest::open(&seal, &public(1)).unwrap(), &exe, &GO).is_err());
         assert_eq!(fs::read_dir(dir.path()).unwrap().count(), 2, "only the program and the folder");
     }
 
@@ -220,11 +240,8 @@ mod tests {
         let (folder, exe) = (Folder::new(dir.path().join("update")), dir.path().join("gravify.exe"));
         fs::write(&exe, "old").unwrap();
         fs::create_dir_all(folder.path()).unwrap();
-        let part = folder.path().join("x.part");
         let stage = |version: &str, stop: bool| {
-            fs::write(&part, package(version.as_bytes(), version, "windows-x86_64", 1)).unwrap();
-            let v = Version::parse(version).unwrap();
-            folder.stage(&part, &exe, &public(1), &v, "windows-x86_64", &AtomicBool::new(stop))
+            super::tests::stage(&folder, &exe, version.as_bytes(), version, &AtomicBool::new(stop))
         };
         let ready = stage("0.2.0", false).unwrap();
         assert!(stage("0.3.0", true).is_err());

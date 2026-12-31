@@ -1,7 +1,7 @@
 //! Where releases are found, and what an answer has to look like. The list comes from GitHub, which asks nobody to
 //! sign in for it.
 
-use crate::package::{file_name, hex, LARGEST};
+use crate::package::{hex, is_file_for, FEED, LARGEST};
 use crate::version::{Channel, Version};
 use reqwest::Url;
 use serde::{Deserialize, Serialize};
@@ -68,8 +68,10 @@ pub struct Release {
     pub version: Version,
     /// The page that describes it.
     pub page: String,
-    /// The program for this computer. Without one there is only the page.
+    /// What the program for this computer is taken from. Without it there is only the page.
     pub file: Option<File>,
+    /// The signed list. There whenever `file` is.
+    pub feed: Option<File>,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -106,14 +108,14 @@ const TITLE: &str = "gravify ";
 impl File {
     /// Whether it is ours and can be checked.
     fn is_sound(&self, source: &Source) -> bool {
-        self.size > 0 && self.size <= LARGEST && source.has(&self.url) && hex::read(&self.sha256).is_some()
+        self.size > 0 && self.size <= LARGEST && source.has(&self.url) && hex::read::<32>(&self.sha256).is_some()
     }
 }
 
 impl Release {
     /// Asked again for what was kept on the disk: others can write there.
     pub(crate) fn is_sound(&self, source: &Source) -> bool {
-        source.has(&self.page) && self.file.as_ref().is_none_or(|f| f.is_sound(source))
+        source.has(&self.page) && [&self.file, &self.feed].into_iter().flatten().all(|f| f.is_sound(source))
     }
 
     /// Reads GitHub's answer. `None` for everything that is not a release of ours on `channel`.
@@ -126,13 +128,17 @@ impl Release {
         if answer.draft || version.is_nightly() != nightly || answer.prerelease != nightly {
             return None;
         }
-        let page = source.has(&answer.html_url).then_some(answer.html_url)?;
-        let wanted = platform.map(file_name);
-        let file = answer.assets.into_iter().find(|a| Some(&a.name) == wanted.as_ref()).and_then(|a| {
-            let sha256 = a.digest?.strip_prefix("sha256:")?.to_owned();
-            Some(File { url: a.browser_download_url, size: a.size, sha256 }).filter(|f| f.is_sound(source))
-        });
-        Some(Self { version, page, file })
+        let page = source.has(&answer.html_url).then(|| answer.html_url.clone())?;
+        let find = |is: &dyn Fn(&str) -> bool| {
+            let asset = answer.assets.iter().find(|a| is(&a.name))?;
+            let sha256 = asset.digest.as_deref()?.strip_prefix("sha256:")?.to_owned();
+            let file = File { url: asset.browser_download_url.clone(), size: asset.size, sha256 };
+            file.is_sound(source).then_some(file)
+        };
+        let file = platform.and_then(|p| find(&|name| is_file_for(p, name)));
+        let feed = find(&|name| name == FEED);
+        let (file, feed) = file.zip(feed).unzip();
+        Some(Self { version, page, file, feed })
     }
 }
 
@@ -148,8 +154,10 @@ mod tests {
             "draft": false, "prerelease": false,
             "assets": [
                 {"name": "gravify-setup.exe", "browser_download_url": "x", "size": 1, "digest": null},
-                {"name": "gravify-windows-x86_64.update", "size": 3, "digest": ABC,
-                 "browser_download_url": format!("{FILES}download/v0.3.0/gravify-windows-x86_64.update")},
+                {"name": "gravify-portable.zip", "size": 3, "digest": ABC,
+                 "browser_download_url": format!("{FILES}download/v0.3.0/gravify-portable.zip")},
+                {"name": "feed.json", "size": 2, "digest": ABC,
+                 "browser_download_url": format!("{FILES}download/v0.3.0/feed.json")},
             ]
         });
         change(&mut answer);
@@ -163,9 +171,10 @@ mod tests {
     #[test]
     fn a_release_of_ours_is_read() {
         let release = read(&answer(|_| {}), Channel::Stable).unwrap();
-        assert_eq!((release.version.to_string().as_str(), release.file.unwrap().size), ("0.3.0", 3));
+        assert_eq!(release.version.to_string(), "0.3.0");
+        assert_eq!((release.file.unwrap().size, release.feed.unwrap().size), (3, 2));
         let other = Release::read(&answer(|_| {}), &Source::default(), Channel::Stable, None).unwrap();
-        assert_eq!(other.file, None, "a computer without a package still learns of the page");
+        assert_eq!(other.file, None, "a computer without a program of ours still learns of the page");
     }
 
     #[test]
@@ -175,12 +184,19 @@ mod tests {
             |a| a["assets"][1]["digest"] = serde_json::Value::Null,
             |a| a["assets"][1]["digest"] = "md5:abc".into(),
             |a| a["assets"][1]["size"] = (LARGEST + 1).into(),
-            |a| a["assets"][1]["browser_download_url"] = "https://example.com/a.update".into(),
-            |a| a["assets"][1]["browser_download_url"] = format!("{FILES}../../../other/a.update").into(),
+            |a| a["assets"][1]["browser_download_url"] = "https://example.com/a.zip".into(),
+            |a| a["assets"][1]["browser_download_url"] = format!("{FILES}../../../other/a.zip").into(),
             |a| a["assets"][1]["browser_download_url"] = FILES.replace("https", "http").into(),
         ];
         for change in bad {
             assert_eq!(read(&answer(change), Channel::Stable).unwrap().file, None);
+            // The same with the list.
+            let list = answer(|a| {
+                a["assets"].as_array_mut().unwrap().swap(1, 2);
+                change(a);
+            });
+            let release = read(&list, Channel::Stable).unwrap();
+            assert_eq!((release.file, release.feed), (None, None), "neither is of use alone");
         }
         for change in [
             |a: &mut serde_json::Value| a["draft"] = true.into(),

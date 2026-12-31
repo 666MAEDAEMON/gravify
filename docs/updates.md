@@ -2,7 +2,7 @@
 
 gravify looks for a newer version by itself, loads it in the background and uses it from the next start on. The code is
 in `crates/gravify-setup` (finding, checking, exchanging), `crates/gravify-app/src/updates.rs` (when that happens) and
-`crates/gravify-release` (packing and signing).
+`crates/gravify-release` (signing).
 
 ## Channels
 
@@ -45,15 +45,16 @@ builds that lie in a folder of cargo, do not look for updates.
 - Only HTTPS, only `api.github.com`, `github.com` and `*.githubusercontent.com`, also after a redirect.
 - The size and SHA-256 that GitHub names for the file.
 - A file that arrived whole and is still not ours is not loaded a second time by itself.
-- An Ed25519 signature over the manifest in the package. The manifest names the version, the platform, the size and the
-  SHA-256 of the program. The public key is in `crates/gravify-setup/src/release_key.rs`.
+- An Ed25519 signature over the line for this system in `feed.json`. The line names the version, the system, the file, where
+  in it the program is, and the size and SHA-256 of both. It is checked before the file is loaded. The public key is in
+  `crates/gravify-setup/src/release_key.rs`.
 - The program is checked again before it is put in place, and once more in its place, directly before the start. On
   Windows nobody can write to it between that check and the start.
 - What was kept of the last answer is looked at like a new one when it is read again. "Restart to update" never takes an
   older version than the one that was offered.
 
-A package is the program (brotli, an AppImage as it is), the manifest (JSON), 64 bytes signature, 4 bytes length of the
-manifest, `GRVFYUP1`.
+There are no files only for updates. gravify takes the program out of what people load as well: `gravify-portable.zip` on
+Windows, and the `.tar.gz` or the `.AppImage` on Linux. Beside them a release only has the small `feed.json`.
 
 ## Exchange
 
@@ -68,7 +69,7 @@ one gets its name back and opens. That version is then not offered again by itse
 | Linux x86-64, AppImage | yes, the whole image |
 | Linux, folder that cannot be written | no, "Get the update" opens the page |
 | macOS | no, "Get the update" opens the page. A copy that is not signed by Apple would be stopped after the exchange |
-| Built for another processor, such as ARM | no, "Get the update" opens the page. There are no packages for it |
+| Built for another processor, such as ARM | no, "Get the update" opens the page. There are no files for it |
 
 The settings say which of the two it is. Where gravify replaces itself, the switch is called "Update automatically". Where it
 only looks, it is called "Check for updates automatically", with a line that says that you download the new version
@@ -97,7 +98,7 @@ pwsh -File tools\publish.ps1 nightly
 GitHub builds for the three systems (`.github/workflows/release.yml`) and starts what it built: the build fails when the
 program ends by itself or its window is empty (`tools/start-check.py`). The pictures are kept as `started-<system>`.
 To repeat only one system by hand, start the workflow with `system` set to `windows`, `linux` or `macos`. The
-script loads the files, signs them, and writes `SHA256SUMS.txt` and `NOTES.md` into `target\dist\<version>`. The changes
+script loads the files, signs them, and writes `feed.json` and `NOTES.md` into `target\dist\<version>`. The changes
 in `NOTES.md` come from `docs\releases\<version>.md` if there is one, otherwise from the titles of the commits. The script
 publishes nothing. At the end it says which commands do that. While a nightly release is exchanged there is none for some
 seconds, which counts as "nothing newer".

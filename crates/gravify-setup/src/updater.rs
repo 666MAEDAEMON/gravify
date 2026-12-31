@@ -3,7 +3,7 @@
 
 use crate::feed::{File, Release, Source, LONGEST_ANSWER};
 use crate::folder::{Folder, Ready, Seen, State};
-use crate::package::{hex, sum, Refused};
+use crate::package::{hex, sum, Feed, Manifest, Part, Refused};
 use crate::version::{Channel, Version};
 use reqwest::header::{ETAG, IF_NONE_MATCH, RANGE, RETRY_AFTER};
 use reqwest::{redirect, Client, ClientBuilder, Response, StatusCode};
@@ -124,7 +124,7 @@ impl Setup {
         {
             return AtStart::Swap(ready);
         }
-        let usable = release.file.as_ref().is_some_and(|f| state.unusable.as_ref() != Some(&f.sha256));
+        let usable = release.feed.as_ref().is_some_and(|f| state.unusable.as_ref() != Some(&f.sha256));
         if usable && state.waited.as_ref() != Some(&release.version) {
             return AtStart::Load(release.version.clone());
         }
@@ -133,7 +133,7 @@ impl Setup {
 
     /// The last answer, if it is for this channel and not what runs already.
     fn offered<'a>(&self, state: &'a State) -> Option<&'a Release> {
-        let seen = state.seen.as_ref().filter(|s| s.channel == self.channel)?;
+        let seen = state.seen.as_ref().filter(|s| s.is_for(self.channel, self.platform))?;
         let release = seen.release.as_ref().filter(|r| r.is_sound(&self.source))?;
         self.channel.takes(&self.current, &release.version).then_some(release)
     }
@@ -389,7 +389,7 @@ impl Work {
             return Ok(());
         };
         let version = release.version.clone();
-        let (Some(platform), Some(file)) = (self.setup.platform, release.file) else {
+        let (Some(platform), Some(file), Some(feed)) = (self.setup.platform, release.file, release.feed) else {
             self.shared.set(|s| s.phase = Phase::Page { version, url: release.page });
             return Ok(());
         };
@@ -406,14 +406,20 @@ impl Work {
                 self.shared.set(|s| s.phase = Phase::Page { version, url: release.page });
                 return Ok(());
             }
-            if !self.by_hand && state.unusable.as_ref() == Some(&file.sha256) {
+            if !self.by_hand && state.unusable.as_ref() == Some(&feed.sha256) {
                 return Err(Trouble::Damaged.into());
             }
             let part = folder.part(&file);
             fs::create_dir_all(folder.path())?;
             let _calm = Calm::unless(self.by_hand || self.shared.hurry.load(Ordering::Relaxed));
-            self.load(&client, &version, &file, &part).await?;
-            let staged = folder.stage(&part, exe, key, &version, platform, &self.shared.stop);
+            // What is signed comes first: without it nothing else has to be loaded.
+            let staged = match self.signed(&client, &feed, &file, &version, platform).await? {
+                Err(refused) => Err(refused),
+                Ok((seal, manifest)) => {
+                    self.load(&client, &version, &file, &part).await?;
+                    folder.stage(&part, &seal, &manifest, exe, &self.shared.stop)
+                }
+            };
             if self.shared.stop.load(Ordering::Relaxed) {
                 // The download is kept for the next start.
                 return staged.map(drop).map_err(Missed::from);
@@ -421,7 +427,7 @@ impl Work {
             // Also after a failure: the next try starts from nothing.
             let _ = fs::remove_file(&part);
             if !matches!(staged, Ok(_) | Err(Refused::Io(_))) {
-                folder.change(|s| s.unusable = Some(file.sha256.clone()))?;
+                folder.change(|s| s.unusable = Some(feed.sha256.clone()))?;
             }
             staged?;
         }
@@ -459,16 +465,17 @@ impl Work {
         let Setup { folder, channel, source, platform, .. } = &self.setup;
         let channel = *channel;
         let sound = |s: &Seen| s.release.as_ref().is_none_or(|r| r.is_sound(source));
-        let known = folder.state().seen.filter(|s| s.channel == channel && sound(s));
+        let known = folder.state().seen.filter(|s| s.is_for(channel, *platform) && sound(s));
         let mut request = client.get(source.feed(channel)).header("Accept", "application/vnd.github+json");
         if let Some(tag) = known.as_ref().and_then(|s| s.tag.as_deref()) {
             request = request.header(IF_NONE_MATCH, tag);
         }
         let answer = request.send().await?;
+        let of = platform.map(str::to_owned);
         let seen = match answer.status() {
             StatusCode::NOT_MODIFIED => known,
             // Nothing is published yet, or only for people who are signed in.
-            StatusCode::NOT_FOUND | StatusCode::GONE => Some(Seen { channel, tag: None, release: None }),
+            StatusCode::NOT_FOUND | StatusCode::GONE => Some(Seen { channel, platform: of, tag: None, release: None }),
             StatusCode::FORBIDDEN | StatusCode::TOO_MANY_REQUESTS => {
                 let wait = answer.headers().get(RETRY_AFTER).and_then(|v| v.to_str().ok()?.parse().ok());
                 let wait = wait.map_or(HOUR, |s| Duration::from_secs(s).clamp(HOUR, 6 * HOUR));
@@ -478,11 +485,37 @@ impl Work {
             _ => {
                 let tag = answer.headers().get(ETAG).and_then(|v| v.to_str().ok()).map(str::to_owned);
                 let body = whole(answer).await?;
-                Some(Seen { channel, tag, release: Release::read(&body, source, channel, *platform) })
+                Some(Seen { channel, platform: of, tag, release: Release::read(&body, source, channel, *platform) })
             }
         };
         let now = SystemTime::UNIX_EPOCH.elapsed().map_or(0, |t| t.as_secs());
         Ok(folder.change(|s| (s.checked, s.seen) = (Some(now), seen))?)
+    }
+
+    /// What the list of the release says about `file`, if it is signed and about this version.
+    async fn signed(
+        &self,
+        client: &Client,
+        feed: &File,
+        file: &File,
+        version: &Version,
+        platform: &str,
+    ) -> Result<Result<(Vec<u8>, Manifest), Refused>, Missed> {
+        let answer = client.get(&feed.url).send().await?;
+        if !answer.status().is_success() {
+            return Err(Trouble::Server.into());
+        }
+        let list = whole(answer).await?;
+        if Some(Part::of(&list).sha256) != hex::read(&feed.sha256) {
+            // Damaged on the way, or exchanged since the answer. The next look may find it whole.
+            return Err(Trouble::Damaged.into());
+        }
+        Ok((|| {
+            let seal = Feed::seal(&list, platform)?;
+            let manifest = Manifest::open_for(&seal, &self.setup.key, version, platform)?;
+            let same = manifest.file.size == file.size && Some(manifest.file.sha256) == hex::read(&file.sha256);
+            same.then_some((seal, manifest)).ok_or(Refused::Other)
+        })())
     }
 
     /// Goes on where an earlier try was interrupted.

@@ -1,8 +1,7 @@
 //! A server on this computer plays GitHub.
 
 use super::*;
-use crate::package::file_name;
-use crate::package::tests::{package, public};
+use crate::package::tests::{made as signed, public};
 use crate::version::Channel::{Nightly, Stable};
 use ring::digest::{digest, SHA256};
 use std::io::{BufRead, BufReader, Read};
@@ -23,6 +22,8 @@ enum How {
     Hangs,
     /// Sends the reader somewhere else.
     Away,
+    /// Sends another list than it has named, once.
+    OtherList,
 }
 
 struct Web {
@@ -31,9 +32,16 @@ struct Web {
 }
 
 #[derive(Clone)]
+struct Made {
+    version: String,
+    file: Vec<u8>,
+    feed: Vec<u8>,
+}
+
+#[derive(Clone)]
 struct Offer {
-    stable: Option<(String, Vec<u8>)>,
-    nightly: Option<(String, Vec<u8>)>,
+    stable: Option<Made>,
+    nightly: Option<Made>,
     how: How,
     /// The status of every answer about releases.
     refuses: Option<u16>,
@@ -49,8 +57,13 @@ fn program(version: &str) -> Vec<u8> {
     format!("gravify {version} ").repeat(20_000).into_bytes()
 }
 
-fn made(version: &str, seed: u8) -> (String, Vec<u8>) {
-    (version.into(), package(&program(version), version, PLATFORM, seed))
+fn made(version: &str, seed: u8) -> Made {
+    let (file, feed) = signed(&program(version), version, PLATFORM, seed);
+    Made { version: version.into(), file, feed }
+}
+
+fn signed_file(version: &str) -> Vec<u8> {
+    made(version, 1).file
 }
 
 fn say(to: &mut TcpStream, status: &str, headers: &str, length: usize, body: &[u8]) {
@@ -73,10 +86,18 @@ fn serve(mut to: TcpStream, address: &str, offer: &Offer, asked: &Mutex<Vec<Stri
     let (channel, found) = match path.as_str() {
         "/latest" => ("stable", &offer.stable),
         "/tags/nightly" => ("nightly", &offer.nightly),
-        "/stable.update" => ("file", &offer.stable),
+        "/stable.zip" => ("file", &offer.stable),
+        "/stable.json" => ("feed", &offer.stable),
+        "/nightly.json" => ("feed", &offer.nightly),
         _ => ("file", &offer.nightly),
     };
-    let Some((version, bytes)) = found else { return say(&mut to, "404 Not Found", "", 0, b"") };
+    let Some(Made { version, file: bytes, feed }) = found else { return say(&mut to, "404 Not Found", "", 0, b"") };
+    if channel == "feed" {
+        if offer.how == How::OtherList && !again {
+            return say(&mut to, "200 OK", "", 2, b"{}");
+        }
+        return say(&mut to, "200 OK", "", feed.len(), feed);
+    }
     if channel != "file" {
         if let Some(status) = offer.refuses {
             return say(&mut to, &format!("{status} No"), "", 0, b"");
@@ -85,13 +106,16 @@ fn serve(mut to: TcpStream, address: &str, offer: &Offer, asked: &Mutex<Vec<Stri
         if header("if-none-match:").is_some_and(|t| t == tag) {
             return say(&mut to, "304 Not Modified", "", 0, b"");
         }
-        let sha256 = hex::write(digest(&SHA256, bytes).as_ref());
+        let asset = |name: &str, bytes: &[u8], end: &str| {
+            let sha256 = hex::write(digest(&SHA256, bytes).as_ref());
+            serde_json::json!({"name": name, "size": bytes.len(), "digest": format!("sha256:{sha256}"),
+                "browser_download_url": format!("{address}{channel}.{end}")})
+        };
         let nightly = channel == "nightly";
         let answer = serde_json::json!({
             "tag_name": if nightly { "nightly".into() } else { format!("v{version}") }, "name": format!("gravify {version}"),
             "html_url": format!("{address}page"), "prerelease": nightly,
-            "assets": [{"name": file_name(PLATFORM), "size": bytes.len(), "digest": format!("sha256:{sha256}"),
-                "browser_download_url": format!("{address}{channel}.update")}]
+            "assets": [asset("gravify-portable.zip", bytes, "zip"), asset("feed.json", feed, "json")]
         });
         let body = answer.to_string().into_bytes();
         return say(&mut to, "200 OK", &format!("ETag: {tag}\r\n"), body.len(), &body);
@@ -135,7 +159,7 @@ impl Web {
     }
 
     fn downloads(&self) -> usize {
-        self.asked.lock().unwrap().iter().filter(|a| a.contains(".update")).count()
+        self.asked.lock().unwrap().iter().filter(|a| a.contains(".zip")).count()
     }
 }
 
@@ -253,8 +277,11 @@ fn a_download_that_breaks_off_goes_on_where_it_was() {
 fn damaged_and_badly_signed_files_are_deleted() {
     let signed = |seed| Offer { stable: Some(made("0.2.0", seed)), ..Offer::stable("0.2.0") };
     // The right key, but it is another version than the release says.
-    let other = Offer { stable: Some(("0.3.0".into(), made("0.2.0", 1).1)), ..Offer::stable("0.2.0") };
-    for offer in [Offer { how: How::Damaged, ..signed(1) }, signed(2), other] {
+    let other = Offer { stable: Some(Made { version: "0.3.0".into(), ..made("0.2.0", 1) }), ..Offer::stable("0.2.0") };
+    // A list of ours that is about another file.
+    let mixed = Made { feed: made("0.2.0", 1).feed, file: signed_file("0.2.1"), version: "0.2.0".into() };
+    let mixed = Offer { stable: Some(mixed), ..Offer::stable("0.2.0") };
+    for offer in [Offer { how: How::Damaged, ..signed(1) }, signed(2), other, mixed] {
         let (web, pc) = (Web::new(offer), Pc::new());
         assert_eq!(pc.run(&web, "0.1.0", Stable), Phase::Trouble(Trouble::Damaged));
         assert!(pc.is_clean());
@@ -264,13 +291,55 @@ fn damaged_and_badly_signed_files_are_deleted() {
 }
 
 #[test]
-fn a_file_that_is_not_ours_is_loaded_only_once() {
+fn a_file_that_is_not_ours_is_never_loaded_and_its_list_only_once() {
     let web = Web::new(Offer { stable: Some(made("0.2.0", 2)), ..Offer::stable("0.2.0") });
     let pc = Pc::new();
     for _ in 0..3 {
         assert_eq!(pc.run(&web, "0.1.0", Stable), Phase::Trouble(Trouble::Damaged));
-        assert_eq!(web.downloads(), 1);
+        let lists = web.asked.lock().unwrap().iter().filter(|a| a.contains(".json")).count();
+        assert_eq!((web.downloads(), lists), (0, 1));
         assert_eq!(pc.setup(&web, "0.1.0", Stable).at_start(), AtStart::Open);
+    }
+}
+
+#[test]
+fn a_list_that_was_wrong_does_not_stand_in_the_way_of_the_right_one() {
+    let right = made("0.2.0", 1);
+    let list =
+        |feed: &[u8]| Offer { stable: Some(Made { feed: feed.into(), ..right.clone() }), ..Offer::stable("0.2.0") };
+    // Uploaded before this platform had a file, signed with something else, not a list at all.
+    let without = br#"{"version":"0.2.0","platforms":{}}"#;
+    for wrong in [&without[..], &made("0.2.0", 2).feed, b"{"] {
+        let (web, pc) = (Web::new(list(wrong)), Pc::new());
+        assert_eq!(pc.run(&web, "0.1.0", Stable), Phase::Trouble(Trouble::Damaged));
+        assert_eq!(pc.setup(&web, "0.1.0", Stable).at_start(), AtStart::Open);
+        // The file is the same.
+        assert_eq!(pc.run(&Web::new(list(&right.feed)), "0.1.0", Stable), ready("0.2.0"));
+    }
+    // Exchanged after GitHub had named the one before.
+    let (web, pc) = (Web::new(Offer { how: How::OtherList, ..list(&right.feed) }), Pc::new());
+    assert_eq!(pc.run(&web, "0.1.0", Stable), Phase::Trouble(Trouble::Damaged));
+    assert_eq!(pc.run(&web, "0.1.0", Stable), ready("0.2.0"), "the next look finds it");
+}
+
+#[test]
+fn an_answer_that_was_kept_for_another_platform_or_by_an_older_version_is_asked_for_again() {
+    let (web, pc) = (Web::new(Offer::stable("0.2.0")), Pc::new());
+    let changes: [fn(&mut Seen); 2] = [
+        |s| s.platform = Some("linux-x86_64".into()),
+        |s| {
+            s.platform = None;
+            let release = s.release.as_mut().unwrap();
+            (release.file, release.feed) = (None, None);
+        },
+    ];
+    for change in changes {
+        pc.run(&web, "0.2.0", Stable);
+        let setup = pc.setup(&web, "0.1.0", Stable);
+        setup.folder.change(|s| change(s.seen.as_mut().unwrap())).unwrap();
+        assert_eq!(setup.at_start(), AtStart::Open);
+        assert_eq!(pc.run(&web, "0.1.0", Stable), ready("0.2.0"));
+        setup.folder.unstage(&setup.exe);
     }
 }
 
@@ -315,9 +384,10 @@ fn ending_does_not_wait_for_a_slow_disk() {
 
 #[test]
 fn what_somebody_wrote_into_the_kept_answer_is_not_believed() {
-    let changes: [fn(&mut Release); 4] = [
+    let changes: [fn(&mut Release); 5] = [
         |r| r.page = "https://example.com/".into(),
-        |r| r.file.as_mut().unwrap().url = "https://example.com/a.update".into(),
+        |r| r.file.as_mut().unwrap().url = "https://example.com/a.zip".into(),
+        |r| r.feed.as_mut().unwrap().url = "https://example.com/a.json".into(),
         |r| r.file.as_mut().unwrap().sha256 = "../../a".into(),
         |r| r.file.as_mut().unwrap().size = u64::MAX,
     ];

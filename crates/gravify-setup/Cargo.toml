@@ -9,8 +9,7 @@ license.workspace = true
 lab = []
 
 [dependencies]
-# The decoder that the reader of the fonts brings along anyway.
-brotli-decompressor = "6"
+flate2 = "1"
 reqwest.workspace = true
 ring = "0.17"
 serde.workspace = true
@@ -32,6 +31,5 @@ windows = { version = "0.62", features = [
 ] }
 
 [dev-dependencies]
-brotli = "9"
 tempfile = "3"
 tokio = { workspace = true, features = ["io-util", "net"] }

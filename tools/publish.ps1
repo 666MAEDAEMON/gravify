@@ -4,7 +4,8 @@
 #   pwsh -File tools\publish.ps1 nightly
 # The systems build on GitHub from the commit that is checked out, so that commit has to be pushed. The files are signed
 # here with the key in %USERPROFILE%\gravify-release-keys, see docs\updates.md.
-#   -System windows  builds only this one. The notes say which systems have files and that the others are coming.
+#   -System windows  builds only this one. The notes say which systems have files and that the others are coming. For the
+#                    others later use the same folder again: feed.json has to name all of them.
 #   -From <folder>   takes files that are there already, laid out as GitHub returns them: gravify-windows\, gravify-linux\ ...
 #   -Version <v>     with -From: the version they were built as
 #   -Cargo <command> what takes the arguments of cargo
@@ -49,23 +50,12 @@ try {
     # What people load themselves.
     Get-ChildItem "$From\gravify-*" -Directory | Get-ChildItem -File |
         Where-Object { $_.Name -notin 'SHA256SUMS.txt', 'gravify' } | Copy-Item -Destination $dist -Force
-    # What the updater loads.
-    $programs = @{
-        'windows-x86_64' = "$From\gravify-windows\gravify-setup.exe"
-        'linux-x86_64' = "$From\gravify-linux\gravify"
-        'linux-x86_64-appimage' = "$From\gravify-linux\*.AppImage"
-    }
-    $tool = @('run', '--release', '--locked', '-q', '-p', 'gravify-release', '--')
-    foreach ($platform in $programs.Keys | Sort-Object) {
-        $program = Get-Item $programs[$platform] -ErrorAction SilentlyContinue | Select-Object -First 1
-        if (-not $program) { Write-Warning "No program for $platform. Its copies stay as they are."; continue }
-        $pack = $tool + @('pack', $Version, $commit, $platform, $program.FullName, $dist)
-        if ($Cargo -like '*.ps1') { & pwsh -NoProfile -File $Cargo @pack } else { & $Cargo @pack }
-        if ($LASTEXITCODE) { throw "The package for $platform could not be made." }
-    }
-
-    $files = Get-ChildItem $dist -File | Where-Object { $_.Name -notin 'SHA256SUMS.txt', 'NOTES.md' } | Sort-Object Name
-    Set-Content "$dist\SHA256SUMS.txt" ($files | ForEach-Object { "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)" })
+    # What the updater reads: which of these files has the program for a system, signed. Files of a first part of the
+    # release may lie in the folder already, and are signed with the others.
+    $sign = 'run', '--release', '--locked', '-q', '-p', 'gravify-release', '--', 'sign', $Version, $commit, $dist
+    if ($Cargo -like '*.ps1') { & pwsh -NoProfile -File $Cargo @sign } else { & $Cargo @sign }
+    if ($LASTEXITCODE) { throw 'The files could not be signed.' }
+    $files = Get-ChildItem $dist -File | Where-Object Name -notin 'NOTES.md', 'SHA256SUMS.txt' | Sort-Object Name
 
     # docs\releases\<version>.md says what is new. Without it the titles of the commits since the release before stand
     # there. They are a start: read them and put them into words for people.
@@ -79,9 +69,6 @@ try {
         if ($names -like '*.dmg') { 'macOS' }
     )
     if (-not $on) { throw 'There is no program in this release.' }
-    # Files of an earlier try may lie in the folder, and all that is there is published.
-    $other = @($on | Where-Object { $System -ne 'all' -and $_ -ne $System })
-    if ($other) { throw "This is a release for $System, but there are files for $($other -join ' and ') in $dist." }
     $systems = $on.Count -eq 1 ? $on[0] : "$($on[0..($on.Count - 2)] -join ', ') and $($on[-1])"
     $later = @('Windows', 'Linux', 'macOS' | Where-Object { $_ -notin $on }) -join ' and '
     $updates = @($on | Where-Object { $_ -ne 'macOS' })
@@ -99,7 +86,7 @@ try {
         if ('macOS' -in $on) { '- **macOS:** the `.dmg`. It is not signed by Apple, and you download new versions yourself.' }
         if ($later) { "- **$($later):** the downloads are coming. Until then you are welcome to [build gravify there yourself](https://github.com/LoreanXavier/gravify#build-it-yourself)." }
         ''
-        if ($updates) { "gravify updates itself$($updates.Count -lt $on.Count ? " on $($updates -join ' and ')" : ''). The ``.update`` files are for that."; '' }
+        if ($updates) { "gravify updates itself$($updates.Count -lt $on.Count ? " on $($updates -join ' and ')" : '')."; '' }
         '## Something is wrong?', '',
         "Open an [issue](https://github.com/LoreanXavier/gravify/issues/new) and say which version you use$($on.Count -gt 1 ? ', which system,' : '') and what you did. After a crash also add the end of ``crash.txt``: it is in $(@(
             if ('Windows' -in $on) { '`%LOCALAPPDATA%\gravify`' + ($on.Count -gt 1 ? ' on Windows' : '') }
@@ -113,11 +100,19 @@ try {
     "`ngravify $Version is in $dist"
     Get-ChildItem $dist -File | ForEach-Object { '{0,-44} {1,8:n1} MB' -f $_.Name, ($_.Length / 1MB) }
     "`nNothing is published. Read NOTES.md first. Then, in that folder:"
-    $all = 'Get-ChildItem -File | Where-Object Name -ne NOTES.md | ForEach-Object Name'
-    if ($Channel -eq 'stable') {
-        "  gh release create v$Version ($all) --target $commit --title 'gravify $Version' --notes-file NOTES.md"
+    $all = "$($names -join ' ')"
+    $there = $Channel -eq 'stable' ? @(gh release view "v$Version" --json assets --jq '.assets[].name' 2>$null) : @()
+    if ($there) {
+        # The list last: until then nobody is told of files that are not there.
+        $new = @($names | Where-Object { $_ -notin $there -and $_ -ne 'feed.json' })
+        "  v$Version is published already. Its other files stay: they have to be the ones in this folder."
+        if ($new) { "  gh release upload v$Version $($new -join ' ')" }
+        "  gh release upload v$Version feed.json --clobber"
+        "  gh release edit v$Version --notes-file NOTES.md"
+    } elseif ($Channel -eq 'stable') {
+        "  gh release create v$Version $all --target $commit --title 'gravify $Version' --notes-file NOTES.md"
     } else {
-        "  gh release create nightly-next ($all) --draft --prerelease --target $commit --title 'gravify $Version' --notes-file NOTES.md"
+        "  gh release create nightly-next $all --draft --prerelease --target $commit --title 'gravify $Version' --notes-file NOTES.md"
         '  gh release delete nightly --cleanup-tag --yes      # not the first time'
         '  gh release edit nightly-next --tag nightly --draft=false'
     }
