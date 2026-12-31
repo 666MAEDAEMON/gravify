@@ -23,7 +23,7 @@ use std::time::{Duration, Instant};
 
 use winit::application::ApplicationHandler;
 use winit::dpi::{LogicalSize, PhysicalPosition, PhysicalSize};
-use winit::event::{ElementState, Ime, MouseButton, MouseScrollDelta, WindowEvent};
+use winit::event::{ElementState, Ime, KeyEvent, MouseButton, MouseScrollDelta, WindowEvent};
 use winit::event_loop::{ActiveEventLoop, ControlFlow, EventLoop, EventLoopProxy};
 use winit::keyboard::{Key as WKey, KeyCode, NamedKey, PhysicalKey};
 use winit::window::Theme as WinitTheme;
@@ -425,6 +425,33 @@ fn keys_held_when_the_window_gets_the_focus_are_not_typed() {
     assert!(typed(ElementState::Pressed, false));
     assert!(!typed(ElementState::Pressed, true));
     assert!(!typed(ElementState::Released, false));
+}
+
+/// The sign that AltGr makes of a key. Windows calls AltGr "Ctrl and Alt", and `with_all` is what the keyboard writes with
+/// both held: `#`, `@` or `€` on many keyboards, and nothing for a shortcut like Ctrl+Alt+F.
+fn sign(m: Modifiers, with_all: Option<&str>) -> Option<&str> {
+    with_all.filter(|t| m.ctrl && m.alt && !t.is_empty() && !t.chars().any(char::is_control))
+}
+
+/// What the keyboard writes with everything that is held. Other systems have a key of its own for AltGr.
+fn with_all(event: &KeyEvent) -> Option<&str> {
+    #[cfg(target_os = "windows")]
+    return winit::platform::modifier_supplement::KeyEventExtModifierSupplement::text_with_all_modifiers(event);
+    #[cfg(not(target_os = "windows"))]
+    {
+        let _ = event;
+        None
+    }
+}
+
+#[test]
+fn altgr_writes_signs_and_leaves_shortcuts_alone() {
+    let held = |ctrl, alt| Modifiers { ctrl, alt, command: ctrl, ..Default::default() };
+    assert_eq!(sign(held(true, true), Some("#")), Some("#"));
+    assert_eq!(sign(held(true, true), Some("€")), Some("€"));
+    assert_eq!(sign(held(true, true), None), None, "Ctrl+Alt+F");
+    assert_eq!(sign(held(true, false), Some("\u{1}")), None, "Ctrl+A");
+    assert_eq!(sign(held(false, false), Some("a")), None, "typed as ever");
 }
 
 /// Ends what a destroyed window was in the middle of, so that it does not go on in the next one.
@@ -1950,7 +1977,10 @@ impl<A: App> Host<A> {
                     Event::Modifiers(m) => Some(*m),
                     _ => None,
                 }).unwrap_or(self.ctx.input.modifiers);
-                if let Some(k) = self.key(&event.logical_key, event.physical_key) {
+                // Not also the key: AltGr and A would select everything.
+                if let Some(t) = sign(m, with_all(&event)) {
+                    self.events.push(Event::Text(t.to_owned()));
+                } else if let Some(k) = self.key(&event.logical_key, event.physical_key) {
                     if let Some(c) = place(event.physical_key) {
                         self.events.push(Event::Place(c));
                     }
