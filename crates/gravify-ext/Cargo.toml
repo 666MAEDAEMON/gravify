@@ -1,0 +1,25 @@
+[package]
+name = "gravify-ext"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Sandboxed JavaScript extension runtime for gravify"
+
+[dependencies]
+# Do NOT enable the `rust-alloc` feature on rquickjs: QuickJS memory limits require the default C allocator.
+rquickjs = "0.15"
+notify = { version = "8", default-features = false, features = ["macos_kqueue"] }
+semver = "1"
+serde.workspace = true
+serde_json.workspace = true
+thiserror = "2"
+url = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Threading"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"

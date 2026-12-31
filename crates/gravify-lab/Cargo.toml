@@ -1,0 +1,34 @@
+[package]
+name = "gravify-lab"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait = "0.1"
+gravify-api.workspace = true
+gravify-runtime.workspace = true
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+reqwest.workspace = true
+ring = "0.17"
+rust-glass = { path = "../../vendor/rust-glass", features = ["marks"] }
+tokio.workspace = true
+time = { version = "0.3", features = ["formatting"] }
+gravify-beat.workspace = true
+gravify-model.workspace = true
+gravify-state.workspace = true
+gravify-ui.workspace = true
+gravify-addons = { path = "../gravify-addons" }
+png = "0.17"
+serde.workspace = true
+serde_json.workspace = true
+wuff = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }

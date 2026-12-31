@@ -1,0 +1,12 @@
+{
+  "id": "example.midnight-theme",
+  "name": "Midnight Slate Theme",
+  "version": "1.0.0",
+  "main": "main.js",
+  "minApiVersion": 1,
+  "description": "Registers a high-contrast dark slate token theme.",
+  "author": "gravify Examples",
+  "permissions": [
+    "theme.write"
+  ]
+}

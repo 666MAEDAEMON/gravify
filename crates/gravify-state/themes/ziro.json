@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "ziro",
+  "name": "Ziro",
+  "about": "Large round fields in tinted greys, with roomy lists.",
+  "credit": "Colors by schnensch0 and the authors of spicetify-themes.",
+  "source": "https://github.com/spicetify/spicetify-themes",
+  "license": "MIT",
+  "style": {
+    "density": "roomy",
+    "gap": 10,
+    "panel_radius": 18,
+    "card_radius": 16,
+    "control_radius": 12,
+    "cover_radius": 14,
+    "tint": 0.25
+  },
+  "schemes": [
+    {
+      "name": "Blue dark",
+      "window": "#171d20",
+      "panel": "#1e2529",
+      "raised": "#2b343a",
+      "hover": "#37444b",
+      "text": "#bde6fb",
+      "subdued": "#6d8692",
+      "accent": "#bde6fb",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Blue light",
+      "window": "#e6ebf1",
+      "panel": "#f5f7fa",
+      "raised": "#e3e7ed",
+      "hover": "#d1d8df",
+      "text": "#123354",
+      "subdued": "#8495a7",
+      "accent": "#22c5fd",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Green dark",
+      "window": "#151c19",
+      "panel": "#1b2421",
+      "raised": "#283430",
+      "hover": "#35453f",
+      "text": "#bbf1dd",
+      "subdued": "#6b8a7f",
+      "accent": "#bbf1dd",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Green light",
+      "window": "#e5eceb",
+      "panel": "#f6f9f9",
+      "raised": "#e4ebea",
+      "hover": "#d3dddb",
+      "text": "#19483e",
+      "subdued": "#88a19c",
+      "accent": "#2ae18e",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Orange dark",
+      "window": "#1e1715",
+      "panel": "#271e1b",
+      "raised": "#382c27",
+      "hover": "#493933",
+      "text": "#fcc8b4",
+      "subdued": "#927367",
+      "accent": "#fcc8b4",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Purple dark",
+      "window": "#1a181e",
+      "panel": "#221f26",
+      "raised": "#312c36",
+      "hover": "#3f3946",
+      "text": "#d8c4f1",
+      "subdued": "#7d718c",
+      "accent": "#d8c4f1",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Red dark",
+      "window": "#1e1515",
+      "panel": "#271b1b",
+      "raised": "#382727",
+      "hover": "#493333",
+      "text": "#fdb4b4",
+      "subdued": "#a08080",
+      "accent": "#fdb4b4",
+      "error": "#fb7c7c"
+    },
+    {
+      "name": "Gray light",
+      "window": "#e9e9ea",
+      "panel": "#f7f7f7",
+      "raised": "#e7e7e7",
+      "hover": "#d6d6d6",
+      "text": "#29292a",
+      "subdued": "#909091",
+      "accent": "#61717c",
+      "error": "#fb7c7c"
+    }
+  ]
+}

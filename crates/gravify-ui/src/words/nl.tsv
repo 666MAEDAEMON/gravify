@@ -1,0 +1,1802 @@
+# Common words
+Close	Sluiten
+Back	Terug
+Done	Klaar
+Cancel	Annuleren
+Save	Opslaan
+Save...	Opslaan...
+Saving…	Opslaan…
+Remove	Verwijderen
+Delete	Verwijderen
+Edit	Bewerken
+Add	Toevoegen
+Undo	Ongedaan maken
+Redo	Opnieuw
+Copy	Kopiëren
+Copied	Gekopieerd
+Copied!	Gekopieerd!
+Clear	Wissen
+Continue	Doorgaan
+Change	Wijzigen
+Manage	Beheren
+Create	Maken
+Rename	Naam wijzigen
+Dismiss	Verbergen
+Refresh	Vernieuwen
+Reload	Opnieuw laden
+Reset	Herstellen
+Share	Delen
+Report	Melden
+Install	Installeren
+Allow	Toestaan
+Allowed	Toegestaan
+Requested	Gevraagd
+Disable	Uitzetten
+On	Aan
+Off	Uit
+None	Geen
+Yes	Ja
+No	Nee
+OK	OK
+Got it	Begrepen
+Leave playlist	Playlist verlaten
+This is a private playlist. If you leave you will no longer have access to it.	Dit is een privéplaylist. Als je weggaat, heb je er geen toegang meer toe.
+If you leave this playlist, you won’t be able to add songs to it.	Als je deze playlist verlaat, kun je er geen nummers meer aan toevoegen.
+If this playlist is made private you won’t have access to it.	Als deze playlist privé wordt, heb je er geen toegang meer toe.
+Not now	Niet nu
+Try again	Opnieuw proberen
+Learn more	Meer informatie
+Show all	Alles tonen
+Show all ({0})	Alles tonen ({0})
+See all	Alles bekijken
+Show more	Meer tonen
+Show less	Minder tonen
+See more	Meer bekijken
+More	Meer
+More options	Meer opties
+More options for {0}	Meer opties voor {0}
+View more options	Meer opties bekijken
+Loading	Laden
+Loading...	Laden...
+Unavailable	Niet beschikbaar
+Unknown	Onbekend
+Auto	Automatisch
+Custom	Aangepast
+Default	Standaard
+Normal	Normaal
+Name	Naam
+Color	Kleur
+Size	Grootte
+New	Nieuw
+now	nu
+Live	Live
+Beta	Bèta
+Something went wrong	Er is iets misgegaan
+Something went wrong.	Er is iets misgegaan.
+Something went wrong. Please try again.	Er is iets misgegaan. Probeer het nog eens.
+Are you sure?	Weet je het zeker?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Weet je zeker dat je hardwareversnelling wilt uitzetten? De app start dan opnieuw.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Weet je zeker dat je hardwareversnelling wilt aanzetten? De app start dan opnieuw.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Weet je zeker dat je de appgegevens wilt wissen? De app is dan weer als nieuw en start opnieuw. Je wordt uitgelogd en moet opnieuw inloggen.
+gravify could not start: {0}	gravify kon niet starten: {0}
+gravify could not open its window: {0}	gravify kon het venster niet openen: {0}
+You can't undo this.	Je kunt dit niet ongedaan maken.
+You're offline	Je bent offline
+You're offline.	Je bent offline.
+Home couldn't be updated. This is how it looked last time.	De startpagina kon niet worden bijgewerkt. Zo zag die er de vorige keer uit.
+Not available while you're offline.	Niet beschikbaar als je offline bent.
+Check your internet connection and try again	Controleer je internetverbinding en probeer het nog eens
+Check your internet connection and try again.	Controleer je internetverbinding en probeer het nog eens.
+Make sure you're online. Spotify works best with an internet connection.	Zorg dat je online bent. Spotify werkt het best met internet.
+This content is unavailable.	Deze content is niet beschikbaar.
+Explore Premium	Premium ontdekken
+Premium	Premium
+# Time
+Today	Vandaag
+Yesterday	Gisteren
+Earlier	Eerder
+Monday	Maandag
+Tuesday	Dinsdag
+Wednesday	Woensdag
+Thursday	Donderdag
+Friday	Vrijdag
+Saturday	Zaterdag
+Sunday	Zondag
+{0} min	{0} min
+{0} hr	{0} uur
+{0} sec	{0} sec
+{0} w	{0} wk
+{0} d	{0} d
+1 hour	1 uur
+{0} second	{0} seconde
+{0} seconds	{0} seconden
+{0} minute	{0} minuut
+{0} minutes	{0} minuten
+{0} second ago	{0} seconde geleden
+{0} seconds ago	{0} seconden geleden
+{0} minute ago	{0} minuut geleden
+{0} minutes ago	{0} minuten geleden
+{0} hour ago	{0} uur geleden
+{0} hours ago	{0} uur geleden
+{0} day ago	{0} dag geleden
+{0} days ago	{0} dagen geleden
+{0} week ago	{0} week geleden
+{0} weeks ago	{0} weken geleden
+{0} month ago	{0} maand geleden
+{0} months ago	{0} maanden geleden
+{0} year ago	{0} jaar geleden
+{0} years ago	{0} jaar geleden
+{0} left	Nog {0}
+in {0} second	over {0} seconde
+in {0} seconds	over {0} seconden
+in {0} minute	over {0} minuut
+in {0} minutes	over {0} minuten
+in {0} hour	over {0} uur
+in {0} hours	over {0} uur
+in {0} day	over {0} dag
+in {0} days	over {0} dagen
+in {0} week	over {0} week
+in {0} weeks	over {0} weken
+Finished	Beluisterd
+# The history of what was played
+{0} song played	{0} nummer afgespeeld
+{0} songs played	{0} nummers afgespeeld
+{0} episode played	{0} aflevering afgespeeld
+{0} episodes played	{0} afleveringen afgespeeld
+{0} audiobook played	{0} luisterboek afgespeeld
+{0} audiobooks played	{0} luisterboeken afgespeeld
+{0} item played	{0} item afgespeeld
+{0} items played	{0} items afgespeeld
+{0} song added	{0} nummer toegevoegd
+{0} songs added	{0} nummers toegevoegd
+{0} episode added	{0} aflevering toegevoegd
+{0} episodes added	{0} afleveringen toegevoegd
+{0} audiobook added	{0} luisterboek toegevoegd
+{0} audiobooks added	{0} luisterboeken toegevoegd
+{0} item added	{0} item toegevoegd
+{0} items added	{0} items toegevoegd
+{0} share	{0} keer gedeeld
+{0} shares	{0} keer gedeeld
+Album added	Album toegevoegd
+Audiobook added	Luisterboek toegevoegd
+Playlist added	Playlist toegevoegd
+# What there is, and how much of it
+Song	Nummer
+Songs	Nummers
+Album	Album
+Albums	Albums
+Single	Single
+EP	EP
+Compilation	Compilatie
+Artist	Artiest
+Artists	Artiesten
+Playlist	Playlist
+Playlists	Playlists
+Episode	Aflevering
+Episodes	Afleveringen
+Podcast	Podcast
+Podcasts	Podcasts
+Podcasts & Shows	Podcasts en shows
+Podcast & Shows	Podcasts en shows
+Podcast Episode	Podcastaflevering
+Show	Show
+SHOW	SHOW
+Audiobook	Luisterboek
+Audiobooks	Luisterboeken
+Author	Auteur
+Authors	Auteurs
+Profile	Profiel
+Profiles	Profielen
+Folder	Map
+Genre	Genre
+Genres & Moods	Genres en stemmingen
+Music	Muziek
+Music video	Muziekvideo
+Music Videos	Muziekvideo’s
+Video	Video
+All	Alles
+Chapters	Hoofdstukken
+Song • 	Nummer • 
+Episode • 	Aflevering • 
+Chapter • 	Hoofdstuk • 
+{0} song	{0} nummer
+{0} songs	{0} nummers
+ • {0} song	 • {0} nummer
+ • {0} songs	 • {0} nummers
+{0} episode	{0} aflevering
+{0} episodes	{0} afleveringen
+{0} release	{0} release
+{0} releases	{0} releases
+{0} more release	Nog {0} release
+{0} more releases	Nog {0} releases
+{0} playlist	{0} playlist
+{0} playlists	{0} playlists
+{0} save	{0} keer opgeslagen
+{0} saves	{0} keer opgeslagen
+{0} person	{0} persoon
+{0} people	{0} mensen
+{0} listener	{0} luisteraar
+{0} listeners	{0} luisteraars
+{0} monthly listener	{0} maandelijkse luisteraar
+{0} monthly listeners	{0} maandelijkse luisteraars
+{0} Follower	{0} volger
+{0} Followers	{0} volgers
+{0} Following	{0} volgend
+{0} Public Playlist	{0} openbare playlist
+{0} Public Playlists	{0} openbare playlists
+{0} tour dates	{0} tourdata
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Disc {0}
+By {0}	Van {0}
+Made for	Gemaakt voor
+# Window, navigation, library
+Home	Startpagina
+Search	Zoeken
+Browse	Bladeren
+Browse all	Door alles bladeren
+Your Library	Je bibliotheek
+Open Your Library	Je bibliotheek openen
+Collapse Your Library	Je bibliotheek inklappen
+Expand Your Library	Je bibliotheek uitklappen
+Minimize Your Library	Je bibliotheek verkleinen
+Search in Your Library	Zoeken in je bibliotheek
+Search in {0}	Zoeken in {0}
+Search in playlist	Zoeken in playlist
+What do you want to play?	Wat wil je afspelen?
+Clear search field	Zoekveld wissen
+Recents	Recent
+Recent searches	Recente zoekopdrachten
+Clear recent searches	Recente zoekopdrachten wissen
+This will clear all recent searches.	Hiermee wis je alle recente zoekopdrachten.
+View all results for ‘{0}’	Alle resultaten voor ‘{0}’ bekijken
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Navigeren     ↵  Openen     Shift + ↵  Afspelen
+↑ ↓  Navigate     ↵  Search	↑ ↓  Navigeren     ↵  Zoeken
+Couldn’t find ‘{0}’	‘{0}’ niet gevonden
+Couldn't find “{0}”	‘{0}’ niet gevonden
+No results found	Geen resultaten gevonden
+No results found for {0}	Geen resultaten gevonden voor {0}
+No results found for "{0}"	Geen resultaten gevonden voor ‘{0}’
+No results for “{0}”	Geen resultaten voor ‘{0}’
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Controleer of alles goed gespeld is, of probeer minder of andere zoekwoorden.
+Go online and search again.	Ga online en zoek opnieuw.
+Go online to search again.	Ga online om opnieuw te zoeken.
+Go online to see this page.	Ga online om deze pagina te bekijken.
+Search for something else?	Iets anders zoeken?
+Couldn't find that album	Dat album is niet gevonden
+Couldn't find that playlist	Die playlist is niet gevonden
+Couldn't find that podcast	Die podcast is niet gevonden
+Couldn't find that page	Die pagina is niet gevonden
+Skip to content	Naar de inhoud
+Resize sidebar	Zijbalk aanpassen
+Go back	Terug
+Go forward	Vooruit
+Menu	Menu
+Minimize	Minimaliseren
+Maximize	Maximaliseren
+Restore	Vorig formaat
+What's New	Wat is er nieuw
+Settings	Instellingen
+Filter	Filteren
+Clear filters	Filters wissen
+Sort by	Sorteren op
+View as	Weergeven als
+List	Lijst
+Grid	Raster
+Compact	Compact
+Compact list	Compacte lijst
+Compact grid	Compact raster
+Dense	Dicht
+Spacious	Ruim
+Recently added	Onlangs toegevoegd
+Recently played	Onlangs afgespeeld
+Recently Played	Onlangs afgespeeld
+Custom order	Eigen volgorde
+Title	Titel
+Date added	Toegevoegd op
+Added by	Toegevoegd door
+Added by {0}	Toegevoegd door {0}
+Duration	Duur
+Plays	Afgespeeld
+Columns	Kolommen
+Release date	Releasedatum
+Publish date	Publicatiedatum
+Show name	Naam van show
+Create playlist	Playlist maken
+Create folder	Map maken
+New playlist	Nieuwe playlist
+New folder	Nieuwe map
+New Folder	Nieuwe map
+Rename Folder	Naam van map wijzigen
+My Playlist	Mijn playlist
+My Playlist #{0}	Mijn playlist #{0}
+Create your first playlist	Maak je eerste playlist
+Create a playlist with songs or episodes	Maak een playlist met nummers of afleveringen
+Mixed Playlist	Gemixte playlist
+Mix songs with smooth transitions	Mix nummers met vloeiende overgangen
+Blend	Blend
+Organize your playlists	Orden je playlists
+Jam	Jam
+Listen together from anywhere	Luister samen, waar je ook bent
+Liked Songs	Gelikete nummers
+Your Episodes	Je afleveringen
+Saved episodes	Opgeslagen afleveringen
+Local Files	Lokale bestanden
+Pin show	Show vastzetten
+Unpin show	Show losmaken
+Pin playlist	Playlist vastzetten
+Unpin playlist	Playlist losmaken
+Pin folder	Map vastzetten
+Unpin folder	Map losmaken
+Pin album	Album vastzetten
+Unpin album	Album losmaken
+Pin artist	Artiest vastzetten
+Unpin artist	Artiest losmaken
+Pin author	Auteur vastzetten
+Unpin author	Auteur losmaken
+Pin audiobook	Luisterboek vastzetten
+Unpin audiobook	Luisterboek losmaken
+Pin event	Evenement vastzetten
+Unpin event	Evenement losmaken
+Space	Spatie
+Ctrl+Right	Ctrl+Rechts
+Ctrl+Left	Ctrl+Links
+Ctrl+Up	Ctrl+Omhoog
+Ctrl+Down	Ctrl+Omlaag
+Shift+Right	Shift+Rechts
+Shift+Left	Shift+Links
+in the world	wereldwijd
+# Playing
+Play	Afspelen
+Pause	Pauzeren
+Previous	Vorige
+Next	Volgende
+Skip	Overslaan
+Skip back 15 seconds	15 seconden terug
+Skip forward 15 seconds	15 seconden vooruit
+Mute	Dempen
+Unmute	Geluid aan
+Volume	Volume
+Change volume	Volume wijzigen
+Change progress	Positie wijzigen
+Change speed	Snelheid wijzigen
+Sleep timer	Slaaptimer
+End of track	Einde van nummer
+End of song	Einde van nummer
+End of episode	Einde van aflevering
+End of chapter	Einde van hoofdstuk
+Turn off timer	Timer uitzetten
+Enable shuffle	Shuffle aanzetten
+Enable Shuffle	Shuffle aanzetten
+Disable Shuffle	Shuffle uitzetten
+Enable Smart Shuffle	Smart Shuffle aanzetten
+Disable Smart Shuffle	Smart Shuffle uitzetten
+Enable Shuffle for {0}	Shuffle aanzetten voor {0}
+Disable Shuffle for {0}	Shuffle uitzetten voor {0}
+Enable Smart Shuffle for {0}	Smart Shuffle aanzetten voor {0}
+Disable Smart Shuffle for {0}	Smart Shuffle uitzetten voor {0}
+Enable repeat	Herhalen aanzetten
+Enable repeat one	Eén nummer herhalen
+Disable repeat	Herhalen uitzetten
+Smart Shuffle	Smart Shuffle
+Smart Shuffle recommendation	Aanbevolen door Smart Shuffle
+Lyrics	Songtekst
+Lyrics preview	Voorproefje van songtekst
+Show lyrics	Songtekst tonen
+Show artwork	Hoes tonen
+Show artist image	Artiestenfoto tonen
+Queue	Wachtrij
+Open queue	Wachtrij openen
+Clear queue	Wachtrij wissen
+Clear queue?	Wachtrij wissen?
+Next in queue	Volgende in wachtrij
+Next up	Hierna
+Next from: 	Hierna uit: 
+Your queue is empty	Je wachtrij is leeg
+Search for something new	Zoek iets nieuws
+Add to your queue	Vul je wachtrij
+Tap "Add to queue" from a track's menu to see it here	Kies ‘Toevoegen aan wachtrij’ in het menu van een nummer om het hier te zien
+Tap 	Tik op 
+ from a track's menu to see it here	 in het menu van een nummer om het hier te zien
+Find something to play	Zoek iets om af te spelen
+Nothing playing	Er speelt niets
+Choose a song, an album or a playlist, and it appears here.	Kies een nummer, album of playlist, dan verschijnt het hier.
+Nothing is playing. Start a song to see its lyrics.	Er speelt niets. Start een nummer om de songtekst te zien.
+Nothing here yet	Hier is nog niets
+Play something, and Spotify will suggest more like it.	Speel iets af, dan stelt Spotify meer van zulke muziek voor.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify reageert traag. Zodra er antwoord is, zie je het hier.
+Your session has ended. Log in again to go on.	Je sessie is beëindigd. Log opnieuw in om door te gaan.
+Waiting for the password store of your system. Unlock it if it asks you to.	Wachten op de wachtwoordkluis van je systeem. Ontgrendel die als daarom wordt gevraagd.
+Now playing	Speelt nu
+Playing	Speelt
+Playing on {0}	Speelt op {0}
+Connecting to {0}	Verbinden met {0}
+Currently playing	Speelt nu
+Now playing view	Weergave ‘Speelt nu’
+Show Now Playing view	‘Speelt nu’ tonen
+Hide Now Playing view	‘Speelt nu’ verbergen
+Expand Now Playing view	‘Speelt nu’ vergroten
+Minimize Now Playing view	‘Speelt nu’ verkleinen
+Enter full screen	Volledig scherm openen
+Enter Full screen	Volledig scherm openen
+Exit full screen	Volledig scherm sluiten
+Exit fullscreen	Volledig scherm sluiten
+Expand to fullscreen	Vergroten naar volledig scherm
+Open in cinema mode	Openen in bioscoopmodus
+Open Miniplayer	Minispeler openen
+Close Miniplayer	Minispeler sluiten
+Miniplayer settings	Instellingen van minispeler
+Background color	Achtergrondkleur
+Audio quality	Geluidskwaliteit
+Playing quality	Afspeelkwaliteit
+Change quality settings	Kwaliteit wijzigen
+Highest track quality available	Hoogste beschikbare kwaliteit van dit nummer
+Highest quality this device can play	Hoogste kwaliteit die dit apparaat aankan
+Show Canvas	Canvas tonen
+Hide Canvas	Canvas verbergen
+Switch to audio	Overschakelen naar audio
+Switch to video	Overschakelen naar video
+Hide song	Nummer verbergen
+Based on {0}	Gebaseerd op {0}
+About the artist	Over de artiest
+About the author	Over de auteur
+About the episode	Over de aflevering
+About the podcast	Over de podcast
+Related tracks	Vergelijkbare nummers
+Related music videos	Vergelijkbare muziekvideo’s
+Credits	Credits
+On tour	Op tournee
+Advertisement	Advertentie
+Like advertisement	Advertentie liken
+Dislike advertisement	Advertentie disliken
+Includes promotional content	Bevat reclame
+See what you've listened to	Bekijk waar je naar hebt geluisterd
+Your listening history will appear here	Hier komt je luistergeschiedenis te staan
+Can't play the current song.	Dit nummer kan niet worden afgespeeld.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Geen geluidsuitvoer gevonden, dus er is niets te horen. Start PipeWire of PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Geen geluidsuitvoer gevonden, dus er is niets te horen. Sluit een koptelefoon of speakers aan.
+The player didn't start, so nothing can be played.	De speler is niet gestart, dus er kan niets worden afgespeeld.
+Unable to play	Kan niet afspelen
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify beperkt op dit moment nieuwe nummers. Nieuwe poging over {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify beperkt op dit moment nieuwe nummers. Probeer het over {0} nog eens.
+# Devices
+Connect	Verbinden
+Connect to a device	Verbinden met een apparaat
+Current device	Huidig apparaat
+Select another device	Ander apparaat kiezen
+This computer	Deze computer
+Wired Connection	Bekabelde verbinding
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Uitloggen op dit apparaat
+No other devices found	Geen andere apparaten gevonden
+No devices found on this network	Geen apparaten gevonden op dit netwerk
+On other networks	Op andere netwerken
+Don’t see your device?	Zie je je apparaat niet?
+What can I connect to?	Waarmee kan ik verbinden?
+Choose how to connect	Kies hoe je verbinding maakt
+Check your WiFi	Controleer je wifi
+Connect the devices you’re using to the same WiFi.	Verbind je apparaten met hetzelfde wifinetwerk.
+Play from another device	Speel iets af op een ander apparaat
+It will automatically appear here.	Het verschijnt hier dan vanzelf.
+Restart your speaker	Start je speaker opnieuw
+Or follow setup instructions if it’s a new device.	Of volg de installatie-instructies als het een nieuw apparaat is.
+Get Spotify Premium to listen	Neem Spotify Premium om te luisteren
+Install Spotify to listen	Installeer Spotify om te luisteren
+Can’t play this track	Dit nummer kan niet worden afgespeeld
+Update this device and the Spotify app	Werk dit apparaat en de Spotify-app bij
+Allow 'Turn On from Spotify' in Power Save Settings	Sta ‘Aanzetten via Spotify’ toe in de energie-instellingen
+This ad will end soon	Deze advertentie is zo voorbij
+DJ segment will end soon	Het DJ-stukje is zo voorbij
+Waking up...	Wakker maken...
+Connect to WiFi and wake device	Verbind met wifi en maak het apparaat wakker
+Not available for your account	Niet beschikbaar voor je account
+No longer works with Spotify	Werkt niet meer met Spotify
+Try restarting this device	Start dit apparaat eens opnieuw
+Sorry, we can’t connect to this device	Sorry, verbinden met dit apparaat lukt niet
+This device is restricted, please try again later.	Dit apparaat heeft beperkingen. Probeer het later nog eens.
+Not available while connected to this device	Niet beschikbaar zolang je met dit apparaat bent verbonden
+Continue on this computer	Verder luisteren op deze computer
+# Menus
+Add to playlist	Toevoegen aan playlist
+Add to other playlist	Toevoegen aan andere playlist
+Add to queue	Toevoegen aan wachtrij
+Remove from queue	Verwijderen uit wachtrij
+Add to Liked Songs	Toevoegen aan Gelikete nummers
+Remove from Liked Songs	Verwijderen uit Gelikete nummers
+Remove from your Liked Songs	Verwijderen uit je Gelikete nummers
+Save to your Liked Songs	Opslaan in je Gelikete nummers
+Add to Your Episodes	Toevoegen aan ‘Je afleveringen’
+Save to Your Episodes	Opslaan in ‘Je afleveringen’
+Remove from Your Episodes	Verwijderen uit ‘Je afleveringen’
+Add to Your Library	Toevoegen aan je bibliotheek
+Save to Your Library	Opslaan in je bibliotheek
+Remove from Your Library	Verwijderen uit je bibliotheek
+Save on Spotify	Opslaan op Spotify
+Remove from this playlist	Verwijderen uit deze playlist
+Remove from profile	Verwijderen uit profiel
+Remove from folders	Verwijderen uit mappen
+Remove suggestion	Suggestie verwijderen
+Move to folder	Verplaatsen naar map
+Add to folder	Toevoegen aan map
+Find a folder	Map zoeken
+Find a playlist	Playlist zoeken
+Follow	Volgen
+Unfollow	Ontvolgen
+Following	Volgend
+Block	Blokkeren
+Unblock	Deblokkeren
+Unhide	Weer tonen
+Hide in this playlist	Verbergen in deze playlist
+Hide in this album	Verbergen in dit album
+Go to artist	Naar artiest
+Go to album	Naar album
+Go to song radio	Naar nummerradio
+Go to artist radio	Naar artiestenradio
+View credits	Credits bekijken
+See Episode Description	Beschrijving van aflevering bekijken
+Add contribution note	Notitie bij bijdrage toevoegen
+Mark as finished	Markeren als beluisterd
+Mark as not started	Markeren als niet begonnen
+Include in your taste profile	Meenemen in je smaakprofiel
+Exclude from your taste profile	Niet meenemen in je smaakprofiel
+Don't play this artist	Deze artiest niet afspelen
+Allow to play this artist	Deze artiest weer afspelen
+Rate show	Show beoordelen
+Rate this audiobook	Dit luisterboek beoordelen
+Invite collaborators	Bijdragers uitnodigen
+Invite collaborators to {0}	Bijdragers uitnodigen voor {0}
+Show their activity	Activiteit tonen
+Hide their activity	Activiteit verbergen
+Turn on mix	Mix aanzetten
+Turn off mix	Mix uitzetten
+Make public	Openbaar maken
+Make private	Privé maken
+Edit details	Gegevens bewerken
+Edit profile	Profiel bewerken
+Copy link	Link kopiëren
+Copy Link	Link kopiëren
+Copy link to Song	Link naar nummer kopiëren
+Copy link to Episode	Link naar aflevering kopiëren
+Copy link to Album	Link naar album kopiëren
+Copy link to artist	Link naar artiest kopiëren
+Copy link to playlist	Link naar playlist kopiëren
+Copy link to Podcast	Link naar podcast kopiëren
+Copy link to Audiobook	Link naar luisterboek kopiëren
+Copy link to author	Link naar auteur kopiëren
+Copy link to profile	Link naar profiel kopiëren
+Copy Spotify URI	Spotify-URI kopiëren
+Embed track	Nummer insluiten
+Embed album	Album insluiten
+Embed artist	Artiest insluiten
+Embed playlist	Playlist insluiten
+Embed episode	Aflevering insluiten
+Embed show	Show insluiten
+Embed audiobook	Luisterboek insluiten
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Bij 100% past de breedte van de speler zich vanzelf aan aan mobiel en desktop.
+Start at	Begin bij
+Show code	Code tonen
+Preview	Voorbeeld
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Als je een Spotify-speler op je site insluit, ga je akkoord met {0} en {1}
+Spotify's Developer Terms	de ontwikkelaarsvoorwaarden van Spotify
+Spotify Platform Rules	de platformregels van Spotify
+# Messages
+Added to {0}	Toegevoegd aan {0}
+Added to Playlist	Toegevoegd aan playlist
+Added to Your Library	Toegevoegd aan je bibliotheek
+Added to queue	Toegevoegd aan wachtrij
+Removed from Your Episodes	Verwijderd uit ‘Je afleveringen’
+Removed from Liked Songs	Verwijderd uit Gelikete nummers
+Removed from Your Library	Verwijderd uit je bibliotheek
+You have blocked this account.	Je hebt dit account geblokkeerd.
+You have unblocked this account.	Je hebt dit account gedeblokkeerd.
+Added Smart Shuffle recommendations to Queue.	Aanbevelingen van Smart Shuffle toegevoegd aan wachtrij.
+Removed Smart Shuffle recommendations.	Aanbevelingen van Smart Shuffle verwijderd.
+Hidden in {0}.	Verborgen in {0}.
+The selected songs are still loading. Try again in a moment.	De gekozen nummers worden nog geladen. Probeer het zo nog eens.
+Hidden from {0}	Verborgen in {0}
+Removed. We won't recommend this song in this playlist.	Verwijderd. We raden dit nummer in deze playlist niet meer aan.
+Ok, we won’t play music from this artist again.	Oké, we spelen geen muziek van deze artiest meer af.
+You asked us not to play this artist.	Je wilt deze artiest niet horen.
+OK, your sleep timer is set.	Oké, je slaaptimer is ingesteld.
+Link copied to clipboard	Link gekopieerd naar klembord
+URI copied to clipboard	URI gekopieerd naar klembord
+Playlist has been made public.	De playlist is nu openbaar.
+Playlist has been made private.	De playlist is nu privé.
+This Mix is set to Custom order.	Deze mix heeft een eigen volgorde.
+Playlist has been mixed and reordered for smooth transitions	De playlist is gemixt en opnieuw geordend voor vloeiende overgangen
+Mix turned off for you	Mix is voor je uitgezet
+Heads up, transitions won't play on this device.	Let op: op dit apparaat hoor je geen overgangen.
+Video can’t be enabled when playlist is Mixed	Zolang de playlist gemixt is, kan video niet aan
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Afleveringen, luisterboeken en sommige nummers op Spotify kun je niet mixen. Kies iets anders.
+We're having trouble playing this transition. Please check your connection and try again.	Deze overgang kan niet worden afgespeeld. Controleer je verbinding en probeer het nog eens.
+We're having trouble saving this transition. Please check your connection and try again.	Deze overgang kan niet worden opgeslagen. Controleer je verbinding en probeer het nog eens.
+{0} was made, but not all songs could be added.	{0} is gemaakt, maar niet alle nummers konden worden toegevoegd.
+Couldn't duplicate this mix. Please try again.	Deze mix kon niet worden gedupliceerd. Probeer het nog eens.
+# Jam
+Start a Jam	Jam starten
+Guest	Gast
+Host	Host
+Join	Meedoen
+Join Jam	Meedoen met Jam
+Invite	Uitnodigen
+End	Stoppen
+{0}’s Jam	Jam van {0}
+Join {0}’s Jam	Meedoen met de Jam van {0}
+In this Jam	In deze Jam
+Listen with friends anywhere	Luister met vrienden, waar je ook bent
+Listen and add songs together in real time, from anywhere.	Luister samen en voeg samen nummers toe, live en waar je ook bent.
+Invite others to your Jam, and listen together from anywhere.	Nodig anderen uit voor je Jam en luister samen, waar je ook bent.
+Remove {0} from this Jam	{0} uit deze Jam verwijderen
+Remove all guests	Alle gasten verwijderen
+Are you sure you want to remove {0} from the Jam?	Weet je zeker dat je {0} uit de Jam wilt verwijderen?
+People in the Jam can see your username and profile picture.	Mensen in de Jam kunnen je gebruikersnaam en profielfoto zien.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Mensen in de Jam zien je gebruikersnaam, je profielfoto en nummers op basis van je smaakprofiel.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	In de Jam kun je nummers kiezen, aan de wachtrij toevoegen en van volgorde veranderen.
+You're now sharing control of {0}'s Jam	Je bedient de Jam van {0} nu mee
+End Jam	Jam beëindigen
+Leave Jam	Jam verlaten
+You'll no longer be listening together.	Jullie luisteren dan niet meer samen.
+You'll no longer be listening together, and your Queue will be cleared.	Jullie luisteren dan niet meer samen en je wachtrij wordt gewist.
+You're no longer listening together, and the Queue has been cleared.	Jullie luisteren niet meer samen en de wachtrij is gewist.
+Are you sure you want to end the Jam for everyone?	Weet je zeker dat je de Jam voor iedereen wilt beëindigen?
+Are you sure you want to leave the Jam?	Weet je zeker dat je de Jam wilt verlaten?
+The host has ended the Jam	De host heeft de Jam beëindigd
+This Jam is full	Deze Jam is vol
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Deze Jam heeft nu het maximale aantal luisteraars. Probeer het later nog eens of start je eigen Jam.
+Wait a moment and try again.	Wacht even en probeer het nog eens.
+Play from {0}’s speaker	Afspelen via de speaker van {0}
+Take over this speaker	Deze speaker overnemen
+Choose if you're joining remotely	Kies dit als je op afstand meedoet
+Choose if you're joining in person	Kies dit als je er zelf bij bent
+Auto-invite people nearby to a Jam	Mensen in de buurt automatisch uitnodigen voor een Jam
+Let others change what's playing	Anderen mogen wijzigen wat er speelt
+Let others change the volume	Anderen mogen het volume wijzigen
+You can start a Jam anytime by using the right-click menu.	Met een rechtermuisklik kun je altijd een Jam starten.
+Only the host can do this. You can right click on a track to add it to the queue.	Dat kan alleen de host. Klik met rechts op een nummer om het aan de wachtrij toe te voegen.
+You’ve left the Jam.	Je hebt de Jam verlaten.
+{0} ended the Jam	{0} heeft de Jam beëindigd
+Someone joined the Jam	Iemand doet mee met de Jam
+{0} joined your Jam	{0} doet mee met je Jam
+{0} others joined your Jam	{0} anderen doen mee met je Jam
+Someone left the Jam	Iemand heeft de Jam verlaten
+{0} left the Jam	{0} heeft de Jam verlaten
+{0} + {1} left the Jam	{0} en {1} hebben de Jam verlaten
+{0} + {1} others left your Jam	{0} en {1} anderen hebben je Jam verlaten
+Everyone can now control what's playing and add to the Queue.	Iedereen kan nu bepalen wat er speelt en dingen aan de wachtrij toevoegen.
+Only you can control what's playing now. Guests can still add to the Queue.	Alleen jij kunt nu bepalen wat er speelt. Gasten kunnen nog wel dingen aan de wachtrij toevoegen.
+You can now control what's playing and add to the Queue.	Je kunt nu bepalen wat er speelt en dingen aan de wachtrij toevoegen.
+Only the host can control what's playing now. You can still add to the Queue.	Alleen de host kan nu bepalen wat er speelt. Je kunt nog wel dingen aan de wachtrij toevoegen.
+Everyone on this speaker can now change its volume.	Iedereen op deze speaker kan nu het volume wijzigen.
+Only you can change the speaker volume for this session.	In deze Jam kun alleen jij het volume van de speaker wijzigen.
+Only the host can change the speaker volume.	Alleen de host kan het volume van de speaker wijzigen.
+# Questions and forms
+Delete from Your Library?	Verwijderen uit je bibliotheek?
+This will delete {0} from Your Library.	Hiermee verwijder je {0} uit je bibliotheek.
+Do you really want to delete this folder and all playlists inside?	Wil je deze map en alle playlists erin echt verwijderen?
+Remove from Your Library?	Verwijderen uit je bibliotheek?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen deze playlist uit je bibliotheek, maar je kunt hem op Spotify nog wel opzoeken.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen dit album uit je bibliotheek, maar je kunt het op Spotify nog wel opzoeken.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen deze artiest uit je bibliotheek, maar je kunt de artiest op Spotify nog wel opzoeken.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen deze show uit je bibliotheek, maar je kunt hem op Spotify nog wel opzoeken.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen deze auteur uit je bibliotheek, maar je kunt de auteur op Spotify nog wel opzoeken.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen dit luisterboek uit je bibliotheek, maar je kunt het op Spotify nog wel opzoeken.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	We verwijderen dit uit je bibliotheek, maar je kunt het op Spotify nog wel opzoeken.
+Clear cache	Cache wissen
+Clear cache?	Cache wissen?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Nummers en afbeeldingen die gravify op dit apparaat bewaart, worden verwijderd. Ze worden opnieuw geladen als je ze nodig hebt.
+Block {0}?	{0} blokkeren?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} kan je profiel en je luisteractiviteit dan niet meer zien en je niet meer volgen.
+This contains explicit content	Dit bevat expliciete content
+To play it, go to Settings and allow explicit content.	Sta expliciete content toe in de instellingen om dit af te spelen.
+This episode is for subscribers only	Deze aflevering is alleen voor abonnees
+Go to Settings	Naar instellingen
+Go to settings	Naar instellingen
+Make '{0}' private?	‘{0}’ privé maken?
+Only you and people you invite will be able to view your playlist.	Alleen jij en mensen die je uitnodigt, kunnen je playlist dan bekijken.
+Folder name is required	De map heeft een naam nodig
+Folder name can't be longer than 100 characters.	De naam van de map mag niet langer zijn dan 100 tekens.
+HTML isn't supported in playlist description.	HTML werkt niet in de beschrijving van een playlist.
+Playlist name is required.	De playlist heeft een naam nodig.
+Playlist name can't be longer than 100 characters.	De naam van de playlist mag niet langer zijn dan 100 tekens.
+Description can't be longer than 300 characters.	De beschrijving mag niet langer zijn dan 300 tekens.
+Line breaks aren't supported in the description.	Nieuwe regels werken niet in de beschrijving.
+Image too large. Please select an image below 10MB.	De afbeelding is te groot. Kies er een van minder dan 10 MB.
+Image too small. Images must be at least 300x300.	De afbeelding is te klein. Die moet minstens 300 x 300 pixels zijn.
+Image too big. Size must be less than 10000 by 10000 pixels.	De afbeelding is te groot. Die moet kleiner zijn dan 10.000 x 10.000 pixels.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Dit bestand wordt niet ondersteund. Kies een JPG- of PNG-bestand.
+Failed to upload image. Please try again.	De afbeelding kon niet worden geüpload. Probeer het nog eens.
+Press save to keep changes you've made.	Klik op ‘Opslaan’ om je wijzigingen te bewaren.
+No internet connection found. Changes to description and image will not be saved.	Geen internetverbinding gevonden. Wijzigingen in beschrijving en afbeelding worden niet opgeslagen.
+Add a name	Naam toevoegen
+Add an optional description	Beschrijving toevoegen (hoeft niet)
+Description	Beschrijving
+Choose photo	Foto kiezen
+Change photo	Foto wijzigen
+Remove photo	Foto verwijderen
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Als je doorgaat, geef je Spotify toegang tot de afbeelding die je uploadt. Zorg dat je het recht hebt om de afbeelding te uploaden.
+Profile details	Profielgegevens
+Add a display name	Weergavenaam toevoegen
+Display name is required.	Je hebt een weergavenaam nodig.
+Failed to save profile changes. Please try again.	De wijzigingen in je profiel konden niet worden opgeslagen. Probeer het nog eens.
+Discard changes?	Wijzigingen weggooien?
+Discard	Weggooien
+Keep editing	Verder bewerken
+Keyboard Shortcuts	Sneltoetsen
+Sources	Bronnen
+Report error	Fout melden
+# Mixing
+Mix	Mix
+Turn on mixing	Mix aanzetten
+Turn off mixing	Mix uitzetten
+Turn on Mix	Mix aanzetten
+Duplicate Mix	Mix dupliceren
+Shuffle anyway	Toch shuffelen
+Turn off shuffle	Shuffle uitzetten
+Mixing this playlist will change the track order and turn off video	Als je deze playlist mixt, verandert de volgorde van de nummers en gaat video uit
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Zolang Mix aan is, heeft deze playlist een eigen volgorde en worden er geen video’s afgespeeld
+Mixing this playlist will turn off video	Als je deze playlist mixt, gaat video uit
+This playlist won’t play videos while Mix is on	Zolang Mix aan is, speelt deze playlist geen video’s af
+Mixing will change your current sort order	Mixen verandert hoe je playlist is gesorteerd
+If you continue and mix this playlist, your sort order will be changed to custom order.	Als je doorgaat en deze playlist mixt, wordt de sortering ‘Eigen volgorde’.
+Disconnect from {0} if you would like to edit this transition.	Verbreek de verbinding met {0} als je deze overgang wilt bewerken.
+You can't edit the transitions in this playlist	Je kunt de overgangen in deze playlist niet bewerken
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Dupliceer deze mix of tik op ‘Mix’ bij je eigen playlists om zelf overgangen te proberen
+Editing transitions is coming to desktop soon	Binnenkort kun je overgangen ook op je computer bewerken
+To make changes, you can use the Spotify mobile app.	Wijzigen kan in de mobiele app van Spotify.
+Only the playlist creator can edit transitions	Alleen de maker van de playlist kan overgangen bewerken
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Tik in de mobiele app op ‘Mix’ bij je eigen playlist om zelf overgangen te proberen.
+Mixed playlists sound better in order	Gemixte playlists klinken beter op volgorde
+Some transitions may not play while in Shuffle.	Met shuffle aan hoor je sommige overgangen misschien niet.
+If you turn Mix off now, you'll lose your changes.	Als je Mix nu uitzet, ben je je wijzigingen kwijt.
+If you go back now, you'll lose your changes.	Als je nu teruggaat, ben je je wijzigingen kwijt.
+Select a transition to edit.	Kies een overgang om te bewerken.
+Edit transition	Overgang bewerken
+Play transition	Overgang afspelen
+No transition	Geen overgang
+Wave	Golf
+Melt	Smelten
+Fade	Fade
+Rise	Stijging
+Slam	Harde cut
+Dissolve	Oplossen
+Surge	Stuwing
+Afterglow	Nagloed
+Bass Swap Filter Out	Baswissel, filter out
+Bass Swap Echo	Baswissel met echo
+Bass And Mid Swap	Bas- en middenwissel
+Filter Fade Out	Filterfade-out
+Filter Fade In	Filterfade-in
+Filter Fade In Out	Filterfade-in en -out
+Reverb Cut	Reverb en cut
+Riser Cut	Riser en cut
+Reverb Riser Cut	Reverb, riser en cut
+Echo Cut	Echo en cut
+Bass Swap At End	Baswissel aan het eind
+Bass Swap Low Pass Filter Out	Baswissel, laagdoorlaat out
+Low Pass Filter Fade In Out	Laagdoorlaatfade-in en -out
+Previous transition	Vorige overgang
+Next transition	Volgende overgang
+Outgoing	Uitgaand
+Incoming	Inkomend
+Outgoing track position	Positie in uitgaand nummer
+Incoming track position	Positie in inkomend nummer
+Beatmatching	Beatmatching
+Beatmatch unavailable	Beatmatching niet beschikbaar
+Length	Lengte
+{0} bar	{0} maat
+{0} bars	{0} maten
+Ingredients	Ingrediënten
+EQ	EQ
+Effects	Effecten
+Looping	Loops
+Customise	Aanpassen
+Vol out	Vol. out
+Vol in	Vol. in
+Filter out	Filter out
+Filter in	Filter in
+EQ out	EQ out
+EQ in	EQ in
+Center cut	Cut in het midden
+Slow in fast out	Langzaam erin, snel eruit
+Fast in slow out	Snel erin, langzaam eruit
+Fade in fade out	Fade-in, fade-out
+Smooth crossfade	Vloeiende crossfade
+Overlap	Overlap
+Switcheroo	Omwisseling
+Fade in cut out	Fade-in, cut out
+Cut in fade out	Cut in, fade-out
+Fade in fast out	Fade-in, snel eruit
+3-band fade	3-bandsfade
+Bass fade in	Basfade-in
+Bass crossfade	Bascrossfade
+Center bass swap	Baswissel in het midden
+Bass and mid swap	Bas- en middenwissel
+Mid swap	Middenwissel
+Hi swap	Hogetonenwissel
+End bass swap	Baswissel aan het eind
+Start bass swap	Baswissel aan het begin
+Quick bass cut	Korte bas-cut
+Long bass cut	Lange bas-cut
+Start fade out	Fade-out aan het begin
+Bass fade out	Basfade-out
+Echo	Echo
+Reverb	Reverb
+Riser	Riser
+Reverb Riser	Reverb en riser
+High pass filter in	Hoogdoorlaat in
+High pass filter out	Hoogdoorlaat out
+High pass filter in high pass filter out	Hoogdoorlaat in, hoogdoorlaat out
+Echo At End	Echo aan het eind
+Low pass filter in	Laagdoorlaat in
+Low pass filter out	Laagdoorlaat out
+Low pass filter in low pass filter out	Laagdoorlaat in, laagdoorlaat out
+High pass filter in low pass filter out	Hoogdoorlaat in, laagdoorlaat out
+Low pass filter in high pass filter out	Laagdoorlaat in, hoogdoorlaat out
+High-pass filter half out	Hoogdoorlaat, half eruit
+Noise out end	Ruis aan het eind
+Reverb out center	Reverb out in het midden
+Reverb cut end	Reverb en cut aan het eind
+Reverb out end	Reverb out aan het eind
+Echo ½ cut end	Echo ½ en cut aan het eind
+Echo ½ out end	Echo ½ out aan het eind
+Echo ¾ cut end	Echo ¾ en cut aan het eind
+Echo ¾ out end	Echo ¾ out aan het eind
+Delay ½ cut end	Delay ½ en cut aan het eind
+Delay ¾ cut end	Delay ¾ en cut aan het eind
+Echo 1 cut end	Echo 1 en cut aan het eind
+Echo 1 out end	Echo 1 out aan het eind
+1 beat loop	Loop van 1 beat
+2 beat loop	Loop van 2 beats
+4 beat loop	Loop van 4 beats
+8 beat loop	Loop van 8 beats
+16 beat loop	Loop van 16 beats
+Loop halving	Halverende loop
+Sine	Sinus
+Triangle	Driehoek
+Ramp up	Oplopend
+Ramp down	Aflopend
+Square	Blok
+BPM	BPM
+Waveform	Golfvorm
+Key	Toonsoort
+Camelot key	Camelot-toonsoort
+Standard key notation	Gewone toonsoortnamen
+# Pages
+Popular	Populair
+Popular releases	Populaire releases
+Singles and EPs	Singles en EP’s
+Compilations	Compilaties
+Discography	Discografie
+See discography	Discografie bekijken
+Latest Release	Nieuwste release
+Latest releases	Nieuwste releases
+Latest episodes	Nieuwste afleveringen
+Filter in latest episodes	Nieuwste afleveringen filteren
+Artist pick	Keuze van de artiest
+Artist Playlists	Playlists van de artiest
+Artist badges	Badges van de artiest
+Artist details	Gegevens van de artiest
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Deze artiest heeft genoeg actieve fans om in aanmerking te komen en voldoet aan de eisen van Spotify voor echte profielen. {0}
+Monthly Listeners	Maandelijkse luisteraars
+Verified Artist	Geverifieerde artiest
+Verified by Spotify	Geverifieerd door Spotify
+On Tour	Op tournee
+Merch	Merch
+Posted By {0}	Geplaatst door {0}
+You Liked	Door jou geliket
+Liked Songs by {0}	Gelikete nummers van {0}
+Liked releases	Gelikete releases
+Liked releases by {0}	Gelikete releases van {0}
+Fans also like	Ook leuk voor fans
+Featuring {0}	Met {0}
+Appears on	Te horen op
+Discovered on	Ontdekt via
+Watch more from {0}	Meer video’s van {0}
+More by {0}	Meer van {0}
+Upcoming Album	Nieuw album op komst
+Upcoming Single	Nieuwe single op komst
+Upcoming EP	Nieuwe EP op komst
+Release countdown	Aftellen naar release
+Releases on {0}	Verschijnt op {0}
+Go to audiobook	Naar luisterboek
+Pre-save	Vooraf opslaan
+Pre-saved	Vooraf opgeslagen
+Tracklist preview	Voorproefje van de nummers
+Listen now	Nu luisteren
+View all upcoming concerts ({0})	Alle komende concerten bekijken ({0})
+Concerts near {0}	Concerten in de buurt van {0}
+Other concerts	Andere concerten
+Change location	Locatie wijzigen
+Share concert list	Concertlijst delen
+No upcoming events.	Geen komende evenementen.
+No upcoming events near this location.	Geen komende evenementen in de buurt van deze locatie.
+Browse all events	Door alle evenementen bladeren
+Find more concerts near you	Zoek meer concerten bij jou in de buurt
+Find nearby concerts	Zoek concerten in de buurt
+View event	Evenement bekijken
+We couldn't find the concert you're looking for.	We hebben het concert dat je zoekt niet gevonden.
+Narrated By {0}	Voorgelezen door {0}
+About	Info
+Save episodes to this playlist by tapping the plus icon.	Tik op het plusje om afleveringen in deze playlist op te slaan.
+Find podcasts	Podcasts zoeken
+Listen to local files	Luister naar lokale bestanden
+Add a source or turn off local files in Settings.	Voeg een bron toe of zet lokale bestanden uit in de instellingen.
+Episode Description	Beschrijving van aflevering
+Transcript	Transcript
+Transcript provided by the creator.	Transcript aangeleverd door de maker.
+This transcript was generated automatically. Its accuracy may vary.	Dit transcript is automatisch gemaakt. Er kunnen fouten in zitten.
+See all episodes	Alle afleveringen bekijken
+You're all caught up	Je bent helemaal bij
+There are no more new releases from artists you follow.	Er zijn geen nieuwe releases meer van artiesten die je volgt.
+There are no more new releases from creators you follow.	Er zijn geen nieuwe releases meer van makers die je volgt.
+New episode	Nieuwe aflevering
+Songs you like will appear here	Hier komen de nummers die je liket
+Save songs by tapping the heart icon.	Tik op het hartje om nummers op te slaan.
+Find songs	Nummers zoeken
+Couldn't load the lyrics for this song. Try again later.	De songtekst van dit nummer kon niet worden geladen. Probeer het later nog eens.
+Looks like we don't have the lyrics for this song.	Zo te zien hebben we geen songtekst voor dit nummer.
+These lyrics aren't synced to the song yet.	Deze songtekst loopt nog niet gelijk met het nummer.
+Lyrics provided by {0}	Songtekst aangeleverd door {0}
+Sync	Sync
+Explore {0}	{0} ontdekken
+Your Updates	Je updates
+Public Playlist	Openbare playlist
+Private Playlist	Privéplaylist
+Public Playlists	Openbare playlists
+It's pretty quiet here	Het is hier nogal stil
+Name & details	Naam en gegevens
+Find more	Meer zoeken
+Let's find something for your playlist	Laten we iets zoeken voor je playlist
+Search for songs or episodes	Zoek nummers of afleveringen
+Recommended	Aanbevolen
+Based on your listening	Op basis van waar je naar luistert
+Based on what's in this playlist	Op basis van wat er in deze playlist staat
+Followers	Volgers
+(Follows you)	(Volgt jou)
+No recent activity.	Geen recente activiteit.
+Only visible to you	Alleen zichtbaar voor jou
+Top artists this month	Topartiesten deze maand
+Top tracks this month	Topnummers deze maand
+Newest to Oldest	Nieuwste eerst
+Oldest to Newest	Oudste eerst
+All Episodes	Alle afleveringen
+In Progress	Mee bezig
+In progress	Mee bezig
+Unplayed	Niet beluisterd
+Played	Beluisterd
+No ratings	Geen beoordelingen
+Sample	Fragment
+Trailer	Trailer
+You haven't followed any podcasts yet.	Je volgt nog geen podcasts.
+Follow your favorites to stay up to date.	Volg je favorieten om niets te missen.
+No episodes available	Geen afleveringen beschikbaar
+Try adjusting your filters or follow more podcasts.	Pas je filters aan of volg meer podcasts.
+Browse podcasts	Door podcasts bladeren
+Collapse {0}	{0} inklappen
+Expand {0}	{0} uitklappen
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Op zoek naar het nieuwste van makers die je volgt? Kijk op de startpagina bij Muziek of Podcasts
+The latest releases from artists, podcasts, and shows you follow.	De nieuwste releases van artiesten, podcasts en shows die je volgt.
+We don't have any updates for you yet	We hebben nog geen updates voor je
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Als er nieuws is, zie je het hier. Volg je favoriete artiesten en podcasts om ook daarvan op de hoogte te blijven.
+Nothing new in music	Niets nieuws bij muziek
+Follow your favorite artists and we'll keep you updated on them.	Volg je favoriete artiesten, dan houden we je op de hoogte.
+Nothing new in podcasts	Niets nieuws bij podcasts
+Follow your favorite podcasts and we'll keep you updated on them.	Volg je favoriete podcasts, dan houden we je op de hoogte.
+Let friends and followers on Spotify see what you're listening to.	Laat vrienden en volgers op Spotify zien waar je naar luistert.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Zet ‘Luisteractiviteit’ aan in de instellingen. Je kunt dit altijd weer uitzetten.
+Watch this space for news on your followers, playlists, events and more.	Hier lees je nieuws over je volgers, playlists, evenementen en meer.
+# Signing in
+Log in to gravify	Inloggen bij gravify
+Use your Spotify account to continue.	Gebruik je Spotify-account om door te gaan.
+Continue to Spotify	Doorgaan naar Spotify
+Check your code	Controleer je code
+Opening your browser…	Je browser wordt geopend…
+Open browser again	Browser opnieuw openen
+Make sure this code matches the one in your browser before you approve.	Controleer of deze code gelijk is aan die in je browser voordat je akkoord gaat.
+This code expired. Try again to get a new one.	Deze code is verlopen. Probeer het nog eens voor een nieuwe.
+You declined the login in your browser.	Je hebt het inloggen in je browser geweigerd.
+We couldn’t log you in. Please try again.	We konden je niet inloggen. Probeer het nog eens.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Je sleutelhanger is niet beschikbaar, dus gravify kon je sessie niet veilig opslaan. Ontgrendel je sleutelhanger en probeer het nog eens.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Er is geen sleutelbos (Secret Service) op dit systeem beschikbaar, dus gravify kon je sessie niet veilig opslaan. Start of ontgrendel een sleutelbosdienst en probeer het nog eens.
+# Extensions
+Extensions	Extensies
+New extension	Nieuwe extensie
+No extensions installed	Geen extensies geïnstalleerd
+Install an extension from a folder or create your own.	Installeer een extensie vanuit een map of maak er zelf een.
+Open folder	Map openen
+Read your playback and queue	Lezen wat er speelt en in je wachtrij staat
+Control playback, volume and queue	Afspelen, volume en wachtrij bedienen
+Add menu items and read items you select	Menu-items toevoegen en lezen wat je selecteert
+Show notifications	Meldingen tonen
+Add commands, buttons and shortcuts	Opdrachten, knoppen en sneltoetsen toevoegen
+Display pages and receive your input	Pagina’s tonen en je invoer ontvangen
+Change interface colors	Kleuren van de app wijzigen
+Store data on this computer	Gegevens op deze computer opslaan
+No permissions requested.	Geen machtigingen gevraagd.
+Only allow extensions you trust.	Sta alleen extensies toe die je vertrouwt.
+Allow this extension?	Deze extensie toestaan?
+Folder, manifest.json or main script	Map, manifest.json of hoofdscript
+Paste a local path	Plak een lokaal pad
+gravify runs the files in this folder and reloads changes.	gravify voert de bestanden in deze map uit en laadt wijzigingen opnieuw.
+Install an extension	Extensie installeren
+Remove extension?	Extensie verwijderen?
+This stops the extension and keeps its source files.	De extensie stopt, maar de bronbestanden blijven staan.
+This extension is disabled or unavailable.	Deze extensie is uitgezet of niet beschikbaar.
+The extension service stopped.	De extensieservice is gestopt.
+Granted permissions · {0}	Verleende machtigingen · {0}
+Send and receive data over HTTPS with {0}	Via HTTPS gegevens uitwisselen met {0}
+The extension folder, manifest or script is invalid.	De map, het manifest of het script van de extensie is ongeldig.
+Couldn't save the extension settings.	De instellingen van de extensie konden niet worden opgeslagen.
+Some playback commands were ignored because the extension sent too many.	De extensie stuurde te veel afspeelopdrachten. Een deel is genegeerd.
+Remove an extension before installing another.	Verwijder eerst een extensie voordat je een nieuwe installeert.
+An extension with this ID is already installed.	Er is al een extensie met deze ID geïnstalleerd.
+Couldn't watch the extension folder.	De map van de extensie kon niet in de gaten worden gehouden.
+Couldn't open the folder.	De map kon niet worden geopend.
+The extension isn't responding.	De extensie reageert niet.
+Stopped because the extension took too long.	Gestopt omdat de extensie er te lang over deed.
+Stopped because the extension sent too many messages.	Gestopt omdat de extensie te veel berichten stuurde.
+Stopped because the extension used too much memory.	Gestopt omdat de extensie te veel geheugen gebruikte.
+New permissions required.	Nieuwe machtigingen nodig.
+Stopped because the script couldn't load.	Gestopt omdat het script niet kon worden geladen.
+Stopped because the extension crashed.	Gestopt omdat de extensie is vastgelopen.
+An extension action failed.	Een actie van de extensie is mislukt.
+Couldn't reach the extension service. Try again.	De extensieservice is niet bereikbaar. Probeer het nog eens.
+# About, updates, native windows
+About gravify	Over gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	De licentie heeft een uitzondering voor één module, zie de licenties van derden.
+Version {0}	Versie {0}
+Copy version	Versie kopiëren
+Press {0} {1} or {2} to toggle this modal.	Druk op {0} {1} of {2} om dit venster te openen of te sluiten.
+gravify is not affiliated with or endorsed by Spotify.	gravify hoort niet bij Spotify en wordt niet door Spotify ondersteund.
+An update is ready.	Er staat een update klaar.
+A newer version is available.	Er is een nieuwere versie.
+Restart to install update	Herstarten om bij te werken
+Update gravify now	gravify nu bijwerken
+Third-party licenses	Licenties van derden
+Support on Patreon	Steun op Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Dit bestand kan geen pictogram zijn. Kies een PNG- of ICO-bestand.
+Choose a folder	Kies een map
+Choose an icon	Kies een pictogram
+Choose a picture	Kies een afbeelding
+Icons and PNG files	Pictogrammen en PNG-bestanden
+Image files	Afbeeldingen
+All files	Alle bestanden
+Hardware Acceleration	Hardwareversnelling
+&Minimize to Tray	&Minimaliseren naar systeemvak
+&Show gravify	gravify &tonen
+&Open Miniplayer	Minispeler &openen
+Disable &Hardware Acceleration and Restart	&Hardwareversnelling uitzetten en opnieuw starten
+Enable &Hardware Acceleration and Restart	&Hardwareversnelling aanzetten en opnieuw starten
+&Reload	Opnieuw &laden
+Reset &App Data and Restart	&Appgegevens wissen en opnieuw starten
+&Troubleshooting	&Problemen oplossen
+E&xit	A&fsluiten
+# The menu of the window
+File	Bestand
+View	Weergave
+Playback	Afspelen
+Help	Help
+New Playlist	Nieuwe playlist
+New Playlist Folder	Nieuwe playlistmap
+Private Session	Privésessie
+Private session	Privésessie
+Offline Mode	Offlinemodus
+Log Out	Uitloggen
+Log out	Uitloggen
+Exit	Afsluiten
+Cut	Knippen
+Paste	Plakken
+Select All	Alles selecteren
+Select all	Alles selecteren
+Preferences...	Voorkeuren...
+Preferences	Voorkeuren
+Zoom In	Inzoomen
+Zoom Out	Uitzoomen
+Reset Zoom	Zoom herstellen
+Seek Forward	Vooruitspoelen
+Seek Backward	Terugspoelen
+Volume Up	Volume omhoog
+Volume Down	Volume omlaag
+Shuffle	Shuffle
+Repeat	Herhalen
+Spotify Help	Spotify Help
+Spotify Community	Spotify Community
+Your Account	Je account
+Third-party Software	Software van derden
+Troubleshooting	Problemen oplossen
+Report Issue...	Probleem melden...
+Disable Hardware Acceleration and Restart	Hardwareversnelling uitzetten en opnieuw starten
+Enable Hardware Acceleration and Restart	Hardwareversnelling aanzetten en opnieuw starten
+Reset App Data and Restart	Appgegevens wissen en opnieuw starten
+Account	Account
+Support	Support
+# Keyboard shortcuts
+Basic	Algemeen
+Navigation	Navigatie
+Layout	Indeling
+Create new playlist	Nieuwe playlist maken
+Create new folder	Nieuwe map maken
+Open context menu	Contextmenu openen
+Open Quick Search	Snel zoeken openen
+Play / Pause	Afspelen / pauzeren
+Like	Liken
+Skip to next	Naar volgende
+Skip to previous	Naar vorige
+Seek backward	Terugspoelen
+Seek forward	Vooruitspoelen
+Raise volume	Volume omhoog
+Lower volume	Volume omlaag
+Decrease playback speed	Langzamer afspelen
+Increase playback speed	Sneller afspelen
+Back in history	Terug in geschiedenis
+Forward in history	Vooruit in geschiedenis
+Liked songs	Gelikete nummers
+Made for you	Voor jou gemaakt
+New releases	Nieuwe releases
+Charts	Hitlijsten
+Your playlists	Je playlists
+Your podcasts	Je podcasts
+Your artists	Je artiesten
+Your albums	Je albums
+Your audiobooks	Je luisterboeken
+Your authors	Je auteurs
+Events	Evenementen
+Toggle left sidebar	Linkerzijbalk tonen/verbergen
+Decrease left sidebar width	Linkerzijbalk smaller maken
+Increase left sidebar width	Linkerzijbalk breder maken
+Toggle right sidebar	Rechterzijbalk tonen/verbergen
+Decrease right sidebar width	Rechterzijbalk smaller maken
+Increase right sidebar width	Rechterzijbalk breder maken
+Toggle subtitles	Ondertiteling aan/uit
+# Settings: sections and rows in the order of the page
+Search settings	Zoeken in instellingen
+Restart App	App opnieuw starten
+Login methods	Inlogmethoden
+Manage how you log in to Spotify.	Bepaal hoe je inlogt bij Spotify.
+Display preferences	Weergave
+App language	Taal van de app
+Zoom level	Zoomniveau
+Adjust the size of text and elements.	Pas de grootte van tekst en elementen aan.
+You can also zoom in or out by pressing {0} or {1}.	Je kunt ook in- en uitzoomen met {0} of {1}.
+Reduce motion	Minder beweging
+Pages, menus and covers change without moving, and clips do not play.	Pagina’s, menu’s en hoezen wisselen zonder beweging en clips worden niet afgespeeld.
+Compact library	Compacte bibliotheek
+Use a compact library layout.	Toon je bibliotheek in een compacte indeling.
+Show the now playing view when you click play.	Open de weergave ‘Speelt nu’ als je op ‘Afspelen’ klikt.
+Notification on song change	Melding bij nieuw nummer
+Show a desktop notification when the track changes.	Toon een bureaubladmelding als er een nieuw nummer begint.
+Enable notifications in your system settings to receive desktop notifications when track changes	Zet meldingen aan in je systeeminstellingen om een melding te krijgen bij elk nieuw nummer
+Notifications settings	Meldingsinstellingen
+Media overlay	Media-overlay
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Toon op het bureaublad wat er speelt als je de mediatoetsen gebruikt.
+See what your friends are playing	Zie waar je vrienden naar luisteren
+Enable keyboard shortcuts in context menus	Sneltoetsen tonen in contextmenu’s
+Audio output	Geluidsuitvoer
+Device	Apparaat
+System default	Systeemstandaard
+Enable exclusive mode	Exclusieve modus aanzetten
+Give gravify exclusive access to your audio device for bit-perfect playback.	Alleen gravify gebruikt dan je audioapparaat, voor bit-perfecte weergave.
+While on, some content may not play and other apps won’t be able to play audio.	Zolang dit aan is, werkt sommige content misschien niet en hebben andere apps geen geluid.
+Set gravify to maximum volume	Zet gravify op maximaal volume
+Keeps the gravify volume at maximum to control the volume on an external device.	Houdt gravify op maximaal volume, zodat je het volume op een extern apparaat kunt regelen.
+Streaming quality	Streamingkwaliteit
+Quality changes on next track	De kwaliteit verandert bij het volgende nummer
+Automatic	Automatisch
+Low	Laag
+High	Hoog
+Very high	Zeer hoog
+Auto-adjust quality	Kwaliteit automatisch aanpassen
+Recommended setting: On	Aanbevolen instelling: Aan
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	We passen de geluidskwaliteit aan als je internet traag is. Als je dit uitzet, kan het geluid haperen.
+Volume controls	Volumeregeling
+Volume normalisation	Volume normaliseren
+Set the same volume level across everything you play.	Speel alles even hard af.
+Volume level	Volumeniveau
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Kies een niveau dat past bij waar je bent. ‘Hard’ kan de geluidskwaliteit verlagen.
+Quiet	Zacht
+Loud	Hard
+Equalizer	Equalizer
+Presets	Presets
+Save preset	Preset opslaan
+Delete preset	Preset verwijderen
+Enter preset name	Geef de preset een naam
+A preset with this name already exists	Er is al een preset met deze naam
+Flat	Vlak
+Acoustic	Akoestisch
+Bass booster	Meer bas
+Bass reducer	Minder bas
+Classical	Klassiek
+Dance	Dance
+Deep	Deep
+Electronic	Elektronisch
+HipHop	HipHop
+Jazz	Jazz
+Latin	Latin
+Loudness	Loudness
+Lounge	Lounge
+Piano	Piano
+Pop	Pop
+RnB	RnB
+Rock	Rock
+Small speakers	Kleine speakers
+Spoken word	Gesproken woord
+Treble booster	Meer hoge tonen
+Treble reducer	Minder hoge tonen
+Vocal booster	Meer stem
+Library preferences	Bibliotheek
+Local audio files	Lokale audiobestanden
+Show local audio files in library.	Toon lokale audiobestanden in je bibliotheek.
+Show songs from	Nummers tonen uit
+Add a source	Bron toevoegen
+Import	Importeren
+Import library	Bibliotheek importeren
+Import music from other apps	Importeer muziek uit andere apps
+Content preferences	Content
+Allow explicit content	Expliciete content toestaan
+Explicit content (labeled with the {0} tag) is playable.	Expliciete content (met het label {0}) kan worden afgespeeld.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Als dit uit is, worden expliciete muziek en podcasts overgeslagen en expliciete luisterboeken (waar beschikbaar) verborgen.
+It may take some time for your experience to update.	Het kan even duren voordat je de wijziging ziet.
+Video and Canvas	Video en Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Korte beelden die zich herhalen terwijl een nummer speelt.
+Other videos	Andere video’s
+Clips that play on Home when you point at a card or watch the feed.	Clips op de startpagina als je een kaart aanwijst of de feed bekijkt.
+Profile visibility	Zichtbaarheid van profiel
+Recently played artists	Onlangs afgespeelde artiesten
+Let others see artists you’ve recently listened to on your profile.	Anderen zien op je profiel naar welke artiesten je onlangs hebt geluisterd.
+Followers and following	Volgers en volgend
+Let others see who follows you and who you follow on your profile.	Anderen zien op je profiel wie jou volgt en wie jij volgt.
+Default playlist visibility	Zichtbaarheid van nieuwe playlists
+New playlists you create will be visible on your profile by default.	Nieuwe playlists die je maakt, zijn standaard zichtbaar op je profiel.
+This only applies to playlists you create after changing this setting.	Dit geldt alleen voor playlists die je na deze wijziging maakt.
+Let others see the playlists you’ve added to your profile.	Anderen zien de playlists die je aan je profiel hebt toegevoegd.
+Account privacy	Accountprivacy
+ on the Account Privacy page on the web.	 op de pagina ‘Accountprivacy’ op het web.
+Listening visibility	Zichtbaarheid bij het luisteren
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Verbergt je luisteractiviteit tijdelijk overal en stopt na 6 uur.
+Listening activity	Luisteractiviteit
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Mensen op Spotify zien naar welke muziek je luistert en hoe goed jullie smaak bij elkaar past, en kunnen vragen om een Jam.
+Who can view your activity	Wie je activiteit kan zien
+All followers	Alle volgers
+People you choose	Mensen die je kiest
+People you choose ({0})	Mensen die je kiest ({0})
+Anyone who follows you can see your activity	Iedereen die je volgt, kan je activiteit zien
+Use the mobile app to change who can see your activity and compare tastes	Wie je activiteit kan zien en smaken kan vergelijken, wijzig je in de mobiele app
+Connected apps	Verbonden apps
+Manage third-party apps with access to your listening data.	Beheer apps van derden die bij je luistergegevens kunnen.
+Listening controls	Afspelen
+Autoplay	Autoplay
+Similar content will play when what you're listening to ends.	Als je klaar bent met luisteren, gaat vergelijkbare muziek verder.
+Mono audio	Mono-audio
+Left and right speakers play the same audio.	De linker- en rechterspeaker spelen hetzelfde geluid.
+Pick your preferred Shuffle style.	Kies hoe je wilt shuffelen.
+Fewer repeats	Minder herhaling
+Standard	Standaard
+Include Smart Shuffle in play modes	Smart Shuffle opnemen in afspeelmodi
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Als je dit uitzet, verdwijnt Smart Shuffle. Andere modi, zoals ‘Op volgorde afspelen’ en ‘Shuffle’, blijven gewoon werken.
+Track transitions	Overgangen tussen nummers
+Gapless playback	Naadloos afspelen
+Removes any gaps or pauses that may occur in between tracks.	Haalt stiltes en pauzes tussen nummers weg.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Sta naadloze overgangen tussen nummers in bepaalde playlists toe.
+Crossfade	Crossfade
+Adjust the length of fading and overlap in between tracks.	Stel in hoelang nummers in elkaar overlopen.
+Crossfade duration	Duur van crossfade
+Startup and window behaviour	Opstarten en venster
+Open gravify automatically after you log into the computer	gravify vanzelf openen als je inlogt op de computer
+Minimized	Geminimaliseerd
+Close button should minimize the gravify window	Sluitknop minimaliseert het venster van gravify
+Open spotify: links with gravify	spotify:-links openen met gravify
+Links on web pages and in other apps open here.	Links op websites en in andere apps gaan hier open.
+Compatibility	Compatibiliteit
+Hardware acceleration	Hardwareversnelling
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Gebruik de grafische processor van je computer voor vloeiender beeld. Zet dit uit als je problemen met het beeld hebt.
+Changes will be applied after restarting the app	Wijzigingen gaan in als je de app opnieuw start
+Storage	Opslag
+Cache:	Cache:
+Temporary files that gravify stores for a faster experience on slow networks.	Tijdelijke bestanden die gravify bewaart, zodat alles sneller gaat op trage netwerken.
+Cache location	Locatie van cache
+Cache size	Grootte van cache
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Nummers mogen zoveel ruimte innemen, afbeeldingen tot 256 MB extra. Wat het langst niet is gebruikt, gaat als eerste weg.
+Proxy settings	Proxy-instellingen
+Proxy type	Type proxy
+Host Port Username Password	Host Poort Gebruikersnaam Wachtwoord
+Host name	Hostnaam
+Port	Poort
+Username	Gebruikersnaam
+Password	Wachtwoord
+Auto-detect settings	Instellingen automatisch detecteren
+No proxy	Geen proxy
+App icon	App-pictogram
+gravify, Spotify or your own file	gravify, Spotify of je eigen bestand
+Your own file	Eigen bestand
+The Spotify logo is a trademark of Spotify AB.	Het Spotify-logo is een handelsmerk van Spotify AB.
+Choose a PNG or ICO file	Kies een PNG- of ICO-bestand
+Check for updates automatically	Automatisch controleren op updates
+Support gravify	gravify steunen
+Turn off Private session to change how you share your listening activity.	Zet Privésessie uit om te wijzigen hoe je je luisteractiviteit deelt.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Zet Privésessie uit en Luisteractiviteit aan om te kiezen wie je activiteit kan zien.
+Turn off Private session to choose who can view your activity.	Zet Privésessie uit om te kiezen wie je activiteit kan zien.
+Turn off Private session to show recently played artists on your profile.	Zet Privésessie uit om onlangs afgespeelde artiesten op je profiel te tonen.
+Turn on Listening activity to choose who can view your activity.	Zet Luisteractiviteit aan om te kiezen wie je activiteit kan zien.
+Your plan manager has turned off explicit content.	De beheerder van je abonnement heeft expliciete content uitgezet.
+Your plan manager controls this setting.	De beheerder van je abonnement bepaalt deze instelling.
+Turn on Volume normalization to change your volume level.	Zet ‘Volume normaliseren’ aan om het volumeniveau te wijzigen.
+Automatic streaming quality always adjusts.	Automatische streamingkwaliteit past zich altijd aan.
+Turn on Crossfade to change the duration.	Zet Crossfade aan om de duur te wijzigen.
+This setting is unavailable on the current device.	Deze instelling is niet beschikbaar op het huidige apparaat.
+Nothing to remove	Niets om te verwijderen
+# Translating lyrics
+Lyrics translation	Vertaling van songtekst
+Translate lyrics	Songtekst vertalen
+Downloading	Downloaden
+Translating…	Vertalen…
+Translating to {0}	Vertaling: {0}
+Do not translate	Niet vertalen
+Hire Me on SoundBetter	Huur mij in op SoundBetter
+WhatsApp Channel	WhatsApp-kanaal
+Copy line	Regel kopiëren
+Copy verse	Couplet kopiëren
+Instrumental	Instrumentaal
+API key	API-sleutel
+Lyrics are too long to translate.	De songtekst is te lang om te vertalen.
+Couldn’t read or save the translation files.	De vertaalbestanden konden niet worden gelezen of opgeslagen.
+Couldn’t reach the translation service.	De vertaaldienst is niet bereikbaar.
+Translation cancelled.	Vertaling geannuleerd.
+Check the language, service address and API key in Settings.	Controleer de taal, het adres van de dienst en de API-sleutel in de instellingen.
+Online translation is disabled in replay.	Online vertalen staat uit bij het terugspelen van een opname.
+Translation stopped unexpectedly.	De vertaling is onverwacht gestopt.
+Translation limit reached. Try again later.	Vertaallimiet bereikt. Probeer het later nog eens.
+The translation service refused this request.	De vertaaldienst heeft dit verzoek geweigerd.
+The downloaded translation model failed verification.	Het gedownloade vertaalmodel is niet door de controle gekomen.
+No offline model for these languages. Choose another service in Settings.	Er is geen offlinemodel voor deze talen. Kies een andere dienst in de instellingen.
+A line could not be translated.	Een regel kon niet worden vertaald.
+This line exceeds the MyMemory limit.	Deze regel is te lang voor MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory is niet beschikbaar of de vertaallimiet is bereikt.
+Translate to	Vertalen naar
+Downloaded models	Gedownloade modellen
+No models downloaded	Geen modellen gedownload
+Couldn’t identify the song language.	De taal van het nummer is niet herkend.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Vertalingen van Spotify gaan voor. Kies een taalcode en een dienst voor nummers zonder vertaling.
+Language code, for example en, tr or ja	Taalcode, bijvoorbeeld en, tr of ja
+On this device · Mozilla	Op dit apparaat · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Modellen worden gedownload als ze nodig zijn. Songteksten blijven op dit apparaat. Sommige talen gaan via het Engels.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory krijgt de tekst van elke unieke regel en de twee talen. De dienst kan vertalingen bewaren en openbaar hergebruiken. Er geldt een daglimiet.
+DeepL receives the lyric lines, languages and your API key.	DeepL krijgt de regels, de talen en je API-sleutel.
+The server you choose receives the lyric lines, languages and any key you enter.	De server die je kiest, krijgt de regels, de talen en een sleutel als je die invult.
+LibreTranslate server URL	Adres van LibreTranslate-server
+Leave fields blank to keep the saved credentials. Switching services removes them.	Laat velden leeg om de opgeslagen gegevens te houden. Als je van dienst wisselt, worden ze verwijderd.
+# Themes
+Themes	Thema’s
+Colors, shapes and backgrounds, with a picture of each	Kleuren, vormen en achtergronden, elk met een plaatje
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Blijf met de muis op een thema om het hele venster zo te zien. Met ‘Voorbeeld’ zie je het ook op andere pagina’s. Klik om het te houden. De stippen zijn de kleuren.
+Preview of {0}	Voorbeeld van {0}
+Keep	Houden
+End preview	Voorbeeld stoppen
+Your themes	Je thema’s
+After well-known looks	Naar bekende stijlen
+Make your own	Zelf maken
+Export	Exporteren
+Delete it for good	Voorgoed verwijderen
+Accent from the playing cover	Accent uit de hoes die speelt
+This file can't be used. {0}	Dit bestand kan niet worden gebruikt. {0}
+There is no room for another theme of your own. Delete one first.	Er is geen plek voor nog een eigen thema. Verwijder er eerst een.
+Saved as {0}. A picture of your own is not part of the file.	Opgeslagen als {0}. Je eigen afbeelding zit niet in het bestand.
+{0} color scheme taken over.	{0} kleurenschema overgenomen.
+{0} color schemes taken over.	{0} kleurenschema’s overgenomen.
+Left out because colors are missing: {0}.	Niet overgenomen omdat er kleuren ontbreken: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Wat het thema in user.css doet, kan niet worden overgenomen: lettertypen, groottes, verplaatste of verborgen delen, animaties en afbeeldingen. Het meeste daarvan kun je instellen in de editor.
+The file is too large for a theme.	Het bestand is te groot voor een thema.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Stylesheets werken hier niet. Kies de color.ini die erbij hoort.
+No colors were found in this file.	Er zijn geen kleuren gevonden in dit bestand.
+Colors from a Spicetify theme.	Kleuren uit een Spicetify-thema.
+It was made for a newer version of gravify.	Het is gemaakt voor een nieuwere versie van gravify.
+It has no colors.	Het heeft geen kleuren.
+Edit theme	Thema bewerken
+My {0}	Mijn {0}
+Every change is seen in the whole window at once. You can look at other pages and come back.	Elke wijziging zie je meteen in het hele venster. Je kunt andere pagina’s bekijken en weer terugkomen.
+Colors	Kleuren
+Accent	Accent
+Background	Achtergrond
+Panels	Panelen
+Text	Tekst
+Color code	Kleurcode
+Hue	Tint
+Strength	Verzadiging
+Brightness	Helderheid
+Text and signs that would be hard to see are adjusted by gravify.	Tekst en tekens die slecht te zien zouden zijn, past gravify aan.
+Six digits from 0 to f.	Zes tekens van 0 tot f.
+Behind the panels	Achter de panelen
+Picture	Afbeelding
+Choose	Kiezen
+See-through panels	Doorzichtige panelen
+Blur	Vervaging
+Cover color on pages	Hoeskleur op pagina’s
+Shape	Vorm
+Space between panels	Ruimte tussen panelen
+Corners of panels	Hoeken van panelen
+Corners of cards	Hoeken van kaarten
+Corners of covers	Hoeken van hoezen
+Player	Speler
+Library	Bibliotheek
+Rows	Rijen
+Font	Lettertype
+Play button	Afspeelknop
+Circle	Cirkel
+Grave	Grave
+What plays	Afspeelsymbool
+Bars	Balkjes
+Open page	Open pagina
+Lighter	Lichter
+With a line	Met een lijn
+Menu button	Menuknop
+Dots	Stippen
+With the logo	Met het logo
+Change smoothly	Vloeiend wisselen
+Line and light	Lijn en licht
+Progress line	Voortgangslijn
+Even	Gelijkmatig
+As loud as the song	Zo hard als het nummer
+Handle	Greep
+Ball	Bolletje
+Eye	Oog
+Color of the open page	Kleur van de open pagina
+Shortcuts	Snelkoppelingen
+Color of the cover	Kleur van de hoes
+Plain	Effen
+Floating	Zwevend
+Outlined	Omlijnd
+Full width	Volledige breedte
+Rounded	Afgerond
+Under the panels	Onder de panelen
+Panel	Paneel
+No panel	Geen paneel
+Open	Openen
+To the edge	Tot de rand
+Roomy	Ruim
+System	Systeem
+Monospace	Monospace
+Serif	Schreef
+Gradient	Verloop
+Playing cover	Hoes die speelt
+Light of the song	Licht van het nummer
+Own picture	Eigen afbeelding
+One raised sheet on a tinted window, after the Fluent design of Windows.	Eén verhoogd vel op een getint venster, naar het Fluent-ontwerp van Windows.
+Soft pastels in four flavours, from dark to light.	Zachte pasteltinten in vier smaken, van donker naar licht.
+Large round panels close together, for a long evening.	Grote ronde panelen dicht bij elkaar, voor een lange avond.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Het donkere thema met paars, roze en cyaan. Alucard is de lichte helft.
+The library on the colored window, the page as a sheet on it.	De bibliotheek op het gekleurde venster, de pagina als een vel daarop.
+A warm fire in the dark: the glow comes from below the panels.	Een warm vuur in het donker: de gloed komt van onder de panelen.
+Retro, warm and easy on the eyes.	Retro, warm en prettig voor je ogen.
+The playing cover, blurred, behind clear panels.	De hoes die speelt, vervaagd achter heldere panelen.
+Arctic and quiet: blue greys with a frosty accent.	Arctisch en stil: blauwgrijs met een ijzig accent.
+The look of the official client.	Het uiterlijk van de officiële app.
+Ink on paper, with thin lines and a serif font.	Inkt op papier, met dunne lijnen en een schreefletter.
+All natural pine, faux fur and a bit of soho.	Echt grenen, nepbont en een vleugje Soho.
+Flat and quiet, one strong color on a deep ground.	Vlak en stil, één sterke kleur op een diepe ondergrond.
+A night sky behind clear panels.	Een nachthemel achter heldere panelen.
+A terminal: monospace, square, thin lines and no decoration.	Een terminal: monospace, hoekig, dunne lijnen en geen versiering.
+The lights of Tokyo at night, and one scheme for the day.	De lichten van Tokio bij nacht, en één schema voor overdag.
+Large round fields in tinted greys, with roomy lists.	Grote ronde vlakken in getinte grijstinten, met ruime lijsten.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Regels om over te slaan, sneltoetsen, resterende tijd van de wachtrij en meer
+Come with gravify	Inbegrepen bij gravify
+Written by others or you	Van anderen of van jou
+Small programs in JavaScript. gravify asks before one may do anything.	Kleine programma’s in JavaScript. gravify vraagt het eerst voordat er een iets mag.
+Skip songs	Nummers overslaan
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Slaat liveopnamen, remixen, losse nummers of hele artiesten over, volgens regels die jij kiest.
+A button in the player that stops the music after some minutes or at the end of the song.	Een knop in de speler die de muziek stopt na een paar minuten of aan het eind van het nummer.
+Jump to playing song	Naar nummer dat speelt
+A button in the player that opens the list that is playing, at the song that is playing.	Een knop in de speler die de lijst opent die speelt, bij het nummer dat speelt.
+Go to the playing song	Naar het nummer dat speelt
+Find an extension	Extensie zoeken
+No extension that comes with gravify is about this.	Geen enkele extensie van gravify gaat hierover.
+While music plays	Terwijl er muziek speelt
+Lists and songs	Lijsten en nummers
+Pages and keys	Pagina’s en toetsen
+Loop a part	Een stuk herhalen
+A button in the player that plays a part of the song again and again, from one place to another.	Een knop in de speler die een stuk van het nummer steeds opnieuw afspeelt, van de ene plek tot de andere.
+A part can be repeated when a song plays on this device	Een stuk herhalen kan als een nummer op dit apparaat speelt
+Repeat a part: start here	Stuk herhalen: hier beginnen
+Repeat a part: end here	Stuk herhalen: hier eindigen
+Play the whole song again	Weer het hele nummer afspelen
+Repeat from {0}	Herhalen vanaf {0}
+Repeat up to {0}	Herhalen tot {0}
+Marks in songs	Markeringen in nummers
+Named places on the progress line, kept for every song. A click on one goes there.	Plekken met een naam op de voortgangslijn, bewaard per nummer. Klik erop om ernaartoe te gaan.
+Marks in this song	Markeringen in dit nummer
+Mark {0}	Markering op {0} zetten
+Name, for example: solo	Naam, bijvoorbeeld: solo
+Save the queue	Wachtrij opslaan
+A button at the top of the queue that makes a private playlist of it.	Een knop boven de wachtrij die er een privéplaylist van maakt.
+Save as playlist	Opslaan als playlist
+Queue of {0}	Wachtrij van {0}
+Fair shuffle	Eerlijke shuffle
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Een dobbelsteen naast de shuffleknop die de open lijst in willekeurige volgorde afspeelt. Elk nummer heeft evenveel kans.
+Play {0} in a fair random order	{0} eerlijk en willekeurig afspelen
+Song details	Details van nummer
+Release date, label, ISRC, tempo and key of a song, from its menu.	Releasedatum, label, ISRC, tempo en toonsoort van een nummer, via het menu.
+Released	Uitgebracht
+Label	Label
+Popularity	Populariteit
+{0} of 100	{0} van 100
+Tempo	Tempo
+Not known	Niet bekend
+More ways to sort	Meer sorteren
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Sorteert een playlist en Gelikete nummers op keer afgespeeld, tempo of toonsoort, in het menu bij de andere sorteringen.
+100 songs at most	maximaal 100 nummers
+Copy lyrics	Songtekst kopiëren
+All lyrics of the song that plays, from its menu or with a right click on a line.	De hele songtekst van het nummer dat speelt, via het menu of door met rechts op een regel te klikken.
+Copy all lyrics	Hele songtekst kopiëren
+Listening numbers	Luistercijfers
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Wat je op deze pc afspeelt, alleen hier geteld: uren, nummers en artiesten, op een eigen pagina.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Nummers op deze pc sinds {0}. Dit blijft hier en wordt nergens naartoe gestuurd.
+Songs on this PC. This stays here and is sent nowhere.	Nummers op deze pc. Dit blijft hier en wordt nergens naartoe gestuurd.
+Nothing is counted while this is off.	Zolang dit uit is, wordt er niets geteld.
+A song counts after 30 seconds.	Een nummer telt mee na 30 seconden.
+Turn on	Aanzetten
+Last 7 days	Afgelopen 7 dagen
+Altogether	In totaal
+{0} play	{0} keer afgespeeld
+{0} plays	{0} keer afgespeeld
+The last {0} day	Afgelopen {0} dag
+The last {0} days	Afgelopen {0} dagen
+Forget these numbers	Deze cijfers vergeten
+Yes, forget all of it	Ja, alles vergeten
+Your own keys	Je eigen toetsen
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Toetsen die je zelf kiest voor afspelen, overslaan, volume, liken en meer. Ze werken zolang gravify op de voorgrond is.
+Click on one and press the key for it. Backspace takes it away.	Klik op een actie en druk op de toets ervoor. Met Backspace haal je de toets weg.
+{0} does something else already.	{0} doet al iets anders.
+Press a key	Druk op een toets
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Muziek van Spotify speelt op deze pc alleen met Premium. Je kunt wel een ander apparaat van jezelf kiezen.
+Music from Spotify plays on this PC only with Premium.	Muziek van Spotify speelt op deze pc alleen met Premium.
+Show devices	Apparaten tonen
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Muziek van Spotify speelt op deze pc alleen met Premium. Bestanden op deze pc spelen ook zonder. Kies hieronder een apparaat, dan bedient gravify het, voor zover Spotify dat toestaat.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify speelt dit af op {0}. Daarna gaat de muziek verder.
+It comes from Spotify. The music goes on afterwards.	Dit komt van Spotify. Daarna gaat de muziek verder.
+Queue time	Duur van wachtrij
+Shows at the top of the queue for how long the songs in it still play.	Toont boven de wachtrij hoelang de nummers erin nog spelen.
+{0} of music in the queue	{0} muziek in de wachtrij
+Volume percentage	Volume in procenten
+The volume as a number beside its slider.	Het volume als getal naast de schuifregelaar.
+Full release date	Volledige releasedatum
+The day an album came out instead of only the year.	De dag waarop een album uitkwam in plaats van alleen het jaar.
+Copy song info	Nummerinfo kopiëren
+Copies title and artists from the menu of a song, also of many songs at once.	Kopieert titel en artiesten via het menu van een nummer, ook van veel nummers tegelijk.
+Copy title and artist	Titel en artiest kopiëren
+Remove duplicates	Dubbele verwijderen
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Vindt nummers die meer dan één keer in een playlist of in Gelikete nummers staan, via het menu van de lijst.
+Looking for duplicates	Dubbele nummers zoeken
+The whole list is read for this.	Hiervoor wordt de hele lijst gelezen.
+No duplicates	Niets dubbel
+Every song is in this list once.	Elk nummer staat één keer in deze lijst.
+{0} more	Nog {0}
+Remove {0} duplicate?	{0} dubbel nummer verwijderen?
+Remove {0} duplicates?	{0} dubbele nummers verwijderen?
+One of each stays in the list: {0}.	Van elk blijft er één in de lijst: {0}.
+Hide podcasts on Home	Podcasts op startpagina verbergen
+Only music on Home: no shows, episodes or audiobooks.	Alleen muziek op de startpagina: geen shows, afleveringen of luisterboeken.
+Vim keys	Vim-toetsen
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J en K scrollen, D en U een halve pagina, G en Shift+G naar het begin en het eind, H en L gaan terug en vooruit.
+Live recordings	Liveopnamen
+Remixes	Remixen
+Sped up or slowed	Versneld of vertraagd
+Karaoke and instrumentals	Karaoke en instrumentaal
+Explicit songs	Expliciete nummers
+Shorter than one minute	Korter dan één minuut
+Songs with these words in the title or the artist, separated by commas	Nummers met deze woorden in de titel of bij de artiest, gescheiden door komma’s
+For example: choir, acoustic	Bijvoorbeeld: koor, akoestisch
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Losse nummers en artiesten voeg je toe via hun menu. Een nummer dat je zelf kiest, wordt altijd afgespeeld.
+Stop skipping {0}	{0} niet meer overslaan
+Always skip {0}	{0} altijd overslaan
+Turn off	Uitzetten
+# Lyrics
+Classic lyrics	Klassieke songteksten
+Show lyrics the way the official client does	Toon songteksten zoals de officiële app dat doet
+Progress line shows how loud the song is	Voortgangslijn toont hoe hard het nummer is
+Loud parts are thicker, in themes that have it, such as gravify	Harde stukken zijn dikker, in thema’s die dat hebben, zoals gravify
+Large Grave in the player	Grote Grave in de speler
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Hij knikt naast het nummer mee met de muziek, in thema’s met hem erin, zoals gravify. De kleine in lijsten blijft.
+Word by word	Woord voor woord
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Vraag LRCLIB om songteksten met tijden per woord. LRCLIB krijgt titel, artiest, album en lengte van je nummers.
+Lyrics in Latin letters	Songtekst in Latijns schrift
+Shown below the line, where Spotify has them	Staat onder de regel als Spotify die heeft
+# Updates
+Version	Versie
+Check for updates	Controleren op updates
+Checking for updates	Controleren op updates
+Not checked yet	Nog niet gecontroleerd
+Up to date, checked just now	Actueel, net gecontroleerd
+Up to date, checked {0} minute ago	Actueel, {0} minuut geleden gecontroleerd
+Up to date, checked {0} minutes ago	Actueel, {0} minuten geleden gecontroleerd
+Up to date, checked {0} hour ago	Actueel, {0} uur geleden gecontroleerd
+Up to date, checked {0} hours ago	Actueel, {0} uur geleden gecontroleerd
+Last checked {0} day ago	Laatst gecontroleerd: {0} dag geleden
+Last checked {0} days ago	Laatst gecontroleerd: {0} dagen geleden
+Check now	Nu controleren
+Get the update	Update ophalen
+Restart to update	Herstarten om bij te werken
+Update channel	Updatekanaal
+Stable	Stabiel
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly krijgt elke wijziging als eerste en kan meer fouten bevatten.
+Update automatically	Automatisch bijwerken
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify laat het weten als er een nieuwere versie is. Deze kopie kan zichzelf niet vervangen, dus je downloadt de nieuwe en zet die er zelf neer.
+This copy doesn't look for updates. Get newer versions where you got this one.	Deze kopie zoekt niet naar updates. Haal nieuwere versies waar je deze vandaan hebt.
+Checks at every start and once per hour.	Controleert bij elke start en één keer per uur.
+Downloading {0}	{0} downloaden
+Downloading gravify {0}	gravify {0} downloaden
+Opening gravify {0}	gravify {0} openen
+{0} is ready	{0} staat klaar
+{0} is available. This copy does not replace itself.	{0} is beschikbaar. Deze kopie vervangt zichzelf niet.
+GitHub could not be reached	GitHub is niet bereikbaar
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub kreeg te veel verzoeken vanaf dit netwerk. Over een uur wordt er weer gecontroleerd.
+GitHub gave no useful answer	GitHub gaf geen bruikbaar antwoord
+The download was damaged and has been deleted	De download was beschadigd en is verwijderd
+There is not enough space for the update	Er is niet genoeg ruimte voor de update
+The update could not be written	De update kon niet worden opgeslagen
+The newer version did not start, so this one is back	De nieuwere versie startte niet, dus deze is weer terug
+# The window about an artist
+Other	Overig
+Listening activity is hidden.	Luisteractiviteit is verborgen.
+# The sheet with the places of a song, and what was saved
+Saved in	Opgeslagen in
+Recently updated	Onlangs bijgewerkt
+Alphabetical	Alfabetisch
+Creator	Maker
+By you	Van jou
+By Spotify	Van Spotify
+No playlists in this folder	Geen playlists in deze map
+No results found for “{0}”	Geen resultaten gevonden voor ‘{0}’
+Try searching again using a different spelling or keyword.	Zoek opnieuw met een andere spelling of een ander zoekwoord.
+{0} folder	{0} map
+{0} folders	{0} mappen
+Added to {0}.	Toegevoegd aan {0}.
+Removed from {0}.	Verwijderd uit {0}.
+Added to Your Library.	Toegevoegd aan je bibliotheek.
+Changes saved.	Wijzigingen opgeslagen.
+Copied to clipboard	Gekopieerd naar klembord
+Lyrics copied to clipboard	Songtekst gekopieerd naar klembord
+Skipped {0}	{0} overgeslagen
+Many songs in a row matched your skip rules, so this one plays	Veel nummers op rij vielen onder je regels om over te slaan, dus speelt dit nummer nu
+Key & tempo	Toonsoort en tempo
+Key & tempo: {0}	Toonsoort en tempo: {0}
+Key & tempo · {0}	Toonsoort en tempo · {0}
+Key & tempo (this computer only)	Toonsoort en tempo (alleen op deze computer)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Wijzig de toonsoort en het tempo (50 tot 200%) via de spelerbalk of de grote speler.
+{0} major	{0} majeur
+{0} minor	{0} mineur
+As recorded	Zoals opgenomen
+Recorded in {0}	Opgenomen in {0}
+Key not known for this song	Toonsoort van dit nummer niet bekend
+Listening to the song	Nummer wordt beluisterd
+Listening to the song for its key and tempo	Nummer wordt beluisterd om toonsoort en tempo te bepalen
+Works on this computer only. Switch playback here to adjust.	Werkt alleen op deze computer. Speel hier af om dit aan te passen.
+{0} st	{0} ht
+Semitone down	Halve toon omlaag
+Semitone up	Halve toon omhoog
+Fine tune down by 5 cents, with Shift by 1	5 cent lager, met Shift 1 cent
+Fine tune up by 5 cents, with Shift by 1	5 cent hoger, met Shift 1 cent
+Fine tune back to 0	Fijnafstemming terug naar 0
+Tap	Tik
+Tap {0}	Tik {0}
+Slower	Langzamer
+Faster	Sneller
+{0} BPM	{0} BPM
+Type the tempo	Typ het tempo
+Drag horizontally or click to type	Sleep opzij of klik om te typen
+Vinyl (pitch follows tempo)	Vinyl (toonhoogte volgt tempo)
+This song	Dit nummer
+All songs	Alle nummers
+# Watch feed and viewer
+Nothing to show here yet	Hier is nog niets te zien
+Copy Song Link	Link naar nummer kopiëren
+Using your keyboard	Met je toetsenbord
+Go to previous	Naar vorige
+Go to next	Naar volgende
+Esc	Esc
+# Live events
+Live Events	Live-evenementen
+Live events	Live-evenementen
+{0} event	{0} evenement
+{0} events	{0} evenementen
+{0} and more	{0} en meer
+{0} at {1}	{0} om {1}
+Select dates	Datums kiezen
+This weekend	Dit weekend
+Next weekend	Volgend weekend
+What dates are you looking for?	Welke datums zoek je?
+Su	zo
+Mo	ma
+Tu	di
+We	wo
+Th	do
+Fr	vr
+Sa	za
+Genres	Genres
+Your top genres	Je topgenres
+All genres	Alle genres
+Show events	Evenementen tonen
+Show {0} events	{0} evenementen tonen
+Recommended for you	Aanbevolen voor jou
+Popular concerts	Populaire concerten
+Discover concerts near you	Ontdek concerten bij jou in de buurt
+Venues we think you'll like	Locaties die je misschien leuk vindt
+Recently viewed	Onlangs bekeken
+We couldn't find concerts in your location.	We hebben geen concerten gevonden op jouw locatie.
+We couldn't find concerts in {0}.	We hebben geen concerten gevonden in {0}.
+Load more	Meer laden
+{0} concerts near {1}	{0} concerten in de buurt van {1}
+# Change location
+Location	Locatie
+Your Location	Je locatie
+Preferred location	Voorkeurslocatie
+Search locations	Locaties zoeken
+We could not find the location you're looking for.	We hebben de locatie die je zoekt niet gevonden.
+Your preferred location is used to recommend live events near you.	Met je voorkeurslocatie raden we je live-evenementen in de buurt aan.
+Browse events by location	Bladeren op locatie
+Set radius	Straal instellen
+Only show events within a certain distance	Toon alleen evenementen binnen een bepaalde afstand
+{0} km	{0} km
+Set location radius	Straal rond locatie instellen
+Confirm	Bevestigen
+Couldn't update your location, please try again.	Je locatie kon niet worden gewijzigd. Probeer het nog eens.
+Couldn't clear your location, please try again.	Je locatie kon niet worden gewist. Probeer het nog eens.
+Sure you want to update your preferred location to {0}?	Weet je zeker dat je je voorkeurslocatie wilt wijzigen in {0}?
+This will update your recommendations for live events.	Je aanbevelingen voor live-evenementen veranderen dan ook.
+# One concert
+{0}+ save	{0}+ keer opgeslagen
+{0}+ saves	{0}+ keer opgeslagen
+Want to save an event for later? Tap here.	Wil je een evenement bewaren voor later? Tik hier.
+Setlist	Setlist
+Cancelled	Afgelast
+Sold out	Uitverkocht
+Few left	Bijna uitverkocht
+On sale soon	Binnenkort te koop
+On sale	Te koop
+Presale	Voorverkoop
+from {0}	vanaf {0}
+Buy tickets	Tickets kopen
+Find tickets	Tickets zoeken
+Tickets available on	Tickets te koop bij
+Event ended	Evenement voorbij
+Check out more upcoming events for more recommendations	Bekijk meer komende evenementen voor meer aanbevelingen
+Spotify earns commissions from ticket sales on our platform.	Spotify krijgt commissie over tickets die via ons platform worden verkocht.
+All times are local to the venue timezone.	Alle tijden zijn in de tijdzone van de locatie.
+Lineup	Line-up
+Next concert near {0}:	Volgende concert in de buurt van {0}:
+On tour:	Op tournee:
+Venue	Locatie
+Doors at {0}	Deuren open om {0}
+Show at {0}	Begint om {0}
+See more events in {0}	Meer evenementen in {0} bekijken
+Browse more concerts	Door meer concerten bladeren
+Similar events	Vergelijkbare evenementen
+# All concerts of an artist
+{0} Tour Dates	Tourdata van {0}
+All events	Alle evenementen
+Near {0}	In de buurt van {0}
+Other locations	Andere locaties
+The artist has no upcoming events.	De artiest heeft geen komende evenementen.
+Copy link to Concert	Link naar concert kopiëren
+# Menu and messages
+Not interested in this event	Niet geïnteresseerd in dit evenement
+Not interested in this artist	Niet geïnteresseerd in deze artiest
+Saved to Your Library. We'll remind you about this event.	Opgeslagen in je bibliotheek. We herinneren je aan dit evenement.
+Removed from Your Library.	Verwijderd uit je bibliotheek.
+You won't see recommendations for this event	Je krijgt geen aanbevelingen meer voor dit evenement
+You won't see recommendations for this artist	Je krijgt geen aanbevelingen meer voor deze artiest
+There was an issue saving your preferences	Je voorkeuren konden niet worden opgeslagen
+Explicit content can't be played on this Family account	Expliciete content kan niet worden afgespeeld op dit Family-account
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Overgang
+Filters	Filters
+Rounder and calmer, with the player in line with the panels.	Ronder en rustiger, met de speler op één lijn met de panelen.

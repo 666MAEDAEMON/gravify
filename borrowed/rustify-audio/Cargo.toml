@@ -1,0 +1,38 @@
+[package]
+name = "rustify-audio"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+
+[features]
+# Dev only: keeps time without a sound server while the lab runs on made-up data.
+lab = []
+
+[dependencies]
+cpal = "0.18"
+gravify-beat.workspace = true
+gravify-pitch.workspace = true
+symphonia = { version = "0.5.4", default-features = false, features = ["aac", "flac", "isomp4", "mp3", "ogg", "pcm", "vorbis", "wav"] }
+
+# Its output can have a device for itself, which cpal cannot.
+[target.'cfg(windows)'.dependencies]
+gravify-audio.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+futures = "0.3"
+pulseaudio = "0.3"
+
+[dev-dependencies]
+gravify-audio.workspace = true
+
+[[test]]
+name = "silent_clock"
+required-features = ["lab"]
+
+[[test]]
+name = "converter"
+required-features = ["lab"]
+
+[[example]]
+name = "wh_converter"
+required-features = ["lab"]

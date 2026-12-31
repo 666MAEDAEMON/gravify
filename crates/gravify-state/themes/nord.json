@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "id": "nord",
+  "name": "Nord",
+  "about": "Arctic and quiet: blue greys with a frosty accent.",
+  "credit": "Colors by Sven Greb (Nord).",
+  "source": "https://github.com/nordtheme/nord",
+  "license": "MIT",
+  "style": {
+    "panel_radius": 6,
+    "cover_radius": 3,
+    "tint": 0.5
+  },
+  "schemes": [
+    {
+      "name": "Polar Night",
+      "window": "#222730",
+      "panel": "#2e3440",
+      "raised": "#3b4252",
+      "hover": "#434c5e",
+      "text": "#eceff4",
+      "subdued": "#c3cad6",
+      "accent": "#88c0d0",
+      "error": "#bf616a",
+      "glow": "#5e81ac"
+    },
+    {
+      "name": "Snow Storm",
+      "window": "#d8dee9",
+      "panel": "#eceff4",
+      "raised": "#e5e9f0",
+      "hover": "#d8dee9",
+      "text": "#2e3440",
+      "subdued": "#4c566a",
+      "accent": "#5e81ac",
+      "error": "#bf616a",
+      "glow": "#88c0d0"
+    }
+  ]
+}

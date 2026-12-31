@@ -1,0 +1,1802 @@
+# Common words
+Close	Закрити
+Back	Назад
+Done	Готово
+Cancel	Скасувати
+Save	Зберегти
+Save...	Збереження...
+Saving…	Збереження…
+Remove	Вилучити
+Delete	Видалити
+Edit	Змінити
+Add	Додати
+Undo	Скасувати
+Redo	Повторити
+Copy	Копіювати
+Copied	Скопійовано
+Copied!	Скопійовано!
+Clear	Очистити
+Continue	Продовжити
+Change	Змінити
+Manage	Керувати
+Create	Створити
+Rename	Перейменувати
+Dismiss	Приховати
+Refresh	Оновити
+Reload	Перезавантажити
+Reset	Скинути
+Share	Поділитися
+Report	Поскаржитися
+Install	Установити
+Allow	Дозволити
+Allowed	Дозволено
+Requested	Запитано
+Disable	Вимкнути
+On	Увімк.
+Off	Вимк.
+None	Немає
+Yes	Так
+No	Ні
+OK	OK
+Got it	Зрозуміло
+Leave playlist	Покинути плейлист
+This is a private playlist. If you leave you will no longer have access to it.	Це приватний плейлист. Якщо ви його покинете, доступу до нього більше не буде.
+If you leave this playlist, you won’t be able to add songs to it.	Якщо ви покинете цей плейлист, то не зможете додавати до нього пісні.
+If this playlist is made private you won’t have access to it.	Якщо цей плейлист стане приватним, ви не матимете до нього доступу.
+Not now	Не зараз
+Try again	Спробувати ще
+Learn more	Докладніше
+Show all	Показати все
+Show all ({0})	Показати все ({0})
+See all	Усі
+Show more	Показати більше
+Show less	Згорнути
+See more	Більше
+More	Більше
+More options	Інші дії
+More options for {0}	Інші дії: {0}
+View more options	Інші параметри
+Loading	Завантаження
+Loading...	Завантаження...
+Unavailable	Недоступно
+Unknown	Невідомо
+Auto	Авто
+Custom	Вручну
+Default	Типово
+Normal	Стандарт
+Name	Назва
+Color	Колір
+Size	Розмір
+New	Нове
+now	зараз
+Live	Наживо
+Beta	Бета
+Something went wrong	Щось пішло не так
+Something went wrong.	Щось пішло не так.
+Something went wrong. Please try again.	Щось пішло не так. Спробуйте ще раз.
+Are you sure?	Ви впевнені?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Вимкнути апаратне прискорення? Застосунок перезапуститься.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Увімкнути апаратне прискорення? Застосунок перезапуститься.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Скинути дані застосунку? Він повернеться до початкового стану й перезапуститься. Ви вийдете з акаунта, і потрібно буде увійти знову.
+gravify could not start: {0}	Не вдалося запустити gravify: {0}
+gravify could not open its window: {0}	Не вдалося відкрити вікно gravify: {0}
+You can't undo this.	Цю дію не можна скасувати.
+You're offline	Немає інтернету
+You're offline.	Немає інтернету.
+Home couldn't be updated. This is how it looked last time.	Не вдалося оновити головну сторінку. Ви бачите її такою, якою вона була минулого разу.
+Not available while you're offline.	Недоступно без інтернету.
+Check your internet connection and try again	Перевірте підключення до інтернету та спробуйте ще раз
+Check your internet connection and try again.	Перевірте підключення до інтернету та спробуйте ще раз.
+Make sure you're online. Spotify works best with an internet connection.	Перевірте, чи є інтернет. З ним Spotify працює найкраще.
+This content is unavailable.	Цей вміст недоступний.
+Explore Premium	Дізнатися про Premium
+Premium	Premium
+# Time
+Today	Сьогодні
+Yesterday	Учора
+Earlier	Раніше
+Monday	Понеділок
+Tuesday	Вівторок
+Wednesday	Середа
+Thursday	Четвер
+Friday	П’ятниця
+Saturday	Субота
+Sunday	Неділя
+{0} min	{0} хв
+{0} hr	{0} год
+{0} sec	{0} с
+{0} w	{0} тиж.
+{0} d	{0} дн.
+1 hour	1 година
+{0} second	{0} секунду
+{0} seconds	{0} секунду|{0} секунди|{0} секунд
+{0} minute	{0} хвилину
+{0} minutes	{0} хвилину|{0} хвилини|{0} хвилин
+{0} second ago	{0} секунду тому
+{0} seconds ago	{0} секунду тому|{0} секунди тому|{0} секунд тому
+{0} minute ago	{0} хвилину тому
+{0} minutes ago	{0} хвилину тому|{0} хвилини тому|{0} хвилин тому
+{0} hour ago	{0} годину тому
+{0} hours ago	{0} годину тому|{0} години тому|{0} годин тому
+{0} day ago	{0} день тому
+{0} days ago	{0} день тому|{0} дні тому|{0} днів тому
+{0} week ago	{0} тиждень тому
+{0} weeks ago	{0} тиждень тому|{0} тижні тому|{0} тижнів тому
+{0} month ago	{0} місяць тому
+{0} months ago	{0} місяць тому|{0} місяці тому|{0} місяців тому
+{0} year ago	{0} рік тому
+{0} years ago	{0} рік тому|{0} роки тому|{0} років тому
+{0} left	Залишилося {0}
+in {0} second	через {0} секунду
+in {0} seconds	через {0} секунду|через {0} секунди|через {0} секунд
+in {0} minute	через {0} хвилину
+in {0} minutes	через {0} хвилину|через {0} хвилини|через {0} хвилин
+in {0} hour	через {0} годину
+in {0} hours	через {0} годину|через {0} години|через {0} годин
+in {0} day	через {0} день
+in {0} days	через {0} день|через {0} дні|через {0} днів
+in {0} week	через {0} тиждень
+in {0} weeks	через {0} тиждень|через {0} тижні|через {0} тижнів
+Finished	Прослухано
+# The history of what was played
+{0} song played	Прослухано {0} пісню
+{0} songs played	Прослухано {0} пісню|Прослухано {0} пісні|Прослухано {0} пісень
+{0} episode played	Прослухано {0} епізод
+{0} episodes played	Прослухано {0} епізод|Прослухано {0} епізоди|Прослухано {0} епізодів
+{0} audiobook played	Прослухано {0} аудіокнигу
+{0} audiobooks played	Прослухано {0} аудіокнигу|Прослухано {0} аудіокниги|Прослухано {0} аудіокниг
+{0} item played	Прослухано: {0}
+{0} items played	Прослухано: {0}
+{0} song added	Додано {0} пісню
+{0} songs added	Додано {0} пісню|Додано {0} пісні|Додано {0} пісень
+{0} episode added	Додано {0} епізод
+{0} episodes added	Додано {0} епізод|Додано {0} епізоди|Додано {0} епізодів
+{0} audiobook added	Додано {0} аудіокнигу
+{0} audiobooks added	Додано {0} аудіокнигу|Додано {0} аудіокниги|Додано {0} аудіокниг
+{0} item added	Додано: {0}
+{0} items added	Додано: {0}
+{0} share	Поширень: {0}
+{0} shares	Поширень: {0}
+Album added	Альбом додано
+Audiobook added	Аудіокнигу додано
+Playlist added	Плейлист додано
+# What there is, and how much of it
+Song	Пісня
+Songs	Пісні
+Album	Альбом
+Albums	Альбоми
+Single	Сингл
+EP	EP
+Compilation	Збірка
+Artist	Виконавець
+Artists	Виконавці
+Playlist	Плейлист
+Playlists	Плейлисти
+Episode	Епізод
+Episodes	Епізоди
+Podcast	Подкаст
+Podcasts	Подкасти
+Podcasts & Shows	Подкасти й шоу
+Podcast & Shows	Подкасти й шоу
+Podcast Episode	Епізод подкасту
+Show	Шоу
+SHOW	ШОУ
+Audiobook	Аудіокнига
+Audiobooks	Аудіокниги
+Author	Автор
+Authors	Автори
+Profile	Профіль
+Profiles	Профілі
+Folder	Папка
+Genre	Жанр
+Genres & Moods	Жанри й настрої
+Music	Музика
+Music video	Кліп
+Music Videos	Кліпи
+Video	Відео
+All	Усі
+Chapters	Розділи
+Song • 	Пісня • 
+Episode • 	Епізод • 
+Chapter • 	Розділ • 
+{0} song	{0} пісня
+{0} songs	{0} пісня|{0} пісні|{0} пісень
+ • {0} song	 • {0} пісня
+ • {0} songs	 • {0} пісня| • {0} пісні| • {0} пісень
+{0} episode	{0} епізод
+{0} episodes	{0} епізод|{0} епізоди|{0} епізодів
+{0} release	{0} реліз
+{0} releases	{0} реліз|{0} релізи|{0} релізів
+{0} more release	Ще {0} реліз
+{0} more releases	Ще {0} реліз|Ще {0} релізи|Ще {0} релізів
+{0} playlist	{0} плейлист
+{0} playlists	{0} плейлист|{0} плейлисти|{0} плейлистів
+{0} save	{0} збереження
+{0} saves	{0} збереження|{0} збереження|{0} збережень
+{0} person	{0} людина
+{0} people	{0} людина|{0} людини|{0} людей
+{0} listener	{0} слухач
+{0} listeners	{0} слухач|{0} слухачі|{0} слухачів
+{0} monthly listener	{0} слухач за місяць
+{0} monthly listeners	{0} слухач за місяць|{0} слухачі за місяць|{0} слухачів за місяць
+{0} Follower	{0} підписник
+{0} Followers	{0} підписник|{0} підписники|{0} підписників
+{0} Following	{0} у підписках
+{0} Public Playlist	{0} публічний плейлист
+{0} Public Playlists	{0} публічний плейлист|{0} публічні плейлисти|{0} публічних плейлистів
+{0} tour dates	Концертів у турі: {0}
+{0} MB	{0} МБ
+{0} dB	{0} дБ
+{0}x	{0}x
+Disc {0}	Диск {0}
+By {0}	Автор: {0}
+Made for	Створено для
+# Window, navigation, library
+Home	Головна
+Search	Пошук
+Browse	Огляд
+Browse all	Усі категорії
+Your Library	Моя медіатека
+Open Your Library	Відкрити медіатеку
+Collapse Your Library	Згорнути медіатеку
+Expand Your Library	Розгорнути медіатеку
+Minimize Your Library	Зменшити медіатеку
+Search in Your Library	Шукати в медіатеці
+Search in {0}	Шукати в «{0}»
+Search in playlist	Шукати в плейлисті
+What do you want to play?	Що хочете увімкнути?
+Clear search field	Очистити поле пошуку
+Recents	Нещодавнє
+Recent searches	Нещодавні запити
+Clear recent searches	Очистити нещодавні запити
+This will clear all recent searches.	Усі нещодавні запити буде видалено.
+View all results for ‘{0}’	Усі результати за запитом «{0}»
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Вибір     ↵  Відкрити     Shift + ↵  Слухати
+↑ ↓  Navigate     ↵  Search	↑ ↓  Вибір     ↵  Пошук
+Couldn’t find ‘{0}’	Не вдалося знайти «{0}»
+Couldn't find “{0}”	Не вдалося знайти «{0}»
+No results found	Нічого не знайдено
+No results found for {0}	За запитом «{0}» нічого не знайдено
+No results found for "{0}"	За запитом «{0}» нічого не знайдено
+No results for “{0}”	За запитом «{0}» нічого немає
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Перевірте, чи немає помилок, або спробуйте інші слова.
+Go online and search again.	Підключіться до інтернету й повторіть пошук.
+Go online to search again.	Щоб повторити пошук, підключіться до інтернету.
+Go online to see this page.	Щоб побачити цю сторінку, підключіться до інтернету.
+Search for something else?	Пошукати щось інше?
+Couldn't find that album	Не вдалося знайти цей альбом
+Couldn't find that playlist	Не вдалося знайти цей плейлист
+Couldn't find that podcast	Не вдалося знайти цей подкаст
+Couldn't find that page	Не вдалося знайти цю сторінку
+Skip to content	Перейти до вмісту
+Resize sidebar	Змінити ширину бічної панелі
+Go back	Назад
+Go forward	Уперед
+Menu	Меню
+Minimize	Згорнути
+Maximize	Розгорнути
+Restore	Відновити
+What's New	Що нового
+Settings	Налаштування
+Filter	Фільтр
+Clear filters	Скинути фільтри
+Sort by	Сортування
+View as	Вигляд
+List	Список
+Grid	Сітка
+Compact	Компактно
+Compact list	Компактний список
+Compact grid	Компактна сітка
+Dense	Щільно
+Spacious	Вільно
+Recently added	Нещодавно додані
+Recently played	Нещодавно прослухані
+Recently Played	Нещодавно прослухані
+Custom order	Власний порядок
+Title	Назва
+Date added	Дата додавання
+Added by	Хто додав
+Added by {0}	Хто додав: {0}
+Duration	Тривалість
+Plays	Прослуховування
+Columns	Стовпці
+Release date	Дата виходу
+Publish date	Дата публікації
+Show name	Назва шоу
+Create playlist	Створити плейлист
+Create folder	Створити папку
+New playlist	Новий плейлист
+New folder	Нова папка
+New Folder	Нова папка
+Rename Folder	Перейменувати папку
+My Playlist	Мій плейлист
+My Playlist #{0}	Мій плейлист № {0}
+Create your first playlist	Створіть перший плейлист
+Create a playlist with songs or episodes	Створіть плейлист із пісень або епізодів
+Mixed Playlist	Плейлист із міксом
+Mix songs with smooth transitions	Зводьте пісні з плавними переходами
+Blend	Blend
+Organize your playlists	Розкладіть плейлисти по місцях
+Jam	Jam
+Listen together from anywhere	Слухайте разом звідки завгодно
+Liked Songs	Уподобані пісні
+Your Episodes	Мої епізоди
+Saved episodes	Збережені епізоди
+Local Files	Локальні файли
+Pin show	Закріпити шоу
+Unpin show	Відкріпити шоу
+Pin playlist	Закріпити плейлист
+Unpin playlist	Відкріпити плейлист
+Pin folder	Закріпити папку
+Unpin folder	Відкріпити папку
+Pin album	Закріпити альбом
+Unpin album	Відкріпити альбом
+Pin artist	Закріпити виконавця
+Unpin artist	Відкріпити виконавця
+Pin author	Закріпити автора
+Unpin author	Відкріпити автора
+Pin audiobook	Закріпити аудіокнигу
+Unpin audiobook	Відкріпити аудіокнигу
+Pin event	Закріпити концерт
+Unpin event	Відкріпити концерт
+Space	Пробіл
+Ctrl+Right	Ctrl+Праворуч
+Ctrl+Left	Ctrl+Ліворуч
+Ctrl+Up	Ctrl+Вгору
+Ctrl+Down	Ctrl+Вниз
+Shift+Right	Shift+Праворуч
+Shift+Left	Shift+Ліворуч
+in the world	у світі
+# Playing
+Play	Слухати
+Pause	Пауза
+Previous	Назад
+Next	Далі
+Skip	Пропустити
+Skip back 15 seconds	Назад на 15 секунд
+Skip forward 15 seconds	Уперед на 15 секунд
+Mute	Вимкнути звук
+Unmute	Увімкнути звук
+Volume	Гучність
+Change volume	Змінити гучність
+Change progress	Перемотати
+Change speed	Змінити швидкість
+Sleep timer	Таймер сну
+End of track	Наприкінці пісні
+End of song	Наприкінці пісні
+End of episode	Наприкінці епізоду
+End of chapter	Наприкінці розділу
+Turn off timer	Вимкнути таймер
+Enable shuffle	Увімкнути перемішування
+Enable Shuffle	Увімкнути перемішування
+Disable Shuffle	Вимкнути перемішування
+Enable Smart Shuffle	Увімкнути розумне перемішування
+Disable Smart Shuffle	Вимкнути розумне перемішування
+Enable Shuffle for {0}	Увімкнути перемішування: {0}
+Disable Shuffle for {0}	Вимкнути перемішування: {0}
+Enable Smart Shuffle for {0}	Увімкнути розумне перемішування: {0}
+Disable Smart Shuffle for {0}	Вимкнути розумне перемішування: {0}
+Enable repeat	Увімкнути повтор
+Enable repeat one	Повторювати одну пісню
+Disable repeat	Вимкнути повтор
+Smart Shuffle	Розумне перемішування
+Smart Shuffle recommendation	Рекомендація розумного перемішування
+Lyrics	Текст пісні
+Lyrics preview	З тексту пісні
+Show lyrics	Показати текст
+Show artwork	Показати обкладинку
+Show artist image	Показати фото виконавця
+Queue	Черга
+Open queue	Відкрити чергу
+Clear queue	Очистити чергу
+Clear queue?	Очистити чергу?
+Next in queue	Далі в черзі
+Next up	Далі
+Next from: 	Далі з: 
+Your queue is empty	У черзі порожньо
+Search for something new	Знайдіть щось нове
+Add to your queue	Додайте пісні до черги
+Tap "Add to queue" from a track's menu to see it here	Натисніть «Додати до черги» в меню пісні, і вона з’явиться тут
+Tap 	Натисніть 
+ from a track's menu to see it here	 у меню пісні, і вона з’явиться тут
+Find something to play	Знайти, що послухати
+Nothing playing	Нічого не грає
+Choose a song, an album or a playlist, and it appears here.	Виберіть пісню, альбом чи плейлист, і вибране з’явиться тут.
+Nothing is playing. Start a song to see its lyrics.	Нічого не грає. Увімкніть пісню, щоб побачити її текст.
+Nothing here yet	Тут ще нічого немає
+Play something, and Spotify will suggest more like it.	Увімкніть щось, і Spotify запропонує схоже.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify довго не відповідає. Щойно відповість, тут усе з’явиться.
+Your session has ended. Log in again to go on.	Сеанс завершено. Щоб продовжити, увійдіть знову.
+Waiting for the password store of your system. Unlock it if it asks you to.	Чекаємо на системне сховище паролів. Якщо з’явиться запит, розблокуйте його.
+Now playing	Зараз грає
+Playing	Грає
+Playing on {0}	Грає на: {0}
+Connecting to {0}	Підключаємося: {0}
+Currently playing	Зараз грає
+Now playing view	Екран «Зараз грає»
+Show Now Playing view	Показати екран «Зараз грає»
+Hide Now Playing view	Приховати екран «Зараз грає»
+Expand Now Playing view	Розгорнути екран «Зараз грає»
+Minimize Now Playing view	Згорнути екран «Зараз грає»
+Enter full screen	На весь екран
+Enter Full screen	На весь екран
+Exit full screen	Вийти з повного екрана
+Exit fullscreen	Вийти з повного екрана
+Expand to fullscreen	Розгорнути на весь екран
+Open in cinema mode	Відкрити в режимі кінотеатру
+Open Miniplayer	Відкрити мініпрогравач
+Close Miniplayer	Закрити мініпрогравач
+Miniplayer settings	Налаштування мініпрогравача
+Background color	Колір тла
+Audio quality	Якість звуку
+Playing quality	Поточна якість
+Change quality settings	Змінити якість
+Highest track quality available	Найвища якість цієї пісні
+Highest quality this device can play	Найвища якість для цього пристрою
+Show Canvas	Показати Canvas
+Hide Canvas	Приховати Canvas
+Switch to audio	Увімкнути аудіо
+Switch to video	Увімкнути відео
+Hide song	Приховати пісню
+Based on {0}	На основі: {0}
+About the artist	Про виконавця
+About the author	Про автора
+About the episode	Про епізод
+About the podcast	Про подкаст
+Related tracks	Схожі пісні
+Related music videos	Схожі кліпи
+Credits	Творці
+On tour	У турі
+Advertisement	Реклама
+Like advertisement	Подобається реклама
+Dislike advertisement	Не подобається реклама
+Includes promotional content	Є рекламні матеріали
+See what you've listened to	Перегляньте, що ви слухали
+Your listening history will appear here	Тут з’явиться історія прослуховування
+Can't play the current song.	Не вдається увімкнути цю пісню.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Не знайдено пристрою виведення, тому звуку немає. Запустіть PipeWire або PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Не знайдено пристрою виведення, тому звуку немає. Підключіть навушники або колонки.
+The player didn't start, so nothing can be played.	Програвач не запустився, тому нічого не можна увімкнути.
+Unable to play	Не вдається увімкнути
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify зараз обмежує нові пісні. Повторимо через {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify зараз обмежує нові пісні. Спробуйте ще раз через {0}.
+# Devices
+Connect	Підключити
+Connect to a device	Підключитися до пристрою
+Current device	Поточний пристрій
+Select another device	Виберіть інший пристрій
+This computer	Цей комп’ютер
+Wired Connection	Дротове підключення
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Вийти на цьому пристрої
+No other devices found	Інших пристроїв не знайдено
+No devices found on this network	У цій мережі пристроїв не знайдено
+On other networks	В інших мережах
+Don’t see your device?	Не бачите свого пристрою?
+What can I connect to?	До чого можна підключитися?
+Choose how to connect	Виберіть спосіб підключення
+Check your WiFi	Перевірте Wi-Fi
+Connect the devices you’re using to the same WiFi.	Підключіть усі пристрої до однієї мережі Wi-Fi.
+Play from another device	Увімкніть музику на іншому пристрої
+It will automatically appear here.	Він сам з’явиться тут.
+Restart your speaker	Перезапустіть колонку
+Or follow setup instructions if it’s a new device.	Якщо пристрій новий, дотримуйтеся інструкції з налаштування.
+Get Spotify Premium to listen	Щоб слухати, оформіть Spotify Premium
+Install Spotify to listen	Щоб слухати, установіть Spotify
+Can’t play this track	Не вдається увімкнути цю пісню
+Update this device and the Spotify app	Оновіть цей пристрій і застосунок Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	Дозвольте «Увімкнення через Spotify» в налаштуваннях енергоощадження
+This ad will end soon	Реклама скоро закінчиться
+DJ segment will end soon	Діджей скоро закінчить
+Waking up...	Пробуджуємо...
+Connect to WiFi and wake device	Підключіться до Wi-Fi і розбудіть пристрій
+Not available for your account	Недоступно для вашого акаунта
+No longer works with Spotify	Більше не працює зі Spotify
+Try restarting this device	Спробуйте перезапустити пристрій
+Sorry, we can’t connect to this device	Не вдається підключитися до цього пристрою
+This device is restricted, please try again later.	Доступ до пристрою обмежено, спробуйте пізніше.
+Not available while connected to this device	Недоступно, поки підключено цей пристрій
+Continue on this computer	Продовжити на цьому комп’ютері
+# Menus
+Add to playlist	Додати до плейлиста
+Add to other playlist	Додати до іншого плейлиста
+Add to queue	Додати до черги
+Remove from queue	Вилучити з черги
+Add to Liked Songs	Додати до вподобаних пісень
+Remove from Liked Songs	Вилучити з уподобаних пісень
+Remove from your Liked Songs	Вилучити з уподобаних пісень
+Save to your Liked Songs	Зберегти до вподобаних пісень
+Add to Your Episodes	Додати до моїх епізодів
+Save to Your Episodes	Зберегти до моїх епізодів
+Remove from Your Episodes	Вилучити з моїх епізодів
+Add to Your Library	Додати до медіатеки
+Save to Your Library	Зберегти до медіатеки
+Remove from Your Library	Вилучити з медіатеки
+Save on Spotify	Зберегти в Spotify
+Remove from this playlist	Вилучити з цього плейлиста
+Remove from profile	Вилучити з профілю
+Remove from folders	Вилучити з папок
+Remove suggestion	Вилучити рекомендацію
+Move to folder	Перемістити до папки
+Add to folder	Додати до папки
+Find a folder	Знайти папку
+Find a playlist	Знайти плейлист
+Follow	Підписатися
+Unfollow	Відписатися
+Following	Ви підписані
+Block	Заблокувати
+Unblock	Розблокувати
+Unhide	Не приховувати
+Hide in this playlist	Приховати в цьому плейлисті
+Hide in this album	Приховати в цьому альбомі
+Go to artist	До виконавця
+Go to album	До альбому
+Go to song radio	До радіо за піснею
+Go to artist radio	До радіо за виконавцем
+View credits	Творці пісні
+See Episode Description	Опис епізоду
+Add contribution note	Додати коментар
+Mark as finished	Позначити як прослухане
+Mark as not started	Позначити як непрослухане
+Include in your taste profile	Враховувати в профілі вподобань
+Exclude from your taste profile	Не враховувати в профілі вподобань
+Don't play this artist	Не вмикати цього виконавця
+Allow to play this artist	Знову вмикати цього виконавця
+Rate show	Оцінити шоу
+Rate this audiobook	Оцінити цю аудіокнигу
+Invite collaborators	Запросити співавторів
+Invite collaborators to {0}	Запросити співавторів: {0}
+Show their activity	Показувати активність
+Hide their activity	Приховати активність
+Turn on mix	Увімкнути мікс
+Turn off mix	Вимкнути мікс
+Make public	Зробити публічним
+Make private	Зробити приватним
+Edit details	Змінити відомості
+Edit profile	Змінити профіль
+Copy link	Копіювати посилання
+Copy Link	Копіювати посилання
+Copy link to Song	Копіювати посилання на пісню
+Copy link to Episode	Копіювати посилання на епізод
+Copy link to Album	Копіювати посилання на альбом
+Copy link to artist	Копіювати посилання на виконавця
+Copy link to playlist	Копіювати посилання на плейлист
+Copy link to Podcast	Копіювати посилання на подкаст
+Copy link to Audiobook	Копіювати посилання на аудіокнигу
+Copy link to author	Копіювати посилання на автора
+Copy link to profile	Копіювати посилання на профіль
+Copy Spotify URI	Копіювати Spotify URI
+Embed track	Вбудувати пісню
+Embed album	Вбудувати альбом
+Embed artist	Вбудувати виконавця
+Embed playlist	Вбудувати плейлист
+Embed episode	Вбудувати епізод
+Embed show	Вбудувати шоу
+Embed audiobook	Вбудувати аудіокнигу
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Зі значенням 100% програвач сам підлаштується під ширину екрана телефона й комп’ютера.
+Start at	Почати з
+Show code	Показати код
+Preview	Перегляд
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Вбудовуючи програвач Spotify на свій сайт, ви приймаєте {0} і {1}
+Spotify's Developer Terms	Умови Spotify для розробників
+Spotify Platform Rules	Правила платформи Spotify
+# Messages
+Added to {0}	Додано до «{0}»
+Added to Playlist	Додано до плейлиста
+Added to Your Library	Додано до медіатеки
+Added to queue	Додано до черги
+Removed from Your Episodes	Вилучено з моїх епізодів
+Removed from Liked Songs	Вилучено з уподобаних пісень
+Removed from Your Library	Вилучено з медіатеки
+You have blocked this account.	Акаунт заблоковано.
+You have unblocked this account.	Акаунт розблоковано.
+Added Smart Shuffle recommendations to Queue.	Рекомендації розумного перемішування додано до черги.
+Removed Smart Shuffle recommendations.	Рекомендації розумного перемішування вилучено.
+Hidden in {0}.	Приховано в «{0}».
+The selected songs are still loading. Try again in a moment.	Вибрані пісні ще завантажуються. Спробуйте за кілька секунд.
+Hidden from {0}	Приховано в «{0}»
+Removed. We won't recommend this song in this playlist.	Вилучено. Ми не рекомендуватимемо цю пісню в цьому плейлисті.
+Ok, we won’t play music from this artist again.	Добре, ми більше не вмикатимемо цього виконавця.
+You asked us not to play this artist.	Ви просили не вмикати цього виконавця.
+OK, your sleep timer is set.	Готово, таймер сну встановлено.
+Link copied to clipboard	Посилання скопійовано
+URI copied to clipboard	URI скопійовано
+Playlist has been made public.	Плейлист тепер публічний.
+Playlist has been made private.	Плейлист тепер приватний.
+This Mix is set to Custom order.	У цьому міксі власний порядок пісень.
+Playlist has been mixed and reordered for smooth transitions	Плейлист зведено, порядок пісень змінено заради плавних переходів
+Mix turned off for you	Мікс для вас вимкнено
+Heads up, transitions won't play on this device.	Зверніть увагу: на цьому пристрої переходів не буде.
+Video can’t be enabled when playlist is Mixed	У плейлисті з міксом не можна увімкнути відео
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Епізоди, аудіокниги й деякі пісні в Spotify не можна зводити. Спробуйте замінити їх чимось іншим.
+We're having trouble playing this transition. Please check your connection and try again.	Не вдається увімкнути цей перехід. Перевірте підключення та спробуйте ще раз.
+We're having trouble saving this transition. Please check your connection and try again.	Не вдається зберегти цей перехід. Перевірте підключення та спробуйте ще раз.
+{0} was made, but not all songs could be added.	Плейлист «{0}» створено, але додати вдалося не всі пісні.
+Couldn't duplicate this mix. Please try again.	Не вдалося створити копію міксу. Спробуйте ще раз.
+# Jam
+Start a Jam	Почати Jam
+Guest	Гість
+Host	Організатор
+Join	Приєднатися
+Join Jam	Приєднатися до Jam
+Invite	Запросити
+End	Завершити
+{0}’s Jam	Jam: {0}
+Join {0}’s Jam	Приєднатися до Jam: {0}
+In this Jam	У цьому Jam
+Listen with friends anywhere	Слухайте з друзями де завгодно
+Listen and add songs together in real time, from anywhere.	Слухайте й додавайте пісні разом у реальному часі, де б ви не були.
+Invite others to your Jam, and listen together from anywhere.	Запросіть інших до свого Jam і слухайте разом звідки завгодно.
+Remove {0} from this Jam	Вилучити з Jam: {0}
+Remove all guests	Вилучити всіх гостей
+Are you sure you want to remove {0} from the Jam?	Вилучити учасника {0} з Jam?
+People in the Jam can see your username and profile picture.	Учасники Jam бачитимуть ваше ім’я та фото профілю.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Учасники Jam бачитимуть ваше ім’я, фото профілю та пісні, підібрані за вашим профілем уподобань.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Під час Jam можна вмикати потрібні пісні, додавати їх до черги та змінювати порядок.
+You're now sharing control of {0}'s Jam	Тепер ви теж керуєте Jam: {0}
+End Jam	Завершити Jam
+Leave Jam	Вийти з Jam
+You'll no longer be listening together.	Ви більше не слухатимете разом.
+You'll no longer be listening together, and your Queue will be cleared.	Ви більше не слухатимете разом, а вашу чергу буде очищено.
+You're no longer listening together, and the Queue has been cleared.	Ви більше не слухаєте разом, чергу очищено.
+Are you sure you want to end the Jam for everyone?	Завершити Jam для всіх?
+Are you sure you want to leave the Jam?	Вийти з Jam?
+The host has ended the Jam	Організатор завершив Jam
+This Jam is full	У цьому Jam немає місць
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Зараз у цьому Jam максимум слухачів. Спробуйте приєднатися пізніше або почніть свій Jam.
+Wait a moment and try again.	Трохи зачекайте та спробуйте ще раз.
+Play from {0}’s speaker	Слухати на колонці: {0}
+Take over this speaker	Керувати цією колонкою
+Choose if you're joining remotely	Якщо ви приєднуєтеся віддалено
+Choose if you're joining in person	Якщо ви поруч
+Auto-invite people nearby to a Jam	Автоматично запрошувати до Jam тих, хто поруч
+Let others change what's playing	Дозволити іншим змінювати музику
+Let others change the volume	Дозволити іншим змінювати гучність
+You can start a Jam anytime by using the right-click menu.	Почати Jam можна будь-коли з контекстного меню.
+Only the host can do this. You can right click on a track to add it to the queue.	Це може лише організатор. Щоб додати пісню до черги, натисніть на неї правою кнопкою миші.
+You’ve left the Jam.	Ви вийшли з Jam.
+{0} ended the Jam	{0} завершує Jam
+Someone joined the Jam	У Jam новий учасник
+{0} joined your Jam	{0} тепер у вашому Jam
+{0} others joined your Jam	До вашого Jam приєдналася ще {0} людина|До вашого Jam приєдналися ще {0} людини|До вашого Jam приєдналося ще {0} людей
+Someone left the Jam	Хтось вийшов із Jam
+{0} left the Jam	{0} більше не в Jam
+{0} + {1} left the Jam	{0} і {1} більше не в Jam
+{0} + {1} others left your Jam	З вашого Jam вийшли {0} і ще {1} людина|З вашого Jam вийшли {0} і ще {1} людини|З вашого Jam вийшли {0} і ще {1} людей
+Everyone can now control what's playing and add to the Queue.	Тепер усі можуть керувати музикою та додавати пісні до черги.
+Only you can control what's playing now. Guests can still add to the Queue.	Тепер музикою керуєте лише ви. Гості й далі можуть додавати пісні до черги.
+You can now control what's playing and add to the Queue.	Тепер ви можете керувати музикою та додавати пісні до черги.
+Only the host can control what's playing now. You can still add to the Queue.	Тепер музикою керує лише організатор. Ви й далі можете додавати пісні до черги.
+Everyone on this speaker can now change its volume.	Тепер усі, хто слухає цю колонку, можуть змінювати її гучність.
+Only you can change the speaker volume for this session.	У цьому сеансі гучність колонки можете змінювати лише ви.
+Only the host can change the speaker volume.	Змінювати гучність колонки може лише організатор.
+# Questions and forms
+Delete from Your Library?	Видалити з медіатеки?
+This will delete {0} from Your Library.	«{0}» буде видалено з вашої медіатеки.
+Do you really want to delete this folder and all playlists inside?	Видалити цю папку й усі плейлисти в ній?
+Remove from Your Library?	Вилучити з медіатеки?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо цей плейлист із медіатеки, але його й далі можна буде знайти в Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо цей альбом із медіатеки, але його й далі можна буде знайти в Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо цього виконавця з медіатеки, але його й далі можна буде знайти в Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо це шоу з медіатеки, але його й далі можна буде знайти в Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо цього автора з медіатеки, але його й далі можна буде знайти в Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо цю аудіокнигу з медіатеки, але її й далі можна буде знайти в Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Ми вилучимо це з медіатеки, але його й далі можна буде знайти в Spotify.
+Clear cache	Очистити кеш
+Clear cache?	Очистити кеш?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Пісні та зображення, які gravify зберігає на цьому пристрої, буде видалено. Вони завантажаться знову, коли знадобляться.
+Block {0}?	Заблокувати користувача {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} більше не зможе бачити ваш профіль, підписуватися на вас і бачити, що ви слухаєте.
+This contains explicit content	Тут є ненормативна лексика
+To play it, go to Settings and allow explicit content.	Щоб увімкнути, дозвольте ненормативну лексику в налаштуваннях.
+This episode is for subscribers only	Цей епізод лише для підписників
+Go to Settings	Відкрити налаштування
+Go to settings	Відкрити налаштування
+Make '{0}' private?	Зробити плейлист «{0}» приватним?
+Only you and people you invite will be able to view your playlist.	Плейлист бачитимете лише ви й ті, кого ви запросите.
+Folder name is required	Введіть назву папки
+Folder name can't be longer than 100 characters.	Назва папки не може бути довшою за 100 символів.
+HTML isn't supported in playlist description.	В описі плейлиста не можна використовувати HTML.
+Playlist name is required.	Введіть назву плейлиста.
+Playlist name can't be longer than 100 characters.	Назва плейлиста не може бути довшою за 100 символів.
+Description can't be longer than 300 characters.	Опис не може бути довшим за 300 символів.
+Line breaks aren't supported in the description.	В описі не можна використовувати розриви рядків.
+Image too large. Please select an image below 10MB.	Зображення завелике. Виберіть файл, менший за 10 МБ.
+Image too small. Images must be at least 300x300.	Зображення замале. Потрібно щонайменше 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Зображення завелике. Потрібно менше ніж 10000 на 10000 пікселів.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Цей файл не підтримується. Виберіть JPG або PNG.
+Failed to upload image. Please try again.	Не вдалося завантажити зображення. Спробуйте ще раз.
+Press save to keep changes you've made.	Щоб зміни не зникли, натисніть «Зберегти».
+No internet connection found. Changes to description and image will not be saved.	Немає підключення до інтернету. Зміни в описі та зображенні не збережуться.
+Add a name	Введіть назву
+Add an optional description	Додайте опис, якщо хочете
+Description	Опис
+Choose photo	Вибрати фото
+Change photo	Змінити фото
+Remove photo	Видалити фото
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Продовжуючи, ви надаєте Spotify доступ до вибраного зображення. Переконайтеся, що маєте право його завантажувати.
+Profile details	Дані профілю
+Add a display name	Введіть ім’я
+Display name is required.	Введіть ім’я.
+Failed to save profile changes. Please try again.	Не вдалося зберегти профіль. Спробуйте ще раз.
+Discard changes?	Не зберігати зміни?
+Discard	Не зберігати
+Keep editing	Повернутися
+Keyboard Shortcuts	Сполучення клавіш
+Sources	Джерела
+Report error	Повідомити про помилку
+# Mixing
+Mix	Мікс
+Turn on mixing	Увімкнути мікс
+Turn off mixing	Вимкнути мікс
+Turn on Mix	Увімкнути мікс
+Duplicate Mix	Створити копію міксу
+Shuffle anyway	Усе одно перемішати
+Turn off shuffle	Вимкнути перемішування
+Mixing this playlist will change the track order and turn off video	Мікс змінить порядок пісень у цьому плейлисті й вимкне відео
+This playlist will switch to a custom track order and videos won’t play while Mix is on	У плейлисті буде власний порядок пісень, а відео не буде, поки увімкнено мікс
+Mixing this playlist will turn off video	Мікс вимкне відео в цьому плейлисті
+This playlist won’t play videos while Mix is on	Поки увімкнено мікс, відео в цьому плейлисті не буде
+Mixing will change your current sort order	Мікс змінить поточне сортування
+If you continue and mix this playlist, your sort order will be changed to custom order.	Якщо продовжити, сортування цього плейлиста зміниться на власний порядок.
+Disconnect from {0} if you would like to edit this transition.	Щоб змінити цей перехід, відключіться від пристрою: {0}.
+You can't edit the transitions in this playlist	У цьому плейлисті не можна змінювати переходи
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Створіть копію цього міксу або натисніть «Мікс» у своєму плейлисті, щоб спробувати переходи
+Editing transitions is coming to desktop soon	Скоро переходи можна буде змінювати й на комп’ютері
+To make changes, you can use the Spotify mobile app.	Зміни можна внести в мобільному застосунку Spotify.
+Only the playlist creator can edit transitions	Змінювати переходи може лише автор плейлиста
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Щоб спробувати переходи, натисніть «Мікс» у своєму плейлисті в мобільному застосунку.
+Mixed playlists sound better in order	Плейлисти з міксом краще звучать за порядком
+Some transitions may not play while in Shuffle.	Під час перемішування деяких переходів може не бути.
+If you turn Mix off now, you'll lose your changes.	Якщо вимкнути мікс зараз, зміни зникнуть.
+If you go back now, you'll lose your changes.	Якщо повернутися зараз, зміни зникнуть.
+Select a transition to edit.	Виберіть перехід, який хочете змінити.
+Edit transition	Змінити перехід
+Play transition	Увімкнути перехід
+No transition	Без переходу
+Wave	Хвиля
+Melt	Танення
+Fade	Згасання
+Rise	Підйом
+Slam	Удар
+Dissolve	Розчинення
+Surge	Приплив
+Afterglow	Післясвітіння
+Bass Swap Filter Out	Зміна басу, вихід через фільтр
+Bass Swap Echo	Зміна басу й відлуння
+Bass And Mid Swap	Зміна басу й середини
+Filter Fade Out	Згасання з фільтром
+Filter Fade In	Наростання з фільтром
+Filter Fade In Out	Наростання і згасання з фільтром
+Reverb Cut	Реверберація і зріз
+Riser Cut	Райзер і зріз
+Reverb Riser Cut	Реверберація, райзер і зріз
+Echo Cut	Відлуння і зріз
+Bass Swap At End	Зміна басу наприкінці
+Bass Swap Low Pass Filter Out	Зміна басу, вихід через ФНЧ
+Low Pass Filter Fade In Out	Наростання і згасання з ФНЧ
+Previous transition	Попередній перехід
+Next transition	Наступний перехід
+Outgoing	Вихідний
+Incoming	Вхідний
+Outgoing track position	Позиція вихідної пісні
+Incoming track position	Позиція вхідної пісні
+Beatmatching	Узгодження темпу
+Beatmatch unavailable	Темп не узгодити
+Length	Довжина
+{0} bar	{0} такт
+{0} bars	{0} такт|{0} такти|{0} тактів
+Ingredients	Складники
+EQ	EQ
+Effects	Ефекти
+Looping	Петля
+Customise	Налаштувати
+Vol out	Звук, вихід
+Vol in	Звук, вхід
+Filter out	Фільтр, вихід
+Filter in	Фільтр, вхід
+EQ out	EQ, вихід
+EQ in	EQ, вхід
+Center cut	Зріз у центрі
+Slow in fast out	Плавний вхід, швидкий вихід
+Fast in slow out	Швидкий вхід, плавний вихід
+Fade in fade out	Наростання і згасання
+Smooth crossfade	Плавний кросфейд
+Overlap	Накладання
+Switcheroo	Рокіровка
+Fade in cut out	Наростання, потім зріз
+Cut in fade out	Різкий вхід, згасання
+Fade in fast out	Наростання, швидкий вихід
+3-band fade	3-смуговий перехід
+Bass fade in	Наростання басу
+Bass crossfade	Кросфейд басу
+Center bass swap	Зміна басу в центрі
+Bass and mid swap	Зміна басу й середини
+Mid swap	Зміна середини
+Hi swap	Зміна верхів
+End bass swap	Зміна басу наприкінці
+Start bass swap	Зміна басу на початку
+Quick bass cut	Короткий зріз басу
+Long bass cut	Довгий зріз басу
+Start fade out	Згасання від початку
+Bass fade out	Згасання басу
+Echo	Відлуння
+Reverb	Реверберація
+Riser	Райзер
+Reverb Riser	Реверберація і райзер
+High pass filter in	ФВЧ на вході
+High pass filter out	ФВЧ на виході
+High pass filter in high pass filter out	ФВЧ на вході й виході
+Echo At End	Відлуння наприкінці
+Low pass filter in	ФНЧ на вході
+Low pass filter out	ФНЧ на виході
+Low pass filter in low pass filter out	ФНЧ на вході й виході
+High pass filter in low pass filter out	ФВЧ на вході, ФНЧ на виході
+Low pass filter in high pass filter out	ФНЧ на вході, ФВЧ на виході
+High-pass filter half out	ФВЧ, половина на виході
+Noise out end	Шум наприкінці
+Reverb out center	Реверберація в центрі
+Reverb cut end	Реверберація і зріз у кінці
+Reverb out end	Реверберація в кінці
+Echo ½ cut end	Відлуння ½ і зріз у кінці
+Echo ½ out end	Відлуння ½ у кінці
+Echo ¾ cut end	Відлуння ¾ і зріз у кінці
+Echo ¾ out end	Відлуння ¾ у кінці
+Delay ½ cut end	Ділей ½ і зріз у кінці
+Delay ¾ cut end	Ділей ¾ і зріз у кінці
+Echo 1 cut end	Відлуння 1 і зріз у кінці
+Echo 1 out end	Відлуння 1 у кінці
+1 beat loop	Петля на 1 долю
+2 beat loop	Петля на 2 долі
+4 beat loop	Петля на 4 долі
+8 beat loop	Петля на 8 долей
+16 beat loop	Петля на 16 долей
+Loop halving	Петля з поділом навпіл
+Sine	Синус
+Triangle	Трикутник
+Ramp up	Підйом
+Ramp down	Спад
+Square	Квадрат
+BPM	BPM
+Waveform	Форма хвилі
+Key	Тональність
+Camelot key	Тональність Camelot
+Standard key notation	Звичайний запис тональності
+# Pages
+Popular	Популярне
+Popular releases	Популярні релізи
+Singles and EPs	Сингли та EP
+Compilations	Збірки
+Discography	Дискографія
+See discography	Уся дискографія
+Latest Release	Останній реліз
+Latest releases	Останні релізи
+Latest episodes	Останні епізоди
+Filter in latest episodes	Фільтр за останніми епізодами
+Artist pick	Вибір виконавця
+Artist Playlists	Плейлисти виконавця
+Artist badges	Значки виконавця
+Artist details	Відомості про виконавця
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Цей виконавець має достатньо активних прихильників, щоб пройти перевірку, і відповідає критеріям автентичності профілю Spotify. {0}
+Monthly Listeners	Слухачі за місяць
+Verified Artist	Перевірений виконавець
+Verified by Spotify	Перевірено Spotify
+On Tour	У турі
+Merch	Мерч
+Posted By {0}	Опубліковано: {0}
+You Liked	Вам сподобалося
+Liked Songs by {0}	Уподобані пісні: {0}
+Liked releases	Уподобані релізи
+Liked releases by {0}	Уподобані релізи: {0}
+Fans also like	Фанатам також подобається
+Featuring {0}	За участю: {0}
+Appears on	Участь у релізах
+Discovered on	Є в плейлистах
+Watch more from {0}	Інші відео: {0}
+More by {0}	Ще від {0}
+Upcoming Album	Скоро вийде альбом
+Upcoming Single	Скоро вийде сингл
+Upcoming EP	Скоро вийде EP
+Release countdown	До релізу залишилося
+Releases on {0}	Дата виходу: {0}
+Go to audiobook	До аудіокниги
+Pre-save	Зберегти наперед
+Pre-saved	Збережено наперед
+Tracklist preview	Пісні майбутнього релізу
+Listen now	Слухати зараз
+View all upcoming concerts ({0})	Усі майбутні концерти ({0})
+Concerts near {0}	Концерти поруч: {0}
+Other concerts	Інші концерти
+Change location	Змінити місце
+Share concert list	Поділитися списком
+No upcoming events.	Концертів поки немає.
+No upcoming events near this location.	Поруч із цим місцем концертів поки немає.
+Browse all events	Усі концерти
+Find more concerts near you	Знайти ще концерти поруч
+Find nearby concerts	Знайти концерти поруч
+View event	Про концерт
+We couldn't find the concert you're looking for.	Не вдалося знайти цей концерт.
+Narrated By {0}	Читає: {0}
+About	Інформація
+Save episodes to this playlist by tapping the plus icon.	Щоб зберігати епізоди в цей плейлист, натискайте на плюс.
+Find podcasts	Знайти подкасти
+Listen to local files	Слухайте локальні файли
+Add a source or turn off local files in Settings.	Додайте джерело або вимкніть локальні файли в налаштуваннях.
+Episode Description	Опис епізоду
+Transcript	Розшифровка
+Transcript provided by the creator.	Розшифровку надав автор.
+This transcript was generated automatically. Its accuracy may vary.	Розшифровку створено автоматично, вона може бути неточною.
+See all episodes	Усі епізоди
+You're all caught up	Ви все переглянули
+There are no more new releases from artists you follow.	Нових релізів від ваших виконавців більше немає.
+There are no more new releases from creators you follow.	Нових релізів від ваших авторів більше немає.
+New episode	Новий епізод
+Songs you like will appear here	Тут з’являться пісні, які вам сподобалися
+Save songs by tapping the heart icon.	Щоб зберегти пісню, натисніть на сердечко.
+Find songs	Знайти пісні
+Couldn't load the lyrics for this song. Try again later.	Не вдалося завантажити текст цієї пісні. Спробуйте пізніше.
+Looks like we don't have the lyrics for this song.	Схоже, у нас немає тексту цієї пісні.
+These lyrics aren't synced to the song yet.	Текст поки не синхронізовано з піснею.
+Lyrics provided by {0}	Текст надано: {0}
+Sync	Синхронізувати
+Explore {0}	Відкрити: {0}
+Your Updates	Ваші новини
+Public Playlist	Публічний плейлист
+Private Playlist	Приватний плейлист
+Public Playlists	Публічні плейлисти
+It's pretty quiet here	Тут поки тихо
+Name & details	Назва та відомості
+Find more	Знайти ще
+Let's find something for your playlist	Підберімо щось для вашого плейлиста
+Search for songs or episodes	Пошук пісень або епізодів
+Recommended	Рекомендації
+Based on your listening	На основі того, що ви слухаєте
+Based on what's in this playlist	На основі того, що є в плейлисті
+Followers	Підписники
+(Follows you)	(Ваш підписник)
+No recent activity.	Нещодавньої активності немає.
+Only visible to you	Видно лише вам
+Top artists this month	Улюблені виконавці місяця
+Top tracks this month	Улюблені пісні цього місяця
+Newest to Oldest	Спочатку нові
+Oldest to Newest	Спочатку старі
+All Episodes	Усі епізоди
+In Progress	Розпочаті
+In progress	Розпочаті
+Unplayed	Непрослухані
+Played	Прослухано
+No ratings	Немає оцінок
+Sample	Уривок
+Trailer	Трейлер
+You haven't followed any podcasts yet.	Ви ще не підписані на подкасти.
+Follow your favorites to stay up to date.	Підпишіться на улюблені, щоб нічого не пропустити.
+No episodes available	Епізодів немає
+Try adjusting your filters or follow more podcasts.	Спробуйте змінити фільтри або підпишіться на інші подкасти.
+Browse podcasts	Огляд подкастів
+Collapse {0}	Згорнути: {0}
+Expand {0}	Розгорнути: {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Шукаєте новинки від тих, на кого підписані? Зазирніть у стрічки «Музика» та «Подкасти» на головній сторінці
+The latest releases from artists, podcasts, and shows you follow.	Новинки від виконавців, подкастів і шоу, на які ви підписані.
+We don't have any updates for you yet	Новин для вас поки немає
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Коли з’являться новини, ви побачите їх тут. Підпишіться на улюблених виконавців і подкасти, щоб стежити й за ними.
+Nothing new in music	У музиці поки нічого нового
+Follow your favorite artists and we'll keep you updated on them.	Підпишіться на улюблених виконавців, і ми повідомлятимемо вам новини.
+Nothing new in podcasts	У подкастах поки нічого нового
+Follow your favorite podcasts and we'll keep you updated on them.	Підпишіться на улюблені подкасти, і ми повідомлятимемо вам новини.
+Let friends and followers on Spotify see what you're listening to.	Нехай друзі та підписники в Spotify бачать, що ви слухаєте.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	У налаштуваннях відкрийте розділ «Видимість прослуховування» й увімкніть музичну активність. Вимкнути її можна будь-коли.
+Watch this space for news on your followers, playlists, events and more.	Тут з’являться новини про ваших підписників, плейлисти, концерти та інше.
+# Signing in
+Log in to gravify	Вхід у gravify
+Use your Spotify account to continue.	Щоб продовжити, увійдіть в акаунт Spotify.
+Continue to Spotify	Перейти до Spotify
+Check your code	Перевірте код
+Opening your browser…	Відкриваємо браузер…
+Open browser again	Відкрити браузер знову
+Make sure this code matches the one in your browser before you approve.	Перш ніж підтвердити вхід, переконайтеся, що в браузері той самий код.
+This code expired. Try again to get a new one.	Термін дії коду минув. Спробуйте ще раз, щоб отримати новий.
+You declined the login in your browser.	Ви відхилили вхід у браузері.
+We couldn’t log you in. Please try again.	Не вдалося увійти. Спробуйте ще раз.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	В’язка ключів недоступна, тому gravify не може надійно зберегти сеанс. Розблокуйте в’язку ключів і спробуйте ще раз.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Системне сховище ключів (Secret Service) недоступне, тому gravify не може надійно зберегти сеанс. Запустіть або розблокуйте його та спробуйте ще раз.
+# Extensions
+Extensions	Розширення
+New extension	Нове розширення
+No extensions installed	Розширень поки немає
+Install an extension from a folder or create your own.	Установіть розширення з папки або створіть своє.
+Open folder	Відкрити папку
+Read your playback and queue	Читання поточної пісні й черги
+Control playback, volume and queue	Керування відтворенням, гучністю та чергою
+Add menu items and read items you select	Додавання пунктів меню та читання вибраних об’єктів
+Show notifications	Показ сповіщень
+Add commands, buttons and shortcuts	Додавання команд, кнопок і сполучень клавіш
+Display pages and receive your input	Показ сторінок і отримання того, що ви вводите
+Change interface colors	Зміна кольорів інтерфейсу
+Store data on this computer	Зберігання даних на цьому комп’ютері
+No permissions requested.	Дозволи не потрібні.
+Only allow extensions you trust.	Дозволяйте лише ті розширення, яким довіряєте.
+Allow this extension?	Дозволити це розширення?
+Folder, manifest.json or main script	Папка, manifest.json або головний скрипт
+Paste a local path	Вставте шлях на цьому комп’ютері
+gravify runs the files in this folder and reloads changes.	gravify запускає файли з цієї папки й підхоплює зміни.
+Install an extension	Установити розширення
+Remove extension?	Вилучити розширення?
+This stops the extension and keeps its source files.	Розширення зупиниться, його вихідні файли залишаться.
+This extension is disabled or unavailable.	Це розширення вимкнено або недоступне.
+The extension service stopped.	Службу розширень зупинено.
+Granted permissions · {0}	Надані дозволи · {0}
+Send and receive data over HTTPS with {0}	Обмін даними через HTTPS з {0}
+The extension folder, manifest or script is invalid.	Папка, маніфест або скрипт розширення містять помилку.
+Couldn't save the extension settings.	Не вдалося зберегти налаштування розширення.
+Some playback commands were ignored because the extension sent too many.	Розширення надіслало забагато команд відтворення, частину з них пропущено.
+Remove an extension before installing another.	Щоб установити нове розширення, вилучіть одне зі старих.
+An extension with this ID is already installed.	Розширення з таким ID уже встановлено.
+Couldn't watch the extension folder.	Не вдалося стежити за папкою розширення.
+Couldn't open the folder.	Не вдалося відкрити папку.
+The extension isn't responding.	Розширення не відповідає.
+Stopped because the extension took too long.	Зупинено: розширення працювало надто довго.
+Stopped because the extension sent too many messages.	Зупинено: розширення надіслало забагато повідомлень.
+Stopped because the extension used too much memory.	Зупинено: розширення зайняло забагато пам’яті.
+New permissions required.	Потрібні нові дозволи.
+Stopped because the script couldn't load.	Зупинено: не вдалося завантажити скрипт.
+Stopped because the extension crashed.	Зупинено: збій розширення.
+An extension action failed.	Дія розширення не вдалася.
+Couldn't reach the extension service. Try again.	Служба розширень недоступна. Спробуйте ще раз.
+# About, updates, native windows
+About gravify	Про gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Ліцензія має виняток для одного модуля, докладніше в ліцензіях сторонніх компонентів.
+Version {0}	Версія {0}
+Copy version	Копіювати версію
+Press {0} {1} or {2} to toggle this modal.	Щоб відкрити або закрити це вікно, натисніть {0} {1} або {2}.
+gravify is not affiliated with or endorsed by Spotify.	Застосунок gravify не пов’язаний зі Spotify і не схвалений Spotify.
+An update is ready.	Оновлення готове.
+A newer version is available.	Є нова версія.
+Restart to install update	Перезапустити й оновити
+Update gravify now	Оновити gravify зараз
+Third-party licenses	Ліцензії сторонніх компонентів
+Support on Patreon	Підтримати на Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Цей файл не підходить для значка. Виберіть PNG або ICO.
+Choose a folder	Виберіть папку
+Choose an icon	Виберіть значок
+Choose a picture	Виберіть зображення
+Icons and PNG files	Значки та файли PNG
+Image files	Зображення
+All files	Усі файли
+Hardware Acceleration	Апаратне прискорення
+&Minimize to Tray	&Згорнути в трей
+&Show gravify	&Показати gravify
+&Open Miniplayer	&Відкрити мініпрогравач
+Disable &Hardware Acceleration and Restart	Вимкнути &апаратне прискорення й перезапустити
+Enable &Hardware Acceleration and Restart	Увімкнути &апаратне прискорення й перезапустити
+&Reload	Пере&завантажити
+Reset &App Data and Restart	Скинути &дані застосунку й перезапустити
+&Troubleshooting	&Усунення несправностей
+E&xit	Ви&йти
+# The menu of the window
+File	Файл
+View	Вигляд
+Playback	Відтворення
+Help	Довідка
+New Playlist	Новий плейлист
+New Playlist Folder	Нова папка плейлистів
+Private Session	Приватний сеанс
+Private session	Приватний сеанс
+Offline Mode	Офлайн-режим
+Log Out	Вийти
+Log out	Вийти
+Exit	Вихід
+Cut	Вирізати
+Paste	Вставити
+Select All	Вибрати все
+Select all	Вибрати все
+Preferences...	Налаштування...
+Preferences	Налаштування
+Zoom In	Збільшити масштаб
+Zoom Out	Зменшити масштаб
+Reset Zoom	Скинути масштаб
+Seek Forward	Перемотати вперед
+Seek Backward	Перемотати назад
+Volume Up	Гучніше
+Volume Down	Тихіше
+Shuffle	Перемішати
+Repeat	Повтор
+Spotify Help	Довідка Spotify
+Spotify Community	Спільнота Spotify
+Your Account	Ваш акаунт
+Third-party Software	Стороннє ПЗ
+Troubleshooting	Усунення несправностей
+Report Issue...	Повідомити про проблему...
+Disable Hardware Acceleration and Restart	Вимкнути апаратне прискорення й перезапустити
+Enable Hardware Acceleration and Restart	Увімкнути апаратне прискорення й перезапустити
+Reset App Data and Restart	Скинути дані застосунку й перезапустити
+Account	Акаунт
+Support	Підтримка
+# Keyboard shortcuts
+Basic	Основні
+Navigation	Навігація
+Layout	Розташування
+Create new playlist	Створити плейлист
+Create new folder	Створити папку
+Open context menu	Відкрити контекстне меню
+Open Quick Search	Відкрити швидкий пошук
+Play / Pause	Слухати / Пауза
+Like	Подобається
+Skip to next	Наступна пісня
+Skip to previous	Попередня пісня
+Seek backward	Перемотати назад
+Seek forward	Перемотати вперед
+Raise volume	Гучніше
+Lower volume	Тихіше
+Decrease playback speed	Сповільнити відтворення
+Increase playback speed	Пришвидшити відтворення
+Back in history	На сторінку назад
+Forward in history	На сторінку вперед
+Liked songs	Уподобані пісні
+Made for you	Створено для вас
+New releases	Новинки
+Charts	Чарти
+Your playlists	Ваші плейлисти
+Your podcasts	Ваші подкасти
+Your artists	Ваші виконавці
+Your albums	Ваші альбоми
+Your audiobooks	Ваші аудіокниги
+Your authors	Ваші автори
+Events	Концерти
+Toggle left sidebar	Показати або приховати ліву панель
+Decrease left sidebar width	Звузити ліву панель
+Increase left sidebar width	Розширити ліву панель
+Toggle right sidebar	Показати або приховати праву панель
+Decrease right sidebar width	Звузити праву панель
+Increase right sidebar width	Розширити праву панель
+Toggle subtitles	Увімкнути або вимкнути субтитри
+# Settings: sections and rows in the order of the page
+Search settings	Пошук у налаштуваннях
+Restart App	Перезапустити застосунок
+Login methods	Способи входу
+Manage how you log in to Spotify.	Налаштуйте, як ви входите в Spotify.
+Display preferences	Зовнішній вигляд
+App language	Мова застосунку
+Zoom level	Масштаб
+Adjust the size of text and elements.	Змініть розмір тексту й елементів.
+You can also zoom in or out by pressing {0} or {1}.	Масштаб також можна змінювати клавішами {0} і {1}.
+Reduce motion	Менше руху
+Pages, menus and covers change without moving, and clips do not play.	Сторінки, меню й обкладинки змінюються без анімації, а ролики не відтворюються.
+Compact library	Компактна медіатека
+Use a compact library layout.	Показувати медіатеку в компактному вигляді.
+Show the now playing view when you click play.	Показувати екран «Зараз грає», коли ви вмикаєте музику.
+Notification on song change	Сповіщення про зміну пісні
+Show a desktop notification when the track changes.	Показувати сповіщення на робочому столі, коли змінюється пісня.
+Enable notifications in your system settings to receive desktop notifications when track changes	Щоб отримувати сповіщення про зміну пісні, увімкніть їх у налаштуваннях системи
+Notifications settings	Налаштування сповіщень
+Media overlay	Медіапанель
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Показувати, що грає, поверх інших вікон, коли ви натискаєте медіаклавіші.
+See what your friends are playing	Що слухають ваші друзі
+Enable keyboard shortcuts in context menus	Показувати сполучення клавіш у контекстних меню
+Audio output	Виведення звуку
+Device	Пристрій
+System default	Як у системі
+Enable exclusive mode	Увімкнути монопольний режим
+Give gravify exclusive access to your audio device for bit-perfect playback.	Лише gravify отримає доступ до аудіопристрою, і звук піде на нього без змін.
+While on, some content may not play and other apps won’t be able to play audio.	У цьому режимі інші застосунки не зможуть відтворювати звук, а деякий вміст може не вмикатися.
+Set gravify to maximum volume	Тримати гучність gravify на максимумі
+Keeps the gravify volume at maximum to control the volume on an external device.	Гучність gravify завжди на максимумі, щоб регулювати її на зовнішньому пристрої.
+Streaming quality	Якість стримінгу
+Quality changes on next track	Якість зміниться з наступної пісні
+Automatic	Автоматично
+Low	Низька
+High	Висока
+Very high	Дуже висока
+Auto-adjust quality	Автоналаштування якості
+Recommended setting: On	Радимо увімкнути
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Ми змінюємо якість звуку, коли інтернет повільний. Якщо вимкнути, музика може перериватися.
+Volume controls	Налаштування гучності
+Volume normalisation	Вирівнювання гучності
+Set the same volume level across everything you play.	Усе, що ви слухаєте, звучатиме однаково гучно.
+Volume level	Рівень гучності
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Виберіть гучність відповідно до обстановки. Зі значенням «Гучно» якість звуку може знизитися.
+Quiet	Тихо
+Loud	Гучно
+Equalizer	Еквалайзер
+Presets	Пресети
+Save preset	Зберегти пресет
+Delete preset	Видалити пресет
+Enter preset name	Введіть назву пресету
+A preset with this name already exists	Пресет із такою назвою вже є
+Flat	Рівно
+Acoustic	Акустика
+Bass booster	Більше басу
+Bass reducer	Менше басу
+Classical	Класика
+Dance	Танцювальна
+Deep	Глибокий звук
+Electronic	Електроніка
+HipHop	Хіп-хоп
+Jazz	Джаз
+Latin	Латина
+Loudness	Тонкомпенсація
+Lounge	Лаунж
+Piano	Фортепіано
+Pop	Поп
+RnB	R&B
+Rock	Рок
+Small speakers	Маленькі колонки
+Spoken word	Мовлення
+Treble booster	Більше верхів
+Treble reducer	Менше верхів
+Vocal booster	Більше вокалу
+Library preferences	Медіатека
+Local audio files	Локальні аудіофайли
+Show local audio files in library.	Показувати локальні аудіофайли в медіатеці.
+Show songs from	Показувати пісні з папок
+Add a source	Додати джерело
+Import	Імпорт
+Import library	Імпорт медіатеки
+Import music from other apps	Перенесіть музику з інших застосунків
+Content preferences	Вміст
+Allow explicit content	Дозволити ненормативну лексику
+Explicit content (labeled with the {0} tag) is playable.	Вміст із ненормативною лексикою (з позначкою {0}) можна вмикати.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Якщо вимкнути, музика й подкасти з ненормативною лексикою пропускатимуться, а такі аудіокниги (де вони є) приховуватимуться.
+It may take some time for your experience to update.	Зміни можуть з’явитися не одразу.
+Video and Canvas	Відео та Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Короткі зациклені відео під час пісні.
+Other videos	Інші відео
+Clips that play on Home when you point at a card or watch the feed.	Ролики на головній сторінці, коли ви наводите курсор на картку або дивитеся стрічку.
+Profile visibility	Видимість профілю
+Recently played artists	Нещодавні виконавці
+Let others see artists you’ve recently listened to on your profile.	Інші побачать у вашому профілі, яких виконавців ви нещодавно слухали.
+Followers and following	Підписники й підписки
+Let others see who follows you and who you follow on your profile.	Інші побачать у вашому профілі, хто підписаний на вас і на кого підписані ви.
+Default playlist visibility	Типова видимість плейлистів
+New playlists you create will be visible on your profile by default.	Нові плейлисти одразу буде видно у вашому профілі.
+This only applies to playlists you create after changing this setting.	Стосується лише плейлистів, створених після зміни цього налаштування.
+Let others see the playlists you’ve added to your profile.	Інші побачать плейлисти, які ви додали до профілю.
+Account privacy	Приватність акаунта
+ on the Account Privacy page on the web.	 на вебсторінці приватності акаунта.
+Listening visibility	Видимість прослуховування
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Тимчасово приховує всюди, що ви слухаєте. Вимикається через 6 годин.
+Listening activity	Музична активність
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Люди в Spotify бачитимуть, що ви слухаєте й наскільки збігаються ваші смаки, і зможуть покликати вас у Jam.
+Who can view your activity	Хто бачить вашу активність
+All followers	Усі підписники
+People you choose	Вибрані люди
+People you choose ({0})	Вибрані люди ({0})
+Anyone who follows you can see your activity	Вашу активність бачать усі, хто на вас підписаний
+Use the mobile app to change who can see your activity and compare tastes	Вибрати, хто бачить вашу активність і порівнює смаки, можна в мобільному застосунку
+Connected apps	Підключені застосунки
+Manage third-party apps with access to your listening data.	Керуйте сторонніми застосунками, які мають доступ до даних про те, що ви слухаєте.
+Listening controls	Відтворення
+Autoplay	Автовідтворення
+Similar content will play when what you're listening to ends.	Коли все закінчиться, увімкнеться щось схоже.
+Mono audio	Моно
+Left and right speakers play the same audio.	У лівій і правій колонці звучить те саме.
+Pick your preferred Shuffle style.	Виберіть, як перемішувати пісні.
+Fewer repeats	Менше повторів
+Standard	Звичайне
+Include Smart Shuffle in play modes	Розумне перемішування в режимах відтворення
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Якщо вимкнути, розумне перемішування зникне зі списку. Інші режими, як-от «За порядком» та «Перемішати», залишаться.
+Track transitions	Переходи між піснями
+Gapless playback	Без пауз між піснями
+Removes any gaps or pauses that may occur in between tracks.	Прибирає паузи, які можуть виникати між піснями.
+Automix	Автомікс
+Allow seamless transitions between songs on certain playlists.	Плавні переходи між піснями в деяких плейлистах.
+Crossfade	Кросфейд
+Adjust the length of fading and overlap in between tracks.	Налаштуйте, наскільки довго пісні перетікають одна в іншу.
+Crossfade duration	Тривалість кросфейду
+Startup and window behaviour	Запуск і вікно
+Open gravify automatically after you log into the computer	Відкривати gravify під час входу в систему
+Minimized	Згорнуто
+Close button should minimize the gravify window	Кнопка закриття згортає вікно gravify
+Open spotify: links with gravify	Відкривати посилання spotify: у gravify
+Links on web pages and in other apps open here.	Посилання з сайтів і з інших застосунків відкриються тут.
+Compatibility	Сумісність
+Hardware acceleration	Апаратне прискорення
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Графічний процесор зробить зображення плавнішим. Якщо воно показується з помилками, спробуйте вимкнути.
+Changes will be applied after restarting the app	Зміни набудуть чинності після перезапуску застосунку
+Storage	Сховище
+Cache:	Кеш:
+Temporary files that gravify stores for a faster experience on slow networks.	Тимчасові файли, з якими gravify працює швидше в повільних мережах.
+Cache location	Папка кешу
+Cache size	Розмір кешу
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Стільки місця можуть зайняти пісні, і ще до 256 МБ зображення. Першим видаляється те, чим найдовше не користувалися.
+Proxy settings	Налаштування проксі
+Proxy type	Тип проксі
+Host Port Username Password	Хост Порт Ім’я користувача Пароль
+Host name	Ім’я хоста
+Port	Порт
+Username	Ім’я користувача
+Password	Пароль
+Auto-detect settings	Визначати автоматично
+No proxy	Без проксі
+App icon	Значок застосунку
+gravify, Spotify or your own file	gravify, Spotify або власний файл
+Your own file	Власний файл
+The Spotify logo is a trademark of Spotify AB.	Логотип Spotify є торговельною маркою Spotify AB.
+Choose a PNG or ICO file	Виберіть файл PNG або ICO
+Check for updates automatically	Перевіряти оновлення автоматично
+Support gravify	Підтримати gravify
+Turn off Private session to change how you share your listening activity.	Щоб змінити, як ви ділитеся активністю, вимкніть приватний сеанс.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Щоб вибрати, хто бачить вашу активність, вимкніть приватний сеанс і увімкніть музичну активність.
+Turn off Private session to choose who can view your activity.	Щоб вибрати, хто бачить вашу активність, вимкніть приватний сеанс.
+Turn off Private session to show recently played artists on your profile.	Щоб показувати нещодавніх виконавців у профілі, вимкніть приватний сеанс.
+Turn on Listening activity to choose who can view your activity.	Щоб вибрати, хто бачить вашу активність, увімкніть музичну активність.
+Your plan manager has turned off explicit content.	Адміністратор підписки заборонив ненормативну лексику.
+Your plan manager controls this setting.	Цим налаштуванням керує адміністратор підписки.
+Turn on Volume normalization to change your volume level.	Щоб змінити рівень гучності, увімкніть вирівнювання гучності.
+Automatic streaming quality always adjusts.	З автоматичною якістю підлаштування завжди увімкнене.
+Turn on Crossfade to change the duration.	Щоб змінити тривалість, увімкніть кросфейд.
+This setting is unavailable on the current device.	На цьому пристрої налаштування недоступне.
+Nothing to remove	Видаляти нічого
+# Translating lyrics
+Lyrics translation	Переклад тексту
+Translate lyrics	Перекласти текст
+Downloading	Завантаження
+Translating…	Перекладаємо…
+Translating to {0}	Мова перекладу: {0}
+Do not translate	Не перекладати
+Hire Me on SoundBetter	Найняти на SoundBetter
+WhatsApp Channel	Канал WhatsApp
+Copy line	Копіювати рядок
+Copy verse	Копіювати куплет
+Instrumental	Інструментал
+API key	Ключ API
+Lyrics are too long to translate.	Текст задовгий для перекладу.
+Couldn’t read or save the translation files.	Не вдалося прочитати або зберегти файли перекладу.
+Couldn’t reach the translation service.	Сервіс перекладу недоступний.
+Translation cancelled.	Переклад скасовано.
+Check the language, service address and API key in Settings.	Перевірте мову, адресу сервісу й ключ API в налаштуваннях.
+Online translation is disabled in replay.	Під час відтворення запису онлайн-переклад вимкнено.
+Translation stopped unexpectedly.	Переклад несподівано зупинився.
+Translation limit reached. Try again later.	Ліміт перекладу вичерпано. Спробуйте пізніше.
+The translation service refused this request.	Сервіс перекладу відхилив запит.
+The downloaded translation model failed verification.	Завантажена модель перекладу не пройшла перевірку.
+No offline model for these languages. Choose another service in Settings.	Для цих мов немає офлайн-моделі. Виберіть інший сервіс у налаштуваннях.
+A line could not be translated.	Не вдалося перекласти один із рядків.
+This line exceeds the MyMemory limit.	Рядок задовгий для MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory недоступний або його ліміт перекладу вичерпано.
+Translate to	Перекладати на
+Downloaded models	Завантажені моделі
+No models downloaded	Завантажених моделей немає
+Couldn’t identify the song language.	Не вдалося визначити мову пісні.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Спочатку використовуються переклади Spotify. Для пісень без перекладу виберіть код мови й сервіс.
+Language code, for example en, tr or ja	Код мови, наприклад en, tr або ja
+On this device · Mozilla	На цьому пристрої · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Моделі завантажуються за потреби. Тексти залишаються на цьому пристрої. Деякі мови перекладаються через англійську.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory отримує текст кожного неповторюваного рядка та мовну пару. Сервіс може зберігати переклади й відкрито їх використовувати. Є денний ліміт.
+DeepL receives the lyric lines, languages and your API key.	DeepL отримує рядки тексту, мови та ваш ключ API.
+The server you choose receives the lyric lines, languages and any key you enter.	Вибраний сервер отримує рядки тексту, мови та ключ, якщо ви його ввели.
+LibreTranslate server URL	Адреса сервера LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Щоб залишити збережені дані, не заповнюйте поля. У разі зміни сервісу дані видаляються.
+# Themes
+Themes	Теми
+Colors, shapes and backgrounds, with a picture of each	Кольори, форми й тло, кожна тема має зображення
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Наведіть курсор на тему, щоб побачити в ній усе вікно. У режимі перегляду її видно й на інших сторінках. Натисніть, щоб залишити її. Крапки показують її кольори.
+Preview of {0}	Перегляд: {0}
+Keep	Залишити
+End preview	Завершити перегляд
+Your themes	Ваші теми
+After well-known looks	За мотивами відомих тем
+Make your own	Створити свою
+Export	Експорт
+Delete it for good	Видалити назавжди
+Accent from the playing cover	Акцент з обкладинки пісні
+This file can't be used. {0}	Цей файл не підходить. {0}
+There is no room for another theme of your own. Delete one first.	Місця для ще однієї власної теми немає. Спочатку видаліть одну з них.
+Saved as {0}. A picture of your own is not part of the file.	Збережено як {0}. Ваше зображення до файлу не входить.
+{0} color scheme taken over.	Перенесено {0} колірну схему.
+{0} color schemes taken over.	Перенесено {0} колірну схему.|Перенесено {0} колірні схеми.|Перенесено {0} колірних схем.
+Left out because colors are missing: {0}.	Пропущено, бо бракує кольорів: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Те, що тема робить у своєму user.css, перенести не можна: шрифти, розміри, пересунуті чи приховані частини, анімації та зображення. Майже для всього цього є налаштування в редакторі.
+The file is too large for a theme.	Файл завеликий для теми.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Таблиці стилів тут не підходять. Виберіть color.ini з тієї ж теми.
+No colors were found in this file.	У цьому файлі немає кольорів.
+Colors from a Spicetify theme.	Кольори з теми Spicetify.
+It was made for a newer version of gravify.	Її створено для новішої версії gravify.
+It has no colors.	У ній немає кольорів.
+Edit theme	Змінити тему
+My {0}	{0} (моя)
+Every change is seen in the whole window at once. You can look at other pages and come back.	Кожну зміну одразу видно в усьому вікні. Можна переглянути інші сторінки й повернутися.
+Colors	Кольори
+Accent	Акцент
+Background	Тло
+Panels	Панелі
+Text	Текст
+Color code	Код кольору
+Hue	Тон
+Strength	Насиченість
+Brightness	Яскравість
+Text and signs that would be hard to see are adjusted by gravify.	Якщо текст або значки буде погано видно, gravify підправить їхній колір.
+Six digits from 0 to f.	Шість знаків від 0 до f.
+Behind the panels	За панелями
+Picture	Зображення
+Choose	Вибрати
+See-through panels	Прозорість панелей
+Blur	Розмиття
+Cover color on pages	Колір обкладинки на сторінках
+Shape	Форма
+Space between panels	Відстань між панелями
+Corners of panels	Кути панелей
+Corners of cards	Кути карток
+Corners of covers	Кути обкладинок
+Player	Програвач
+Library	Медіатека
+Rows	Рядки
+Font	Шрифт
+Play button	Кнопка «Слухати»
+Circle	Коло
+Grave	Grave
+What plays	Знак біля пісні
+Bars	Стовпчики
+Open page	Відкрита сторінка
+Lighter	Світліше
+With a line	З лінією
+Menu button	Кнопка меню
+Dots	Крапки
+With the logo	З логотипом
+Change smoothly	Плавні зміни
+Line and light	Лінія і світло
+Progress line	Лінія відтворення
+Even	Рівно
+As loud as the song	За гучністю пісні
+Handle	Повзунок
+Ball	Кулька
+Eye	Око
+Color of the open page	Колір відкритої сторінки
+Shortcuts	Швидкий доступ
+Color of the cover	Колір обкладинки
+Plain	Просто
+Floating	Над тлом
+Outlined	З контуром
+Full width	На всю ширину
+Rounded	Заокруглений
+Under the panels	Під панелями
+Panel	Панель
+No panel	Без панелі
+Open	Відкрити
+To the edge	До краю
+Roomy	Просторо
+System	Системний
+Monospace	Моноширинний
+Serif	Із засічками
+Gradient	Градієнт
+Playing cover	Обкладинка пісні
+Light of the song	Світло пісні
+Own picture	Своє зображення
+One raised sheet on a tinted window, after the Fluent design of Windows.	Один піднятий аркуш на кольоровому вікні, у дусі Fluent від Windows.
+Soft pastels in four flavours, from dark to light.	М’яка пастель у чотирьох варіантах, від темного до світлого.
+Large round panels close together, for a long evening.	Великі круглі панелі близько одна до одної, для довгого вечора.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Темна тема з фіолетовим, рожевим і блакитним. Її світла половина називається Alucard.
+The library on the colored window, the page as a sheet on it.	Медіатека на кольоровому вікні, а сторінка лежить на ньому аркушем.
+A warm fire in the dark: the glow comes from below the panels.	Теплий вогонь у темряві: світло йде з-під панелей.
+Retro, warm and easy on the eyes.	Ретро: тепла тема, від якої не втомлюються очі.
+The playing cover, blurred, behind clear panels.	Розмита обкладинка пісні за прозорими панелями.
+Arctic and quiet: blue greys with a frosty accent.	Арктика й тиша: сіро-блакитні тони з морозним акцентом.
+The look of the official client.	Як в офіційному застосунку.
+Ink on paper, with thin lines and a serif font.	Чорнило на папері, тонкі лінії та шрифт із засічками.
+All natural pine, faux fur and a bit of soho.	Натуральна сосна, штучне хутро й трохи Сохо.
+Flat and quiet, one strong color on a deep ground.	Пласко й тихо, один яскравий колір на глибокому тлі.
+A night sky behind clear panels.	Нічне небо за прозорими панелями.
+A terminal: monospace, square, thin lines and no decoration.	Термінал: моноширинний шрифт, прямі кути, тонкі лінії й жодних прикрас.
+The lights of Tokyo at night, and one scheme for the day.	Вогні нічного Токіо й одна схема для дня.
+Large round fields in tinted greys, with roomy lists.	Великі круглі поля у відтінках сірого й просторі списки.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Правила пропуску, сполучення клавіш, час до кінця черги та інше
+Come with gravify	У складі gravify
+Written by others or you	Створені вами або іншими
+Small programs in JavaScript. gravify asks before one may do anything.	Невеликі програми на JavaScript. Перш ніж програма щось зробить, gravify запитає вас.
+Skip songs	Пропуск пісень
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Пропускає концертні записи, ремікси, окремі пісні або виконавців за вашими правилами.
+A button in the player that stops the music after some minutes or at the end of the song.	Кнопка в програвачі, яка зупинить музику за кілька хвилин або наприкінці пісні.
+Jump to playing song	Перехід до поточної пісні
+A button in the player that opens the list that is playing, at the song that is playing.	Кнопка в програвачі, яка відкриває поточний список на тій пісні, що грає.
+Go to the playing song	Перейти до поточної пісні
+Find an extension	Знайти розширення
+No extension that comes with gravify is about this.	Серед розширень gravify такого немає.
+While music plays	Поки грає музика
+Lists and songs	Плейлисти й пісні
+Pages and keys	Сторінки й клавіші
+Loop a part	Повтор фрагмента
+A button in the player that plays a part of the song again and again, from one place to another.	Кнопка в програвачі, яка повторює частину пісні від одного місця до іншого.
+A part can be repeated when a song plays on this device	Повторити фрагмент можна, коли пісня грає на цьому пристрої
+Repeat a part: start here	Повтор фрагмента: початок тут
+Repeat a part: end here	Повтор фрагмента: кінець тут
+Play the whole song again	Знову слухати всю пісню
+Repeat from {0}	Повторювати з {0}
+Repeat up to {0}	Повторювати до {0}
+Marks in songs	Позначки в піснях
+Named places on the progress line, kept for every song. A click on one goes there.	Місця з назвами на лінії відтворення, свої в кожної пісні. Натисніть на позначку, щоб перейти до неї.
+Marks in this song	Позначки в цій пісні
+Mark {0}	Позначка на {0}
+Name, for example: solo	Назва, наприклад: соло
+Save the queue	Збереження черги
+A button at the top of the queue that makes a private playlist of it.	Кнопка над чергою, яка робить з неї приватний плейлист.
+Save as playlist	Зберегти як плейлист
+Queue of {0}	Черга від {0}
+Fair shuffle	Чесне перемішування
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Кубик біля кнопки перемішування. Вмикає відкритий плейлист у випадковому порядку, де всі пісні мають рівні шанси.
+Play {0} in a fair random order	Увімкнути в чесному випадковому порядку: {0}
+Song details	Відомості про пісню
+Release date, label, ISRC, tempo and key of a song, from its menu.	Дата виходу, лейбл, ISRC, темп і тональність пісні в її меню.
+Released	Дата виходу
+Label	Лейбл
+Popularity	Популярність
+{0} of 100	{0} зі 100
+Tempo	Темп
+Not known	Невідомо
+More ways to sort	Більше сортувань
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Сортує плейлисти й уподобані пісні за прослуховуваннями, темпом або тональністю у звичайному меню сортування.
+100 songs at most	не більше ніж 100 пісень
+Copy lyrics	Копіювання тексту
+All lyrics of the song that plays, from its menu or with a right click on a line.	Увесь текст пісні, що грає: з її меню або клацанням правою кнопкою на рядку.
+Copy all lyrics	Копіювати весь текст
+Listening numbers	Ваша статистика
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Що ви слухаєте на цьому комп’ютері: години, пісні та виконавці на окремій сторінці. Підрахунок ведеться лише тут.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Пісні на цьому комп’ютері, початок відліку: {0}. Ці дані залишаються тут і нікуди не надсилаються.
+Songs on this PC. This stays here and is sent nowhere.	Пісні на цьому комп’ютері. Ці дані залишаються тут і нікуди не надсилаються.
+Nothing is counted while this is off.	Поки це вимкнено, нічого не рахується.
+A song counts after 30 seconds.	Пісня зараховується через 30 секунд.
+Turn on	Увімкнути
+Last 7 days	Останні 7 днів
+Altogether	Усього
+{0} play	{0} прослуховування
+{0} plays	{0} прослуховування|{0} прослуховування|{0} прослуховувань
+The last {0} day	Останній {0} день
+The last {0} days	Останній {0} день|Останні {0} дні|Останні {0} днів
+Forget these numbers	Стерти цю статистику
+Yes, forget all of it	Так, стерти все
+Your own keys	Власні клавіші
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Виберіть клавіші для відтворення, пропуску, гучності, вподобань та іншого. Вони працюють, поки вікно gravify активне.
+Click on one and press the key for it. Backspace takes it away.	Натисніть на дію, а потім на клавішу для неї. Backspace її прибирає.
+{0} does something else already.	{0} вже робить щось інше.
+Press a key	Натисніть клавішу
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Музика зі Spotify грає на цьому комп’ютері лише з Premium. Але можна вибрати інший свій пристрій.
+Music from Spotify plays on this PC only with Premium.	Музика зі Spotify грає на цьому комп’ютері лише з Premium.
+Show devices	Показати пристрої
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Музика зі Spotify грає на цьому комп’ютері лише з Premium. Файли з комп’ютера грають і без нього. Виберіть пристрій нижче, і gravify керуватиме ним, наскільки це дозволяє Spotify.
+Spotify plays it on {0}. The music goes on afterwards.	Це від Spotify, грає на: {0}. Потім музика продовжиться.
+It comes from Spotify. The music goes on afterwards.	Це від Spotify. Потім музика продовжиться.
+Queue time	Час черги
+Shows at the top of the queue for how long the songs in it still play.	Показує над чергою, скільки ще гратимуть її пісні.
+{0} of music in the queue	Музики в черзі: {0}
+Volume percentage	Гучність у відсотках
+The volume as a number beside its slider.	Гучність числом біля повзунка.
+Full release date	Повна дата виходу
+The day an album came out instead of only the year.	День виходу альбому, а не лише рік.
+Copy song info	Копіювання даних пісні
+Copies title and artists from the menu of a song, also of many songs at once.	Копіює назву та виконавців з меню пісні, можна й для багатьох пісень одразу.
+Copy title and artist	Копіювати назву й виконавця
+Remove duplicates	Вилучити повтори
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Знаходить пісні, які є в плейлисті або в уподобаних піснях більше ніж один раз. Шукайте в меню списку.
+Looking for duplicates	Шукаємо повтори
+The whole list is read for this.	Для цього потрібно прочитати весь список.
+No duplicates	Повторів немає
+Every song is in this list once.	Кожна пісня є в списку один раз.
+{0} more	ще {0}
+Remove {0} duplicate?	Вилучити {0} повтор?
+Remove {0} duplicates?	Вилучити {0} повтор?|Вилучити {0} повтори?|Вилучити {0} повторів?
+One of each stays in the list: {0}.	По одному примірнику залишиться в списку: {0}.
+Hide podcasts on Home	Приховати подкасти на головній
+Only music on Home: no shows, episodes or audiobooks.	На головній лише музика: без шоу, епізодів і аудіокниг.
+Vim keys	Клавіші Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J і K прокручують, D і U зсувають на пів сторінки, G і Shift+G ведуть на початок і в кінець, H і L назад і вперед.
+Live recordings	Концертні записи
+Remixes	Ремікси
+Sped up or slowed	Пришвидшені й сповільнені
+Karaoke and instrumentals	Караоке й інструментали
+Explicit songs	Пісні з ненормативною лексикою
+Shorter than one minute	Коротші за одну хвилину
+Songs with these words in the title or the artist, separated by commas	Пісні з цими словами в назві або імені виконавця, через кому
+For example: choir, acoustic	Наприклад: хор, акустика
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Окремі пісні та виконавців можна додати через їхнє меню. Пісня, яку ви вибрали самі, увімкнеться завжди.
+Stop skipping {0}	Не пропускати: {0}
+Always skip {0}	Завжди пропускати: {0}
+Turn off	Вимкнути
+# Lyrics
+Classic lyrics	Класичний вигляд тексту
+Show lyrics the way the official client does	Показувати текст пісні як в офіційному застосунку
+Progress line shows how loud the song is	Гучність пісні на лінії відтворення
+Loud parts are thicker, in themes that have it, such as gravify	Гучні місця товщі. У темах, де це є, наприклад gravify
+Large Grave in the player	Великий Grave у програвачі
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Він киває в такт поруч із піснею. У темах, де він є, наприклад gravify. Маленький Grave у списках залишиться.
+Word by word	Слово за словом
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Запитувати в LRCLIB тексти з часом кожного слова. Сервіс отримає назву, виконавця, альбом і тривалість ваших пісень.
+Lyrics in Latin letters	Текст латиницею
+Shown below the line, where Spotify has them	Під рядком, якщо він є в Spotify
+# Updates
+Version	Версія
+Check for updates	Перевірити оновлення
+Checking for updates	Перевіряємо оновлення
+Not checked yet	Перевірки ще не було
+Up to date, checked just now	Оновлень немає, перевірено щойно
+Up to date, checked {0} minute ago	Оновлень немає, перевірено {0} хвилину тому
+Up to date, checked {0} minutes ago	Оновлень немає, перевірено {0} хвилину тому|Оновлень немає, перевірено {0} хвилини тому|Оновлень немає, перевірено {0} хвилин тому
+Up to date, checked {0} hour ago	Оновлень немає, перевірено {0} годину тому
+Up to date, checked {0} hours ago	Оновлень немає, перевірено {0} годину тому|Оновлень немає, перевірено {0} години тому|Оновлень немає, перевірено {0} годин тому
+Last checked {0} day ago	Остання перевірка {0} день тому
+Last checked {0} days ago	Остання перевірка {0} день тому|Остання перевірка {0} дні тому|Остання перевірка {0} днів тому
+Check now	Перевірити зараз
+Get the update	Завантажити оновлення
+Restart to update	Перезапустити й оновити
+Update channel	Канал оновлень
+Stable	Стабільний
+Nightly	Нічний
+Nightly gets every change first and can have more faults.	Нічний канал першим отримує всі зміни, але й помилок у ньому може бути більше.
+Update automatically	Оновлювати автоматично
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Коли вийде нова версія, gravify повідомить вам. Ця копія не може замінити себе сама, тому нову потрібно завантажити й поставити вручну.
+This copy doesn't look for updates. Get newer versions where you got this one.	Ця копія не шукає оновлень. Беріть нові версії там само, де взяли цю.
+Checks at every start and once per hour.	Перевіряє під час кожного запуску й раз на годину.
+Downloading {0}	Завантаження {0}
+Downloading gravify {0}	Завантаження gravify {0}
+Opening gravify {0}	Відкриваємо gravify {0}
+{0} is ready	Версія {0} готова
+{0} is available. This copy does not replace itself.	Вийшла версія {0}. Ця копія не замінює себе сама.
+GitHub could not be reached	Не вдалося зв’язатися з GitHub
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub отримав із цієї мережі забагато запитів. Наступна перевірка за годину.
+GitHub gave no useful answer	GitHub не дав корисної відповіді
+The download was damaged and has been deleted	Завантажений файл був пошкоджений, його видалено
+There is not enough space for the update	Для оновлення бракує місця
+The update could not be written	Не вдалося записати оновлення
+The newer version did not start, so this one is back	Нова версія не запустилася, тому повернулася ця
+# The window about an artist
+Other	Інше
+Listening activity is hidden.	Музичну активність приховано.
+# The sheet with the places of a song, and what was saved
+Saved in	Де збережено
+Recently updated	Нещодавно оновлені
+Alphabetical	За абеткою
+Creator	Автор
+By you	Ваші
+By Spotify	Від Spotify
+No playlists in this folder	У цій папці немає плейлистів
+No results found for “{0}”	За запитом «{0}» нічого не знайдено
+Try searching again using a different spelling or keyword.	Спробуйте написати інакше або введіть інше слово.
+{0} folder	{0} папка
+{0} folders	{0} папка|{0} папки|{0} папок
+Added to {0}.	Додано до «{0}».
+Removed from {0}.	Вилучено з «{0}».
+Added to Your Library.	Додано до медіатеки.
+Changes saved.	Зміни збережено.
+Copied to clipboard	Скопійовано
+Lyrics copied to clipboard	Текст пісні скопійовано
+Skipped {0}	Пропущено: {0}
+Many songs in a row matched your skip rules, so this one plays	Забагато пісень поспіль потрапило під ваші правила пропуску, тому грає ця
+Key & tempo	Тональність і темп
+Key & tempo: {0}	Тональність і темп: {0}
+Key & tempo · {0}	Тональність і темп · {0}
+Key & tempo (this computer only)	Тональність і темп (лише на цьому комп’ютері)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Змінюйте тональність і темп (50–200%) на панелі програвача або у великому програвачі.
+{0} major	{0} мажор
+{0} minor	{0} мінор
+As recorded	Як у записі
+Recorded in {0}	У записі: {0}
+Key not known for this song	Тональність цієї пісні невідома
+Listening to the song	Прослуховування пісні
+Listening to the song for its key and tempo	Прослуховування пісні для визначення тональності й темпу
+Works on this computer only. Switch playback here to adjust.	Працює лише на цьому комп’ютері. Щоб налаштувати, перемкніть відтворення сюди.
+{0} st	{0} пт
+Semitone down	На півтон нижче
+Semitone up	На півтон вище
+Fine tune down by 5 cents, with Shift by 1	Точне налаштування: нижче на 5 центів, із Shift на 1
+Fine tune up by 5 cents, with Shift by 1	Точне налаштування: вище на 5 центів, із Shift на 1
+Fine tune back to 0	Скинути точне налаштування
+Tap	Тап
+Tap {0}	Тап {0}
+Slower	Повільніше
+Faster	Швидше
+{0} BPM	{0} BPM
+Type the tempo	Введіть темп
+Drag horizontally or click to type	Потягніть убік або натисніть, щоб ввести
+Vinyl (pitch follows tempo)	Вініл (висота тону залежить від темпу)
+This song	Ця пісня
+All songs	Усі пісні
+# Watch feed and viewer
+Nothing to show here yet	Тут поки нічого немає
+Copy Song Link	Копіювати посилання на пісню
+Using your keyboard	Керування з клавіатури
+Go to previous	До попереднього
+Go to next	До наступного
+Esc	Esc
+# Live events
+Live Events	Концерти
+Live events	Концерти
+{0} event	{0} концерт
+{0} events	{0} концерт|{0} концерти|{0} концертів
+{0} and more	{0} та інші
+{0} at {1}	{0}, {1}
+Select dates	Вибрати дати
+This weekend	Ці вихідні
+Next weekend	Наступні вихідні
+What dates are you looking for?	Які дати вас цікавлять?
+Su	Нд
+Mo	Пн
+Tu	Вт
+We	Ср
+Th	Чт
+Fr	Пт
+Sa	Сб
+Genres	Жанри
+Your top genres	Ваші улюблені жанри
+All genres	Усі жанри
+Show events	Показати концерти
+Show {0} events	Показати {0} концерт|Показати {0} концерти|Показати {0} концертів
+Recommended for you	Рекомендації для вас
+Popular concerts	Популярні концерти
+Discover concerts near you	Концерти поруч із вами
+Venues we think you'll like	Майданчики, які можуть вам сподобатися
+Recently viewed	Нещодавно переглянуті
+We couldn't find concerts in your location.	Концертів у вашому місті не знайшлося.
+We couldn't find concerts in {0}.	Не знайшлося концертів: {0}.
+Load more	Завантажити ще
+{0} concerts near {1}	{0} концерт поруч: {1}|{0} концерти поруч: {1}|{0} концертів поруч: {1}
+# Change location
+Location	Місце
+Your Location	Ваше місцезнаходження
+Preferred location	Вибране місце
+Search locations	Пошук місця
+We could not find the location you're looking for.	Не вдалося знайти це місце.
+Your preferred location is used to recommend live events near you.	За цим місцем ми рекомендуємо концерти поруч із вами.
+Browse events by location	Концерти за місцями
+Set radius	Задати радіус
+Only show events within a certain distance	Показувати концерти лише в межах цієї відстані
+{0} km	{0} км
+Set location radius	Радіус пошуку
+Confirm	Підтвердити
+Couldn't update your location, please try again.	Не вдалося оновити місце, спробуйте ще раз.
+Couldn't clear your location, please try again.	Не вдалося видалити місце, спробуйте ще раз.
+Sure you want to update your preferred location to {0}?	Змінити вибране місце на «{0}»?
+This will update your recommendations for live events.	Від цього залежать рекомендації концертів.
+# One concert
+{0}+ save	Зберегли: {0}+
+{0}+ saves	Зберегли: {0}+
+Want to save an event for later? Tap here.	Хочете зберегти концерт на потім? Натисніть тут.
+Setlist	Сет-лист
+Cancelled	Скасовано
+Sold out	Квитків немає
+Few left	Мало квитків
+On sale soon	Скоро в продажі
+On sale	У продажі
+Presale	Передпродаж
+from {0}	від {0}
+Buy tickets	Купити квитки
+Find tickets	Знайти квитки
+Tickets available on	Де купити квитки
+Event ended	Концерт уже минув
+Check out more upcoming events for more recommendations	Перегляньте інші концерти, щоб знайти ще щось до смаку
+Spotify earns commissions from ticket sales on our platform.	Spotify отримує комісію з продажу квитків на нашій платформі.
+All times are local to the venue timezone.	Указано місцевий час майданчика.
+Lineup	Хто виступає
+Next concert near {0}:	Наступний концерт поруч ({0}):
+On tour:	У турі:
+Venue	Майданчик
+Doors at {0}	Вхід з {0}
+Show at {0}	Початок о {0}
+See more events in {0}	Інші концерти: {0}
+Browse more concerts	Інші концерти
+Similar events	Схожі концерти
+# All concerts of an artist
+{0} Tour Dates	{0}: дати туру
+All events	Усі концерти
+Near {0}	Поруч: {0}
+Other locations	Інші місця
+The artist has no upcoming events.	У виконавця немає запланованих концертів.
+Copy link to Concert	Копіювати посилання на концерт
+# Menu and messages
+Not interested in this event	Не цікавить цей концерт
+Not interested in this artist	Не цікавить цей виконавець
+Saved to Your Library. We'll remind you about this event.	Збережено до медіатеки. Ми нагадаємо вам про цей концерт.
+Removed from Your Library.	Вилучено з медіатеки.
+You won't see recommendations for this event	Цього концерту більше не буде в рекомендаціях
+You won't see recommendations for this artist	Цього виконавця більше не буде в рекомендаціях
+There was an issue saving your preferences	Не вдалося зберегти ваш вибір
+Explicit content can't be played on this Family account	У цьому сімейному акаунті не можна вмикати пісні з ненормативною лексикою
+
+# Later texts
+{0} GB	{0} ГБ
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Перехід
+Filters	Фільтри
+Rounder and calmer, with the player in line with the panels.	Кругліше й спокійніше, програвач на одній лінії з панелями.

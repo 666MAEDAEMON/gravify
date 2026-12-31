@@ -1,0 +1,8 @@
+[package]
+name = "gravify-beat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Finds the beat of a song before it is heard, and nods to it. No I/O, no threads, no dependencies"
+
+[dependencies]

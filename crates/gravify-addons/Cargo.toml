@@ -1,0 +1,16 @@
+[package]
+name = "gravify-addons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+gravify-api.workspace = true
+gravify-ext.workspace = true
+gravify-model.workspace = true
+gravify-state.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+tokio = { workspace = true, features = ["time"] }
+tempfile = "3"

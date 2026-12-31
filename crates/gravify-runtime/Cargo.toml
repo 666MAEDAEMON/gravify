@@ -1,0 +1,54 @@
+[package]
+name = "gravify-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait = "0.1"
+base64 = "0.22"
+gravify-api.workspace = true
+gravify-audio.workspace = true
+gravify-beat.workspace = true
+gravify-model.workspace = true
+gravify-state.workspace = true
+hex = "0.4"
+httpdate = "1"
+iana-time-zone = "0.1"
+icu_normalizer = "2"
+notify = { version = "8", default-features = false, features = ["macos_kqueue"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+percent-encoding = "2"
+reqwest = { workspace = true, features = ["blocking"] }
+gravify-translate = { path = "../gravify-translate" }
+flate2 = "1"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+ring = "0.17"
+serde.workspace = true
+serde_json.workspace = true
+symphonia = { version = "0.5.4", default-features = false, features = ["aac", "aiff", "flac", "isomp4", "mp3", "pcm", "wav"] }
+thiserror = "2"
+time = { version = "0.3", features = ["parsing"] }
+tokio = { workspace = true, features = ["io-util", "net", "sync", "time"] }
+url = "2"
+yaml-rust2 = { version = "0.10", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Networking_WinSock",
+    "Win32_Storage_FileSystem",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+bytes = "1"
+h2 = "0.4"
+http = "1"
+prost = "0.11"
+tempfile = "3"
+tokio = { workspace = true, features = ["test-util"] }

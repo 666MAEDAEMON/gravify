@@ -1,0 +1,8 @@
+[package]
+name = "gravify-pitch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Another key and another tempo for sound that is already decoded. No I/O, no threads, no dependencies"
+
+[dependencies]

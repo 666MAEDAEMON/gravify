@@ -1,0 +1,16 @@
+[package]
+name = "gravify-release"
+description = "Packs and signs what the updater loads. Used to make a release, never part of the app."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+brotli = "9"
+gravify-setup = { path = "../gravify-setup" }
+ring = "0.17"
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

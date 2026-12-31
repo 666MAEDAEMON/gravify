@@ -1,0 +1,1802 @@
+# Common words
+Close	Bezárás
+Back	Vissza
+Done	Kész
+Cancel	Mégse
+Save	Mentés
+Save...	Mentés...
+Saving…	Mentés…
+Remove	Eltávolítás
+Delete	Törlés
+Edit	Szerkesztés
+Add	Hozzáadás
+Undo	Visszavonás
+Redo	Újra
+Copy	Másolás
+Copied	Másolva
+Copied!	Másolva!
+Clear	Törlés
+Continue	Folytatás
+Change	Módosítás
+Manage	Kezelés
+Create	Létrehozás
+Rename	Átnevezés
+Dismiss	Elrejtés
+Refresh	Frissítés
+Reload	Újratöltés
+Reset	Visszaállítás
+Share	Megosztás
+Report	Bejelentés
+Install	Telepítés
+Allow	Engedélyezés
+Allowed	Engedélyezve
+Requested	Kérve
+Disable	Kikapcsolás
+On	Be
+Off	Ki
+None	Nincs
+Yes	Igen
+No	Nem
+OK	OK
+Got it	Értem
+Leave playlist	Kilépés a listából
+This is a private playlist. If you leave you will no longer have access to it.	Ez egy privát lejátszási lista. Ha kilépsz, többé nem férsz hozzá.
+If you leave this playlist, you won’t be able to add songs to it.	Ha kilépsz ebből a lejátszási listából, nem adhatsz hozzá dalokat.
+If this playlist is made private you won’t have access to it.	Ha ez a lejátszási lista privát lesz, nem férsz hozzá.
+Not now	Most nem
+Try again	Próbáld újra
+Learn more	További információ
+Show all	Az összes
+Show all ({0})	Az összes ({0})
+See all	Az összes
+Show more	Több
+Show less	Kevesebb
+See more	Több
+More	Továbbiak
+More options	További lehetőségek
+More options for {0}	További lehetőségek: {0}
+View more options	További lehetőségek
+Loading	Betöltés
+Loading...	Betöltés...
+Unavailable	Nem érhető el
+Unknown	Ismeretlen
+Auto	Auto
+Custom	Egyéni
+Default	Alapértelmezett
+Normal	Normál
+Name	Név
+Color	Szín
+Size	Méret
+New	Új
+now	most
+Live	Élő
+Beta	Béta
+Something went wrong	Hiba történt
+Something went wrong.	Hiba történt.
+Something went wrong. Please try again.	Hiba történt. Próbáld újra.
+Are you sure?	Biztos vagy benne?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Biztosan kikapcsolod a hardveres gyorsítást? Az alkalmazás újraindul.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Biztosan bekapcsolod a hardveres gyorsítást? Az alkalmazás újraindul.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Biztosan visszaállítod az alkalmazás adatait? Az alkalmazás eredeti állapotába kerül és újraindul. Kijelentkeztetünk, ezért újra be kell majd jelentkezned.
+gravify could not start: {0}	A gravify nem indult el: {0}
+gravify could not open its window: {0}	A gravify nem tudta megnyitni az ablakát: {0}
+You can't undo this.	Ez nem vonható vissza.
+You're offline	Offline vagy
+You're offline.	Offline vagy.
+Home couldn't be updated. This is how it looked last time.	A kezdőlapot nem sikerült frissíteni. Legutóbb így nézett ki.
+Not available while you're offline.	Offline nem érhető el.
+Check your internet connection and try again	Ellenőrizd az internetkapcsolatot, és próbáld újra
+Check your internet connection and try again.	Ellenőrizd az internetkapcsolatot, és próbáld újra.
+Make sure you're online. Spotify works best with an internet connection.	Ellenőrizd, hogy online vagy-e. A Spotify internetkapcsolattal működik a legjobban.
+This content is unavailable.	Ez a tartalom nem érhető el.
+Explore Premium	A Premium felfedezése
+Premium	Premium
+# Time
+Today	Ma
+Yesterday	Tegnap
+Earlier	Korábban
+Monday	Hétfő
+Tuesday	Kedd
+Wednesday	Szerda
+Thursday	Csütörtök
+Friday	Péntek
+Saturday	Szombat
+Sunday	Vasárnap
+{0} min	{0} p
+{0} hr	{0} ó
+{0} sec	{0} mp
+{0} w	{0} hét
+{0} d	{0} nap
+1 hour	1 óra
+{0} second	{0} másodperc
+{0} seconds	{0} másodperc
+{0} minute	{0} perc
+{0} minutes	{0} perc
+{0} second ago	{0} másodperce
+{0} seconds ago	{0} másodperce
+{0} minute ago	{0} perce
+{0} minutes ago	{0} perce
+{0} hour ago	{0} órája
+{0} hours ago	{0} órája
+{0} day ago	{0} napja
+{0} days ago	{0} napja
+{0} week ago	{0} hete
+{0} weeks ago	{0} hete
+{0} month ago	{0} hónapja
+{0} months ago	{0} hónapja
+{0} year ago	{0} éve
+{0} years ago	{0} éve
+{0} left	{0} van hátra
+in {0} second	{0} másodperc múlva
+in {0} seconds	{0} másodperc múlva
+in {0} minute	{0} perc múlva
+in {0} minutes	{0} perc múlva
+in {0} hour	{0} óra múlva
+in {0} hours	{0} óra múlva
+in {0} day	{0} nap múlva
+in {0} days	{0} nap múlva
+in {0} week	{0} hét múlva
+in {0} weeks	{0} hét múlva
+Finished	Befejezve
+# The history of what was played
+{0} song played	{0} dal lejátszva
+{0} songs played	{0} dal lejátszva
+{0} episode played	{0} epizód lejátszva
+{0} episodes played	{0} epizód lejátszva
+{0} audiobook played	{0} hangoskönyv lejátszva
+{0} audiobooks played	{0} hangoskönyv lejátszva
+{0} item played	{0} elem lejátszva
+{0} items played	{0} elem lejátszva
+{0} song added	{0} dal hozzáadva
+{0} songs added	{0} dal hozzáadva
+{0} episode added	{0} epizód hozzáadva
+{0} episodes added	{0} epizód hozzáadva
+{0} audiobook added	{0} hangoskönyv hozzáadva
+{0} audiobooks added	{0} hangoskönyv hozzáadva
+{0} item added	{0} elem hozzáadva
+{0} items added	{0} elem hozzáadva
+{0} share	{0} megosztás
+{0} shares	{0} megosztás
+Album added	Album hozzáadva
+Audiobook added	Hangoskönyv hozzáadva
+Playlist added	Lejátszási lista hozzáadva
+# What there is, and how much of it
+Song	Dal
+Songs	Dalok
+Album	Album
+Albums	Albumok
+Single	Kislemez
+EP	EP
+Compilation	Válogatás
+Artist	Előadó
+Artists	Előadók
+Playlist	Lejátszási lista
+Playlists	Lejátszási listák
+Episode	Epizód
+Episodes	Epizódok
+Podcast	Podcast
+Podcasts	Podcastok
+Podcasts & Shows	Podcastok és műsorok
+Podcast & Shows	Podcastok és műsorok
+Podcast Episode	Podcastepizód
+Show	Műsor
+SHOW	MŰSOR
+Audiobook	Hangoskönyv
+Audiobooks	Hangoskönyvek
+Author	Szerző
+Authors	Szerzők
+Profile	Profil
+Profiles	Profilok
+Folder	Mappa
+Genre	Műfaj
+Genres & Moods	Műfajok és hangulatok
+Music	Zene
+Music video	Videoklip
+Music Videos	Videoklipek
+Video	Videó
+All	Összes
+Chapters	Fejezetek
+Song • 	Dal • 
+Episode • 	Epizód • 
+Chapter • 	Fejezet • 
+{0} song	{0} dal
+{0} songs	{0} dal
+ • {0} song	 • {0} dal
+ • {0} songs	 • {0} dal
+{0} episode	{0} epizód
+{0} episodes	{0} epizód
+{0} release	{0} megjelenés
+{0} releases	{0} megjelenés
+{0} more release	Még {0} megjelenés
+{0} more releases	Még {0} megjelenés
+{0} playlist	{0} lejátszási lista
+{0} playlists	{0} lejátszási lista
+{0} save	{0} mentés
+{0} saves	{0} mentés
+{0} person	{0} ember
+{0} people	{0} ember
+{0} listener	{0} hallgató
+{0} listeners	{0} hallgató
+{0} monthly listener	{0} havi hallgató
+{0} monthly listeners	{0} havi hallgató
+{0} Follower	{0} követő
+{0} Followers	{0} követő
+{0} Following	{0} követett
+{0} Public Playlist	{0} nyilvános lejátszási lista
+{0} Public Playlists	{0} nyilvános lejátszási lista
+{0} tour dates	{0} turnéállomás
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	{0}. lemez
+By {0}	Szerző: {0}
+Made for	Neki készült:
+# Window, navigation, library
+Home	Kezdőlap
+Search	Keresés
+Browse	Böngészés
+Browse all	Az összes böngészése
+Your Library	Saját könyvtár
+Open Your Library	Könyvtár megnyitása
+Collapse Your Library	Könyvtár összecsukása
+Expand Your Library	Könyvtár kibontása
+Minimize Your Library	Könyvtár kicsinyítése
+Search in Your Library	Keresés a könyvtárban
+Search in {0}	Keresés itt: {0}
+Search in playlist	Keresés a listában
+What do you want to play?	Mit szeretnél hallgatni?
+Clear search field	Keresőmező törlése
+Recents	Legutóbbiak
+Recent searches	Legutóbbi keresések
+Clear recent searches	Legutóbbi keresések törlése
+This will clear all recent searches.	Ezzel minden legutóbbi keresés törlődik.
+View all results for ‘{0}’	Az összes találat erre: „{0}”
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Mozgás     ↵  Megnyitás     Shift + ↵  Lejátszás
+↑ ↓  Navigate     ↵  Search	↑ ↓  Mozgás     ↵  Keresés
+Couldn’t find ‘{0}’	Nem található: „{0}”
+Couldn't find “{0}”	Nem található: „{0}”
+No results found	Nincs találat
+No results found for {0}	Nincs találat erre: „{0}”
+No results found for "{0}"	Nincs találat erre: „{0}”
+No results for “{0}”	Nincs találat erre: „{0}”
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Ellenőrizd a helyesírást, vagy használj kevesebb vagy más szót.
+Go online and search again.	Csatlakozz az internethez, és keress újra.
+Go online to search again.	Az új kereséshez csatlakozz az internethez.
+Go online to see this page.	Az oldal megtekintéséhez csatlakozz az internethez.
+Search for something else?	Keresel valami mást?
+Couldn't find that album	Ez az album nem található
+Couldn't find that playlist	Ez a lejátszási lista nem található
+Couldn't find that podcast	Ez a podcast nem található
+Couldn't find that page	Ez az oldal nem található
+Skip to content	Ugrás a tartalomhoz
+Resize sidebar	Oldalsáv átméretezése
+Go back	Vissza
+Go forward	Előre
+Menu	Menü
+Minimize	Kis méret
+Maximize	Teljes méret
+Restore	Előző méret
+What's New	Újdonságok
+Settings	Beállítások
+Filter	Szűrő
+Clear filters	Szűrők törlése
+Sort by	Rendezés
+View as	Nézet
+List	Lista
+Grid	Rács
+Compact	Kompakt
+Compact list	Kompakt lista
+Compact grid	Kompakt rács
+Dense	Sűrű
+Spacious	Tágas
+Recently added	Nemrég hozzáadott
+Recently played	Nemrég hallgatott
+Recently Played	Nemrég hallgatott
+Custom order	Egyéni sorrend
+Title	Cím
+Date added	Hozzáadás dátuma
+Added by	Hozzáadta
+Added by {0}	Hozzáadta: {0}
+Duration	Időtartam
+Plays	Lejátszások
+Columns	Oszlopok
+Release date	Megjelenés dátuma
+Publish date	Közzététel dátuma
+Show name	Műsor neve
+Create playlist	Lejátszási lista létrehozása
+Create folder	Mappa létrehozása
+New playlist	Új lejátszási lista
+New folder	Új mappa
+New Folder	Új mappa
+Rename Folder	Mappa átnevezése
+My Playlist	Lejátszási listám
+My Playlist #{0}	{0}. lejátszási listám
+Create your first playlist	Hozd létre az első lejátszási listádat
+Create a playlist with songs or episodes	Készíts lejátszási listát dalokból vagy epizódokból
+Mixed Playlist	Mixelt lejátszási lista
+Mix songs with smooth transitions	Mixelj dalokat sima átmenetekkel
+Blend	Blend
+Organize your playlists	Rendszerezd a lejátszási listáidat
+Jam	Jam
+Listen together from anywhere	Hallgassatok zenét együtt, bárhonnan
+Liked Songs	Kedvelt dalok
+Your Episodes	Saját epizódok
+Saved episodes	Mentett epizódok
+Local Files	Helyi fájlok
+Pin show	Műsor kitűzése
+Unpin show	Kitűzés törlése
+Pin playlist	Lista kitűzése
+Unpin playlist	Kitűzés törlése
+Pin folder	Mappa kitűzése
+Unpin folder	Kitűzés törlése
+Pin album	Album kitűzése
+Unpin album	Kitűzés törlése
+Pin artist	Előadó kitűzése
+Unpin artist	Kitűzés törlése
+Pin author	Szerző kitűzése
+Unpin author	Kitűzés törlése
+Pin audiobook	Hangoskönyv kitűzése
+Unpin audiobook	Kitűzés törlése
+Pin event	Koncert kitűzése
+Unpin event	Kitűzés törlése
+Space	Szóköz
+Ctrl+Right	Ctrl+Jobbra
+Ctrl+Left	Ctrl+Balra
+Ctrl+Up	Ctrl+Fel
+Ctrl+Down	Ctrl+Le
+Shift+Right	Shift+Jobbra
+Shift+Left	Shift+Balra
+in the world	a világon
+# Playing
+Play	Lejátszás
+Pause	Szünet
+Previous	Előző
+Next	Következő
+Skip	Kihagyás
+Skip back 15 seconds	15 másodperc vissza
+Skip forward 15 seconds	15 másodperc előre
+Mute	Némítás
+Unmute	Hang be
+Volume	Hangerő
+Change volume	Hangerő módosítása
+Change progress	Lejátszási pozíció
+Change speed	Sebesség módosítása
+Sleep timer	Elalvási időzítő
+End of track	A dal vége
+End of song	A dal vége
+End of episode	Az epizód vége
+End of chapter	A fejezet vége
+Turn off timer	Időzítő kikapcsolása
+Enable shuffle	Keverés bekapcsolása
+Enable Shuffle	Keverés bekapcsolása
+Disable Shuffle	Keverés kikapcsolása
+Enable Smart Shuffle	Intelligens keverés bekapcsolása
+Disable Smart Shuffle	Intelligens keverés kikapcsolása
+Enable Shuffle for {0}	Keverés bekapcsolása: {0}
+Disable Shuffle for {0}	Keverés kikapcsolása: {0}
+Enable Smart Shuffle for {0}	Intelligens keverés bekapcsolása: {0}
+Disable Smart Shuffle for {0}	Intelligens keverés kikapcsolása: {0}
+Enable repeat	Ismétlés bekapcsolása
+Enable repeat one	Egy dal ismétlése
+Disable repeat	Ismétlés kikapcsolása
+Smart Shuffle	Intelligens keverés
+Smart Shuffle recommendation	Az intelligens keverés ajánlása
+Lyrics	Dalszöveg
+Lyrics preview	Dalszöveg előnézete
+Show lyrics	Dalszöveg megjelenítése
+Show artwork	Borító megjelenítése
+Show artist image	Előadó képének megjelenítése
+Queue	Várólista
+Open queue	Várólista megnyitása
+Clear queue	Várólista törlése
+Clear queue?	Törlöd a várólistát?
+Next in queue	Következő a várólistán
+Next up	Következik
+Next from: 	Következik innen: 
+Your queue is empty	A várólista üres
+Search for something new	Keress valami újat
+Add to your queue	Adj hozzá valamit a várólistához
+Tap "Add to queue" from a track's menu to see it here	Válaszd a dal menüjében a „Hozzáadás a várólistához” lehetőséget, és itt megjelenik
+Tap 	Kattints ide: 
+ from a track's menu to see it here	 a dal menüjében, és itt megjelenik
+Find something to play	Keress valami hallgatnivalót
+Nothing playing	Most nem szól semmi
+Choose a song, an album or a playlist, and it appears here.	Válassz egy dalt, albumot vagy lejátszási listát, és itt megjelenik.
+Nothing is playing. Start a song to see its lyrics.	Most nem szól semmi. Indíts el egy dalt, és látod a szövegét.
+Nothing here yet	Itt még nincs semmi
+Play something, and Spotify will suggest more like it.	Hallgass meg valamit, és a Spotify hasonlókat ajánl majd.
+Spotify is slow to answer. This fills in as soon as it does.	A Spotify lassan válaszol. Amint válaszol, itt minden megjelenik.
+Your session has ended. Log in again to go on.	A munkamenet lejárt. A folytatáshoz jelentkezz be újra.
+Waiting for the password store of your system. Unlock it if it asks you to.	Várakozás a rendszer jelszótárára. Ha kéri, oldd fel.
+Now playing	Most szól
+Playing	Lejátszás
+Playing on {0}	Itt szól: {0}
+Connecting to {0}	Csatlakozás: {0}
+Currently playing	Most szól
+Now playing view	Most szól nézet
+Show Now Playing view	Most szól nézet megjelenítése
+Hide Now Playing view	Most szól nézet elrejtése
+Expand Now Playing view	Most szól nézet kibontása
+Minimize Now Playing view	Most szól nézet összecsukása
+Enter full screen	Teljes képernyő
+Enter Full screen	Teljes képernyő
+Exit full screen	Kilépés a teljes képernyőből
+Exit fullscreen	Kilépés a teljes képernyőből
+Expand to fullscreen	Kibontás teljes képernyőre
+Open in cinema mode	Megnyitás mozi módban
+Open Miniplayer	Minilejátszó megnyitása
+Close Miniplayer	Minilejátszó bezárása
+Miniplayer settings	Minilejátszó beállításai
+Background color	Háttérszín
+Audio quality	Hangminőség
+Playing quality	Lejátszási minőség
+Change quality settings	Minőségbeállítások módosítása
+Highest track quality available	A dal legjobb elérhető minősége
+Highest quality this device can play	Az eszköz által lejátszható legjobb minőség
+Show Canvas	Canvas megjelenítése
+Hide Canvas	Canvas elrejtése
+Switch to audio	Váltás hangra
+Switch to video	Váltás videóra
+Hide song	Dal elrejtése
+Based on {0}	Ez alapján: {0}
+About the artist	Az előadóról
+About the author	A szerzőről
+About the episode	Az epizódról
+About the podcast	A podcastról
+Related tracks	Kapcsolódó dalok
+Related music videos	Kapcsolódó videoklipek
+Credits	Közreműködők
+On tour	Turnén
+Advertisement	Hirdetés
+Like advertisement	Tetszik a hirdetés
+Dislike advertisement	Nem tetszik a hirdetés
+Includes promotional content	Reklámot tartalmaz
+See what you've listened to	Nézd meg, mit hallgattál
+Your listening history will appear here	Itt jelennek majd meg a hallgatási előzményeid
+Can't play the current song.	Ez a dal nem játszható le.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Nem található hangkimenet, ezért semmi sem hallható. Indítsd el a PipeWire vagy a PulseAudio szolgáltatást.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Nem található hangkimenet, ezért semmi sem hallható. Csatlakoztass fejhallgatót vagy hangszórót.
+The player didn't start, so nothing can be played.	A lejátszó nem indult el, ezért semmi sem játszható le.
+Unable to play	Nem játszható le
+Spotify is limiting new songs right now. Trying again in {0}.	A Spotify most korlátozza az új dalokat. Újabb próbálkozás ennyi idő múlva: {0}.
+Spotify is limiting new songs right now. Try again in {0}.	A Spotify most korlátozza az új dalokat. Próbáld újra ennyi idő múlva: {0}.
+# Devices
+Connect	Csatlakozás
+Connect to a device	Csatlakozás eszközhöz
+Current device	Jelenlegi eszköz
+Select another device	Válassz másik eszközt
+This computer	Ez a számítógép
+Wired Connection	Vezetékes kapcsolat
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Kijelentkezés erről az eszközről
+No other devices found	Nem található más eszköz
+No devices found on this network	Ezen a hálózaton nem található eszköz
+On other networks	Más hálózatokon
+Don’t see your device?	Nem látod az eszközödet?
+What can I connect to?	Mihez csatlakozhatok?
+Choose how to connect	Válaszd ki a csatlakozás módját
+Check your WiFi	Ellenőrizd a Wi-Fit
+Connect the devices you’re using to the same WiFi.	Csatlakoztasd az összes eszközt ugyanahhoz a Wi-Fi-hálózathoz.
+Play from another device	Indíts zenét egy másik eszközön
+It will automatically appear here.	Automatikusan megjelenik itt.
+Restart your speaker	Indítsd újra a hangszórót
+Or follow setup instructions if it’s a new device.	Ha új az eszköz, kövesd a beállítási útmutatót.
+Get Spotify Premium to listen	A hallgatáshoz Spotify Premium kell
+Install Spotify to listen	A hallgatáshoz telepítsd a Spotifyt
+Can’t play this track	Ez a dal nem játszható le
+Update this device and the Spotify app	Frissítsd ezt az eszközt és a Spotify alkalmazást
+Allow 'Turn On from Spotify' in Power Save Settings	Engedélyezd a „Bekapcsolás a Spotifyból” lehetőséget az energiatakarékossági beállításokban
+This ad will end soon	A hirdetés hamarosan véget ér
+DJ segment will end soon	A DJ hamarosan befejezi
+Waking up...	Ébresztés...
+Connect to WiFi and wake device	Csatlakozz a Wi-Fihez, és ébreszd fel az eszközt
+Not available for your account	A fiókodban nem érhető el
+No longer works with Spotify	Már nem működik a Spotifyjal
+Try restarting this device	Próbáld újraindítani az eszközt
+Sorry, we can’t connect to this device	Nem tudunk csatlakozni ehhez az eszközhöz
+This device is restricted, please try again later.	Az eszköz használata korlátozott, próbáld újra később.
+Not available while connected to this device	Nem érhető el, amíg ehhez az eszközhöz csatlakozol
+Continue on this computer	Folytatás ezen a számítógépen
+# Menus
+Add to playlist	Hozzáadás lejátszási listához
+Add to other playlist	Hozzáadás másik listához
+Add to queue	Hozzáadás a várólistához
+Remove from queue	Eltávolítás a várólistáról
+Add to Liked Songs	Hozzáadás a kedvelt dalokhoz
+Remove from Liked Songs	Eltávolítás a kedvelt dalokból
+Remove from your Liked Songs	Eltávolítás a kedvelt dalokból
+Save to your Liked Songs	Mentés a kedvelt dalok közé
+Add to Your Episodes	Hozzáadás a saját epizódokhoz
+Save to Your Episodes	Mentés a saját epizódok közé
+Remove from Your Episodes	Eltávolítás a saját epizódokból
+Add to Your Library	Hozzáadás a könyvtárhoz
+Save to Your Library	Mentés a könyvtárba
+Remove from Your Library	Eltávolítás a könyvtárból
+Save on Spotify	Mentés a Spotifyon
+Remove from this playlist	Eltávolítás a listából
+Remove from profile	Eltávolítás a profilból
+Remove from folders	Eltávolítás a mappákból
+Remove suggestion	Javaslat eltávolítása
+Move to folder	Áthelyezés mappába
+Add to folder	Hozzáadás mappához
+Find a folder	Mappa keresése
+Find a playlist	Lista keresése
+Follow	Követés
+Unfollow	Követés vége
+Following	Követed
+Block	Letiltás
+Unblock	Letiltás feloldása
+Unhide	Újra megjelenítés
+Hide in this playlist	Elrejtés ebben a listában
+Hide in this album	Elrejtés ebben az albumban
+Go to artist	Ugrás az előadóhoz
+Go to album	Ugrás az albumhoz
+Go to song radio	Ugrás a dal rádiójához
+Go to artist radio	Ugrás az előadó rádiójához
+View credits	Közreműködők megjelenítése
+See Episode Description	Epizód leírásának megtekintése
+Add contribution note	Megjegyzés hozzáadása
+Mark as finished	Megjelölés befejezettként
+Mark as not started	Megjelölés el nem kezdettként
+Include in your taste profile	Számítson az ízlésprofilodba
+Exclude from your taste profile	Ne számítson az ízlésprofilodba
+Don't play this artist	Ne játssza le ezt az előadót
+Allow to play this artist	Lejátszhatja ezt az előadót
+Rate show	Műsor értékelése
+Rate this audiobook	Hangoskönyv értékelése
+Invite collaborators	Közreműködők meghívása
+Invite collaborators to {0}	Közreműködők meghívása: {0}
+Show their activity	Tevékenység megjelenítése
+Hide their activity	Tevékenység elrejtése
+Turn on mix	Mix bekapcsolása
+Turn off mix	Mix kikapcsolása
+Make public	Legyen nyilvános
+Make private	Legyen privát
+Edit details	Adatok szerkesztése
+Edit profile	Profil szerkesztése
+Copy link	Link másolása
+Copy Link	Link másolása
+Copy link to Song	Dal linkjének másolása
+Copy link to Episode	Epizód linkjének másolása
+Copy link to Album	Album linkjének másolása
+Copy link to artist	Előadó linkjének másolása
+Copy link to playlist	Lejátszási lista linkjének másolása
+Copy link to Podcast	Podcast linkjének másolása
+Copy link to Audiobook	Hangoskönyv linkjének másolása
+Copy link to author	Szerző linkjének másolása
+Copy link to profile	Profil linkjének másolása
+Copy Spotify URI	Spotify URI másolása
+Embed track	Dal beágyazása
+Embed album	Album beágyazása
+Embed artist	Előadó beágyazása
+Embed playlist	Lejátszási lista beágyazása
+Embed episode	Epizód beágyazása
+Embed show	Műsor beágyazása
+Embed audiobook	Hangoskönyv beágyazása
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	100%-os szélességnél a lejátszó automatikusan igazodik a telefon és a számítógép képernyőjéhez.
+Start at	Kezdés itt
+Show code	Kód megjelenítése
+Preview	Előnézet
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Ha Spotify-lejátszót ágyazol be a webhelyedre, elfogadod a következőket: {0} és {1}
+Spotify's Developer Terms	A Spotify fejlesztői feltételei
+Spotify Platform Rules	A Spotify-platform szabályai
+# Messages
+Added to {0}	Hozzáadva ide: {0}
+Added to Playlist	Hozzáadva a lejátszási listához
+Added to Your Library	Hozzáadva a könyvtárhoz
+Added to queue	Hozzáadva a várólistához
+Removed from Your Episodes	Eltávolítva a saját epizódokból
+Removed from Liked Songs	Eltávolítva a kedvelt dalokból
+Removed from Your Library	Eltávolítva a könyvtárból
+You have blocked this account.	Letiltottad ezt a fiókot.
+You have unblocked this account.	Feloldottad a fiók letiltását.
+Added Smart Shuffle recommendations to Queue.	Az intelligens keverés ajánlásai felkerültek a várólistára.
+Removed Smart Shuffle recommendations.	Az intelligens keverés ajánlásai lekerültek a várólistáról.
+Hidden in {0}.	Elrejtve itt: {0}.
+The selected songs are still loading. Try again in a moment.	A kijelölt dalok még töltődnek. Próbáld újra egy pillanat múlva.
+Hidden from {0}	Elrejtve itt: {0}
+Removed. We won't recommend this song in this playlist.	Eltávolítva. Ezt a dalt nem ajánljuk többé ebben a lejátszási listában.
+Ok, we won’t play music from this artist again.	Rendben, ettől az előadótól nem játszunk le többé zenét.
+You asked us not to play this artist.	A kérésedre ezt az előadót nem játsszuk le.
+OK, your sleep timer is set.	Rendben, az elalvási időzítő beállítva.
+Link copied to clipboard	A link a vágólapra került
+URI copied to clipboard	Az URI a vágólapra került
+Playlist has been made public.	A lejátszási lista mostantól nyilvános.
+Playlist has been made private.	A lejátszási lista mostantól privát.
+This Mix is set to Custom order.	Ez a mix egyéni sorrendet használ.
+Playlist has been mixed and reordered for smooth transitions	A lejátszási listát mixeltük és átrendeztük a sima átmenetekhez
+Mix turned off for you	A mix nálad ki van kapcsolva
+Heads up, transitions won't play on this device.	Figyelem, ezen az eszközön nem szólnak az átmenetek.
+Video can’t be enabled when playlist is Mixed	Mixelt lejátszási listában nem kapcsolható be a videó
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Az epizódok, a hangoskönyvek és egyes dalok a Spotifyon nem mixelhetők. Próbáld másra cserélni őket.
+We're having trouble playing this transition. Please check your connection and try again.	Ezt az átmenetet nem sikerül lejátszani. Ellenőrizd a kapcsolatot, és próbáld újra.
+We're having trouble saving this transition. Please check your connection and try again.	Ezt az átmenetet nem sikerül menteni. Ellenőrizd a kapcsolatot, és próbáld újra.
+{0} was made, but not all songs could be added.	Elkészült: „{0}”, de nem minden dalt sikerült hozzáadni.
+Couldn't duplicate this mix. Please try again.	A mixet nem sikerült lemásolni. Próbáld újra.
+# Jam
+Start a Jam	Jam indítása
+Guest	Vendég
+Host	Házigazda
+Join	Csatlakozás
+Join Jam	Csatlakozás a Jamhez
+Invite	Meghívás
+End	Befejezés
+{0}’s Jam	{0} Jamje
+Join {0}’s Jam	Csatlakozás: {0} Jamje
+In this Jam	Ebben a Jamben
+Listen with friends anywhere	Hallgass zenét a barátaiddal bárhonnan
+Listen and add songs together in real time, from anywhere.	Hallgassatok zenét, és adjatok hozzá dalokat együtt, valós időben, bárhonnan.
+Invite others to your Jam, and listen together from anywhere.	Hívj meg másokat a Jamedbe, és hallgassatok zenét együtt, bárhonnan.
+Remove {0} from this Jam	Eltávolítás a Jamből: {0}
+Remove all guests	Minden vendég eltávolítása
+Are you sure you want to remove {0} from the Jam?	Biztosan eltávolítod a Jamből a következőt: {0}?
+People in the Jam can see your username and profile picture.	A Jam résztvevői látják a felhasználónevedet és a profilképedet.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	A Jam résztvevői látják a felhasználónevedet, a profilképedet és az ízlésprofilod alapján javasolt dalokat.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	A Jamben lejátszhatsz konkrét dalokat, bővítheted a várólistát, és átrendezheted a dalokat.
+You're now sharing control of {0}'s Jam	Mostantól te is irányítod ezt: {0} Jamje
+End Jam	Jam befejezése
+Leave Jam	Kilépés a Jamből
+You'll no longer be listening together.	Többé nem fogtok együtt zenét hallgatni.
+You'll no longer be listening together, and your Queue will be cleared.	Többé nem fogtok együtt zenét hallgatni, és a várólistád törlődik.
+You're no longer listening together, and the Queue has been cleared.	Már nem hallgattok együtt zenét, és a várólista törlődött.
+Are you sure you want to end the Jam for everyone?	Biztosan befejezed a Jamet mindenki számára?
+Are you sure you want to leave the Jam?	Biztosan kilépsz a Jamből?
+The host has ended the Jam	A házigazda befejezte a Jamet
+This Jam is full	Ez a Jam megtelt
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Ebben a Jamben most a lehető legtöbb hallgató van. Próbálj később csatlakozni, vagy indíts saját Jamet.
+Wait a moment and try again.	Várj egy pillanatot, és próbáld újra.
+Play from {0}’s speaker	Lejátszás ezen a hangszórón: {0}
+Take over this speaker	Hangszóró átvétele
+Choose if you're joining remotely	Válaszd ezt, ha távolról csatlakozol
+Choose if you're joining in person	Válaszd ezt, ha ott vagy a helyszínen
+Auto-invite people nearby to a Jam	A közelben lévők automatikus meghívása a Jambe
+Let others change what's playing	Mások is választhatnak zenét
+Let others change the volume	Mások is módosíthatják a hangerőt
+You can start a Jam anytime by using the right-click menu.	Jamet bármikor indíthatsz a jobb gombos menüből.
+Only the host can do this. You can right click on a track to add it to the queue.	Ezt csak a házigazda teheti meg. Kattints jobb gombbal egy dalra, és add hozzá a várólistához.
+You’ve left the Jam.	Kiléptél a Jamből.
+{0} ended the Jam	{0} befejezte a Jamet
+Someone joined the Jam	Valaki csatlakozott a Jamhez
+{0} joined your Jam	{0} csatlakozott a Jamedhez
+{0} others joined your Jam	További {0} ember csatlakozott a Jamedhez
+Someone left the Jam	Valaki kilépett a Jamből
+{0} left the Jam	{0} kilépett a Jamből
+{0} + {1} left the Jam	{0} és {1} kilépett a Jamből
+{0} + {1} others left your Jam	{0} és további {1} ember kilépett a Jamedből
+Everyone can now control what's playing and add to the Queue.	Mostantól mindenki irányíthatja a lejátszást, és bővítheti a várólistát.
+Only you can control what's playing now. Guests can still add to the Queue.	Mostantól csak te irányíthatod a lejátszást. A vendégek továbbra is bővíthetik a várólistát.
+You can now control what's playing and add to the Queue.	Mostantól te is irányíthatod a lejátszást, és bővítheted a várólistát.
+Only the host can control what's playing now. You can still add to the Queue.	Mostantól csak a házigazda irányíthatja a lejátszást. A várólistát továbbra is bővítheted.
+Everyone on this speaker can now change its volume.	Mostantól a hangszóró minden használója módosíthatja a hangerőt.
+Only you can change the speaker volume for this session.	Ebben a munkamenetben csak te módosíthatod a hangszóró hangerejét.
+Only the host can change the speaker volume.	Csak a házigazda módosíthatja a hangszóró hangerejét.
+# Questions and forms
+Delete from Your Library?	Törlöd a könyvtárból?
+This will delete {0} from Your Library.	Ezzel törlődik a könyvtáradból: {0}.
+Do you really want to delete this folder and all playlists inside?	Biztosan törlöd ezt a mappát és a benne lévő összes lejátszási listát?
+Remove from Your Library?	Eltávolítod a könyvtárból?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt a lejátszási listát a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt az albumot a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt az előadót a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt a műsort a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt a szerzőt a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt a hangoskönyvet a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Eltávolítjuk ezt a könyvtáradból, de a Spotifyon továbbra is megtalálod.
+Clear cache	Gyorsítótár törlése
+Clear cache?	Törlöd a gyorsítótárat?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	A gravify által ezen az eszközön tárolt dalok és képek törlődnek. Ha kellenek, újra betöltődnek.
+Block {0}?	Letiltod: {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} többé nem látja a profilodat és a hallgatási tevékenységedet, és nem tud követni.
+This contains explicit content	Ez a tartalom explicit
+To play it, go to Settings and allow explicit content.	A lejátszáshoz engedélyezd az explicit tartalmat a beállításokban.
+This episode is for subscribers only	Ez az epizód csak előfizetőknek szól
+Go to Settings	Ugrás a beállításokhoz
+Go to settings	Ugrás a beállításokhoz
+Make '{0}' private?	„{0}” legyen privát?
+Only you and people you invite will be able to view your playlist.	Csak te és az általad meghívott emberek láthatják a lejátszási listádat.
+Folder name is required	Add meg a mappa nevét
+Folder name can't be longer than 100 characters.	A mappa neve legfeljebb 100 karakter lehet.
+HTML isn't supported in playlist description.	A lejátszási lista leírásában nem használható HTML.
+Playlist name is required.	Add meg a lejátszási lista nevét.
+Playlist name can't be longer than 100 characters.	A lejátszási lista neve legfeljebb 100 karakter lehet.
+Description can't be longer than 300 characters.	A leírás legfeljebb 300 karakter lehet.
+Line breaks aren't supported in the description.	A leírásban nem lehet sortörés.
+Image too large. Please select an image below 10MB.	A kép túl nagy. Válassz 10 MB-nál kisebb képet.
+Image too small. Images must be at least 300x300.	A kép túl kicsi. Legalább 300x300-as képre van szükség.
+Image too big. Size must be less than 10000 by 10000 pixels.	A kép túl nagy. 10000 x 10000 képpontnál kisebbnek kell lennie.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Ez a fájl nem támogatott. Válassz JPG- vagy PNG-fájlt.
+Failed to upload image. Please try again.	A képet nem sikerült feltölteni. Próbáld újra.
+Press save to keep changes you've made.	A módosítások megőrzéséhez kattints a Mentés gombra.
+No internet connection found. Changes to description and image will not be saved.	Nincs internetkapcsolat. A leírás és a kép módosításai nem lesznek mentve.
+Add a name	Adj meg egy nevet
+Add an optional description	Adj meg leírást, ha szeretnél
+Description	Leírás
+Choose photo	Fotó kiválasztása
+Change photo	Fotó cseréje
+Remove photo	Fotó eltávolítása
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	A folytatással hozzáférést adsz a Spotifynak a kiválasztott képhez. Győződj meg róla, hogy jogod van feltölteni a képet.
+Profile details	Profiladatok
+Add a display name	Adj meg egy megjelenített nevet
+Display name is required.	Add meg a megjelenített nevet.
+Failed to save profile changes. Please try again.	A profil módosításait nem sikerült menteni. Próbáld újra.
+Discard changes?	Elveted a módosításokat?
+Discard	Elvetés
+Keep editing	Tovább szerkesztem
+Keyboard Shortcuts	Billentyűparancsok
+Sources	Források
+Report error	Hiba jelentése
+# Mixing
+Mix	Mix
+Turn on mixing	Mixelés bekapcsolása
+Turn off mixing	Mixelés kikapcsolása
+Turn on Mix	Mix bekapcsolása
+Duplicate Mix	Mix másolása
+Shuffle anyway	Keverés mindenképp
+Turn off shuffle	Keverés kikapcsolása
+Mixing this playlist will change the track order and turn off video	A mixelés megváltoztatja a dalok sorrendjét ebben a lejátszási listában, és kikapcsolja a videót
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Ez a lejátszási lista egyéni sorrendre vált, és amíg a mix be van kapcsolva, nem játszik le videót
+Mixing this playlist will turn off video	A mixelés kikapcsolja a videót ebben a lejátszási listában
+This playlist won’t play videos while Mix is on	Amíg a mix be van kapcsolva, ez a lejátszási lista nem játszik le videót
+Mixing will change your current sort order	A mixelés megváltoztatja a jelenlegi rendezést
+If you continue and mix this playlist, your sort order will be changed to custom order.	Ha folytatod, és mixeled ezt a lejátszási listát, a rendezése egyéni sorrendre vált.
+Disconnect from {0} if you would like to edit this transition.	Az átmenet szerkesztéséhez bontsd a kapcsolatot ezzel: {0}.
+You can't edit the transitions in this playlist	Ebben a lejátszási listában nem szerkesztheted az átmeneteket
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Másold le ezt a mixet, vagy kattints a Mix gombra a saját listádban, és próbáld ki az átmeneteket
+Editing transitions is coming to desktop soon	Az átmenetek szerkesztése hamarosan számítógépen is elérhető
+To make changes, you can use the Spotify mobile app.	Módosítani a Spotify mobilalkalmazásában tudsz.
+Only the playlist creator can edit transitions	Csak a lejátszási lista készítője szerkesztheti az átmeneteket
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Az átmenetek kipróbálásához koppints a Mix gombra a saját listádban, a mobilalkalmazásban.
+Mixed playlists sound better in order	A mixelt lejátszási listák sorrendben jobban szólnak
+Some transitions may not play while in Shuffle.	Keverés közben egyes átmenetek kimaradhatnak.
+If you turn Mix off now, you'll lose your changes.	Ha most kikapcsolod a mixet, elvesznek a módosításaid.
+If you go back now, you'll lose your changes.	Ha most visszalépsz, elvesznek a módosításaid.
+Select a transition to edit.	Válaszd ki a szerkeszteni kívánt átmenetet.
+Edit transition	Átmenet szerkesztése
+Play transition	Átmenet lejátszása
+No transition	Nincs átmenet
+Wave	Hullám
+Melt	Olvadás
+Fade	Halkulás
+Rise	Emelkedés
+Slam	Csattanás
+Dissolve	Feloldódás
+Surge	Áradat
+Afterglow	Alkonyfény
+Bass Swap Filter Out	Basszuscsere, kilépés szűrővel
+Bass Swap Echo	Basszuscsere és visszhang
+Bass And Mid Swap	Basszus és közép cseréje
+Filter Fade Out	Elhalkulás szűrővel
+Filter Fade In	Felúsztatás szűrővel
+Filter Fade In Out	Felúsztatás és elhalkulás szűrővel
+Reverb Cut	Zengetés és vágás
+Riser Cut	Riser és vágás
+Reverb Riser Cut	Zengetés, riser és vágás
+Echo Cut	Visszhang és vágás
+Bass Swap At End	Basszuscsere a végén
+Bass Swap Low Pass Filter Out	Basszuscsere, kilépés aluláteresztővel
+Low Pass Filter Fade In Out	Felúsztatás és elhalkulás aluláteresztővel
+Previous transition	Előző átmenet
+Next transition	Következő átmenet
+Outgoing	Kimenő
+Incoming	Bejövő
+Outgoing track position	A kimenő dal helye
+Incoming track position	A bejövő dal helye
+Beatmatching	Tempóillesztés
+Beatmatch unavailable	A tempó nem illeszthető
+Length	Hossz
+{0} bar	{0} ütem
+{0} bars	{0} ütem
+Ingredients	Összetevők
+EQ	EQ
+Effects	Effektek
+Looping	Hurok
+Customise	Testreszabás
+Vol out	Kimenő hangerő
+Vol in	Bejövő hangerő
+Filter out	Kimenő szűrő
+Filter in	Bejövő szűrő
+EQ out	Kimenő EQ
+EQ in	Bejövő EQ
+Center cut	Vágás középen
+Slow in fast out	Lassan be, gyorsan ki
+Fast in slow out	Gyorsan be, lassan ki
+Fade in fade out	Felúsztatás és elhalkulás
+Smooth crossfade	Sima átúszás
+Overlap	Átfedés
+Switcheroo	Helycsere
+Fade in cut out	Felúsztatás, majd vágás
+Cut in fade out	Vágás, majd elhalkulás
+Fade in fast out	Felúsztatás, gyors kilépés
+3-band fade	Háromsávos átúszás
+Bass fade in	Basszus felúsztatása
+Bass crossfade	Basszus átúsztatása
+Center bass swap	Basszuscsere középen
+Bass and mid swap	Basszus és közép cseréje
+Mid swap	Középcsere
+Hi swap	Magascsere
+End bass swap	Basszuscsere a végén
+Start bass swap	Basszuscsere az elején
+Quick bass cut	Rövid basszusvágás
+Long bass cut	Hosszú basszusvágás
+Start fade out	Elhalkulás az elejétől
+Bass fade out	Basszus elhalkulása
+Echo	Visszhang
+Reverb	Zengetés
+Riser	Riser
+Reverb Riser	Zengetés és riser
+High pass filter in	Bejövő felüláteresztő
+High pass filter out	Kimenő felüláteresztő
+High pass filter in high pass filter out	Be- és kimenő felüláteresztő
+Echo At End	Visszhang a végén
+Low pass filter in	Bejövő aluláteresztő
+Low pass filter out	Kimenő aluláteresztő
+Low pass filter in low pass filter out	Be- és kimenő aluláteresztő
+High pass filter in low pass filter out	Bejövő felül-, kimenő aluláteresztő
+Low pass filter in high pass filter out	Bejövő alul-, kimenő felüláteresztő
+High-pass filter half out	Félig kimenő felüláteresztő
+Noise out end	Zaj a végén
+Reverb out center	Zengetés középen
+Reverb cut end	Zengetés és vágás a végén
+Reverb out end	Zengetés a végén
+Echo ½ cut end	½ visszhang és vágás a végén
+Echo ½ out end	½ visszhang a végén
+Echo ¾ cut end	¾ visszhang és vágás a végén
+Echo ¾ out end	¾ visszhang a végén
+Delay ½ cut end	½ késleltetés és vágás a végén
+Delay ¾ cut end	¾ késleltetés és vágás a végén
+Echo 1 cut end	1 visszhang és vágás a végén
+Echo 1 out end	1 visszhang a végén
+1 beat loop	1 leütéses hurok
+2 beat loop	2 leütéses hurok
+4 beat loop	4 leütéses hurok
+8 beat loop	8 leütéses hurok
+16 beat loop	16 leütéses hurok
+Loop halving	Feleződő hurok
+Sine	Szinusz
+Triangle	Háromszög
+Ramp up	Felfutó
+Ramp down	Lefutó
+Square	Négyszög
+BPM	BPM
+Waveform	Hullámforma
+Key	Hangnem
+Camelot key	Camelot-hangnem
+Standard key notation	Szokásos hangnemjelölés
+# Pages
+Popular	Népszerű
+Popular releases	Népszerű megjelenések
+Singles and EPs	Kislemezek és EP-k
+Compilations	Válogatások
+Discography	Diszkográfia
+See discography	Teljes diszkográfia
+Latest Release	Legújabb megjelenés
+Latest releases	Legújabb megjelenések
+Latest episodes	Legújabb epizódok
+Filter in latest episodes	Szűrés a legújabb epizódok között
+Artist pick	Az előadó ajánlata
+Artist Playlists	Az előadó listái
+Artist badges	Az előadó jelvényei
+Artist details	Az előadó adatai
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Az előadónak elég aktív rajongója van az ellenőrzéshez, és megfelel a Spotify profilhitelességi feltételeinek. {0}
+Monthly Listeners	Havi hallgatók
+Verified Artist	Ellenőrzött előadó
+Verified by Spotify	A Spotify ellenőrizte
+On Tour	Turnén
+Merch	Merch
+Posted By {0}	Közzétette: {0}
+You Liked	Kedveltjeid
+Liked Songs by {0}	Kedvelt dalok: {0}
+Liked releases	Kedvelt megjelenések
+Liked releases by {0}	Kedvelt megjelenések: {0}
+Fans also like	A rajongók ezt is szeretik
+Featuring {0}	Közreműködik: {0}
+Appears on	Itt is hallható
+Discovered on	Lejátszási listákon
+Watch more from {0}	Még több videó: {0}
+More by {0}	Továbbiak tőle: {0}
+Upcoming Album	Hamarosan megjelenő album
+Upcoming Single	Hamarosan megjelenő kislemez
+Upcoming EP	Hamarosan megjelenő EP
+Release countdown	Visszaszámlálás
+Releases on {0}	Megjelenés: {0}
+Go to audiobook	Ugrás a hangoskönyvhöz
+Pre-save	Előmentés
+Pre-saved	Előmentve
+Tracklist preview	A dallista előnézete
+Listen now	Hallgasd meg
+View all upcoming concerts ({0})	Az összes közelgő koncert ({0})
+Concerts near {0}	Koncertek a közelben: {0}
+Other concerts	További koncertek
+Change location	Hely módosítása
+Share concert list	Koncertlista megosztása
+No upcoming events.	Nincs közelgő koncert.
+No upcoming events near this location.	Ennek a helynek a közelében nincs közelgő koncert.
+Browse all events	Az összes koncert böngészése
+Find more concerts near you	További koncertek a közeledben
+Find nearby concerts	Koncertek keresése a közelben
+View event	Koncert megtekintése
+We couldn't find the concert you're looking for.	A keresett koncert nem található.
+Narrated By {0}	Felolvassa: {0}
+About	Információ
+Save episodes to this playlist by tapping the plus icon.	A plusz ikonra kattintva epizódokat menthetsz ebbe a lejátszási listába.
+Find podcasts	Podcastok keresése
+Listen to local files	Hallgass helyi fájlokat
+Add a source or turn off local files in Settings.	Adj hozzá forrást, vagy kapcsold ki a helyi fájlokat a beállításokban.
+Episode Description	Epizód leírása
+Transcript	Átirat
+Transcript provided by the creator.	Az átiratot a készítő adta meg.
+This transcript was generated automatically. Its accuracy may vary.	Ez az átirat automatikusan készült, ezért pontatlan lehet.
+See all episodes	Az összes epizód
+You're all caught up	Mindent láttál
+There are no more new releases from artists you follow.	Nincs több újdonság az általad követett előadóktól.
+There are no more new releases from creators you follow.	Nincs több újdonság az általad követett alkotóktól.
+New episode	Új epizód
+Songs you like will appear here	Itt jelennek majd meg a kedvelt dalaid
+Save songs by tapping the heart icon.	A szív ikonra kattintva menthetsz dalokat.
+Find songs	Dalok keresése
+Couldn't load the lyrics for this song. Try again later.	A dal szövegét nem sikerült betölteni. Próbáld újra később.
+Looks like we don't have the lyrics for this song.	Úgy tűnik, ennek a dalnak nincs meg a szövege.
+These lyrics aren't synced to the song yet.	Ez a dalszöveg még nincs szinkronizálva a dallal.
+Lyrics provided by {0}	A dalszöveg forrása: {0}
+Sync	Szinkronizálás
+Explore {0}	Felfedezés: {0}
+Your Updates	A híreid
+Public Playlist	Nyilvános lejátszási lista
+Private Playlist	Privát lejátszási lista
+Public Playlists	Nyilvános lejátszási listák
+It's pretty quiet here	Itt most elég nagy a csend
+Name & details	Név és adatok
+Find more	További keresés
+Let's find something for your playlist	Keressünk valamit a lejátszási listádba
+Search for songs or episodes	Keress dalokat vagy epizódokat
+Recommended	Ajánlott
+Based on your listening	A hallgatási szokásaid alapján
+Based on what's in this playlist	A lejátszási lista tartalma alapján
+Followers	Követők
+(Follows you)	(Követ téged)
+No recent activity.	Nincs friss tevékenység.
+Only visible to you	Csak te látod
+Top artists this month	A hónap leghallgatottabb előadói
+Top tracks this month	A hónap leghallgatottabb dalai
+Newest to Oldest	Újabbak elöl
+Oldest to Newest	Régebbiek elöl
+All Episodes	Összes epizód
+In Progress	Folyamatban
+In progress	Folyamatban
+Unplayed	Nem hallgatott
+Played	Meghallgatott
+No ratings	Nincs értékelés
+Sample	Minta
+Trailer	Előzetes
+You haven't followed any podcasts yet.	Még egy podcastot sem követsz.
+Follow your favorites to stay up to date.	Kövesd a kedvenceidet, hogy ne maradj le semmiről.
+No episodes available	Nincs elérhető epizód
+Try adjusting your filters or follow more podcasts.	Módosítsd a szűrőket, vagy kövess több podcastot.
+Browse podcasts	Podcastok böngészése
+Collapse {0}	Összecsukás: {0}
+Expand {0}	Kibontás: {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	A követett alkotóid újdonságait keresed? Nézd meg a kezdőlap Zene vagy Podcastok részét
+The latest releases from artists, podcasts, and shows you follow.	Az általad követett előadók, podcastok és műsorok legújabb megjelenései.
+We don't have any updates for you yet	Még nincsenek híreink a számodra
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Ha lesz valami újdonság, itt szólunk. Kövesd a kedvenc előadóidat és podcastjaidat, hogy róluk se maradj le.
+Nothing new in music	Nincs új zene
+Follow your favorite artists and we'll keep you updated on them.	Kövesd a kedvenc előadóidat, és szólunk, ha van újdonság.
+Nothing new in podcasts	Nincs új podcast
+Follow your favorite podcasts and we'll keep you updated on them.	Kövesd a kedvenc podcastjaidat, és szólunk, ha van újdonság.
+Let friends and followers on Spotify see what you're listening to.	Mutasd meg a barátaidnak és a követőidnek a Spotifyon, hogy mit hallgatsz.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	A beállításokban nyisd meg a „Hallgatás láthatósága” részt, és kapcsold be a hallgatási tevékenységet. Bármikor kikapcsolhatod.
+Watch this space for news on your followers, playlists, events and more.	Itt találod majd a híreket a követőidről, lejátszási listákról, koncertekről és másról.
+# Signing in
+Log in to gravify	Bejelentkezés a gravifyba
+Use your Spotify account to continue.	A folytatáshoz használd a Spotify-fiókodat.
+Continue to Spotify	Tovább a Spotifyra
+Check your code	Ellenőrizd a kódot
+Opening your browser…	A böngésző megnyitása…
+Open browser again	Böngésző megnyitása újra
+Make sure this code matches the one in your browser before you approve.	Jóváhagyás előtt ellenőrizd, hogy ugyanez a kód látható-e a böngészőben.
+This code expired. Try again to get a new one.	Ez a kód lejárt. Próbáld újra, és kapsz egy újat.
+You declined the login in your browser.	A böngészőben elutasítottad a bejelentkezést.
+We couldn’t log you in. Please try again.	Nem sikerült bejelentkezni. Próbáld újra.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	A kulcskarika nem érhető el, ezért a gravify nem tudta biztonságosan menteni a munkamenetet. Oldd fel a kulcskarikát, és próbáld újra.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	A rendszer kulcstárolója (Secret Service) nem érhető el, ezért a gravify nem tudta biztonságosan menteni a munkamenetet. Indítsd el vagy oldd fel, és próbáld újra.
+# Extensions
+Extensions	Bővítmények
+New extension	Új bővítmény
+No extensions installed	Nincs telepített bővítmény
+Install an extension from a folder or create your own.	Telepíts bővítményt egy mappából, vagy készíts sajátot.
+Open folder	Mappa megnyitása
+Read your playback and queue	A lejátszás és a várólista olvasása
+Control playback, volume and queue	A lejátszás, a hangerő és a várólista vezérlése
+Add menu items and read items you select	Menüelemek hozzáadása és a kijelölt elemek olvasása
+Show notifications	Értesítések megjelenítése
+Add commands, buttons and shortcuts	Parancsok, gombok és billentyűparancsok hozzáadása
+Display pages and receive your input	Oldalak megjelenítése és a beírt adatok fogadása
+Change interface colors	A felület színeinek módosítása
+Store data on this computer	Adatok tárolása ezen a számítógépen
+No permissions requested.	Nem kér engedélyt.
+Only allow extensions you trust.	Csak megbízható bővítményeket engedélyezz.
+Allow this extension?	Engedélyezed ezt a bővítményt?
+Folder, manifest.json or main script	Mappa, manifest.json vagy fő szkript
+Paste a local path	Illessz be egy helyi elérési utat
+gravify runs the files in this folder and reloads changes.	A gravify ennek a mappának a fájljait futtatja, és újratölti a változásokat.
+Install an extension	Bővítmény telepítése
+Remove extension?	Eltávolítod a bővítményt?
+This stops the extension and keeps its source files.	A bővítmény leáll, a forrásfájljai megmaradnak.
+This extension is disabled or unavailable.	Ez a bővítmény ki van kapcsolva vagy nem érhető el.
+The extension service stopped.	A bővítményszolgáltatás leállt.
+Granted permissions · {0}	Megadott engedélyek · {0}
+Send and receive data over HTTPS with {0}	Adatcsere HTTPS-en keresztül: {0}
+The extension folder, manifest or script is invalid.	A bővítmény mappája, manifestje vagy szkriptje hibás.
+Couldn't save the extension settings.	A bővítmény beállításait nem sikerült menteni.
+Some playback commands were ignored because the extension sent too many.	Néhány lejátszási parancs kimaradt, mert a bővítmény túl sokat küldött.
+Remove an extension before installing another.	Új bővítmény telepítése előtt távolíts el egyet.
+An extension with this ID is already installed.	Ilyen azonosítójú bővítmény már telepítve van.
+Couldn't watch the extension folder.	A bővítmény mappáját nem sikerült figyelni.
+Couldn't open the folder.	A mappát nem sikerült megnyitni.
+The extension isn't responding.	A bővítmény nem válaszol.
+Stopped because the extension took too long.	Leállítva, mert a bővítmény túl sokáig dolgozott.
+Stopped because the extension sent too many messages.	Leállítva, mert a bővítmény túl sok üzenetet küldött.
+Stopped because the extension used too much memory.	Leállítva, mert a bővítmény túl sok memóriát használt.
+New permissions required.	Új engedélyekre van szükség.
+Stopped because the script couldn't load.	Leállítva, mert a szkriptet nem sikerült betölteni.
+Stopped because the extension crashed.	Leállítva, mert a bővítmény összeomlott.
+An extension action failed.	A bővítmény egyik művelete nem sikerült.
+Couldn't reach the extension service. Try again.	A bővítményszolgáltatás nem érhető el. Próbáld újra.
+# About, updates, native windows
+About gravify	A gravify névjegye
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	A licenc egy modulra kivételt tesz, lásd a külső licenceket.
+Version {0}	Verzió: {0}
+Copy version	Verzió másolása
+Press {0} {1} or {2} to toggle this modal.	Az ablak megnyitásához és bezárásához nyomd meg ezt: {0} {1} vagy {2}.
+gravify is not affiliated with or endorsed by Spotify.	A gravify nem áll kapcsolatban a Spotifyjal, és a Spotify nem hagyta jóvá.
+An update is ready.	Egy frissítés készen áll.
+A newer version is available.	Újabb verzió érhető el.
+Restart to install update	Újraindítás és frissítés
+Update gravify now	A gravify frissítése most
+Third-party licenses	Külső licencek
+Support on Patreon	Támogatás a Patreonon
+This file can't be used as an icon. Choose a PNG or ICO file.	Ez a fájl nem használható ikonként. Válassz PNG- vagy ICO-fájlt.
+Choose a folder	Válassz mappát
+Choose an icon	Válassz ikont
+Choose a picture	Válassz képet
+Icons and PNG files	Ikonok és PNG-fájlok
+Image files	Képfájlok
+All files	Minden fájl
+Hardware Acceleration	Hardveres gyorsítás
+&Minimize to Tray	Kicsinyítés az értesítési &területre
+&Show gravify	A gravify &megjelenítése
+&Open Miniplayer	Minilejátszó meg&nyitása
+Disable &Hardware Acceleration and Restart	&Hardveres gyorsítás kikapcsolása és újraindítás
+Enable &Hardware Acceleration and Restart	&Hardveres gyorsítás bekapcsolása és újraindítás
+&Reload	Új&ratöltés
+Reset &App Data and Restart	&Alkalmazásadatok visszaállítása és újraindítás
+&Troubleshooting	Hi&baelhárítás
+E&xit	&Kilépés
+# The menu of the window
+File	Fájl
+View	Nézet
+Playback	Lejátszás
+Help	Súgó
+New Playlist	Új lejátszási lista
+New Playlist Folder	Új mappa a lejátszási listáknak
+Private Session	Privát munkamenet
+Private session	Privát munkamenet
+Offline Mode	Offline mód
+Log Out	Kijelentkezés
+Log out	Kijelentkezés
+Exit	Kilépés
+Cut	Kivágás
+Paste	Beillesztés
+Select All	Összes kijelölése
+Select all	Összes kijelölése
+Preferences...	Beállítások...
+Preferences	Beállítások
+Zoom In	Nagyítás
+Zoom Out	Kicsinyítés
+Reset Zoom	Eredeti méret
+Seek Forward	Tekerés előre
+Seek Backward	Tekerés vissza
+Volume Up	Hangosítás
+Volume Down	Halkítás
+Shuffle	Keverés
+Repeat	Ismétlés
+Spotify Help	Spotify-súgó
+Spotify Community	Spotify-közösség
+Your Account	A fiókod
+Third-party Software	Külső szoftverek
+Troubleshooting	Hibaelhárítás
+Report Issue...	Hiba jelentése...
+Disable Hardware Acceleration and Restart	Hardveres gyorsítás kikapcsolása és újraindítás
+Enable Hardware Acceleration and Restart	Hardveres gyorsítás bekapcsolása és újraindítás
+Reset App Data and Restart	Alkalmazásadatok visszaállítása és újraindítás
+Account	Fiók
+Support	Támogatás
+# Keyboard shortcuts
+Basic	Alapok
+Navigation	Navigáció
+Layout	Elrendezés
+Create new playlist	Új lejátszási lista létrehozása
+Create new folder	Új mappa létrehozása
+Open context menu	Helyi menü megnyitása
+Open Quick Search	Gyorskereső megnyitása
+Play / Pause	Lejátszás / Szünet
+Like	Kedvelés
+Skip to next	Ugrás a következőre
+Skip to previous	Ugrás az előzőre
+Seek backward	Tekerés vissza
+Seek forward	Tekerés előre
+Raise volume	Hangosítás
+Lower volume	Halkítás
+Decrease playback speed	Lejátszás lassítása
+Increase playback speed	Lejátszás gyorsítása
+Back in history	Vissza az előzményekben
+Forward in history	Előre az előzményekben
+Liked songs	Kedvelt dalok
+Made for you	Neked készült
+New releases	Új megjelenések
+Charts	Slágerlisták
+Your playlists	Lejátszási listáid
+Your podcasts	Podcastjaid
+Your artists	Előadóid
+Your albums	Albumaid
+Your audiobooks	Hangoskönyveid
+Your authors	Szerzőid
+Events	Koncertek
+Toggle left sidebar	Bal oldalsáv be/ki
+Decrease left sidebar width	Bal oldalsáv szűkítése
+Increase left sidebar width	Bal oldalsáv szélesítése
+Toggle right sidebar	Jobb oldalsáv be/ki
+Decrease right sidebar width	Jobb oldalsáv szűkítése
+Increase right sidebar width	Jobb oldalsáv szélesítése
+Toggle subtitles	Feliratok be/ki
+# Settings: sections and rows in the order of the page
+Search settings	Keresés a beállításokban
+Restart App	Újraindítás
+Login methods	Bejelentkezési módok
+Manage how you log in to Spotify.	Itt kezelheted, hogyan jelentkezel be a Spotifyra.
+Display preferences	Megjelenítés
+App language	Alkalmazás nyelve
+Zoom level	Nagyítás
+Adjust the size of text and elements.	A szöveg és az elemek mérete.
+You can also zoom in or out by pressing {0} or {1}.	Ezekkel is nagyíthatsz vagy kicsinyíthetsz: {0} vagy {1}.
+Reduce motion	Kevesebb mozgás
+Pages, menus and covers change without moving, and clips do not play.	Az oldalak, menük és borítók mozgás nélkül váltanak, és a klipek nem játszódnak le.
+Compact library	Kompakt könyvtár
+Use a compact library layout.	Kompakt elrendezés használata a könyvtárban.
+Show the now playing view when you click play.	A „Most szól” nézet megjelenítése a lejátszás indításakor.
+Notification on song change	Értesítés dalváltáskor
+Show a desktop notification when the track changes.	Értesítés az asztalon, amikor új dal kezdődik.
+Enable notifications in your system settings to receive desktop notifications when track changes	Ha dalváltáskor értesítést szeretnél, engedélyezd az értesítéseket a rendszerbeállításokban
+Notifications settings	Értesítési beállítások
+Media overlay	Médiaátfedés
+Show what's playing in a desktop overlay when using your keyboard's media controls.	A médiabillentyűk használatakor az asztalon is látszik, mi szól.
+See what your friends are playing	Nézd meg, mit hallgatnak a barátaid
+Enable keyboard shortcuts in context menus	Billentyűparancsok a helyi menükben
+Audio output	Hangkimenet
+Device	Eszköz
+System default	Rendszer szerinti
+Enable exclusive mode	Kizárólagos mód bekapcsolása
+Give gravify exclusive access to your audio device for bit-perfect playback.	Csak a gravify használja a hangeszközt, így a hang változatlanul jut el hozzá.
+While on, some content may not play and other apps won’t be able to play audio.	Amíg be van kapcsolva, egyes tartalmak nem játszhatók le, és más alkalmazások nem tudnak hangot lejátszani.
+Set gravify to maximum volume	A gravify maximális hangereje
+Keeps the gravify volume at maximum to control the volume on an external device.	A gravify hangereje maximumon marad, így egy külső eszközön szabályozhatod.
+Streaming quality	Streamelési minőség
+Quality changes on next track	A minőség a következő dalnál változik
+Automatic	Automatikus
+Low	Alacsony
+High	Magas
+Very high	Nagyon magas
+Auto-adjust quality	Minőség automatikus igazítása
+Recommended setting: On	Ajánlott beállítás: be
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Lassú internet esetén igazítjuk a hangminőséget. Ha kikapcsolod, a lejátszás megszakadhat.
+Volume controls	Hangerő-szabályozás
+Volume normalisation	Hangerő kiegyenlítése
+Set the same volume level across everything you play.	Azonos hangerő mindenhez, amit hallgatsz.
+Volume level	Hangerőszint
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Válassz a környezetedhez illő hangerőszintet. A „Hangos” ronthatja a hangminőséget.
+Quiet	Halk
+Loud	Hangos
+Equalizer	Hangszínszabályzó
+Presets	Előbeállítások
+Save preset	Előbeállítás mentése
+Delete preset	Előbeállítás törlése
+Enter preset name	Add meg az előbeállítás nevét
+A preset with this name already exists	Ilyen nevű előbeállítás már van
+Flat	Semleges
+Acoustic	Akusztikus
+Bass booster	Több basszus
+Bass reducer	Kevesebb basszus
+Classical	Klasszikus
+Dance	Dance
+Deep	Mély
+Electronic	Elektronikus
+HipHop	Hiphop
+Jazz	Dzsessz
+Latin	Latin
+Loudness	Loudness
+Lounge	Lounge
+Piano	Zongora
+Pop	Pop
+RnB	R&B
+Rock	Rock
+Small speakers	Kis hangszórók
+Spoken word	Beszéd
+Treble booster	Több magas
+Treble reducer	Kevesebb magas
+Vocal booster	Több ének
+Library preferences	Könyvtár
+Local audio files	Helyi hangfájlok
+Show local audio files in library.	Helyi hangfájlok megjelenítése a könyvtárban.
+Show songs from	Dalok innen
+Add a source	Forrás hozzáadása
+Import	Importálás
+Import library	Könyvtár importálása
+Import music from other apps	Zene importálása más alkalmazásokból
+Content preferences	Tartalom
+Allow explicit content	Explicit tartalom engedélyezése
+Explicit content (labeled with the {0} tag) is playable.	Az explicit ({0} jelzésű) tartalom lejátszható.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Ha ki van kapcsolva, az explicit zenék és podcastok kimaradnak, az explicit hangoskönyvek (ahol elérhetők) pedig rejtve maradnak.
+It may take some time for your experience to update.	Eltarthat egy ideig, mire a változás látszik.
+Video and Canvas	Videó és Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Rövid, ismétlődő videók a dalok lejátszása közben.
+Other videos	Más videók
+Clips that play on Home when you point at a card or watch the feed.	Klipek a kezdőlapon, amikor egy kártyára mutatsz vagy a hírfolyamot nézed.
+Profile visibility	A profil láthatósága
+Recently played artists	Nemrég hallgatott előadók
+Let others see artists you’ve recently listened to on your profile.	Mások is láthatják a profilodon, mely előadókat hallgattad nemrég.
+Followers and following	Követők és követettek
+Let others see who follows you and who you follow on your profile.	Mások is láthatják a profilodon, ki követ téged, és te kit követsz.
+Default playlist visibility	Lejátszási listák alapértelmezett láthatósága
+New playlists you create will be visible on your profile by default.	Az új lejátszási listáid alapból láthatók lesznek a profilodon.
+This only applies to playlists you create after changing this setting.	Csak a beállítás módosítása után létrehozott lejátszási listákra érvényes.
+Let others see the playlists you’ve added to your profile.	Mások is láthatják a profilodhoz adott lejátszási listákat.
+Account privacy	Fiókadatok védelme
+ on the Account Privacy page on the web.	 a fiókadatok védelmének webes oldalán.
+Listening visibility	Hallgatás láthatósága
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Ideiglenesen mindenhol elrejti a hallgatási tevékenységedet, és 6 óra múlva véget ér.
+Listening activity	Hallgatási tevékenység
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Az emberek a Spotifyon láthatják, mit hallgatsz és mennyire egyezik az ízlésetek, és Jambe hívhatnak.
+Who can view your activity	Ki láthatja a tevékenységedet
+All followers	Minden követő
+People you choose	Kiválasztott emberek
+People you choose ({0})	Kiválasztott emberek ({0})
+Anyone who follows you can see your activity	Bárki láthatja a tevékenységedet, aki követ
+Use the mobile app to change who can see your activity and compare tastes	A mobilalkalmazásban módosíthatod, ki láthatja a tevékenységedet, és ki hasonlíthatja össze az ízléseteket
+Connected apps	Kapcsolt alkalmazások
+Manage third-party apps with access to your listening data.	A hallgatási adataidhoz hozzáférő külső alkalmazások kezelése.
+Listening controls	Lejátszás
+Autoplay	Automatikus lejátszás
+Similar content will play when what you're listening to ends.	Amikor véget ér, amit hallgatsz, hasonló tartalom következik.
+Mono audio	Monó hang
+Left and right speakers play the same audio.	A bal és a jobb hangszóró ugyanazt a hangot játssza.
+Pick your preferred Shuffle style.	Válaszd ki a keverés módját.
+Fewer repeats	Kevesebb ismétlődés
+Standard	Normál
+Include Smart Shuffle in play modes	Intelligens keverés a lejátszási módok között
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Ha kikapcsolod, az intelligens keverés eltűnik a lehetőségek közül. A többi mód, például a „Sorrendben” és a „Keverés” megmarad.
+Track transitions	Átmenetek a dalok között
+Gapless playback	Szünet nélküli lejátszás
+Removes any gaps or pauses that may occur in between tracks.	Megszünteti a dalok közötti szüneteket.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Zökkenőmentes átmenetek a dalok között egyes lejátszási listákban.
+Crossfade	Átúszás
+Adjust the length of fading and overlap in between tracks.	Állítsd be, milyen hosszan ússzanak át egymásba a dalok.
+Crossfade duration	Átúszás hossza
+Startup and window behaviour	Indítás és ablak
+Open gravify automatically after you log into the computer	A gravify megnyitása a számítógépre való bejelentkezés után
+Minimized	Kis méretben
+Close button should minimize the gravify window	A bezárás gomb kis méretűre teszi a gravify ablakát
+Open spotify: links with gravify	A spotify: linkek megnyitása a gravifyban
+Links on web pages and in other apps open here.	A weboldalak és más alkalmazások linkjei itt nyílnak meg.
+Compatibility	Kompatibilitás
+Hardware acceleration	Hardveres gyorsítás
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	A számítógép grafikus processzora simább képet ad. Ha megjelenítési gondot látsz, próbáld kikapcsolni.
+Changes will be applied after restarting the app	A módosítások az alkalmazás újraindítása után lépnek életbe
+Storage	Tárhely
+Cache:	Gyorsítótár:
+Temporary files that gravify stores for a faster experience on slow networks.	Ideiglenes fájlok, amelyekkel a gravify lassú hálózaton is gyorsabb.
+Cache location	Gyorsítótár helye
+Cache size	Gyorsítótár mérete
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	A dalok ennyi helyet foglalhatnak, a képek legfeljebb további 256 MB-ot. Először az törlődik, amit a legrégebben használtál.
+Proxy settings	Proxybeállítások
+Proxy type	Proxy típusa
+Host Port Username Password	Gazdagép Port Felhasználónév Jelszó
+Host name	Gazdagép neve
+Port	Port
+Username	Felhasználónév
+Password	Jelszó
+Auto-detect settings	Automatikus felismerés
+No proxy	Nincs proxy
+App icon	Alkalmazásikon
+gravify, Spotify or your own file	gravify, Spotify vagy saját fájl
+Your own file	Saját fájl
+The Spotify logo is a trademark of Spotify AB.	A Spotify-logó a Spotify AB védjegye.
+Choose a PNG or ICO file	Válassz PNG- vagy ICO-fájlt
+Check for updates automatically	Frissítések automatikus keresése
+Support gravify	A gravify támogatása
+Turn off Private session to change how you share your listening activity.	A hallgatási tevékenység megosztásának módosításához kapcsold ki a privát munkamenetet.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Ha ki szeretnéd választani, ki láthatja a tevékenységedet, kapcsold ki a privát munkamenetet, és kapcsold be a hallgatási tevékenységet.
+Turn off Private session to choose who can view your activity.	Ha ki szeretnéd választani, ki láthatja a tevékenységedet, kapcsold ki a privát munkamenetet.
+Turn off Private session to show recently played artists on your profile.	Ha a profilodon meg szeretnéd mutatni a nemrég hallgatott előadókat, kapcsold ki a privát munkamenetet.
+Turn on Listening activity to choose who can view your activity.	Ha ki szeretnéd választani, ki láthatja a tevékenységedet, kapcsold be a hallgatási tevékenységet.
+Your plan manager has turned off explicit content.	Az előfizetés kezelője kikapcsolta az explicit tartalmat.
+Your plan manager controls this setting.	Ezt a beállítást az előfizetés kezelője szabályozza.
+Turn on Volume normalization to change your volume level.	A hangerőszint módosításához kapcsold be a hangerő kiegyenlítését.
+Automatic streaming quality always adjusts.	Az automatikus streamelési minőség mindig igazodik.
+Turn on Crossfade to change the duration.	A hossz módosításához kapcsold be az átúszást.
+This setting is unavailable on the current device.	Ez a beállítás a jelenlegi eszközön nem érhető el.
+Nothing to remove	Nincs mit eltávolítani
+# Translating lyrics
+Lyrics translation	Dalszöveg fordítása
+Translate lyrics	Dalszöveg lefordítása
+Downloading	Letöltés
+Translating…	Fordítás…
+Translating to {0}	Fordítás erre: {0}
+Do not translate	Ne fordítsa le
+Hire Me on SoundBetter	Bérelj fel a SoundBetteren
+WhatsApp Channel	WhatsApp-csatorna
+Copy line	Sor másolása
+Copy verse	Versszak másolása
+Instrumental	Instrumentális
+API key	API-kulcs
+Lyrics are too long to translate.	A dalszöveg túl hosszú a fordításhoz.
+Couldn’t read or save the translation files.	A fordítási fájlokat nem sikerült beolvasni vagy menteni.
+Couldn’t reach the translation service.	A fordítószolgáltatás nem érhető el.
+Translation cancelled.	Fordítás megszakítva.
+Check the language, service address and API key in Settings.	Ellenőrizd a nyelvet, a szolgáltatás címét és az API-kulcsot a beállításokban.
+Online translation is disabled in replay.	Az online fordítás visszajátszáskor ki van kapcsolva.
+Translation stopped unexpectedly.	A fordítás váratlanul leállt.
+Translation limit reached. Try again later.	Elérted a fordítási korlátot. Próbáld újra később.
+The translation service refused this request.	A fordítószolgáltatás elutasította a kérést.
+The downloaded translation model failed verification.	A letöltött fordítási modell ellenőrzése nem sikerült.
+No offline model for these languages. Choose another service in Settings.	Ezekhez a nyelvekhez nincs offline modell. Válassz másik szolgáltatást a beállításokban.
+A line could not be translated.	Egy sort nem sikerült lefordítani.
+This line exceeds the MyMemory limit.	Ez a sor túl hosszú a MyMemory számára.
+MyMemory is unavailable or its translation limit was reached.	A MyMemory nem érhető el, vagy elfogyott a fordítási kerete.
+Translate to	Fordítás erre
+Downloaded models	Letöltött modellek
+No models downloaded	Nincs letöltött modell
+Couldn’t identify the song language.	A dal nyelvét nem sikerült felismerni.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Először a Spotify fordításai jelennek meg. A fordítás nélküli dalokhoz válassz nyelvkódot és szolgáltatást.
+Language code, for example en, tr or ja	Nyelvkód, például en, tr vagy ja
+On this device · Mozilla	Ezen az eszközön · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	A modellek szükség szerint töltődnek le. A dalszövegek ezen az eszközön maradnak. Egyes nyelvek fordítása az angolon keresztül történik.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	A MyMemory minden egyedi sor szövegét és a nyelvpárt kapja meg. A fordításokat tárolhatja, és nyilvánosan újra felhasználhatja. Napi korlát van érvényben.
+DeepL receives the lyric lines, languages and your API key.	A DeepL a dalszöveg sorait, a nyelveket és az API-kulcsodat kapja meg.
+The server you choose receives the lyric lines, languages and any key you enter.	A választott kiszolgáló a dalszöveg sorait, a nyelveket és a megadott kulcsot kapja meg.
+LibreTranslate server URL	A LibreTranslate-kiszolgáló címe
+Leave fields blank to keep the saved credentials. Switching services removes them.	Hagyd üresen a mezőket a mentett adatok megtartásához. Szolgáltatásváltáskor ezek törlődnek.
+# Themes
+Themes	Témák
+Colors, shapes and backgrounds, with a picture of each	Színek, formák és hátterek, mindegyik képpel
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Vidd az egeret egy téma fölé, és az egész ablakot abban látod. Az előnézet a többi oldalra is elkísér. Kattintással megtarthatod. A pöttyök a téma színei.
+Preview of {0}	Előnézet: {0}
+Keep	Megtartás
+End preview	Előnézet vége
+Your themes	Saját témák
+After well-known looks	Ismert megjelenések nyomán
+Make your own	Készíts sajátot
+Export	Exportálás
+Delete it for good	Végleges törlés
+Accent from the playing cover	Kiemelőszín a borítóból
+This file can't be used. {0}	Ez a fájl nem használható. {0}
+There is no room for another theme of your own. Delete one first.	Nincs hely több saját témának. Előbb törölj egyet.
+Saved as {0}. A picture of your own is not part of the file.	Mentve: {0}. A saját kép nem része a fájlnak.
+{0} color scheme taken over.	{0} színséma átvéve.
+{0} color schemes taken over.	{0} színséma átvéve.
+Left out because colors are missing: {0}.	Kimaradt, mert hiányoznak színek: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Amit a téma a user.css fájlban csinál, nem vehető át: betűtípusok, méretek, áthelyezett vagy elrejtett részek, animációk és képek. A legtöbbjét a szerkesztőben beállíthatod.
+The file is too large for a theme.	A fájl túl nagy egy témához.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Stíluslapok itt nem használhatók. Válaszd a hozzá tartozó color.ini fájlt.
+No colors were found in this file.	Ebben a fájlban nincsenek színek.
+Colors from a Spicetify theme.	Színek egy Spicetify-témából.
+It was made for a newer version of gravify.	A gravify egy újabb verziójához készült.
+It has no colors.	Nincsenek színei.
+Edit theme	Téma szerkesztése
+My {0}	{0} (saját)
+Every change is seen in the whole window at once. You can look at other pages and come back.	Minden változást azonnal látsz az egész ablakban. Közben más oldalakat is megnézhetsz, aztán visszajöhetsz.
+Colors	Színek
+Accent	Kiemelőszín
+Background	Háttér
+Panels	Panelek
+Text	Szöveg
+Color code	Színkód
+Hue	Árnyalat
+Strength	Telítettség
+Brightness	Fényerő
+Text and signs that would be hard to see are adjusted by gravify.	A nehezen látható szövegeket és jeleket a gravify kiigazítja.
+Six digits from 0 to f.	Hat karakter 0 és f között.
+Behind the panels	A panelek mögött
+Picture	Kép
+Choose	Kiválasztás
+See-through panels	Áttetsző panelek
+Blur	Elmosás
+Cover color on pages	A borító színe az oldalakon
+Shape	Forma
+Space between panels	Panelek közötti hely
+Corners of panels	Panelek sarkai
+Corners of cards	Kártyák sarkai
+Corners of covers	Borítók sarkai
+Player	Lejátszó
+Library	Könyvtár
+Rows	Sorok
+Font	Betűtípus
+Play button	Lejátszás gomb
+Circle	Kör
+Grave	Grave
+What plays	Dal jele
+Bars	Oszlopok
+Open page	Megnyitott oldal
+Lighter	Világosabb
+With a line	Vonallal
+Menu button	Menü gomb
+Dots	Pontok
+With the logo	A logóval
+Change smoothly	Sima váltás
+Line and light	Vonal és fény
+Progress line	Folyamatjelző
+Even	Egyenletes
+As loud as the song	A dal hangereje szerint
+Handle	Fogantyú
+Ball	Golyó
+Eye	Szem
+Color of the open page	A megnyitott oldal színe
+Shortcuts	Gyorselérés
+Color of the cover	A borító színe
+Plain	Egyszerű
+Floating	Lebegő
+Outlined	Körvonalas
+Full width	Teljes szélesség
+Rounded	Lekerekített
+Under the panels	A panelek alatt
+Panel	Panel
+No panel	Panel nélkül
+Open	Megnyitás
+To the edge	A szélekig
+Roomy	Tágas
+System	Rendszer
+Monospace	Fix szélességű
+Serif	Talpas
+Gradient	Színátmenet
+Playing cover	A dal borítója
+Light of the song	A dal fénye
+Own picture	Saját kép
+One raised sheet on a tinted window, after the Fluent design of Windows.	Egyetlen kiemelt lap színezett ablakon, a Windows Fluent stílusában.
+Soft pastels in four flavours, from dark to light.	Lágy pasztellek négy változatban, a sötéttől a világosig.
+Large round panels close together, for a long evening.	Nagy, kerek panelek egymáshoz közel, hosszú estékre.
+The dark theme with purple, pink and cyan. Alucard is its light half.	A sötét téma lilával, rózsaszínnel és ciánnal. Alucard a világos fele.
+The library on the colored window, the page as a sheet on it.	A könyvtár a színes ablakon, rajta az oldal, mint egy papírlap.
+A warm fire in the dark: the glow comes from below the panels.	Meleg tűz a sötétben: a fény a panelek alól jön.
+Retro, warm and easy on the eyes.	Retró, meleg és kíméli a szemet.
+The playing cover, blurred, behind clear panels.	A dal elmosott borítója átlátszó panelek mögött.
+Arctic and quiet: blue greys with a frosty accent.	Sarkvidéki csend: kékesszürkék fagyos kiemelőszínnel.
+The look of the official client.	A hivatalos alkalmazás megjelenése.
+Ink on paper, with thin lines and a serif font.	Tinta a papíron, vékony vonalakkal és talpas betűkkel.
+All natural pine, faux fur and a bit of soho.	Természetes fenyő, műszőrme és egy kis Soho.
+Flat and quiet, one strong color on a deep ground.	Lapos és csendes, egyetlen erős szín mély alapon.
+A night sky behind clear panels.	Éjszakai égbolt átlátszó panelek mögött.
+A terminal: monospace, square, thin lines and no decoration.	Terminál: fix szélességű betűk, derékszögek, vékony vonalak, semmi dísz.
+The lights of Tokyo at night, and one scheme for the day.	Az éjszakai Tokió fényei, és egy színséma nappalra.
+Large round fields in tinted greys, with roomy lists.	Nagy, kerek mezők színezett szürkékben, tágas listákkal.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Kihagyási szabályok, billentyűparancsok, a várólista hátralévő ideje és más
+Come with gravify	A gravify része
+Written by others or you	Mások vagy a te munkád
+Small programs in JavaScript. gravify asks before one may do anything.	Kis JavaScript-programok. A gravify megkérdez, mielőtt bármelyik tehetne valamit.
+Skip songs	Dalok kihagyása
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	A szabályaid szerint kihagyja az élő felvételeket, remixeket, egyes dalokat vagy egész előadókat.
+A button in the player that stops the music after some minutes or at the end of the song.	Gomb a lejátszóban, amely néhány perc múlva vagy a dal végén leállítja a zenét.
+Jump to playing song	Ugrás a most szóló dalhoz
+A button in the player that opens the list that is playing, at the song that is playing.	Gomb a lejátszóban, amely megnyitja a most szóló listát, éppen annál a dalnál, amelyik szól.
+Go to the playing song	Ugrás a most szóló dalhoz
+Find an extension	Bővítmény keresése
+No extension that comes with gravify is about this.	A gravify egyik bővítménye sem erről szól.
+While music plays	Zenehallgatás közben
+Lists and songs	Listák és dalok
+Pages and keys	Oldalak és billentyűk
+Loop a part	Részlet ismétlése
+A button in the player that plays a part of the song again and again, from one place to another.	Gomb a lejátszóban, amely újra és újra lejátssza a dal egy részletét, egyik ponttól a másikig.
+A part can be repeated when a song plays on this device	Részletet akkor lehet ismételni, ha a dal ezen az eszközön szól
+Repeat a part: start here	Részlet ismétlése: itt kezdődik
+Repeat a part: end here	Részlet ismétlése: itt ér véget
+Play the whole song again	Újra az egész dal
+Repeat from {0}	Ismétlés innen: {0}
+Repeat up to {0}	Ismétlés eddig: {0}
+Marks in songs	Jelölők a dalokban
+Named places on the progress line, kept for every song. A click on one goes there.	Elnevezett helyek a folyamatjelzőn, dalonként megőrizve. Ha rákattintasz egyre, odaugrik.
+Marks in this song	Jelölők ebben a dalban
+Mark {0}	Jelölő: {0}
+Name, for example: solo	Név, például: szóló
+Save the queue	Várólista mentése
+A button at the top of the queue that makes a private playlist of it.	Gomb a várólista tetején, amely privát lejátszási listát készít belőle.
+Save as playlist	Mentés lejátszási listaként
+Queue of {0}	Várólista, {0}
+Fair shuffle	Igazságos keverés
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Dobókocka a keverés gomb mellett. Véletlen sorrendben játssza le a megnyitott listát, és minden dalnak egyforma esélye van.
+Play {0} in a fair random order	Lejátszás igazságos véletlen sorrendben: {0}
+Song details	Dal adatai
+Release date, label, ISRC, tempo and key of a song, from its menu.	A dal megjelenési dátuma, kiadója, ISRC-kódja, tempója és hangneme, a menüjéből.
+Released	Megjelent
+Label	Kiadó
+Popularity	Népszerűség
+{0} of 100	{0} / 100
+Tempo	Tempó
+Not known	Nem ismert
+More ways to sort	További rendezési módok
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Lejátszások, tempó vagy hangnem szerint rendezi a lejátszási listákat és a kedvelt dalokat, a szokásos rendezési menüből.
+100 songs at most	legfeljebb 100 dal
+Copy lyrics	Dalszöveg másolása
+All lyrics of the song that plays, from its menu or with a right click on a line.	A most szóló dal teljes szövege, a dal menüjéből vagy egy sorra jobb gombbal kattintva.
+Copy all lyrics	Teljes dalszöveg másolása
+Listening numbers	Hallgatási statisztika
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Amit ezen a gépen hallgatsz, csak itt számolva: órák, dalok és előadók egy külön oldalon.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Dalok ezen a gépen, a számlálás kezdete: {0}. Ez itt marad, és nem küldjük sehova.
+Songs on this PC. This stays here and is sent nowhere.	Dalok ezen a gépen. Ez itt marad, és nem küldjük sehova.
+Nothing is counted while this is off.	Amíg ki van kapcsolva, semmit sem számolunk.
+A song counts after 30 seconds.	Egy dal 30 másodperc után számít.
+Turn on	Bekapcsolás
+Last 7 days	Az utolsó 7 nap
+Altogether	Összesen
+{0} play	{0} lejátszás
+{0} plays	{0} lejátszás
+The last {0} day	Az utolsó {0} nap
+The last {0} days	Az utolsó {0} nap
+Forget these numbers	Statisztika törlése
+Yes, forget all of it	Igen, mindent törlök
+Your own keys	Saját billentyűk
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Billentyűk, amelyeket te választasz a lejátszáshoz, kihagyáshoz, hangerőhöz, kedveléshez és máshoz. Akkor működnek, ha a gravify van elöl.
+Click on one and press the key for it. Backspace takes it away.	Kattints az egyikre, és nyomd meg a hozzá szánt billentyűt. A Backspace törli.
+{0} does something else already.	Ez már mást csinál: {0}
+Press a key	Nyomj meg egy billentyűt
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	A Spotify zenéje ezen a gépen csak Premiummal szól. Választhatsz helyette egy másik eszközödet.
+Music from Spotify plays on this PC only with Premium.	A Spotify zenéje ezen a gépen csak Premiummal szól.
+Show devices	Eszközök megjelenítése
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	A Spotify zenéje ezen a gépen csak Premiummal szól. A gépen lévő fájlok anélkül is. Válassz lent egy eszközt, és a gravify vezérli, amennyire a Spotify engedi.
+Spotify plays it on {0}. The music goes on afterwards.	Ezt a Spotify játssza le itt: {0}. Utána folytatódik a zene.
+It comes from Spotify. The music goes on afterwards.	Ez a Spotifytól jön. Utána folytatódik a zene.
+Queue time	Várólista ideje
+Shows at the top of the queue for how long the songs in it still play.	A várólista tetején mutatja, meddig szólnak még a dalai.
+{0} of music in the queue	Zene a várólistán: {0}
+Volume percentage	Hangerő százalékban
+The volume as a number beside its slider.	A hangerő számmal a csúszka mellett.
+Full release date	Teljes megjelenési dátum
+The day an album came out instead of only the year.	Az album megjelenésének napja, nem csak az éve.
+Copy song info	Dal adatainak másolása
+Copies title and artists from the menu of a song, also of many songs at once.	A dal menüjéből másolja a címet és az előadókat, akár több dalét egyszerre.
+Copy title and artist	Cím és előadó másolása
+Remove duplicates	Ismétlődések eltávolítása
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Megkeresi a lejátszási listában vagy a kedvelt dalok között többször szereplő dalokat, a lista menüjéből.
+Looking for duplicates	Ismétlődések keresése
+The whole list is read for this.	Ehhez a teljes listát beolvassuk.
+No duplicates	Nincs ismétlődés
+Every song is in this list once.	Minden dal egyszer szerepel ebben a listában.
+{0} more	még {0}
+Remove {0} duplicate?	Eltávolítasz {0} ismétlődést?
+Remove {0} duplicates?	Eltávolítasz {0} ismétlődést?
+One of each stays in the list: {0}.	Mindegyikből egy marad a listában: {0}.
+Hide podcasts on Home	Podcastok elrejtése a kezdőlapon
+Only music on Home: no shows, episodes or audiobooks.	Csak zene a kezdőlapon: műsorok, epizódok és hangoskönyvek nélkül.
+Vim keys	Vim-billentyűk
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	A J és a K görget, a D és az U fél oldalt lép, a G és a Shift+G a két végére ugrik, a H és az L vissza és előre visz.
+Live recordings	Élő felvételek
+Remixes	Remixek
+Sped up or slowed	Gyorsított vagy lassított
+Karaoke and instrumentals	Karaoke és instrumentális
+Explicit songs	Explicit dalok
+Shorter than one minute	Egy percnél rövidebb
+Songs with these words in the title or the artist, separated by commas	Dalok, amelyek címében vagy előadójában szerepelnek ezek a szavak, vesszővel elválasztva
+For example: choir, acoustic	Például: kórus, akusztikus
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Egyes dalokat és előadókat a menüjükből adhatsz hozzá. Amit te magad választasz, mindig megszólal.
+Stop skipping {0}	Ne hagyja ki többé: {0}
+Always skip {0}	Mindig hagyja ki: {0}
+Turn off	Kikapcsolás
+# Lyrics
+Classic lyrics	Klasszikus dalszöveg
+Show lyrics the way the official client does	Dalszöveg úgy, ahogy a hivatalos alkalmazás mutatja
+Progress line shows how loud the song is	A folyamatjelző mutatja a dal hangerejét
+Loud parts are thicker, in themes that have it, such as gravify	A hangos részek vastagabbak azokban a témákban, amelyek támogatják, például a gravifyban
+Large Grave in the player	Nagy Grave a lejátszóban
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	A dal mellett bólogat a zenére azokban a témákban, amelyekben szerepel, például a gravifyban. A listákban a kicsi marad.
+Word by word	Szóról szóra
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Szavanként időzített dalszöveg az LRCLIB-től. Megkapja a dalaid címét, előadóját, albumát és hosszát.
+Lyrics in Latin letters	Dalszöveg latin betűkkel
+Shown below the line, where Spotify has them	A sor alatt látszik, ha a Spotifyon megvan
+# Updates
+Version	Verzió
+Check for updates	Frissítések keresése
+Checking for updates	Frissítések keresése
+Not checked yet	Még nem volt ellenőrzés
+Up to date, checked just now	Naprakész, ellenőrizve az imént
+Up to date, checked {0} minute ago	Naprakész, ellenőrizve {0} perce
+Up to date, checked {0} minutes ago	Naprakész, ellenőrizve {0} perce
+Up to date, checked {0} hour ago	Naprakész, ellenőrizve {0} órája
+Up to date, checked {0} hours ago	Naprakész, ellenőrizve {0} órája
+Last checked {0} day ago	Utolsó ellenőrzés {0} napja
+Last checked {0} days ago	Utolsó ellenőrzés {0} napja
+Check now	Ellenőrzés most
+Get the update	Frissítés letöltése
+Restart to update	Újraindítás és frissítés
+Update channel	Frissítési csatorna
+Stable	Stabil
+Nightly	Éjszakai
+Nightly gets every change first and can have more faults.	Az éjszakai csatorna minden változást elsőként kap meg, és több hiba lehet benne.
+Update automatically	Automatikus frissítés
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	A gravify szól, ha van újabb verzió. Ez a példány nem tudja lecserélni magát, ezért neked kell letölteni és a helyére tenni.
+This copy doesn't look for updates. Get newer versions where you got this one.	Ez a példány nem keres frissítést. Az újabb verziókat ott találod, ahonnan ezt szerezted.
+Checks at every start and once per hour.	Minden indításkor és óránként ellenőriz.
+Downloading {0}	Letöltés: {0}
+Downloading gravify {0}	Letöltés: gravify {0}
+Opening gravify {0}	Megnyitás: gravify {0}
+{0} is ready	Kész: {0}
+{0} is available. This copy does not replace itself.	Elérhető verzió: {0}. Ez a példány nem cseréli le magát.
+GitHub could not be reached	A GitHub nem érhető el
+GitHub has had too many questions from this network. The next check is in an hour.	A GitHub túl sok kérést kapott erről a hálózatról. A következő ellenőrzés egy óra múlva lesz.
+GitHub gave no useful answer	A GitHub nem adott használható választ
+The download was damaged and has been deleted	A letöltött fájl sérült volt, ezért töröltük
+There is not enough space for the update	Nincs elég hely a frissítéshez
+The update could not be written	A frissítést nem sikerült a lemezre írni
+The newer version did not start, so this one is back	Az újabb verzió nem indult el, ezért újra ez fut
+# The window about an artist
+Other	Egyéb
+Listening activity is hidden.	A hallgatási tevékenység rejtve van.
+# The sheet with the places of a song, and what was saved
+Saved in	Mentve itt
+Recently updated	Nemrég frissített
+Alphabetical	Betűrend
+Creator	Készítő
+By you	Tőled
+By Spotify	A Spotifytól
+No playlists in this folder	Ebben a mappában nincs lejátszási lista
+No results found for “{0}”	Nincs találat erre: „{0}”
+Try searching again using a different spelling or keyword.	Próbáld más írásmóddal vagy más szóval.
+{0} folder	{0} mappa
+{0} folders	{0} mappa
+Added to {0}.	Hozzáadva ide: {0}.
+Removed from {0}.	Eltávolítva innen: {0}.
+Added to Your Library.	Hozzáadva a könyvtárhoz.
+Changes saved.	Módosítások mentve.
+Copied to clipboard	A vágólapra másolva
+Lyrics copied to clipboard	A dalszöveg a vágólapra került
+Skipped {0}	Kihagyva: {0}
+Many songs in a row matched your skip rules, so this one plays	Sok egymás utáni dal illett a kihagyási szabályaidra, ezért ez megszólal
+Key & tempo	Hangnem és tempó
+Key & tempo: {0}	Hangnem és tempó: {0}
+Key & tempo · {0}	Hangnem és tempó · {0}
+Key & tempo (this computer only)	Hangnem és tempó (csak ezen a gépen)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Módosítsd a hangnemet és a tempót (50–200%) a lejátszósávon vagy a nagy lejátszóban.
+{0} major	{0}-dúr
+{0} minor	{0}-moll
+As recorded	Eredeti
+Recorded in {0}	Eredeti: {0}
+Key not known for this song	Ennek a dalnak nem ismert a hangneme
+Listening to the song	A dal elemzése folyamatban
+Listening to the song for its key and tempo	A dal elemzése a hangnem és a tempó megállapításához
+Works on this computer only. Switch playback here to adjust.	Csak ezen a gépen működik. A módosításhoz váltsd ide a lejátszást.
+{0} st	{0} fh
+Semitone down	Félhanggal lejjebb
+Semitone up	Félhanggal feljebb
+Fine tune down by 5 cents, with Shift by 1	Finomhangolás 5 centtel lejjebb, Shifttel 1 centtel
+Fine tune up by 5 cents, with Shift by 1	Finomhangolás 5 centtel feljebb, Shifttel 1 centtel
+Fine tune back to 0	Finomhangolás nullázása
+Tap	Koppints
+Tap {0}	Koppints {0}
+Slower	Lassabban
+Faster	Gyorsabban
+{0} BPM	{0} BPM
+Type the tempo	Írd be a tempót
+Drag horizontally or click to type	Húzd oldalra, vagy kattints a beíráshoz
+Vinyl (pitch follows tempo)	Bakelit (a hangmagasság követi a tempót)
+This song	Ez a dal
+All songs	Minden dal
+# Watch feed and viewer
+Nothing to show here yet	Itt még nincs semmi
+Copy Song Link	Dal linkjének másolása
+Using your keyboard	Vezérlés billentyűzettel
+Go to previous	Előző
+Go to next	Következő
+Esc	Esc
+# Live events
+Live Events	Koncertek
+Live events	Koncertek
+{0} event	{0} koncert
+{0} events	{0} koncert
+{0} and more	{0} és mások
+{0} at {1}	{0}, {1}
+Select dates	Dátumok kiválasztása
+This weekend	Ezen a hétvégén
+Next weekend	Jövő hétvégén
+What dates are you looking for?	Milyen dátumok érdekelnek?
+Su	V
+Mo	H
+Tu	K
+We	Sze
+Th	Cs
+Fr	P
+Sa	Szo
+Genres	Műfajok
+Your top genres	Kedvenc műfajaid
+All genres	Minden műfaj
+Show events	Koncertek mutatása
+Show {0} events	{0} koncert mutatása
+Recommended for you	Neked ajánljuk
+Popular concerts	Népszerű koncertek
+Discover concerts near you	Fedezz fel koncerteket a közeledben
+Venues we think you'll like	Helyszínek, amelyek tetszhetnek
+Recently viewed	Nemrég megtekintett
+We couldn't find concerts in your location.	A közeledben nem találtunk koncertet.
+We couldn't find concerts in {0}.	Itt nem találtunk koncertet: {0}.
+Load more	Több betöltése
+{0} concerts near {1}	{0} koncert a közelben: {1}
+# Change location
+Location	Hely
+Your Location	Tartózkodási helyed
+Preferred location	Választott hely
+Search locations	Hely keresése
+We could not find the location you're looking for.	A keresett hely nem található.
+Your preferred location is used to recommend live events near you.	A választott helyed alapján ajánlunk koncerteket a közeledben.
+Browse events by location	Koncertek hely szerint
+Set radius	Körzet beállítása
+Only show events within a certain distance	Csak bizonyos távolságon belüli koncertek
+{0} km	{0} km
+Set location radius	Keresési körzet beállítása
+Confirm	Megerősítés
+Couldn't update your location, please try again.	A helyet nem sikerült módosítani, próbáld újra.
+Couldn't clear your location, please try again.	A helyet nem sikerült törölni, próbáld újra.
+Sure you want to update your preferred location to {0}?	Biztosan módosítod a választott helyet erre: {0}?
+This will update your recommendations for live events.	Ezzel az ajánlott koncertek is megváltoznak.
+# One concert
+{0}+ save	{0}+ mentés
+{0}+ saves	{0}+ mentés
+Want to save an event for later? Tap here.	Elmentenéd a koncertet későbbre? Kattints ide.
+Setlist	Setlist
+Cancelled	Elmarad
+Sold out	Elfogyott
+Few left	Már csak pár jegy
+On sale soon	Hamarosan kapható
+On sale	Kapható
+Presale	Elővétel
+from {0}	már {0} ártól
+Buy tickets	Jegyvásárlás
+Find tickets	Jegyek keresése
+Tickets available on	Jegyek itt kaphatók
+Event ended	A koncert véget ért
+Check out more upcoming events for more recommendations	Nézz meg további közelgő koncerteket, hogy még többet ajánlhassunk
+Spotify earns commissions from ticket sales on our platform.	A Spotify jutalékot kap a platformunkon eladott jegyek után.
+All times are local to the venue timezone.	Minden időpont a helyszín helyi ideje szerint értendő.
+Lineup	Fellépők
+Next concert near {0}:	A következő koncert a közelben ({0}):
+On tour:	Turnén:
+Venue	Helyszín
+Doors at {0}	Kapunyitás: {0}
+Show at {0}	Kezdés: {0}
+See more events in {0}	További koncertek itt: {0}
+Browse more concerts	További koncertek böngészése
+Similar events	Hasonló koncertek
+# All concerts of an artist
+{0} Tour Dates	{0} turnéállomásai
+All events	Összes koncert
+Near {0}	A közelben: {0}
+Other locations	Más helyek
+The artist has no upcoming events.	Az előadónak nincs közelgő koncertje.
+Copy link to Concert	Koncert linkjének másolása
+# Menu and messages
+Not interested in this event	Nem érdekel ez a koncert
+Not interested in this artist	Nem érdekel ez az előadó
+Saved to Your Library. We'll remind you about this event.	Mentve a könyvtárba. Emlékeztetünk majd erre a koncertre.
+Removed from Your Library.	Eltávolítva a könyvtárból.
+You won't see recommendations for this event	Ezt a koncertet nem ajánljuk többé
+You won't see recommendations for this artist	Ezt az előadót nem ajánljuk többé
+There was an issue saving your preferences	A választásodat nem sikerült menteni
+Explicit content can't be played on this Family account	Ezen a családi fiókon nem játszható le explicit tartalom
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Átmenet
+Filters	Szűrők
+Rounder and calmer, with the player in line with the panels.	Kerekebb és nyugodtabb, a lejátszó egy vonalban a panelekkel.

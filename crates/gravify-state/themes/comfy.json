@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "id": "comfy",
+  "name": "Comfy",
+  "about": "Large round panels close together, for a long evening.",
+  "credit": "Colors by the Comfy-Themes authors.",
+  "source": "https://github.com/Comfy-Themes/Spicetify",
+  "license": "WTFPL",
+  "style": {
+    "gap": 4,
+    "panel_radius": 20,
+    "card_radius": 12,
+    "control_radius": 8,
+    "cover_radius": 12,
+    "player": "floating",
+    "tint": 0.7
+  },
+  "schemes": [
+    {
+      "name": "Comfy",
+      "window": "#1e2233",
+      "panel": "#23283d",
+      "raised": "#32364a",
+      "hover": "#45495b",
+      "text": "#ffffff",
+      "subdued": "#b9bbbe",
+      "accent": "#7289da",
+      "player": "#101320",
+      "error": "#d25050"
+    },
+    {
+      "name": "Everforest",
+      "window": "#2e383c",
+      "panel": "#272e33",
+      "raised": "#374145",
+      "hover": "#444747",
+      "text": "#d3c6aa",
+      "subdued": "#9aa79d",
+      "accent": "#a7c080",
+      "error": "#e67e80"
+    },
+    {
+      "name": "Houjicha",
+      "window": "#3b3330",
+      "panel": "#473f3c",
+      "raised": "#534c49",
+      "hover": "#67564d",
+      "text": "#f0e4da",
+      "subdued": "#c8b5aa",
+      "accent": "#b3a49a",
+      "error": "#d25050"
+    },
+    {
+      "name": "Mono",
+      "window": "#101010",
+      "panel": "#171717",
+      "raised": "#262626",
+      "hover": "#3b3b3b",
+      "text": "#ffffff",
+      "subdued": "#b9bbbe",
+      "accent": "#ffffff",
+      "error": "#d25050"
+    },
+    {
+      "name": "Sakura",
+      "window": "#101010",
+      "panel": "#171717",
+      "raised": "#262626",
+      "hover": "#3d3838",
+      "text": "#ffdcdc",
+      "subdued": "#d9b9c2",
+      "accent": "#fcb4ca",
+      "error": "#d25050"
+    },
+    {
+      "name": "Vaporwave",
+      "window": "#101010",
+      "panel": "#171717",
+      "raised": "#262626",
+      "hover": "#3b3b3b",
+      "text": "#eaffff",
+      "subdued": "#a9c5cc",
+      "accent": "#01cdfe",
+      "error": "#d25050",
+      "glow": "#f7407b"
+    },
+    {
+      "name": "Hikari",
+      "window": "#0d0d14",
+      "panel": "#050406",
+      "raised": "#1b1923",
+      "hover": "#2a2436",
+      "text": "#cdbbf9",
+      "subdued": "#8a7ea8",
+      "accent": "#b04bd0",
+      "error": "#f7407b"
+    }
+  ]
+}

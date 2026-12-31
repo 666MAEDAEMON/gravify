@@ -1,0 +1,15 @@
+{
+  "id": "example.track-logger",
+  "name": "Track Change Logger",
+  "version": "1.0.0",
+  "main": "main.js",
+  "minApiVersion": 1,
+  "description": "Records played tracks into local extension storage and logs each track change.",
+  "author": "gravify Examples",
+  "permissions": [
+    "playback.read",
+    "storage.local",
+    "ui.commands",
+    "ui.toasts"
+  ]
+}

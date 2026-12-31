@@ -1,0 +1,135 @@
+name: Release builds
+
+# Only builds. tools/publish.ps1 starts this, takes the files, signs them and writes the notes. The key is not here.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "0.9.0, or 0.9.0-nightly.202612301845"
+        required: true
+        type: string
+      system:
+        description: "Only one system, to repeat it after a failure"
+        default: all
+        type: choice
+        options: [all, windows, linux, macos]
+
+permissions:
+  contents: read
+
+env:
+  CARGO_INCREMENTAL: 0
+  CARGO_TERM_COLOR: always
+  GRAVIFY_BUILD_VERSION: ${{ inputs.version }}
+
+jobs:
+  build:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      # Each system shows its own result, also when another one fails.
+      fail-fast: false
+      matrix:
+        # Linux is the oldest one, so that the program also starts on systems that are not new.
+        include: >-
+          ${{ fromJSON('{
+            "windows": [{ "name": "windows", "os": "windows-latest" }],
+            "linux": [{ "name": "linux", "os": "ubuntu-22.04" }],
+            "macos": [{ "name": "macos", "os": "macos-latest" }],
+            "all": [
+              { "name": "windows", "os": "windows-latest" },
+              { "name": "linux", "os": "ubuntu-22.04" },
+              { "name": "macos", "os": "macos-latest" }
+            ]
+          }')[inputs.system] }}
+
+    steps:
+      - name: Check the version
+        shell: bash
+        run: '[[ "$GRAVIFY_BUILD_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-nightly\.[0-9]{12})?$ ]]'
+
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Linux system libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pkg-config libssl-dev libasound2-dev libpulse-dev \
+            libfontconfig1-dev libx11-dev libxcursor-dev libxi-dev libxrandr-dev libxcb1-dev libxkbcommon-dev \
+            libwayland-dev
+
+      - name: Install Rust toolchain
+        run: |
+          rustup toolchain install 1.98.0 --profile minimal
+          rustup default 1.98.0
+
+      - name: Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: tools/release.ps1 -Out dist
+
+      - name: Linux
+        if: runner.os == 'Linux'
+        env:
+          TOOL: https://github.com/AppImage/appimagetool/releases/download/1.9.1/appimagetool-x86_64.AppImage
+          TOOL_SHA256: ed4ce84f0d9caff66f50bcca6ff6f35aae54ce8135408b3fa33abfc3cb384eb0
+          APPIMAGE_EXTRACT_AND_RUN: 1
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          curl -fsSL "$TOOL" -o "$RUNNER_TEMP/bin/appimagetool"
+          echo "$TOOL_SHA256  $RUNNER_TEMP/bin/appimagetool" | sha256sum --check
+          chmod +x "$RUNNER_TEMP/bin/appimagetool"
+          PATH="$RUNNER_TEMP/bin:$PATH" tools/release-linux.sh --out dist --appimage
+          # What the updater replaces, without the archive around it.
+          cp target/release/gravify dist/gravify
+
+      - name: macOS
+        if: runner.os == 'macOS'
+        run: |
+          rustup target add aarch64-apple-darwin x86_64-apple-darwin
+          tools/release-macos.sh --out dist --universal
+
+      # What was built has to open a window with something in it. See tools/start-check.py.
+      - name: Start on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Expand-Archive dist/gravify-portable.zip "$env:RUNNER_TEMP/portable"
+          python tools/start-check.py "$env:RUNNER_TEMP/portable/gravify/gravify.exe" started windows
+
+      - name: Start on Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y --no-install-recommends xvfb imagemagick x11-utils mesa-vulkan-drivers libxkbcommon-x11-0
+          xvfb-run -a -s "-screen 0 1440x900x24" python3 tools/start-check.py dist/gravify started linux
+          chmod +x dist/*.AppImage
+          APPIMAGE_EXTRACT_AND_RUN=1 xvfb-run -a -s "-screen 0 1440x900x24" \
+            python3 tools/start-check.py "$(echo dist/*.AppImage)" started appimage
+
+      - name: Start on macOS
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/image" dist/*.dmg
+          cp -R "$RUNNER_TEMP/image/gravify.app" "$RUNNER_TEMP"
+          hdiutil detach "$RUNNER_TEMP/image"
+          python3 tools/start-check.py "$RUNNER_TEMP/gravify.app/Contents/MacOS/gravify" started macos
+
+      - name: Keep the pictures of the start
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: started-${{ matrix.name }}
+          path: started/
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gravify-${{ matrix.name }}
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7

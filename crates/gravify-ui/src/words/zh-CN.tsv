@@ -1,0 +1,1802 @@
+# Common words
+Close	关闭
+Back	返回
+Done	完成
+Cancel	取消
+Save	保存
+Save...	正在保存...
+Saving…	正在保存…
+Remove	移除
+Delete	删除
+Edit	编辑
+Add	添加
+Undo	撤销
+Redo	重做
+Copy	复制
+Copied	已复制
+Copied!	已复制！
+Clear	清除
+Continue	继续
+Change	更改
+Manage	管理
+Create	创建
+Rename	重命名
+Dismiss	关闭
+Refresh	刷新
+Reload	重新加载
+Reset	重置
+Share	分享
+Report	举报
+Install	安装
+Allow	允许
+Allowed	已允许
+Requested	已请求
+Disable	停用
+On	开启
+Off	关闭
+None	无
+Yes	是
+No	否
+OK	确定
+Got it	知道了
+Leave playlist	退出歌单
+This is a private playlist. If you leave you will no longer have access to it.	这是私密歌单。退出后，你将无法再访问它。
+If you leave this playlist, you won’t be able to add songs to it.	退出此歌单后，你将无法向其中添加歌曲。
+If this playlist is made private you won’t have access to it.	如果此歌单被设为私密，你将无法访问它。
+Not now	以后再说
+Try again	重试
+Learn more	了解详情
+Show all	显示全部
+Show all ({0})	显示全部 ({0})
+See all	查看全部
+Show more	显示更多
+Show less	收起
+See more	查看更多
+More	更多
+More options	更多选项
+More options for {0}	{0} 的更多选项
+View more options	查看更多选项
+Loading	正在加载
+Loading...	正在加载...
+Unavailable	不可用
+Unknown	未知
+Auto	自动
+Custom	自定义
+Default	默认
+Normal	正常
+Name	名称
+Color	颜色
+Size	大小
+New	新
+now	刚刚
+Live	直播
+Beta	测试版
+Something went wrong	出了点问题
+Something went wrong.	出了点问题。
+Something went wrong. Please try again.	出了点问题。请重试。
+Are you sure?	确定吗？
+Are you sure you want to disable hardware acceleration? This will restart the app.	确定要停用硬件加速吗？应用将重新启动。
+Are you sure you want to enable hardware acceleration? This will restart the app.	确定要启用硬件加速吗？应用将重新启动。
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	确定要重置应用数据吗？应用将恢复到初始状态并重新启动。你会退出登录，需要重新登录。
+gravify could not start: {0}	gravify 无法启动：{0}
+gravify could not open its window: {0}	gravify 无法打开窗口：{0}
+You can't undo this.	此操作无法撤销。
+You're offline	你已离线
+You're offline.	你已离线。
+Home couldn't be updated. This is how it looked last time.	主页无法更新。当前显示的是上次的内容。
+Not available while you're offline.	离线时不可用。
+Check your internet connection and try again	请检查网络连接，然后重试
+Check your internet connection and try again.	请检查网络连接，然后重试。
+Make sure you're online. Spotify works best with an internet connection.	请确保你已联网。Spotify 在联网时效果最佳。
+This content is unavailable.	此内容不可用。
+Explore Premium	了解 Premium
+Premium	Premium
+# Time
+Today	今天
+Yesterday	昨天
+Earlier	更早
+Monday	星期一
+Tuesday	星期二
+Wednesday	星期三
+Thursday	星期四
+Friday	星期五
+Saturday	星期六
+Sunday	星期日
+{0} min	{0} 分钟
+{0} hr	{0} 小时
+{0} sec	{0} 秒
+{0} w	{0} 周
+{0} d	{0} 天
+1 hour	1 小时
+{0} second	{0} 秒
+{0} seconds	{0} 秒
+{0} minute	{0} 分钟
+{0} minutes	{0} 分钟
+{0} second ago	{0} 秒前
+{0} seconds ago	{0} 秒前
+{0} minute ago	{0} 分钟前
+{0} minutes ago	{0} 分钟前
+{0} hour ago	{0} 小时前
+{0} hours ago	{0} 小时前
+{0} day ago	{0} 天前
+{0} days ago	{0} 天前
+{0} week ago	{0} 周前
+{0} weeks ago	{0} 周前
+{0} month ago	{0} 个月前
+{0} months ago	{0} 个月前
+{0} year ago	{0} 年前
+{0} years ago	{0} 年前
+{0} left	剩余 {0}
+in {0} second	{0} 秒后
+in {0} seconds	{0} 秒后
+in {0} minute	{0} 分钟后
+in {0} minutes	{0} 分钟后
+in {0} hour	{0} 小时后
+in {0} hours	{0} 小时后
+in {0} day	{0} 天后
+in {0} days	{0} 天后
+in {0} week	{0} 周后
+in {0} weeks	{0} 周后
+Finished	已听完
+# The history of what was played
+{0} song played	播放了 {0} 首歌曲
+{0} songs played	播放了 {0} 首歌曲
+{0} episode played	播放了 {0} 个单集
+{0} episodes played	播放了 {0} 个单集
+{0} audiobook played	播放了 {0} 本有声书
+{0} audiobooks played	播放了 {0} 本有声书
+{0} item played	播放了 {0} 项内容
+{0} items played	播放了 {0} 项内容
+{0} song added	添加了 {0} 首歌曲
+{0} songs added	添加了 {0} 首歌曲
+{0} episode added	添加了 {0} 个单集
+{0} episodes added	添加了 {0} 个单集
+{0} audiobook added	添加了 {0} 本有声书
+{0} audiobooks added	添加了 {0} 本有声书
+{0} item added	添加了 {0} 项内容
+{0} items added	添加了 {0} 项内容
+{0} share	{0} 次分享
+{0} shares	{0} 次分享
+Album added	添加了专辑
+Audiobook added	添加了有声书
+Playlist added	添加了歌单
+# What there is, and how much of it
+Song	歌曲
+Songs	歌曲
+Album	专辑
+Albums	专辑
+Single	单曲
+EP	EP
+Compilation	合辑
+Artist	艺人
+Artists	艺人
+Playlist	歌单
+Playlists	歌单
+Episode	单集
+Episodes	单集
+Podcast	播客
+Podcasts	播客
+Podcasts & Shows	播客和节目
+Podcast & Shows	播客和节目
+Podcast Episode	播客单集
+Show	节目
+SHOW	节目
+Audiobook	有声书
+Audiobooks	有声书
+Author	作者
+Authors	作者
+Profile	个人资料
+Profiles	个人资料
+Folder	文件夹
+Genre	流派
+Genres & Moods	流派与心情
+Music	音乐
+Music video	音乐视频
+Music Videos	音乐视频
+Video	视频
+All	全部
+Chapters	章节
+Song • 	歌曲 • 
+Episode • 	单集 • 
+Chapter • 	章节 • 
+{0} song	{0} 首歌曲
+{0} songs	{0} 首歌曲
+ • {0} song	 • {0} 首歌曲
+ • {0} songs	 • {0} 首歌曲
+{0} episode	{0} 个单集
+{0} episodes	{0} 个单集
+{0} release	{0} 张作品
+{0} releases	{0} 张作品
+{0} more release	还有 {0} 张作品
+{0} more releases	还有 {0} 张作品
+{0} playlist	{0} 个歌单
+{0} playlists	{0} 个歌单
+{0} save	{0} 次收藏
+{0} saves	{0} 次收藏
+{0} person	{0} 人
+{0} people	{0} 人
+{0} listener	{0} 位听众
+{0} listeners	{0} 位听众
+{0} monthly listener	每月 {0} 位听众
+{0} monthly listeners	每月 {0} 位听众
+{0} Follower	{0} 粉丝
+{0} Followers	{0} 粉丝
+{0} Following	{0} 关注
+{0} Public Playlist	{0} 个公开歌单
+{0} Public Playlists	{0} 个公开歌单
+{0} tour dates	{0} 场巡演
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	碟片 {0}
+By {0}	创建者：{0}
+Made for	专属于
+# Window, navigation, library
+Home	主页
+Search	搜索
+Browse	浏览
+Browse all	浏览全部
+Your Library	音乐库
+Open Your Library	打开音乐库
+Collapse Your Library	收起音乐库
+Expand Your Library	展开音乐库
+Minimize Your Library	最小化音乐库
+Search in Your Library	在音乐库中搜索
+Search in {0}	在{0}中搜索
+Search in playlist	在歌单中搜索
+What do you want to play?	想听点什么？
+Clear search field	清空搜索框
+Recents	最近使用
+Recent searches	最近搜索
+Clear recent searches	清除最近搜索
+This will clear all recent searches.	这会清除所有最近搜索记录。
+View all results for ‘{0}’	查看“{0}”的所有结果
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  导航     ↵  打开     Shift + ↵  播放
+↑ ↓  Navigate     ↵  Search	↑ ↓  导航     ↵  搜索
+Couldn’t find ‘{0}’	找不到“{0}”
+Couldn't find “{0}”	找不到“{0}”
+No results found	未找到结果
+No results found for {0}	未找到 {0} 的相关结果
+No results found for "{0}"	未找到“{0}”的相关结果
+No results for “{0}”	没有“{0}”的相关结果
+Please make sure your words are spelled correctly, or use fewer or different keywords.	请检查拼写是否正确，或减少关键词，也可以换个关键词试试。
+Go online and search again.	请联网后重新搜索。
+Go online to search again.	联网后才能重新搜索。
+Go online to see this page.	联网后才能查看此页面。
+Search for something else?	要搜索其他内容吗？
+Couldn't find that album	找不到该专辑
+Couldn't find that playlist	找不到该歌单
+Couldn't find that podcast	找不到该播客
+Couldn't find that page	找不到该页面
+Skip to content	跳到内容
+Resize sidebar	调整边栏大小
+Go back	后退
+Go forward	前进
+Menu	菜单
+Minimize	最小化
+Maximize	最大化
+Restore	还原
+What's New	最新内容
+Settings	设置
+Filter	筛选
+Clear filters	清除筛选条件
+Sort by	排序方式
+View as	显示方式
+List	列表
+Grid	网格
+Compact	紧凑
+Compact list	紧凑列表
+Compact grid	紧凑网格
+Dense	密集
+Spacious	宽松
+Recently added	最近添加
+Recently played	最近播放
+Recently Played	最近播放
+Custom order	自定义顺序
+Title	标题
+Date added	添加日期
+Added by	添加者
+Added by {0}	由 {0} 添加
+Duration	时长
+Plays	播放次数
+Columns	列
+Release date	发行日期
+Publish date	发布日期
+Show name	节目名称
+Create playlist	创建歌单
+Create folder	创建文件夹
+New playlist	新建歌单
+New folder	新建文件夹
+New Folder	新建文件夹
+Rename Folder	重命名文件夹
+My Playlist	我的歌单
+My Playlist #{0}	我的歌单 #{0}
+Create your first playlist	创建你的第一个歌单
+Create a playlist with songs or episodes	用歌曲或单集创建歌单
+Mixed Playlist	混音歌单
+Mix songs with smooth transitions	用平滑过渡混合歌曲
+Blend	Blend
+Organize your playlists	整理你的歌单
+Jam	Jam
+Listen together from anywhere	随时随地一起听
+Liked Songs	已点赞的歌曲
+Your Episodes	你的单集
+Saved episodes	已收藏的单集
+Local Files	本地文件
+Pin show	置顶节目
+Unpin show	取消置顶节目
+Pin playlist	置顶歌单
+Unpin playlist	取消置顶歌单
+Pin folder	置顶文件夹
+Unpin folder	取消置顶文件夹
+Pin album	置顶专辑
+Unpin album	取消置顶专辑
+Pin artist	置顶艺人
+Unpin artist	取消置顶艺人
+Pin author	置顶作者
+Unpin author	取消置顶作者
+Pin audiobook	置顶有声书
+Unpin audiobook	取消置顶有声书
+Pin event	置顶活动
+Unpin event	取消置顶活动
+Space	空格
+Ctrl+Right	Ctrl+→
+Ctrl+Left	Ctrl+←
+Ctrl+Up	Ctrl+↑
+Ctrl+Down	Ctrl+↓
+Shift+Right	Shift+→
+Shift+Left	Shift+←
+in the world	全球排名
+# Playing
+Play	播放
+Pause	暂停
+Previous	上一首
+Next	下一首
+Skip	跳过
+Skip back 15 seconds	后退 15 秒
+Skip forward 15 seconds	前进 15 秒
+Mute	静音
+Unmute	取消静音
+Volume	音量
+Change volume	调整音量
+Change progress	调整进度
+Change speed	调整速度
+Sleep timer	睡眠定时器
+End of track	曲目结束时
+End of song	歌曲结束时
+End of episode	单集结束时
+End of chapter	章节结束时
+Turn off timer	关闭定时器
+Enable shuffle	开启随机播放
+Enable Shuffle	开启随机播放
+Disable Shuffle	关闭随机播放
+Enable Smart Shuffle	开启智能随机播放
+Disable Smart Shuffle	关闭智能随机播放
+Enable Shuffle for {0}	为 {0} 开启随机播放
+Disable Shuffle for {0}	为 {0} 关闭随机播放
+Enable Smart Shuffle for {0}	为 {0} 开启智能随机播放
+Disable Smart Shuffle for {0}	为 {0} 关闭智能随机播放
+Enable repeat	开启循环播放
+Enable repeat one	开启单曲循环
+Disable repeat	关闭循环播放
+Smart Shuffle	智能随机播放
+Smart Shuffle recommendation	智能随机播放推荐
+Lyrics	歌词
+Lyrics preview	歌词预览
+Show lyrics	显示歌词
+Show artwork	显示封面
+Show artist image	显示艺人图片
+Queue	播放队列
+Open queue	打开播放队列
+Clear queue	清空播放队列
+Clear queue?	清空播放队列？
+Next in queue	队列中的下一首
+Next up	接下来播放
+Next from: 	接下来播放自： 
+Your queue is empty	播放队列是空的
+Search for something new	搜索新内容
+Add to your queue	添加到播放队列
+Tap "Add to queue" from a track's menu to see it here	在曲目菜单中点击“添加到播放队列”，即可在这里看到
+Tap 	在曲目菜单中点击 
+ from a track's menu to see it here	 即可在这里看到
+Find something to play	找点内容来听
+Nothing playing	未在播放
+Choose a song, an album or a playlist, and it appears here.	选择歌曲、专辑或歌单，就会显示在这里。
+Nothing is playing. Start a song to see its lyrics.	未在播放。播放一首歌曲即可查看歌词。
+Nothing here yet	这里还什么都没有
+Play something, and Spotify will suggest more like it.	播放一些内容，Spotify 会为你推荐更多类似的。
+Spotify is slow to answer. This fills in as soon as it does.	Spotify 响应较慢。收到响应后，这里会立即显示内容。
+Your session has ended. Log in again to go on.	会话已结束。请重新登录以继续。
+Waiting for the password store of your system. Unlock it if it asks you to.	正在等待系统的密码存储。如果系统要求解锁，请解锁。
+Now playing	正在播放
+Playing	正在播放
+Playing on {0}	正在 {0} 上播放
+Connecting to {0}	正在连接 {0}
+Currently playing	当前播放
+Now playing view	“正在播放”视图
+Show Now Playing view	显示“正在播放”视图
+Hide Now Playing view	隐藏“正在播放”视图
+Expand Now Playing view	展开“正在播放”视图
+Minimize Now Playing view	最小化“正在播放”视图
+Enter full screen	进入全屏
+Enter Full screen	进入全屏
+Exit full screen	退出全屏
+Exit fullscreen	退出全屏
+Expand to fullscreen	展开至全屏
+Open in cinema mode	在影院模式中打开
+Open Miniplayer	打开迷你播放器
+Close Miniplayer	关闭迷你播放器
+Miniplayer settings	迷你播放器设置
+Background color	背景颜色
+Audio quality	音质
+Playing quality	播放音质
+Change quality settings	更改音质设置
+Highest track quality available	此曲目的最高音质
+Highest quality this device can play	此设备可播放的最高音质
+Show Canvas	显示 Canvas
+Hide Canvas	隐藏 Canvas
+Switch to audio	切换到音频
+Switch to video	切换到视频
+Hide song	隐藏歌曲
+Based on {0}	根据 {0} 推荐
+About the artist	关于艺人
+About the author	关于作者
+About the episode	关于单集
+About the podcast	关于播客
+Related tracks	相关曲目
+Related music videos	相关音乐视频
+Credits	制作人员
+On tour	巡演中
+Advertisement	广告
+Like advertisement	喜欢这条广告
+Dislike advertisement	不喜欢这条广告
+Includes promotional content	包含推广内容
+See what you've listened to	看看你听过的内容
+Your listening history will appear here	你的收听记录会显示在这里
+Can't play the current song.	无法播放当前歌曲。
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	未找到音频输出，因此没有声音。请启动 PipeWire 或 PulseAudio。
+No sound output found, so nothing can be heard. Connect headphones or speakers.	未找到音频输出，因此没有声音。请连接耳机或音箱。
+The player didn't start, so nothing can be played.	播放器未能启动，因此无法播放任何内容。
+Unable to play	无法播放
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify 目前限制播放新歌曲。将在 {0}后重试。
+Spotify is limiting new songs right now. Try again in {0}.	Spotify 目前限制播放新歌曲。请在 {0}后重试。
+# Devices
+Connect	连接
+Connect to a device	连接到设备
+Current device	当前设备
+Select another device	选择其他设备
+This computer	这台电脑
+Wired Connection	有线连接
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	退出此设备的登录
+No other devices found	未找到其他设备
+No devices found on this network	此网络上未找到设备
+On other networks	其他网络上
+Don’t see your device?	没看到你的设备？
+What can I connect to?	我可以连接哪些设备？
+Choose how to connect	选择连接方式
+Check your WiFi	检查 Wi-Fi
+Connect the devices you’re using to the same WiFi.	将你使用的设备连接到同一个 Wi-Fi。
+Play from another device	从其他设备播放
+It will automatically appear here.	它会自动显示在这里。
+Restart your speaker	重启音箱
+Or follow setup instructions if it’s a new device.	如果是新设备，请按照设置说明操作。
+Get Spotify Premium to listen	订阅 Spotify Premium 即可收听
+Install Spotify to listen	安装 Spotify 即可收听
+Can’t play this track	无法播放此曲目
+Update this device and the Spotify app	请更新此设备和 Spotify 应用
+Allow 'Turn On from Spotify' in Power Save Settings	在省电设置中允许“从 Spotify 开启”
+This ad will end soon	此广告即将结束
+DJ segment will end soon	DJ 片段即将结束
+Waking up...	正在唤醒...
+Connect to WiFi and wake device	连接 Wi-Fi 并唤醒设备
+Not available for your account	你的账号无法使用
+No longer works with Spotify	不再支持 Spotify
+Try restarting this device	尝试重启此设备
+Sorry, we can’t connect to this device	抱歉，无法连接到此设备
+This device is restricted, please try again later.	此设备受到限制，请稍后重试。
+Not available while connected to this device	连接到此设备时不可用
+Continue on this computer	在这台电脑上继续
+# Menus
+Add to playlist	添加到歌单
+Add to other playlist	添加到其他歌单
+Add to queue	添加到播放队列
+Remove from queue	从播放队列中移除
+Add to Liked Songs	添加到已点赞的歌曲
+Remove from Liked Songs	从已点赞的歌曲中移除
+Remove from your Liked Songs	从已点赞的歌曲中移除
+Save to your Liked Songs	保存到已点赞的歌曲
+Add to Your Episodes	添加到你的单集
+Save to Your Episodes	保存到你的单集
+Remove from Your Episodes	从你的单集中移除
+Add to Your Library	添加到音乐库
+Save to Your Library	保存到音乐库
+Remove from Your Library	从音乐库中移除
+Save on Spotify	在 Spotify 上保存
+Remove from this playlist	从此歌单中移除
+Remove from profile	从个人资料中移除
+Remove from folders	从文件夹中移出
+Remove suggestion	移除推荐
+Move to folder	移至文件夹
+Add to folder	添加到文件夹
+Find a folder	查找文件夹
+Find a playlist	查找歌单
+Follow	关注
+Unfollow	取消关注
+Following	已关注
+Block	屏蔽
+Unblock	取消屏蔽
+Unhide	取消隐藏
+Hide in this playlist	在此歌单中隐藏
+Hide in this album	在此专辑中隐藏
+Go to artist	前往艺人页面
+Go to album	前往专辑
+Go to song radio	前往歌曲电台
+Go to artist radio	前往艺人电台
+View credits	查看制作人员
+See Episode Description	查看单集简介
+Add contribution note	添加贡献备注
+Mark as finished	标记为已听完
+Mark as not started	标记为未开始
+Include in your taste profile	纳入你的口味档案
+Exclude from your taste profile	从你的口味档案中排除
+Don't play this artist	不播放此艺人
+Allow to play this artist	允许播放此艺人
+Rate show	为节目评分
+Rate this audiobook	为此有声书评分
+Invite collaborators	邀请协作者
+Invite collaborators to {0}	邀请协作者加入 {0}
+Show their activity	显示其动态
+Hide their activity	隐藏其动态
+Turn on mix	开启混音
+Turn off mix	关闭混音
+Make public	设为公开
+Make private	设为私密
+Edit details	编辑详情
+Edit profile	编辑个人资料
+Copy link	复制链接
+Copy Link	复制链接
+Copy link to Song	复制歌曲链接
+Copy link to Episode	复制单集链接
+Copy link to Album	复制专辑链接
+Copy link to artist	复制艺人链接
+Copy link to playlist	复制歌单链接
+Copy link to Podcast	复制播客链接
+Copy link to Audiobook	复制有声书链接
+Copy link to author	复制作者链接
+Copy link to profile	复制个人资料链接
+Copy Spotify URI	复制 Spotify URI
+Embed track	嵌入曲目
+Embed album	嵌入专辑
+Embed artist	嵌入艺人
+Embed playlist	嵌入歌单
+Embed episode	嵌入单集
+Embed show	嵌入节目
+Embed audiobook	嵌入有声书
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	设为 100% 时，播放器宽度会自动扩展，以适应移动设备和桌面布局。
+Start at	开始时间
+Show code	显示代码
+Preview	预览
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	在你的网站上嵌入 Spotify 播放器，即表示你同意 {0} 和 {1}
+Spotify's Developer Terms	Spotify 开发者条款
+Spotify Platform Rules	Spotify 平台规则
+# Messages
+Added to {0}	已添加到 {0}
+Added to Playlist	已添加到歌单
+Added to Your Library	已添加到音乐库
+Added to queue	已添加到播放队列
+Removed from Your Episodes	已从你的单集中移除
+Removed from Liked Songs	已从已点赞的歌曲中移除
+Removed from Your Library	已从音乐库中移除
+You have blocked this account.	你已屏蔽此账号。
+You have unblocked this account.	你已取消屏蔽此账号。
+Added Smart Shuffle recommendations to Queue.	已将智能随机播放推荐添加到播放队列。
+Removed Smart Shuffle recommendations.	已移除智能随机播放推荐。
+Hidden in {0}.	已在 {0} 中隐藏。
+The selected songs are still loading. Try again in a moment.	所选歌曲仍在加载。请稍后重试。
+Hidden from {0}	已在 {0} 中隐藏
+Removed. We won't recommend this song in this playlist.	已移除。我们不会再在此歌单中推荐这首歌曲。
+Ok, we won’t play music from this artist again.	好的，我们不会再播放此艺人的音乐。
+You asked us not to play this artist.	你已设置不播放此艺人。
+OK, your sleep timer is set.	好的，睡眠定时器已设好。
+Link copied to clipboard	链接已复制到剪贴板
+URI copied to clipboard	URI 已复制到剪贴板
+Playlist has been made public.	歌单已设为公开。
+Playlist has been made private.	歌单已设为私密。
+This Mix is set to Custom order.	此混音已设为自定义顺序。
+Playlist has been mixed and reordered for smooth transitions	歌单已混音并重新排序，过渡更平滑
+Mix turned off for you	已为你关闭混音
+Heads up, transitions won't play on this device.	请注意，过渡效果无法在此设备上播放。
+Video can’t be enabled when playlist is Mixed	歌单混音时无法开启视频
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	单集、有声书和 Spotify 上的部分曲目无法混音。请换成其他内容试试。
+We're having trouble playing this transition. Please check your connection and try again.	无法播放此过渡效果。请检查网络连接，然后重试。
+We're having trouble saving this transition. Please check your connection and try again.	无法保存此过渡效果。请检查网络连接，然后重试。
+{0} was made, but not all songs could be added.	已创建 {0}，但部分歌曲未能添加。
+Couldn't duplicate this mix. Please try again.	无法复制此混音。请重试。
+# Jam
+Start a Jam	发起 Jam
+Guest	访客
+Host	发起人
+Join	加入
+Join Jam	加入 Jam
+Invite	邀请
+End	结束
+{0}’s Jam	{0} 的 Jam
+Join {0}’s Jam	加入 {0} 的 Jam
+In this Jam	此 Jam 中的成员
+Listen with friends anywhere	随时随地和朋友一起听
+Listen and add songs together in real time, from anywhere.	无论身在何处，都能实时一起听歌、添加歌曲。
+Invite others to your Jam, and listen together from anywhere.	邀请他人加入你的 Jam，随时随地一起听。
+Remove {0} from this Jam	将 {0} 移出此 Jam
+Remove all guests	移出所有访客
+Are you sure you want to remove {0} from the Jam?	确定要将 {0} 移出 Jam 吗？
+People in the Jam can see your username and profile picture.	Jam 中的成员可以看到你的用户名和头像。
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Jam 中的成员会看到你的用户名、头像，以及根据你的口味档案推荐的歌曲。
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	在 Jam 中，你可以播放指定曲目、添加到播放队列，还可以调整歌曲顺序。
+You're now sharing control of {0}'s Jam	你现在可以一起控制 {0} 的 Jam 了
+End Jam	结束 Jam
+Leave Jam	退出 Jam
+You'll no longer be listening together.	你们将不再一起收听。
+You'll no longer be listening together, and your Queue will be cleared.	你们将不再一起收听，播放队列也会清空。
+You're no longer listening together, and the Queue has been cleared.	你们已不再一起收听，播放队列已清空。
+Are you sure you want to end the Jam for everyone?	确定要为所有人结束 Jam 吗？
+Are you sure you want to leave the Jam?	确定要退出 Jam 吗？
+The host has ended the Jam	发起人已结束 Jam
+This Jam is full	此 Jam 已满员
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	此 Jam 目前人数已满。请稍后再加入，或自己发起一个 Jam。
+Wait a moment and try again.	请稍等片刻，然后重试。
+Play from {0}’s speaker	用 {0} 的音箱播放
+Take over this speaker	接管此音箱
+Choose if you're joining remotely	如果你要远程加入，请选择此项
+Choose if you're joining in person	如果你在现场加入，请选择此项
+Auto-invite people nearby to a Jam	自动邀请附近的人加入 Jam
+Let others change what's playing	允许他人更改播放内容
+Let others change the volume	允许他人调整音量
+You can start a Jam anytime by using the right-click menu.	你可以随时通过右键菜单发起 Jam。
+Only the host can do this. You can right click on a track to add it to the queue.	只有发起人可以执行此操作。你可以右键点击曲目，将其添加到播放队列。
+You’ve left the Jam.	你已退出 Jam。
+{0} ended the Jam	{0} 结束了 Jam
+Someone joined the Jam	有人加入了 Jam
+{0} joined your Jam	{0} 加入了你的 Jam
+{0} others joined your Jam	{0} 人加入了你的 Jam
+Someone left the Jam	有人退出了 Jam
+{0} left the Jam	{0} 退出了 Jam
+{0} + {1} left the Jam	{0} 和 {1} 退出了 Jam
+{0} + {1} others left your Jam	{0} 和另外 {1} 人退出了你的 Jam
+Everyone can now control what's playing and add to the Queue.	现在所有人都可以控制播放内容并添加到播放队列。
+Only you can control what's playing now. Guests can still add to the Queue.	现在只有你可以控制播放内容。访客仍可添加到播放队列。
+You can now control what's playing and add to the Queue.	现在你可以控制播放内容并添加到播放队列。
+Only the host can control what's playing now. You can still add to the Queue.	现在只有发起人可以控制播放内容。你仍可添加到播放队列。
+Everyone on this speaker can now change its volume.	现在使用此音箱的所有人都可以调整音量。
+Only you can change the speaker volume for this session.	本次会话中，只有你可以调整音箱音量。
+Only the host can change the speaker volume.	只有发起人可以调整音箱音量。
+# Questions and forms
+Delete from Your Library?	从音乐库中删除？
+This will delete {0} from Your Library.	这会将 {0} 从音乐库中删除。
+Do you really want to delete this folder and all playlists inside?	确定要删除此文件夹及其中的所有歌单吗？
+Remove from Your Library?	从音乐库中移除？
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	此歌单将从音乐库中移除，但你仍可在 Spotify 上搜索到它。
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	此专辑将从音乐库中移除，但你仍可在 Spotify 上搜索到它。
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	此艺人将从音乐库中移除，但你仍可在 Spotify 上搜索到 TA。
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	此节目将从音乐库中移除，但你仍可在 Spotify 上搜索到它。
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	此作者将从音乐库中移除，但你仍可在 Spotify 上搜索到 TA。
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	此有声书将从音乐库中移除，但你仍可在 Spotify 上搜索到它。
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	此内容将从音乐库中移除，但你仍可在 Spotify 上搜索到它。
+Clear cache	清除缓存
+Clear cache?	清除缓存？
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	gravify 保存在此设备上的歌曲和图片将被删除。需要时会重新加载。
+Block {0}?	屏蔽 {0}？
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} 将无法再查看你的个人资料、关注你或查看你的收听动态。
+This contains explicit content	包含露骨内容
+To play it, go to Settings and allow explicit content.	如需播放，请前往设置并允许露骨内容。
+This episode is for subscribers only	此单集仅供订阅者收听
+Go to Settings	前往设置
+Go to settings	前往设置
+Make '{0}' private?	将“{0}”设为私密？
+Only you and people you invite will be able to view your playlist.	只有你和你邀请的人才能查看你的歌单。
+Folder name is required	请输入文件夹名称
+Folder name can't be longer than 100 characters.	文件夹名称不能超过 100 个字符。
+HTML isn't supported in playlist description.	歌单简介不支持 HTML。
+Playlist name is required.	请输入歌单名称。
+Playlist name can't be longer than 100 characters.	歌单名称不能超过 100 个字符。
+Description can't be longer than 300 characters.	简介不能超过 300 个字符。
+Line breaks aren't supported in the description.	简介不支持换行。
+Image too large. Please select an image below 10MB.	图片太大。请选择小于 10MB 的图片。
+Image too small. Images must be at least 300x300.	图片太小。图片至少为 300x300。
+Image too big. Size must be less than 10000 by 10000 pixels.	图片太大。尺寸必须小于 10000x10000 像素。
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	不支持所选文件。请改选 JPG 或 PNG 文件。
+Failed to upload image. Please try again.	图片上传失败。请重试。
+Press save to keep changes you've made.	点击“保存”以保留更改。
+No internet connection found. Changes to description and image will not be saved.	没有网络连接。简介和图片的更改将不会保存。
+Add a name	添加名称
+Add an optional description	添加简介（选填）
+Description	简介
+Choose photo	选择照片
+Change photo	更换照片
+Remove photo	移除照片
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	继续操作即表示你同意 Spotify 访问你选择上传的图片。请确保你有权上传该图片。
+Profile details	个人资料详情
+Add a display name	添加显示名称
+Display name is required.	请输入显示名称。
+Failed to save profile changes. Please try again.	个人资料更改保存失败。请重试。
+Discard changes?	放弃更改？
+Discard	放弃
+Keep editing	继续编辑
+Keyboard Shortcuts	键盘快捷键
+Sources	来源
+Report error	报告错误
+# Mixing
+Mix	混音
+Turn on mixing	开启混音
+Turn off mixing	关闭混音
+Turn on Mix	开启混音
+Duplicate Mix	复制混音
+Shuffle anyway	仍要随机播放
+Turn off shuffle	关闭随机播放
+Mixing this playlist will change the track order and turn off video	对此歌单混音会更改曲目顺序并关闭视频
+This playlist will switch to a custom track order and videos won’t play while Mix is on	此歌单将切换为自定义曲目顺序，混音开启时不会播放视频
+Mixing this playlist will turn off video	对此歌单混音会关闭视频
+This playlist won’t play videos while Mix is on	混音开启时，此歌单不会播放视频
+Mixing will change your current sort order	混音会更改当前的排序
+If you continue and mix this playlist, your sort order will be changed to custom order.	如果继续对此歌单混音，排序将改为自定义顺序。
+Disconnect from {0} if you would like to edit this transition.	如需编辑此过渡效果，请断开与 {0} 的连接。
+You can't edit the transitions in this playlist	你无法编辑此歌单中的过渡效果
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	复制此混音，或在你自己的歌单中点击“混音”，亲自试试过渡效果
+Editing transitions is coming to desktop soon	桌面版即将支持编辑过渡效果
+To make changes, you can use the Spotify mobile app.	如需更改，请使用 Spotify 移动应用。
+Only the playlist creator can edit transitions	只有歌单创建者可以编辑过渡效果
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	使用移动应用，在你自己的歌单中点击“混音”，亲自试试过渡效果。
+Mixed playlists sound better in order	混音歌单按顺序听效果更好
+Some transitions may not play while in Shuffle.	随机播放时，部分过渡效果可能不会播放。
+If you turn Mix off now, you'll lose your changes.	如果现在关闭混音，你的更改将会丢失。
+If you go back now, you'll lose your changes.	如果现在返回，你的更改将会丢失。
+Select a transition to edit.	选择要编辑的过渡效果。
+Edit transition	编辑过渡效果
+Play transition	播放过渡效果
+No transition	无过渡效果
+Wave	波浪
+Melt	融化
+Fade	淡化
+Rise	上扬
+Slam	重击
+Dissolve	消融
+Surge	涌动
+Afterglow	余晖
+Bass Swap Filter Out	低音切换，滤波淡出
+Bass Swap Echo	低音切换，回声
+Bass And Mid Swap	低音和中音切换
+Filter Fade Out	滤波淡出
+Filter Fade In	滤波淡入
+Filter Fade In Out	滤波淡入淡出
+Reverb Cut	混响切断
+Riser Cut	上升音切断
+Reverb Riser Cut	混响上升音切断
+Echo Cut	回声切断
+Bass Swap At End	结尾低音切换
+Bass Swap Low Pass Filter Out	低音切换，低通滤波淡出
+Low Pass Filter Fade In Out	低通滤波淡入淡出
+Previous transition	上一个过渡效果
+Next transition	下一个过渡效果
+Outgoing	上一首
+Incoming	下一首
+Outgoing track position	上一首的位置
+Incoming track position	下一首的位置
+Beatmatching	节拍匹配
+Beatmatch unavailable	无法匹配节拍
+Length	长度
+{0} bar	{0} 小节
+{0} bars	{0} 小节
+Ingredients	组成元素
+EQ	均衡器
+Effects	效果
+Looping	循环
+Customise	自定义
+Vol out	音量淡出
+Vol in	音量淡入
+Filter out	滤波淡出
+Filter in	滤波淡入
+EQ out	均衡淡出
+EQ in	均衡淡入
+Center cut	中间切换
+Slow in fast out	慢入快出
+Fast in slow out	快入慢出
+Fade in fade out	淡入淡出
+Smooth crossfade	平滑交叉淡化
+Overlap	重叠
+Switcheroo	互换
+Fade in cut out	淡入切出
+Cut in fade out	切入淡出
+Fade in fast out	淡入快出
+3-band fade	三频段淡化
+Bass fade in	低音淡入
+Bass crossfade	低音交叉淡化
+Center bass swap	中间低音切换
+Bass and mid swap	低音和中音切换
+Mid swap	中音切换
+Hi swap	高音切换
+End bass swap	结尾低音切换
+Start bass swap	开头低音切换
+Quick bass cut	短低音切断
+Long bass cut	长低音切断
+Start fade out	开头淡出
+Bass fade out	低音淡出
+Echo	回声
+Reverb	混响
+Riser	上升音
+Reverb Riser	混响上升音
+High pass filter in	高通滤波淡入
+High pass filter out	高通滤波淡出
+High pass filter in high pass filter out	高通滤波淡入，高通滤波淡出
+Echo At End	结尾回声
+Low pass filter in	低通滤波淡入
+Low pass filter out	低通滤波淡出
+Low pass filter in low pass filter out	低通滤波淡入，低通滤波淡出
+High pass filter in low pass filter out	高通滤波淡入，低通滤波淡出
+Low pass filter in high pass filter out	低通滤波淡入，高通滤波淡出
+High-pass filter half out	高通滤波半淡出
+Noise out end	结尾噪声淡出
+Reverb out center	中间混响淡出
+Reverb cut end	结尾混响切断
+Reverb out end	结尾混响淡出
+Echo ½ cut end	结尾 ½ 回声切断
+Echo ½ out end	结尾 ½ 回声淡出
+Echo ¾ cut end	结尾 ¾ 回声切断
+Echo ¾ out end	结尾 ¾ 回声淡出
+Delay ½ cut end	结尾 ½ 延迟切断
+Delay ¾ cut end	结尾 ¾ 延迟切断
+Echo 1 cut end	结尾 1 回声切断
+Echo 1 out end	结尾 1 回声淡出
+1 beat loop	1 拍循环
+2 beat loop	2 拍循环
+4 beat loop	4 拍循环
+8 beat loop	8 拍循环
+16 beat loop	16 拍循环
+Loop halving	循环逐次减半
+Sine	正弦波
+Triangle	三角波
+Ramp up	渐升
+Ramp down	渐降
+Square	方波
+BPM	BPM
+Waveform	波形
+Key	调性
+Camelot key	Camelot 调性
+Standard key notation	标准调性记法
+# Pages
+Popular	热门
+Popular releases	热门作品
+Singles and EPs	单曲和 EP
+Compilations	合辑
+Discography	作品集
+See discography	查看作品集
+Latest Release	最新发行
+Latest releases	最新发行
+Latest episodes	最新单集
+Filter in latest episodes	在最新单集中筛选
+Artist pick	艺人精选
+Artist Playlists	艺人歌单
+Artist badges	艺人徽章
+Artist details	艺人详情
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	此艺人已积累活跃的粉丝群体，符合审核资格，并达到 Spotify 的个人资料真实性标准。{0}
+Monthly Listeners	每月听众
+Verified Artist	认证艺人
+Verified by Spotify	Spotify 认证
+On Tour	巡演中
+Merch	周边商品
+Posted By {0}	发布者：{0}
+You Liked	你点赞的内容
+Liked Songs by {0}	你点赞的 {0} 歌曲
+Liked releases	已点赞的作品
+Liked releases by {0}	你点赞的 {0} 作品
+Fans also like	粉丝也喜欢
+Featuring {0}	包含 {0} 的歌单
+Appears on	参与作品
+Discovered on	发现于
+Watch more from {0}	观看 {0} 的更多视频
+More by {0}	{0} 的更多作品
+Upcoming Album	即将发行的专辑
+Upcoming Single	即将发行的单曲
+Upcoming EP	即将发行的 EP
+Release countdown	发行倒计时
+Releases on {0}	{0} 发行
+Go to audiobook	前往有声书
+Pre-save	预先收藏
+Pre-saved	已预先收藏
+Tracklist preview	曲目列表预览
+Listen now	立即收听
+View all upcoming concerts ({0})	查看所有即将举行的演唱会 ({0})
+Concerts near {0}	{0} 附近的演唱会
+Other concerts	其他演唱会
+Change location	更改位置
+Share concert list	分享演唱会列表
+No upcoming events.	暂无即将举行的活动。
+No upcoming events near this location.	此位置附近暂无即将举行的活动。
+Browse all events	浏览所有活动
+Find more concerts near you	查找你附近的更多演唱会
+Find nearby concerts	查找附近的演唱会
+View event	查看活动
+We couldn't find the concert you're looking for.	找不到你要找的演唱会。
+Narrated By {0}	朗读者：{0}
+About	简介
+Save episodes to this playlist by tapping the plus icon.	点击加号图标，将单集保存到此歌单。
+Find podcasts	查找播客
+Listen to local files	收听本地文件
+Add a source or turn off local files in Settings.	在设置中添加来源或关闭本地文件。
+Episode Description	单集简介
+Transcript	文字稿
+Transcript provided by the creator.	文字稿由创作者提供。
+This transcript was generated automatically. Its accuracy may vary.	此文字稿为自动生成，准确性可能有差异。
+See all episodes	查看所有单集
+You're all caught up	你已看完所有更新
+There are no more new releases from artists you follow.	你关注的艺人没有更多新作品了。
+There are no more new releases from creators you follow.	你关注的创作者没有更多新内容了。
+New episode	新单集
+Songs you like will appear here	你点赞的歌曲会显示在这里
+Save songs by tapping the heart icon.	点击心形图标即可收藏歌曲。
+Find songs	查找歌曲
+Couldn't load the lyrics for this song. Try again later.	无法加载这首歌曲的歌词。请稍后重试。
+Looks like we don't have the lyrics for this song.	看来我们还没有这首歌曲的歌词。
+These lyrics aren't synced to the song yet.	这些歌词尚未与歌曲同步。
+Lyrics provided by {0}	歌词提供方：{0}
+Sync	同步
+Explore {0}	探索 {0}
+Your Updates	你的动态
+Public Playlist	公开歌单
+Private Playlist	私密歌单
+Public Playlists	公开歌单
+It's pretty quiet here	这里好安静
+Name & details	名称和详情
+Find more	查找更多
+Let's find something for your playlist	为你的歌单找点内容吧
+Search for songs or episodes	搜索歌曲或单集
+Recommended	推荐
+Based on your listening	根据你的收听推荐
+Based on what's in this playlist	根据此歌单的内容推荐
+Followers	粉丝
+(Follows you)	（已关注你）
+No recent activity.	暂无近期动态。
+Only visible to you	仅你可见
+Top artists this month	本月最常听的艺人
+Top tracks this month	本月最常听的曲目
+Newest to Oldest	从新到旧
+Oldest to Newest	从旧到新
+All Episodes	所有单集
+In Progress	收听中
+In progress	收听中
+Unplayed	未播放
+Played	已播放
+No ratings	暂无评分
+Sample	试听
+Trailer	预告片
+You haven't followed any podcasts yet.	你还没有关注任何播客。
+Follow your favorites to stay up to date.	关注你喜爱的播客，及时获取更新。
+No episodes available	暂无可用单集
+Try adjusting your filters or follow more podcasts.	试试调整筛选条件，或关注更多播客。
+Browse podcasts	浏览播客
+Collapse {0}	收起 {0}
+Expand {0}	展开 {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	想看你关注的创作者的最新内容？请查看主页上的音乐或播客动态
+The latest releases from artists, podcasts, and shows you follow.	你关注的艺人、播客和节目的最新内容。
+We don't have any updates for you yet	暂时没有新动态
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	有新消息时，我们会发布在这里。关注你喜爱的艺人和播客，及时获取更新。
+Nothing new in music	音乐暂无新内容
+Follow your favorite artists and we'll keep you updated on them.	关注你喜爱的艺人，我们会及时告诉你最新动态。
+Nothing new in podcasts	播客暂无新内容
+Follow your favorite podcasts and we'll keep you updated on them.	关注你喜爱的播客，我们会及时告诉你最新动态。
+Let friends and followers on Spotify see what you're listening to.	让 Spotify 上的朋友和粉丝看到你正在听什么。
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	前往“设置”>“收听可见性”，开启“收听动态”。你可以随时关闭。
+Watch this space for news on your followers, playlists, events and more.	有关粉丝、歌单、活动等的消息会显示在这里。
+# Signing in
+Log in to gravify	登录 gravify
+Use your Spotify account to continue.	使用你的 Spotify 账号继续。
+Continue to Spotify	前往 Spotify
+Check your code	核对验证码
+Opening your browser…	正在打开浏览器…
+Open browser again	再次打开浏览器
+Make sure this code matches the one in your browser before you approve.	批准之前，请确保此验证码与浏览器中显示的一致。
+This code expired. Try again to get a new one.	此验证码已过期。请重试以获取新的验证码。
+You declined the login in your browser.	你在浏览器中拒绝了登录。
+We couldn’t log you in. Please try again.	无法登录。请重试。
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	钥匙串不可用，因此 gravify 无法安全保存你的会话。请解锁钥匙串，然后重试。
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	没有可用的系统密钥环 (Secret Service)，因此 gravify 无法安全保存你的会话。请启动或解锁密钥环服务，然后重试。
+# Extensions
+Extensions	扩展程序
+New extension	新建扩展程序
+No extensions installed	未安装扩展程序
+Install an extension from a folder or create your own.	从文件夹安装扩展程序，或自己创建一个。
+Open folder	打开文件夹
+Read your playback and queue	读取你的播放状态和播放队列
+Control playback, volume and queue	控制播放、音量和播放队列
+Add menu items and read items you select	添加菜单项并读取你选择的项目
+Show notifications	显示通知
+Add commands, buttons and shortcuts	添加命令、按钮和快捷键
+Display pages and receive your input	显示页面并接收你的输入
+Change interface colors	更改界面颜色
+Store data on this computer	在这台电脑上存储数据
+No permissions requested.	未请求任何权限。
+Only allow extensions you trust.	只允许你信任的扩展程序。
+Allow this extension?	允许此扩展程序？
+Folder, manifest.json or main script	文件夹、manifest.json 或主脚本
+Paste a local path	粘贴本地路径
+gravify runs the files in this folder and reloads changes.	gravify 会运行此文件夹中的文件，并在有更改时重新加载。
+Install an extension	安装扩展程序
+Remove extension?	移除扩展程序？
+This stops the extension and keeps its source files.	这会停止扩展程序，但保留其源文件。
+This extension is disabled or unavailable.	此扩展程序已停用或不可用。
+The extension service stopped.	扩展程序服务已停止。
+Granted permissions · {0}	已授予的权限 · {0}
+Send and receive data over HTTPS with {0}	通过 HTTPS 与 {0} 收发数据
+The extension folder, manifest or script is invalid.	扩展程序的文件夹、清单或脚本无效。
+Couldn't save the extension settings.	无法保存扩展程序设置。
+Some playback commands were ignored because the extension sent too many.	扩展程序发送的播放命令过多，部分命令已被忽略。
+Remove an extension before installing another.	请先移除一个扩展程序，再安装新的。
+An extension with this ID is already installed.	已安装具有此 ID 的扩展程序。
+Couldn't watch the extension folder.	无法监视扩展程序文件夹。
+Couldn't open the folder.	无法打开文件夹。
+The extension isn't responding.	扩展程序没有响应。
+Stopped because the extension took too long.	扩展程序耗时过长，已停止。
+Stopped because the extension sent too many messages.	扩展程序发送的消息过多，已停止。
+Stopped because the extension used too much memory.	扩展程序占用内存过多，已停止。
+New permissions required.	需要新的权限。
+Stopped because the script couldn't load.	无法加载脚本，已停止。
+Stopped because the extension crashed.	扩展程序崩溃，已停止。
+An extension action failed.	扩展程序的一项操作失败。
+Couldn't reach the extension service. Try again.	无法连接到扩展程序服务。请重试。
+# About, updates, native windows
+About gravify	关于 gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	其许可证对一个模块有例外规定，请参阅第三方许可证。
+Version {0}	版本 {0}
+Copy version	复制版本号
+Press {0} {1} or {2} to toggle this modal.	按 {0} {1} 或 {2} 可打开或关闭此窗口。
+gravify is not affiliated with or endorsed by Spotify.	gravify 与 Spotify 无关联，也未获得 Spotify 认可。
+An update is ready.	更新已准备就绪。
+A newer version is available.	有新版本可用。
+Restart to install update	重启以安装更新
+Update gravify now	立即更新 gravify
+Third-party licenses	第三方许可证
+Support on Patreon	在 Patreon 上支持
+This file can't be used as an icon. Choose a PNG or ICO file.	此文件不能用作图标。请选择 PNG 或 ICO 文件。
+Choose a folder	选择文件夹
+Choose an icon	选择图标
+Choose a picture	选择图片
+Icons and PNG files	图标和 PNG 文件
+Image files	图片文件
+All files	所有文件
+Hardware Acceleration	硬件加速
+&Minimize to Tray	最小化到托盘(&M)
+&Show gravify	显示 gravify(&S)
+&Open Miniplayer	打开迷你播放器(&O)
+Disable &Hardware Acceleration and Restart	停用硬件加速并重启(&H)
+Enable &Hardware Acceleration and Restart	启用硬件加速并重启(&H)
+&Reload	重新加载(&R)
+Reset &App Data and Restart	重置应用数据并重启(&A)
+&Troubleshooting	疑难解答(&T)
+E&xit	退出(&X)
+# The menu of the window
+File	文件
+View	视图
+Playback	播放
+Help	帮助
+New Playlist	新建歌单
+New Playlist Folder	新建歌单文件夹
+Private Session	私密会话
+Private session	私密会话
+Offline Mode	离线模式
+Log Out	退出登录
+Log out	退出登录
+Exit	退出
+Cut	剪切
+Paste	粘贴
+Select All	全选
+Select all	全选
+Preferences...	偏好设置...
+Preferences	偏好设置
+Zoom In	放大
+Zoom Out	缩小
+Reset Zoom	重置缩放
+Seek Forward	快进
+Seek Backward	快退
+Volume Up	调高音量
+Volume Down	调低音量
+Shuffle	随机播放
+Repeat	循环播放
+Spotify Help	Spotify 帮助
+Spotify Community	Spotify 社区
+Your Account	你的账号
+Third-party Software	第三方软件
+Troubleshooting	疑难解答
+Report Issue...	报告问题...
+Disable Hardware Acceleration and Restart	停用硬件加速并重启
+Enable Hardware Acceleration and Restart	启用硬件加速并重启
+Reset App Data and Restart	重置应用数据并重启
+Account	账号
+Support	支持
+# Keyboard shortcuts
+Basic	基本
+Navigation	导航
+Layout	布局
+Create new playlist	创建新歌单
+Create new folder	创建新文件夹
+Open context menu	打开右键菜单
+Open Quick Search	打开快速搜索
+Play / Pause	播放 / 暂停
+Like	点赞
+Skip to next	跳到下一首
+Skip to previous	跳到上一首
+Seek backward	快退
+Seek forward	快进
+Raise volume	调高音量
+Lower volume	调低音量
+Decrease playback speed	降低播放速度
+Increase playback speed	提高播放速度
+Back in history	后退到上一页
+Forward in history	前进到下一页
+Liked songs	已点赞的歌曲
+Made for you	为你打造
+New releases	新发行
+Charts	排行榜
+Your playlists	你的歌单
+Your podcasts	你的播客
+Your artists	你的艺人
+Your albums	你的专辑
+Your audiobooks	你的有声书
+Your authors	你的作者
+Events	活动
+Toggle left sidebar	显示 / 隐藏左侧边栏
+Decrease left sidebar width	缩小左侧边栏
+Increase left sidebar width	加宽左侧边栏
+Toggle right sidebar	显示 / 隐藏右侧边栏
+Decrease right sidebar width	缩小右侧边栏
+Increase right sidebar width	加宽右侧边栏
+Toggle subtitles	显示 / 隐藏字幕
+# Settings: sections and rows in the order of the page
+Search settings	搜索设置
+Restart App	重启应用
+Login methods	登录方式
+Manage how you log in to Spotify.	管理你登录 Spotify 的方式。
+Display preferences	显示偏好
+App language	应用语言
+Zoom level	缩放级别
+Adjust the size of text and elements.	调整文字和元素的大小。
+You can also zoom in or out by pressing {0} or {1}.	你也可以按 {0} 或 {1} 来放大或缩小。
+Reduce motion	减少动态效果
+Pages, menus and covers change without moving, and clips do not play.	页面、菜单和封面切换时没有动画，短片也不会播放。
+Compact library	紧凑音乐库
+Use a compact library layout.	使用紧凑的音乐库布局。
+Show the now playing view when you click play.	点击播放时显示“正在播放”视图。
+Notification on song change	歌曲切换时通知
+Show a desktop notification when the track changes.	曲目切换时显示桌面通知。
+Enable notifications in your system settings to receive desktop notifications when track changes	如需在曲目切换时接收桌面通知，请在系统设置中启用通知
+Notifications settings	通知设置
+Media overlay	媒体浮层
+Show what's playing in a desktop overlay when using your keyboard's media controls.	使用键盘媒体键时，在桌面浮层中显示正在播放的内容。
+See what your friends are playing	看看朋友们在听什么
+Enable keyboard shortcuts in context menus	在右键菜单中启用键盘快捷键
+Audio output	音频输出
+Device	设备
+System default	系统默认
+Enable exclusive mode	启用独占模式
+Give gravify exclusive access to your audio device for bit-perfect playback.	让 gravify 独占你的音频设备，实现比特完美播放。
+While on, some content may not play and other apps won’t be able to play audio.	开启后，部分内容可能无法播放，其他应用也无法播放声音。
+Set gravify to maximum volume	将 gravify 设为最大音量
+Keeps the gravify volume at maximum to control the volume on an external device.	让 gravify 保持最大音量，以便在外部设备上控制音量。
+Streaming quality	流媒体音质
+Quality changes on next track	音质将从下一首曲目开始更改
+Automatic	自动
+Low	低
+High	高
+Very high	极高
+Auto-adjust quality	自动调整音质
+Recommended setting: On	推荐设置：开启
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	网速较慢时，我们会调整音质。关闭此选项可能会导致播放中断。
+Volume controls	音量控制
+Volume normalisation	音量平衡
+Set the same volume level across everything you play.	让所有播放内容保持相同的音量。
+Volume level	音量等级
+Choose a volume level to suit your environment. Loud may reduce audio quality.	选择适合你所处环境的音量等级。选择“响亮”可能会降低音质。
+Quiet	安静
+Loud	响亮
+Equalizer	均衡器
+Presets	预设
+Save preset	保存预设
+Delete preset	删除预设
+Enter preset name	输入预设名称
+A preset with this name already exists	已有同名预设
+Flat	平直
+Acoustic	原声
+Bass booster	低音增强
+Bass reducer	低音减弱
+Classical	古典
+Dance	舞曲
+Deep	深沉
+Electronic	电子
+HipHop	嘻哈
+Jazz	爵士
+Latin	拉丁
+Loudness	响度
+Lounge	沙发音乐
+Piano	钢琴
+Pop	流行
+RnB	R&B
+Rock	摇滚
+Small speakers	小型音箱
+Spoken word	语音
+Treble booster	高音增强
+Treble reducer	高音减弱
+Vocal booster	人声增强
+Library preferences	音乐库偏好
+Local audio files	本地音频文件
+Show local audio files in library.	在音乐库中显示本地音频文件。
+Show songs from	显示以下位置的歌曲
+Add a source	添加来源
+Import	导入
+Import library	导入音乐库
+Import music from other apps	从其他应用导入音乐
+Content preferences	内容偏好
+Allow explicit content	允许露骨内容
+Explicit content (labeled with the {0} tag) is playable.	可以播放露骨内容（带有 {0} 标签）。
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	关闭后，将跳过露骨的音乐和播客，并隐藏露骨的有声书（如提供）。
+It may take some time for your experience to update.	可能需要一些时间才能生效。
+Video and Canvas	视频和 Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	播放曲目时显示的循环短片。
+Other videos	其他视频
+Clips that play on Home when you point at a card or watch the feed.	在主页上指向卡片或浏览动态时播放的短片。
+Profile visibility	个人资料可见性
+Recently played artists	最近播放的艺人
+Let others see artists you’ve recently listened to on your profile.	允许他人在你的个人资料中看到你最近听过的艺人。
+Followers and following	粉丝和关注
+Let others see who follows you and who you follow on your profile.	允许他人在你的个人资料中看到谁关注了你，以及你关注了谁。
+Default playlist visibility	歌单默认可见性
+New playlists you create will be visible on your profile by default.	你创建的新歌单将默认显示在你的个人资料中。
+This only applies to playlists you create after changing this setting.	仅适用于更改此设置后创建的歌单。
+Let others see the playlists you’ve added to your profile.	允许他人看到你添加到个人资料的歌单。
+Account privacy	账号隐私
+ on the Account Privacy page on the web.	 （网页版的“账号隐私”页面）。
+Listening visibility	收听可见性
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	暂时在所有位置隐藏你的收听动态，6 小时后结束。
+Listening activity	收听动态
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Spotify 上的用户可以看到你正在播放的音乐、你们的口味匹配度，还可以邀请你加入 Jam。
+Who can view your activity	谁可以查看你的动态
+All followers	所有粉丝
+People you choose	你选择的人
+People you choose ({0})	你选择的人 ({0})
+Anyone who follows you can see your activity	关注你的任何人都能看到你的动态
+Use the mobile app to change who can see your activity and compare tastes	请使用移动应用更改谁可以查看你的动态并比较口味
+Connected apps	已连接的应用
+Manage third-party apps with access to your listening data.	管理有权访问你收听数据的第三方应用。
+Listening controls	收听控制
+Autoplay	自动播放
+Similar content will play when what you're listening to ends.	你听的内容结束后，将播放类似内容。
+Mono audio	单声道音频
+Left and right speakers play the same audio.	左右音箱播放相同的音频。
+Pick your preferred Shuffle style.	选择你偏好的随机播放方式。
+Fewer repeats	减少重复
+Standard	标准
+Include Smart Shuffle in play modes	在播放模式中包含智能随机播放
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	关闭后，将不再显示智能随机播放选项。你仍可使用其他播放模式，例如“顺序播放”或“随机播放”。
+Track transitions	曲目过渡
+Gapless playback	无缝播放
+Removes any gaps or pauses that may occur in between tracks.	消除曲目之间可能出现的空隙或停顿。
+Automix	自动混音
+Allow seamless transitions between songs on certain playlists.	允许在部分歌单的歌曲之间无缝过渡。
+Crossfade	交叉淡化
+Adjust the length of fading and overlap in between tracks.	调整曲目之间淡入淡出和重叠的时长。
+Crossfade duration	交叉淡化时长
+Startup and window behaviour	启动和窗口行为
+Open gravify automatically after you log into the computer	登录电脑后自动打开 gravify
+Minimized	最小化
+Close button should minimize the gravify window	点击关闭按钮时最小化 gravify 窗口
+Open spotify: links with gravify	用 gravify 打开 spotify: 链接
+Links on web pages and in other apps open here.	网页和其他应用中的链接会在这里打开。
+Compatibility	兼容性
+Hardware acceleration	硬件加速
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	使用电脑的图形处理器，让画面更流畅。如果遇到显示问题，请尝试关闭此选项。
+Changes will be applied after restarting the app	更改将在重启应用后生效
+Storage	存储空间
+Cache:	缓存：
+Temporary files that gravify stores for a faster experience on slow networks.	gravify 存储的临时文件，可在网速较慢时提升体验。
+Cache location	缓存位置
+Cache size	缓存大小
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	歌曲最多占用此空间，图片最多另外占用 256 MB。最久未使用的内容会最先删除。
+Proxy settings	代理设置
+Proxy type	代理类型
+Host Port Username Password	主机 端口 用户名 密码
+Host name	主机名
+Port	端口
+Username	用户名
+Password	密码
+Auto-detect settings	自动检测设置
+No proxy	无代理
+App icon	应用图标
+gravify, Spotify or your own file	gravify、Spotify 或你自己的文件
+Your own file	你自己的文件
+The Spotify logo is a trademark of Spotify AB.	Spotify 徽标是 Spotify AB 的商标。
+Choose a PNG or ICO file	选择 PNG 或 ICO 文件
+Check for updates automatically	自动检查更新
+Support gravify	支持 gravify
+Turn off Private session to change how you share your listening activity.	关闭私密会话，即可更改收听动态的分享方式。
+Turn off Private session and turn on Listening activity to choose who can view your activity.	关闭私密会话并开启收听动态，即可选择谁能查看你的动态。
+Turn off Private session to choose who can view your activity.	关闭私密会话，即可选择谁能查看你的动态。
+Turn off Private session to show recently played artists on your profile.	关闭私密会话，即可在个人资料中显示最近播放的艺人。
+Turn on Listening activity to choose who can view your activity.	开启收听动态，即可选择谁能查看你的动态。
+Your plan manager has turned off explicit content.	你的套餐管理员已关闭露骨内容。
+Your plan manager controls this setting.	此设置由你的套餐管理员控制。
+Turn on Volume normalization to change your volume level.	开启音量平衡，即可更改音量等级。
+Automatic streaming quality always adjusts.	选择“自动”时，流媒体音质会持续调整。
+Turn on Crossfade to change the duration.	开启交叉淡化，即可更改时长。
+This setting is unavailable on the current device.	当前设备不支持此设置。
+Nothing to remove	没有可删除的内容
+# Translating lyrics
+Lyrics translation	歌词翻译
+Translate lyrics	翻译歌词
+Downloading	正在下载
+Translating…	正在翻译…
+Translating to {0}	正在翻译成{0}
+Do not translate	不翻译
+Hire Me on SoundBetter	在 SoundBetter 上联系合作
+WhatsApp Channel	WhatsApp 频道
+Copy line	复制此行
+Copy verse	复制此段
+Instrumental	纯音乐
+API key	API 密钥
+Lyrics are too long to translate.	歌词太长，无法翻译。
+Couldn’t read or save the translation files.	无法读取或保存翻译文件。
+Couldn’t reach the translation service.	无法连接到翻译服务。
+Translation cancelled.	翻译已取消。
+Check the language, service address and API key in Settings.	请在设置中检查语言、服务地址和 API 密钥。
+Online translation is disabled in replay.	重放时在线翻译不可用。
+Translation stopped unexpectedly.	翻译意外停止。
+Translation limit reached. Try again later.	已达到翻译上限。请稍后重试。
+The translation service refused this request.	翻译服务拒绝了此请求。
+The downloaded translation model failed verification.	下载的翻译模型未通过验证。
+No offline model for these languages. Choose another service in Settings.	这些语言没有离线模型。请在设置中选择其他服务。
+A line could not be translated.	有一行无法翻译。
+This line exceeds the MyMemory limit.	此行超出了 MyMemory 的限制。
+MyMemory is unavailable or its translation limit was reached.	MyMemory 不可用，或已达到其翻译上限。
+Translate to	翻译成
+Downloaded models	已下载的模型
+No models downloaded	没有已下载的模型
+Couldn’t identify the song language.	无法识别歌曲的语言。
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	优先使用 Spotify 的翻译。请为没有翻译的歌曲选择语言代码和服务。
+Language code, for example en, tr or ja	语言代码，例如 en、tr 或 ja
+On this device · Mozilla	在此设备上 · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	模型会在需要时下载。歌词只保留在此设备上。部分语言会通过英语中转翻译。
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory 会收到每个不重复歌词行的文本和语言对。它可能会存储翻译并公开重复使用。每天有使用上限。
+DeepL receives the lyric lines, languages and your API key.	DeepL 会收到歌词行、语言和你的 API 密钥。
+The server you choose receives the lyric lines, languages and any key you enter.	你选择的服务器会收到歌词行、语言和你输入的密钥。
+LibreTranslate server URL	LibreTranslate 服务器网址
+Leave fields blank to keep the saved credentials. Switching services removes them.	留空即可保留已保存的凭据。切换服务会将其删除。
+# Themes
+Themes	主题
+Colors, shapes and backgrounds, with a picture of each	颜色、形状和背景，每个都有预览图
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	将鼠标停在主题上，即可在整个窗口中查看效果。点击“预览”可带着它浏览其他页面。点击主题即可使用。圆点是它的颜色。
+Preview of {0}	{0} 预览
+Keep	使用
+End preview	结束预览
+Your themes	你的主题
+After well-known looks	源自经典外观
+Make your own	自己制作
+Export	导出
+Delete it for good	永久删除
+Accent from the playing cover	从正在播放的封面提取强调色
+This file can't be used. {0}	无法使用此文件。{0}
+There is no room for another theme of your own. Delete one first.	自定义主题数量已满。请先删除一个。
+Saved as {0}. A picture of your own is not part of the file.	已保存为 {0}。你自己的图片不包含在文件中。
+{0} color scheme taken over.	已导入 {0} 个配色方案。
+{0} color schemes taken over.	已导入 {0} 个配色方案。
+Left out because colors are missing: {0}.	因缺少颜色而未导入：{0}。
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	主题在 user.css 中的设置无法导入：字体、大小、移动或隐藏的部分、动画和图片。其中大部分可在编辑器中设置。
+The file is too large for a theme.	文件太大，不能用作主题。
+Style sheets can't be used here. Choose the color.ini that belongs to it.	这里不能使用样式表。请选择与之对应的 color.ini。
+No colors were found in this file.	此文件中未找到颜色。
+Colors from a Spicetify theme.	来自 Spicetify 主题的颜色。
+It was made for a newer version of gravify.	此主题适用于更新版本的 gravify。
+It has no colors.	其中没有颜色。
+Edit theme	编辑主题
+My {0}	我的 {0}
+Every change is seen in the whole window at once. You can look at other pages and come back.	每次更改都会立即显示在整个窗口中。你可以先看看其他页面再回来。
+Colors	颜色
+Accent	强调色
+Background	背景
+Panels	面板
+Text	文字
+Color code	颜色代码
+Hue	色相
+Strength	饱和度
+Brightness	亮度
+Text and signs that would be hard to see are adjusted by gravify.	gravify 会调整难以看清的文字和符号。
+Six digits from 0 to f.	六位字符，0 到 f。
+Behind the panels	面板背后
+Picture	图片
+Choose	选择
+See-through panels	半透明面板
+Blur	模糊
+Cover color on pages	页面使用封面颜色
+Shape	形状
+Space between panels	面板间距
+Corners of panels	面板圆角
+Corners of cards	卡片圆角
+Corners of covers	封面圆角
+Player	播放器
+Library	音乐库
+Rows	行
+Font	字体
+Play button	播放按钮
+Circle	圆形
+Grave	Grave
+What plays	播放标记
+Bars	竖条
+Open page	当前页面
+Lighter	浅色底
+With a line	带线条
+Menu button	菜单按钮
+Dots	圆点
+With the logo	带徽标
+Change smoothly	平滑切换
+Line and light	线条与光效
+Progress line	进度条
+Even	均匀
+As loud as the song	随歌曲响度变化
+Handle	滑块
+Ball	圆球
+Eye	眼睛
+Color of the open page	当前页面颜色
+Shortcuts	快捷方式
+Color of the cover	封面颜色
+Plain	简洁
+Floating	悬浮
+Outlined	描边
+Full width	全宽
+Rounded	圆角
+Under the panels	位于面板下方
+Panel	面板
+No panel	无面板
+Open	打开
+To the edge	延伸到边缘
+Roomy	宽松
+System	系统
+Monospace	等宽
+Serif	衬线
+Gradient	渐变
+Playing cover	正在播放的封面
+Light of the song	歌曲之光
+Own picture	自己的图片
+One raised sheet on a tinted window, after the Fluent design of Windows.	彩色窗口上浮起的一张卡片，源自 Windows 的 Fluent 设计。
+Soft pastels in four flavours, from dark to light.	四种柔和的粉彩，从深到浅。
+Large round panels close together, for a long evening.	圆润的大面板紧紧相依，陪你度过漫长的夜晚。
+The dark theme with purple, pink and cyan. Alucard is its light half.	紫色、粉色和青色的深色主题。Alucard 是它的浅色版本。
+The library on the colored window, the page as a sheet on it.	音乐库铺在彩色窗口上，页面如一张卡片浮于其上。
+A warm fire in the dark: the glow comes from below the panels.	黑暗中的一团暖火：光从面板下方透出。
+Retro, warm and easy on the eyes.	复古、温暖、护眼。
+The playing cover, blurred, behind clear panels.	通透的面板背后，是模糊的正在播放封面。
+Arctic and quiet: blue greys with a frosty accent.	如北极般宁静：蓝灰色调，配上冰霜般的强调色。
+The look of the official client.	官方客户端的外观。
+Ink on paper, with thin lines and a serif font.	纸上墨迹，细线条配衬线字体。
+All natural pine, faux fur and a bit of soho.	天然松木、人造毛皮，再加一点苏豪风情。
+Flat and quiet, one strong color on a deep ground.	扁平而安静，深色底上只有一种醒目的颜色。
+A night sky behind clear panels.	通透的面板背后，是一片夜空。
+A terminal: monospace, square, thin lines and no decoration.	终端风格：等宽字体、方正、细线，没有装饰。
+The lights of Tokyo at night, and one scheme for the day.	东京的夜晚灯火，还有一套白天的配色。
+Large round fields in tinted greys, with roomy lists.	带色调的灰色大圆角区域，搭配宽松的列表。
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	跳过规则、键盘快捷键、播放队列剩余时间等
+Come with gravify	gravify 自带
+Written by others or you	由他人或你编写
+Small programs in JavaScript. gravify asks before one may do anything.	用 JavaScript 编写的小程序。它们执行任何操作之前，gravify 都会先征得你的同意。
+Skip songs	跳过歌曲
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	按照你设定的规则，跳过现场录音、混音版、特定歌曲或艺人。
+A button in the player that stops the music after some minutes or at the end of the song.	在播放器中添加一个按钮，可在几分钟后或歌曲结束时停止播放。
+Jump to playing song	跳转到正在播放的歌曲
+A button in the player that opens the list that is playing, at the song that is playing.	在播放器中添加一个按钮，可打开正在播放的列表并定位到当前歌曲。
+Go to the playing song	转到正在播放的歌曲
+Find an extension	查找扩展程序
+No extension that comes with gravify is about this.	gravify 自带的扩展程序中没有相关内容。
+While music plays	音乐播放时
+Lists and songs	列表和歌曲
+Pages and keys	页面和按键
+Loop a part	片段循环
+A button in the player that plays a part of the song again and again, from one place to another.	在播放器中添加一个按钮，可反复播放歌曲中你选定的片段。
+A part can be repeated when a song plays on this device	歌曲在此设备上播放时，才能循环片段
+Repeat a part: start here	片段循环：从这里开始
+Repeat a part: end here	片段循环：到这里结束
+Play the whole song again	恢复播放整首歌曲
+Repeat from {0}	从 {0} 开始循环
+Repeat up to {0}	循环到 {0}
+Marks in songs	歌曲标记
+Named places on the progress line, kept for every song. A click on one goes there.	在进度条上添加带名称的标记，每首歌曲分别保存。点击即可跳到该位置。
+Marks in this song	这首歌曲中的标记
+Mark {0}	标记 {0}
+Name, for example: solo	名称，例如：独奏
+Save the queue	保存播放队列
+A button at the top of the queue that makes a private playlist of it.	在播放队列顶部添加一个按钮，可将队列保存为私密歌单。
+Save as playlist	保存为歌单
+Queue of {0}	{0} 的播放队列
+Fair shuffle	公平随机
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	在随机播放按钮旁添加一个骰子，可用随机顺序播放打开的列表，每首歌曲的机会均等。
+Play {0} in a fair random order	以公平随机顺序播放 {0}
+Song details	歌曲详情
+Release date, label, ISRC, tempo and key of a song, from its menu.	在歌曲菜单中查看歌曲的发行日期、厂牌、ISRC、速度和调性。
+Released	发行日期
+Label	厂牌
+Popularity	热度
+{0} of 100	{0}/100
+Tempo	速度
+Not known	未知
+More ways to sort	更多排序方式
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	按播放次数、速度或调性，对歌单和已点赞的歌曲排序。可在排序菜单中选择。
+100 songs at most	最多 100 首歌曲
+Copy lyrics	复制歌词
+All lyrics of the song that plays, from its menu or with a right click on a line.	复制正在播放歌曲的全部歌词，可从歌曲菜单操作，也可右键点击某一行。
+Copy all lyrics	复制全部歌词
+Listening numbers	收听统计
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	统计你在这台电脑上播放的内容，数据只留在本机。时长、歌曲和艺人都在单独的页面上。
+Songs on this PC since {0}. This stays here and is sent nowhere.	自 {0} 起在这台电脑上播放的歌曲。数据只保留在这里，不会发送到任何地方。
+Songs on this PC. This stays here and is sent nowhere.	在这台电脑上播放的歌曲。数据只保留在这里，不会发送到任何地方。
+Nothing is counted while this is off.	关闭时不进行统计。
+A song counts after 30 seconds.	歌曲播放满 30 秒才计数。
+Turn on	开启
+Last 7 days	最近 7 天
+Altogether	总计
+{0} play	{0} 次播放
+{0} plays	{0} 次播放
+The last {0} day	最近 {0} 天
+The last {0} days	最近 {0} 天
+Forget these numbers	清除这些统计
+Yes, forget all of it	是，全部清除
+Your own keys	自定义按键
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	自行设定播放、跳过、音量、点赞等操作的按键。gravify 位于前台时有效。
+Click on one and press the key for it. Backspace takes it away.	点击其中一项，然后按下要使用的按键。按 Backspace 可清除。
+{0} does something else already.	{0} 已用于其他操作。
+Press a key	请按一个键
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	只有 Premium 用户才能在这台电脑上播放 Spotify 音乐。你也可以选择自己的其他设备。
+Music from Spotify plays on this PC only with Premium.	只有 Premium 用户才能在这台电脑上播放 Spotify 音乐。
+Show devices	显示设备
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	只有 Premium 用户才能在这台电脑上播放 Spotify 音乐。这台电脑上的文件无需 Premium 即可播放。在下方选择设备后，即可在 Spotify 允许的范围内用 gravify 控制它。
+Spotify plays it on {0}. The music goes on afterwards.	Spotify 正在 {0} 上播放广告。广告结束后音乐会继续。
+It comes from Spotify. The music goes on afterwards.	这是来自 Spotify 的广告。广告结束后音乐会继续。
+Queue time	队列时长
+Shows at the top of the queue for how long the songs in it still play.	在播放队列顶部显示队列中的歌曲还能播放多久。
+{0} of music in the queue	播放队列中有 {0}的音乐
+Volume percentage	音量百分比
+The volume as a number beside its slider.	在滑块旁以数字显示音量。
+Full release date	完整发行日期
+The day an album came out instead of only the year.	显示专辑发行的具体日期，而不只是年份。
+Copy song info	复制歌曲信息
+Copies title and artists from the menu of a song, also of many songs at once.	从歌曲菜单中复制标题和艺人，也可以一次复制多首歌曲。
+Copy title and artist	复制标题和艺人
+Remove duplicates	移除重复歌曲
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	从列表菜单中找出歌单或已点赞的歌曲里重复出现的歌曲。
+Looking for duplicates	正在查找重复歌曲
+The whole list is read for this.	需要读取整个列表。
+No duplicates	没有重复歌曲
+Every song is in this list once.	此列表中的每首歌曲都只出现一次。
+{0} more	还有 {0} 首
+Remove {0} duplicate?	移除 {0} 首重复歌曲？
+Remove {0} duplicates?	移除 {0} 首重复歌曲？
+One of each stays in the list: {0}.	每首歌曲会在列表中保留一份：{0}。
+Hide podcasts on Home	在主页上隐藏播客
+Only music on Home: no shows, episodes or audiobooks.	主页只显示音乐：没有节目、单集或有声书。
+Vim keys	Vim 按键
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J 和 K 滚动，D 和 U 滚动半页，G 和 Shift+G 跳到两端，H 和 L 后退和前进。
+Live recordings	现场录音
+Remixes	混音版
+Sped up or slowed	加速或减速版
+Karaoke and instrumentals	卡拉 OK 和伴奏
+Explicit songs	露骨歌曲
+Shorter than one minute	短于一分钟
+Songs with these words in the title or the artist, separated by commas	标题或艺人名中包含以下词语的歌曲，用逗号分隔
+For example: choir, acoustic	例如：合唱, 原声
+Single songs and artists are added from their menu. A song you choose yourself always plays.	特定歌曲和艺人可从各自的菜单中添加。你自己选择的歌曲始终会播放。
+Stop skipping {0}	不再跳过 {0}
+Always skip {0}	始终跳过 {0}
+Turn off	关闭
+# Lyrics
+Classic lyrics	经典歌词
+Show lyrics the way the official client does	按照官方客户端的方式显示歌词
+Progress line shows how loud the song is	进度条显示歌曲响度
+Loud parts are thicker, in themes that have it, such as gravify	声音大的部分线条更粗，适用于支持此功能的主题，例如 gravify
+Large Grave in the player	在播放器中显示大号 Grave
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	他会在歌曲旁随音乐点头，适用于支持此功能的主题，例如 gravify。列表中的小 Grave 保持不变。
+Word by word	逐字显示
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	向 LRCLIB 获取逐字歌词。它会收到歌曲的标题、艺人、专辑和时长。
+Lyrics in Latin letters	拉丁字母歌词
+Shown below the line, where Spotify has them	如果 Spotify 提供，会显示在歌词行下方
+# Updates
+Version	版本
+Check for updates	检查更新
+Checking for updates	正在检查更新
+Not checked yet	尚未检查
+Up to date, checked just now	已是最新版本，刚刚检查过
+Up to date, checked {0} minute ago	已是最新版本，{0} 分钟前检查过
+Up to date, checked {0} minutes ago	已是最新版本，{0} 分钟前检查过
+Up to date, checked {0} hour ago	已是最新版本，{0} 小时前检查过
+Up to date, checked {0} hours ago	已是最新版本，{0} 小时前检查过
+Last checked {0} day ago	上次检查：{0} 天前
+Last checked {0} days ago	上次检查：{0} 天前
+Check now	立即检查
+Get the update	获取更新
+Restart to update	重启以更新
+Update channel	更新渠道
+Stable	稳定版
+Nightly	每夜版
+Nightly gets every change first and can have more faults.	每夜版会最先收到所有更改，但问题也可能更多。
+Update automatically	自动更新
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	有新版本时，gravify 会通知你。此副本无法自行替换，需要你下载新版本并替换。
+This copy doesn't look for updates. Get newer versions where you got this one.	此副本不会检查更新。请从获取此版本的地方获取新版本。
+Checks at every start and once per hour.	每次启动时检查，之后每小时检查一次。
+Downloading {0}	正在下载 {0}
+Downloading gravify {0}	正在下载 gravify {0}
+Opening gravify {0}	正在打开 gravify {0}
+{0} is ready	{0} 已准备就绪
+{0} is available. This copy does not replace itself.	{0} 已发布。此副本不会自行替换。
+GitHub could not be reached	无法连接到 GitHub
+GitHub has had too many questions from this network. The next check is in an hour.	此网络向 GitHub 发送的请求过多。将在一小时后再次检查。
+GitHub gave no useful answer	GitHub 没有返回有效的响应
+The download was damaged and has been deleted	下载的文件已损坏，已将其删除
+There is not enough space for the update	空间不足，无法更新
+The update could not be written	无法写入更新
+The newer version did not start, so this one is back	新版本未能启动，因此已恢复到此版本
+# The window about an artist
+Other	其他
+Listening activity is hidden.	收听动态已隐藏。
+# The sheet with the places of a song, and what was saved
+Saved in	保存位置
+Recently updated	最近更新
+Alphabetical	字母顺序
+Creator	创建者
+By you	由你创建
+By Spotify	由 Spotify 创建
+No playlists in this folder	此文件夹中没有歌单
+No results found for “{0}”	未找到“{0}”的相关结果
+Try searching again using a different spelling or keyword.	请尝试使用其他拼写或关键词重新搜索。
+{0} folder	{0} 个文件夹
+{0} folders	{0} 个文件夹
+Added to {0}.	已添加到 {0}。
+Removed from {0}.	已从 {0} 中移除。
+Added to Your Library.	已添加到音乐库。
+Changes saved.	更改已保存。
+Copied to clipboard	已复制到剪贴板
+Lyrics copied to clipboard	歌词已复制到剪贴板
+Skipped {0}	已跳过 {0}
+Many songs in a row matched your skip rules, so this one plays	连续多首歌曲符合你的跳过规则，因此播放这一首
+Key & tempo	调性和速度
+Key & tempo: {0}	调性和速度：{0}
+Key & tempo · {0}	调性和速度 · {0}
+Key & tempo (this computer only)	调性和速度（仅限这台电脑）
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	在播放栏或大播放器中更改歌曲的调性和播放速度 (50–200%)。
+{0} major	{0} 大调
+{0} minor	{0} 小调
+As recorded	保持原样
+Recorded in {0}	原调：{0}
+Key not known for this song	这首歌曲的调性未知
+Listening to the song	正在聆听歌曲
+Listening to the song for its key and tempo	正在聆听歌曲以确定调性和速度
+Works on this computer only. Switch playback here to adjust.	仅适用于这台电脑。请切换到此处播放以进行调整。
+{0} st	{0} 半音
+Semitone down	降低半音
+Semitone up	升高半音
+Fine tune down by 5 cents, with Shift by 1	微调降低 5 音分，按住 Shift 为 1 音分
+Fine tune up by 5 cents, with Shift by 1	微调升高 5 音分，按住 Shift 为 1 音分
+Fine tune back to 0	微调归零
+Tap	打拍
+Tap {0}	打拍 {0}
+Slower	减慢
+Faster	加快
+{0} BPM	{0} BPM
+Type the tempo	输入速度
+Drag horizontally or click to type	左右拖动，或点击输入
+Vinyl (pitch follows tempo)	黑胶（音高随速度变化）
+This song	这首歌曲
+All songs	所有歌曲
+# Watch feed and viewer
+Nothing to show here yet	暂无可显示的内容
+Copy Song Link	复制歌曲链接
+Using your keyboard	使用键盘
+Go to previous	转到上一个
+Go to next	转到下一个
+Esc	Esc
+# Live events
+Live Events	现场活动
+Live events	现场活动
+{0} event	{0} 场活动
+{0} events	{0} 场活动
+{0} and more	{0} 等
+{0} at {1}	{0} {1}
+Select dates	选择日期
+This weekend	本周末
+Next weekend	下周末
+What dates are you looking for?	你想看哪几天的活动？
+Su	日
+Mo	一
+Tu	二
+We	三
+Th	四
+Fr	五
+Sa	六
+Genres	流派
+Your top genres	你常听的流派
+All genres	所有流派
+Show events	显示活动
+Show {0} events	显示 {0} 场活动
+Recommended for you	为你推荐
+Popular concerts	热门演唱会
+Discover concerts near you	探索你附近的演唱会
+Venues we think you'll like	你可能喜欢的场馆
+Recently viewed	最近浏览
+We couldn't find concerts in your location.	在你所在的位置找不到演唱会。
+We couldn't find concerts in {0}.	在 {0} 找不到演唱会。
+Load more	加载更多
+{0} concerts near {1}	{1} 附近有 {0} 场演唱会
+# Change location
+Location	位置
+Your Location	你的位置
+Preferred location	首选位置
+Search locations	搜索位置
+We could not find the location you're looking for.	找不到你要找的位置。
+Your preferred location is used to recommend live events near you.	你的首选位置将用于推荐附近的现场活动。
+Browse events by location	按位置浏览活动
+Set radius	设置范围
+Only show events within a certain distance	仅显示一定距离内的活动
+{0} km	{0} 公里
+Set location radius	设置位置范围
+Confirm	确认
+Couldn't update your location, please try again.	无法更新你的位置，请重试。
+Couldn't clear your location, please try again.	无法清除你的位置，请重试。
+Sure you want to update your preferred location to {0}?	确定要将首选位置更改为 {0} 吗？
+This will update your recommendations for live events.	这会更新为你推荐的现场活动。
+# One concert
+{0}+ save	{0}+ 次收藏
+{0}+ saves	{0}+ 次收藏
+Want to save an event for later? Tap here.	想先收藏活动，以后再看？点击这里。
+Setlist	曲目单
+Cancelled	已取消
+Sold out	已售罄
+Few left	余票不多
+On sale soon	即将开售
+On sale	正在售票
+Presale	预售
+from {0}	{0} 起
+Buy tickets	购买门票
+Find tickets	查找门票
+Tickets available on	购票渠道
+Event ended	活动已结束
+Check out more upcoming events for more recommendations	查看更多即将举行的活动，获取更多推荐
+Spotify earns commissions from ticket sales on our platform.	Spotify 会从平台上的门票销售中赚取佣金。
+All times are local to the venue timezone.	所有时间均为场馆当地时间。
+Lineup	演出阵容
+Next concert near {0}:	{0} 附近的下一场演唱会：
+On tour:	巡演中：
+Venue	场馆
+Doors at {0}	{0} 入场
+Show at {0}	{0} 开演
+See more events in {0}	查看 {0} 的更多活动
+Browse more concerts	浏览更多演唱会
+Similar events	类似活动
+# All concerts of an artist
+{0} Tour Dates	{0} 巡演日期
+All events	所有活动
+Near {0}	{0} 附近
+Other locations	其他位置
+The artist has no upcoming events.	该艺人暂无即将举行的活动。
+Copy link to Concert	复制演唱会链接
+# Menu and messages
+Not interested in this event	对此活动不感兴趣
+Not interested in this artist	对此艺人不感兴趣
+Saved to Your Library. We'll remind you about this event.	已保存到音乐库。我们会提醒你此活动。
+Removed from Your Library.	已从音乐库中移除。
+You won't see recommendations for this event	你不会再看到此活动的推荐
+You won't see recommendations for this artist	你不会再看到此艺人的推荐
+There was an issue saving your preferences	保存偏好设置时出现问题
+Explicit content can't be played on this Family account	此家庭账号无法播放露骨内容
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	过渡效果
+Filters	滤波
+Rounder and calmer, with the player in line with the panels.	更圆润、更沉静，播放器与面板对齐。

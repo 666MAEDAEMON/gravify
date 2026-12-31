@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Grave stands on two of the three lines. His lower edge is the third. -->
+  <circle cx="32" cy="32" r="32" fill="#1ED760"/>
+  <path fill-rule="evenodd" fill="#000" d="M10.9 34.93 L12.93 23.81 C15.57 10.61 23.49 4.01 35.37 5.33 C48.57 6.65 55.17 17.21 52.53 30.41 L50.75 40.47 A2.66 2.66 0 0 1 46.92 42.38 A49.68 49.68 0 0 0 14.07 38.01 A2.66 2.66 0 0 1 10.9 34.93Z
+    M24.01 18.86 L29.03 20.12 L26.52 31.4 L21.51 30.15Z M36.55 22.62 L46.59 23.88 L45.33 28.89 L35.3 27.64Z"/>
+  <path d="M15 44.45 A43.2 43.2 0 0 1 44.91 48.65" fill="none" stroke="#000" stroke-width="4.32" stroke-linecap="round"/>
+  <path d="M16.01 52.61 A35.02 35.02 0 0 1 41.69 56.21" fill="none" stroke="#000" stroke-width="3.32" stroke-linecap="round"/>
+</svg>

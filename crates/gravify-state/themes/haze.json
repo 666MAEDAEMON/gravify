@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "haze",
+  "name": "Haze",
+  "about": "The playing cover, blurred, behind clear panels.",
+  "credit": "Our own values. The idea of a blurred cover behind clear panels is known from Hazy, Lucid and Glassify.",
+  "style": {
+    "backdrop": "cover",
+    "clear": 0.42,
+    "blur": 0.75,
+    "panels": "floating",
+    "gap": 12,
+    "panel_radius": 18,
+    "card_radius": 12,
+    "control_radius": 8,
+    "cover_radius": 10,
+    "player": "floating",
+    "tint": 0.5
+  },
+  "schemes": [
+    {
+      "name": "Dark",
+      "window": "#0b0b0f",
+      "panel": "#15151b",
+      "raised": "#24242d",
+      "hover": "#32323d",
+      "text": "#ffffff",
+      "subdued": "#c3c3cd",
+      "accent": "#5fe3a1",
+      "player": "#1a1a21"
+    },
+    {
+      "name": "Light",
+      "window": "#e4e6ec",
+      "panel": "#f7f8fa",
+      "raised": "#ffffff",
+      "hover": "#e9ebf0",
+      "text": "#16171b",
+      "subdued": "#4d5058",
+      "accent": "#1a6f4a",
+      "player": "#ffffff"
+    }
+  ]
+}

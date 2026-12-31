@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "id": "sleek",
+  "name": "Sleek",
+  "about": "Flat and quiet, one strong color on a deep ground.",
+  "credit": "Colors by harbassan and the authors of spicetify-themes.",
+  "source": "https://github.com/spicetify/spicetify-themes",
+  "license": "MIT",
+  "style": {
+    "gap": 6,
+    "panel_radius": 8,
+    "card_radius": 8,
+    "control_radius": 8,
+    "cover_radius": 8,
+    "tint": 0.35
+  },
+  "schemes": [
+    {
+      "name": "Wealthy",
+      "window": "#171717",
+      "panel": "#202020",
+      "raised": "#353535",
+      "hover": "#494949",
+      "text": "#f2f2f2",
+      "subdued": "#b4b4b4",
+      "accent": "#98da4b"
+    },
+    {
+      "name": "Cherry",
+      "window": "#09111b",
+      "panel": "#131c26",
+      "raised": "#192531",
+      "hover": "#303b46",
+      "text": "#f2f2f2",
+      "subdued": "#d7d7d7",
+      "accent": "#ff84ac"
+    },
+    {
+      "name": "Coral",
+      "window": "#09111b",
+      "panel": "#131c26",
+      "raised": "#192531",
+      "hover": "#303b46",
+      "text": "#f2f2f2",
+      "subdued": "#d7d7d7",
+      "accent": "#fb958b"
+    },
+    {
+      "name": "Deep",
+      "window": "#051024",
+      "panel": "#020816",
+      "raised": "#0a1527",
+      "hover": "#222c3d",
+      "text": "#f2f2f2",
+      "subdued": "#b8bcc2",
+      "accent": "#4a99e9"
+    },
+    {
+      "name": "Greener",
+      "window": "#0c1f22",
+      "panel": "#020816",
+      "raised": "#0a1527",
+      "hover": "#222c3d",
+      "text": "#f2f2f2",
+      "subdued": "#b8bcc2",
+      "accent": "#37b778"
+    },
+    {
+      "name": "Psycho",
+      "window": "#1f1f1f",
+      "panel": "#101010",
+      "raised": "#171717",
+      "hover": "#2e2e2e",
+      "text": "#f2f2f2",
+      "subdued": "#b8bcc2",
+      "accent": "#c20000"
+    },
+    {
+      "name": "Futura",
+      "window": "#241f2c",
+      "panel": "#2e2837",
+      "raised": "#3f3c45",
+      "hover": "#525058",
+      "text": "#f2f2f2",
+      "subdued": "#dedede",
+      "accent": "#00bf76"
+    },
+    {
+      "name": "Elementary",
+      "window": "#1d1821",
+      "panel": "#1f1f29",
+      "raised": "#2e303e",
+      "hover": "#434551",
+      "text": "#f2f2f2",
+      "subdued": "#dedede",
+      "accent": "#f16d8c"
+    },
+    {
+      "name": "Blade Runner",
+      "window": "#0b0d0e",
+      "panel": "#181b1e",
+      "raised": "#242a2e",
+      "hover": "#3a3f43",
+      "text": "#dcd88c",
+      "subdued": "#9fbfb7",
+      "accent": "#f6867c"
+    },
+    {
+      "name": "Eldritch",
+      "window": "#1a1c2c",
+      "panel": "#212337",
+      "raised": "#323449",
+      "hover": "#46485b",
+      "text": "#ebfafa",
+      "subdued": "#04d1f9",
+      "accent": "#37f499"
+    },
+    {
+      "name": "Ultra Black",
+      "window": "#000000",
+      "panel": "#000000",
+      "raised": "#292929",
+      "hover": "#3e3e3e",
+      "text": "#f2f2f2",
+      "subdued": "#dedede",
+      "accent": "#1db954"
+    }
+  ]
+}

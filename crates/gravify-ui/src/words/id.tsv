@@ -1,0 +1,1802 @@
+# Common words
+Close	Tutup
+Back	Kembali
+Done	Selesai
+Cancel	Batal
+Save	Simpan
+Save...	Menyimpan...
+Saving…	Menyimpan…
+Remove	Hapus
+Delete	Hapus
+Edit	Edit
+Add	Tambah
+Undo	Urungkan
+Redo	Ulangi
+Copy	Salin
+Copied	Disalin
+Copied!	Disalin!
+Clear	Kosongkan
+Continue	Lanjutkan
+Change	Ubah
+Manage	Kelola
+Create	Buat
+Rename	Ganti nama
+Dismiss	Tutup
+Refresh	Segarkan
+Reload	Muat ulang
+Reset	Reset
+Share	Bagikan
+Report	Laporkan
+Install	Instal
+Allow	Izinkan
+Allowed	Diizinkan
+Requested	Diminta
+Disable	Nonaktifkan
+On	Aktif
+Off	Nonaktif
+None	Tidak ada
+Yes	Ya
+No	Tidak
+OK	Oke
+Got it	Mengerti
+Leave playlist	Keluar dari playlist
+This is a private playlist. If you leave you will no longer have access to it.	Ini playlist pribadi. Kalau keluar, kamu tidak bisa mengaksesnya lagi.
+If you leave this playlist, you won’t be able to add songs to it.	Kalau keluar dari playlist ini, kamu tidak bisa menambahkan lagu ke dalamnya.
+If this playlist is made private you won’t have access to it.	Kalau playlist ini dijadikan pribadi, kamu tidak bisa mengaksesnya.
+Not now	Nanti saja
+Try again	Coba lagi
+Learn more	Pelajari selengkapnya
+Show all	Tampilkan semua
+Show all ({0})	Tampilkan semua ({0})
+See all	Lihat semua
+Show more	Lebih banyak
+Show less	Lebih sedikit
+See more	Lihat lainnya
+More	Lainnya
+More options	Opsi lainnya
+More options for {0}	Opsi lainnya untuk {0}
+View more options	Lihat opsi lainnya
+Loading	Memuat
+Loading...	Memuat...
+Unavailable	Tidak tersedia
+Unknown	Tidak diketahui
+Auto	Otomatis
+Custom	Kustom
+Default	Default
+Normal	Normal
+Name	Nama
+Color	Warna
+Size	Ukuran
+New	Baru
+now	sekarang
+Live	Live
+Beta	Beta
+Something went wrong	Terjadi masalah
+Something went wrong.	Terjadi masalah.
+Something went wrong. Please try again.	Terjadi masalah. Coba lagi.
+Are you sure?	Kamu yakin?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Yakin ingin menonaktifkan akselerasi hardware? Aplikasi akan dimulai ulang.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Yakin ingin mengaktifkan akselerasi hardware? Aplikasi akan dimulai ulang.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Yakin ingin mereset data aplikasi? Aplikasi akan kembali ke kondisi awal dan dimulai ulang. Kamu akan logout dan perlu login lagi.
+gravify could not start: {0}	gravify tidak bisa dimulai: {0}
+gravify could not open its window: {0}	gravify tidak bisa membuka jendelanya: {0}
+You can't undo this.	Tindakan ini tidak bisa diurungkan.
+You're offline	Kamu sedang offline
+You're offline.	Kamu sedang offline.
+Home couldn't be updated. This is how it looked last time.	Beranda tidak bisa diperbarui. Ini tampilan terakhirnya.
+Not available while you're offline.	Tidak tersedia saat kamu offline.
+Check your internet connection and try again	Periksa koneksi internetmu, lalu coba lagi
+Check your internet connection and try again.	Periksa koneksi internetmu, lalu coba lagi.
+Make sure you're online. Spotify works best with an internet connection.	Pastikan kamu online. Spotify bekerja paling baik dengan koneksi internet.
+This content is unavailable.	Konten ini tidak tersedia.
+Explore Premium	Jelajahi Premium
+Premium	Premium
+# Time
+Today	Hari ini
+Yesterday	Kemarin
+Earlier	Sebelumnya
+Monday	Senin
+Tuesday	Selasa
+Wednesday	Rabu
+Thursday	Kamis
+Friday	Jumat
+Saturday	Sabtu
+Sunday	Minggu
+{0} min	{0} mnt
+{0} hr	{0} jam
+{0} sec	{0} dtk
+{0} w	{0} mgg
+{0} d	{0} hari
+1 hour	1 jam
+{0} second	{0} detik
+{0} seconds	{0} detik
+{0} minute	{0} menit
+{0} minutes	{0} menit
+{0} second ago	{0} detik lalu
+{0} seconds ago	{0} detik lalu
+{0} minute ago	{0} menit lalu
+{0} minutes ago	{0} menit lalu
+{0} hour ago	{0} jam lalu
+{0} hours ago	{0} jam lalu
+{0} day ago	{0} hari lalu
+{0} days ago	{0} hari lalu
+{0} week ago	{0} minggu lalu
+{0} weeks ago	{0} minggu lalu
+{0} month ago	{0} bulan lalu
+{0} months ago	{0} bulan lalu
+{0} year ago	{0} tahun lalu
+{0} years ago	{0} tahun lalu
+{0} left	Sisa {0}
+in {0} second	dalam {0} detik
+in {0} seconds	dalam {0} detik
+in {0} minute	dalam {0} menit
+in {0} minutes	dalam {0} menit
+in {0} hour	dalam {0} jam
+in {0} hours	dalam {0} jam
+in {0} day	dalam {0} hari
+in {0} days	dalam {0} hari
+in {0} week	dalam {0} minggu
+in {0} weeks	dalam {0} minggu
+Finished	Selesai
+# The history of what was played
+{0} song played	{0} lagu diputar
+{0} songs played	{0} lagu diputar
+{0} episode played	{0} episode diputar
+{0} episodes played	{0} episode diputar
+{0} audiobook played	{0} buku audio diputar
+{0} audiobooks played	{0} buku audio diputar
+{0} item played	{0} item diputar
+{0} items played	{0} item diputar
+{0} song added	{0} lagu ditambahkan
+{0} songs added	{0} lagu ditambahkan
+{0} episode added	{0} episode ditambahkan
+{0} episodes added	{0} episode ditambahkan
+{0} audiobook added	{0} buku audio ditambahkan
+{0} audiobooks added	{0} buku audio ditambahkan
+{0} item added	{0} item ditambahkan
+{0} items added	{0} item ditambahkan
+{0} share	{0} kali dibagikan
+{0} shares	{0} kali dibagikan
+Album added	Album ditambahkan
+Audiobook added	Buku audio ditambahkan
+Playlist added	Playlist ditambahkan
+# What there is, and how much of it
+Song	Lagu
+Songs	Lagu
+Album	Album
+Albums	Album
+Single	Single
+EP	EP
+Compilation	Kompilasi
+Artist	Artis
+Artists	Artis
+Playlist	Playlist
+Playlists	Playlist
+Episode	Episode
+Episodes	Episode
+Podcast	Podcast
+Podcasts	Podcast
+Podcasts & Shows	Podcast & Acara
+Podcast & Shows	Podcast & Acara
+Podcast Episode	Episode Podcast
+Show	Acara
+SHOW	ACARA
+Audiobook	Buku audio
+Audiobooks	Buku audio
+Author	Penulis
+Authors	Penulis
+Profile	Profil
+Profiles	Profil
+Folder	Folder
+Genre	Genre
+Genres & Moods	Genre & Suasana Hati
+Music	Musik
+Music video	Video musik
+Music Videos	Video Musik
+Video	Video
+All	Semua
+Chapters	Bab
+Song • 	Lagu • 
+Episode • 	Episode • 
+Chapter • 	Bab • 
+{0} song	{0} lagu
+{0} songs	{0} lagu
+ • {0} song	 • {0} lagu
+ • {0} songs	 • {0} lagu
+{0} episode	{0} episode
+{0} episodes	{0} episode
+{0} release	{0} rilisan
+{0} releases	{0} rilisan
+{0} more release	{0} rilisan lainnya
+{0} more releases	{0} rilisan lainnya
+{0} playlist	{0} playlist
+{0} playlists	{0} playlist
+{0} save	{0} kali disimpan
+{0} saves	{0} kali disimpan
+{0} person	{0} orang
+{0} people	{0} orang
+{0} listener	{0} pendengar
+{0} listeners	{0} pendengar
+{0} monthly listener	{0} pendengar bulanan
+{0} monthly listeners	{0} pendengar bulanan
+{0} Follower	{0} Pengikut
+{0} Followers	{0} Pengikut
+{0} Following	{0} Mengikuti
+{0} Public Playlist	{0} Playlist Publik
+{0} Public Playlists	{0} Playlist Publik
+{0} tour dates	{0} tanggal tur
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Disk {0}
+By {0}	Oleh {0}
+Made for	Dibuat untuk
+# Window, navigation, library
+Home	Beranda
+Search	Cari
+Browse	Jelajahi
+Browse all	Jelajahi semua
+Your Library	Koleksi Kamu
+Open Your Library	Buka Koleksi Kamu
+Collapse Your Library	Ciutkan Koleksi Kamu
+Expand Your Library	Luaskan Koleksi Kamu
+Minimize Your Library	Kecilkan Koleksi Kamu
+Search in Your Library	Cari di Koleksi Kamu
+Search in {0}	Cari di {0}
+Search in playlist	Cari di playlist
+What do you want to play?	Apa yang ingin kamu putar?
+Clear search field	Kosongkan kolom pencarian
+Recents	Baru-baru ini
+Recent searches	Pencarian terbaru
+Clear recent searches	Hapus pencarian terbaru
+This will clear all recent searches.	Semua pencarian terbaru akan dihapus.
+View all results for ‘{0}’	Lihat semua hasil untuk “{0}”
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Navigasi     ↵  Buka     Shift + ↵  Putar
+↑ ↓  Navigate     ↵  Search	↑ ↓  Navigasi     ↵  Cari
+Couldn’t find ‘{0}’	“{0}” tidak ditemukan
+Couldn't find “{0}”	“{0}” tidak ditemukan
+No results found	Tidak ada hasil
+No results found for {0}	Tidak ada hasil untuk {0}
+No results found for "{0}"	Tidak ada hasil untuk “{0}”
+No results for “{0}”	Tidak ada hasil untuk “{0}”
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Pastikan ejaannya benar, atau coba kata kunci yang lebih sedikit atau berbeda.
+Go online and search again.	Sambungkan ke internet, lalu cari lagi.
+Go online to search again.	Sambungkan ke internet untuk mencari lagi.
+Go online to see this page.	Sambungkan ke internet untuk melihat halaman ini.
+Search for something else?	Cari yang lain?
+Couldn't find that album	Album itu tidak ditemukan
+Couldn't find that playlist	Playlist itu tidak ditemukan
+Couldn't find that podcast	Podcast itu tidak ditemukan
+Couldn't find that page	Halaman itu tidak ditemukan
+Skip to content	Langsung ke konten
+Resize sidebar	Ubah ukuran bilah sisi
+Go back	Kembali
+Go forward	Maju
+Menu	Menu
+Minimize	Minimalkan
+Maximize	Maksimalkan
+Restore	Pulihkan
+What's New	Yang Baru
+Settings	Pengaturan
+Filter	Filter
+Clear filters	Hapus filter
+Sort by	Urutkan
+View as	Tampilan
+List	Daftar
+Grid	Kisi
+Compact	Ringkas
+Compact list	Daftar ringkas
+Compact grid	Kisi ringkas
+Dense	Rapat
+Spacious	Lega
+Recently added	Baru ditambahkan
+Recently played	Baru diputar
+Recently Played	Baru Diputar
+Custom order	Urutan kustom
+Title	Judul
+Date added	Tanggal ditambahkan
+Added by	Ditambahkan oleh
+Added by {0}	Ditambahkan oleh {0}
+Duration	Durasi
+Plays	Pemutaran
+Columns	Kolom
+Release date	Tanggal rilis
+Publish date	Tanggal terbit
+Show name	Nama acara
+Create playlist	Buat playlist
+Create folder	Buat folder
+New playlist	Playlist baru
+New folder	Folder baru
+New Folder	Folder Baru
+Rename Folder	Ganti Nama Folder
+My Playlist	Playlist Saya
+My Playlist #{0}	Playlist Saya #{0}
+Create your first playlist	Buat playlist pertamamu
+Create a playlist with songs or episodes	Buat playlist berisi lagu atau episode
+Mixed Playlist	Playlist Mix
+Mix songs with smooth transitions	Gabungkan lagu dengan transisi yang mulus
+Blend	Blend
+Organize your playlists	Atur playlist kamu
+Jam	Jam
+Listen together from anywhere	Dengarkan bersama dari mana saja
+Liked Songs	Lagu yang Disukai
+Your Episodes	Episode Kamu
+Saved episodes	Episode tersimpan
+Local Files	File Lokal
+Pin show	Sematkan acara
+Unpin show	Lepas sematan acara
+Pin playlist	Sematkan playlist
+Unpin playlist	Lepas sematan playlist
+Pin folder	Sematkan folder
+Unpin folder	Lepas sematan folder
+Pin album	Sematkan album
+Unpin album	Lepas sematan album
+Pin artist	Sematkan artis
+Unpin artist	Lepas sematan artis
+Pin author	Sematkan penulis
+Unpin author	Lepas sematan penulis
+Pin audiobook	Sematkan buku audio
+Unpin audiobook	Lepas sematan buku audio
+Pin event	Sematkan event
+Unpin event	Lepas sematan event
+Space	Spasi
+Ctrl+Right	Ctrl+→
+Ctrl+Left	Ctrl+←
+Ctrl+Up	Ctrl+↑
+Ctrl+Down	Ctrl+↓
+Shift+Right	Shift+→
+Shift+Left	Shift+←
+in the world	di dunia
+# Playing
+Play	Putar
+Pause	Jeda
+Previous	Sebelumnya
+Next	Berikutnya
+Skip	Lewati
+Skip back 15 seconds	Mundur 15 detik
+Skip forward 15 seconds	Maju 15 detik
+Mute	Bisukan
+Unmute	Bunyikan
+Volume	Volume
+Change volume	Ubah volume
+Change progress	Ubah posisi
+Change speed	Ubah kecepatan
+Sleep timer	Timer tidur
+End of track	Akhir trek
+End of song	Akhir lagu
+End of episode	Akhir episode
+End of chapter	Akhir bab
+Turn off timer	Matikan timer
+Enable shuffle	Aktifkan acak
+Enable Shuffle	Aktifkan Acak
+Disable Shuffle	Nonaktifkan Acak
+Enable Smart Shuffle	Aktifkan Smart Shuffle
+Disable Smart Shuffle	Nonaktifkan Smart Shuffle
+Enable Shuffle for {0}	Aktifkan Acak untuk {0}
+Disable Shuffle for {0}	Nonaktifkan Acak untuk {0}
+Enable Smart Shuffle for {0}	Aktifkan Smart Shuffle untuk {0}
+Disable Smart Shuffle for {0}	Nonaktifkan Smart Shuffle untuk {0}
+Enable repeat	Aktifkan ulangi
+Enable repeat one	Aktifkan ulangi satu lagu
+Disable repeat	Nonaktifkan ulangi
+Smart Shuffle	Smart Shuffle
+Smart Shuffle recommendation	Rekomendasi Smart Shuffle
+Lyrics	Lirik
+Lyrics preview	Pratinjau lirik
+Show lyrics	Tampilkan lirik
+Show artwork	Tampilkan sampul
+Show artist image	Tampilkan foto artis
+Queue	Antrean
+Open queue	Buka antrean
+Clear queue	Kosongkan antrean
+Clear queue?	Kosongkan antrean?
+Next in queue	Berikutnya di antrean
+Next up	Berikutnya
+Next from: 	Berikutnya dari: 
+Your queue is empty	Antreanmu kosong
+Search for something new	Cari sesuatu yang baru
+Add to your queue	Tambahkan ke antreanmu
+Tap "Add to queue" from a track's menu to see it here	Klik “Tambahkan ke antrean” dari menu trek untuk melihatnya di sini
+Tap 	Klik 
+ from a track's menu to see it here	 dari menu trek untuk melihatnya di sini
+Find something to play	Cari sesuatu untuk diputar
+Nothing playing	Tidak ada yang diputar
+Choose a song, an album or a playlist, and it appears here.	Pilih lagu, album, atau playlist, lalu akan muncul di sini.
+Nothing is playing. Start a song to see its lyrics.	Tidak ada yang diputar. Putar lagu untuk melihat liriknya.
+Nothing here yet	Belum ada apa-apa di sini
+Play something, and Spotify will suggest more like it.	Putar sesuatu, dan Spotify akan menyarankan yang serupa.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify lambat merespons. Bagian ini terisi begitu ada jawaban.
+Your session has ended. Log in again to go on.	Sesimu sudah berakhir. Login lagi untuk melanjutkan.
+Waiting for the password store of your system. Unlock it if it asks you to.	Menunggu penyimpanan sandi di sistemmu. Buka kuncinya kalau diminta.
+Now playing	Sedang diputar
+Playing	Diputar
+Playing on {0}	Diputar di {0}
+Connecting to {0}	Menghubungkan ke {0}
+Currently playing	Sedang diputar
+Now playing view	Tampilan sedang diputar
+Show Now Playing view	Tampilkan Sedang Diputar
+Hide Now Playing view	Sembunyikan Sedang Diputar
+Expand Now Playing view	Luaskan Sedang Diputar
+Minimize Now Playing view	Kecilkan Sedang Diputar
+Enter full screen	Masuk ke layar penuh
+Enter Full screen	Masuk ke layar penuh
+Exit full screen	Keluar dari layar penuh
+Exit fullscreen	Keluar dari layar penuh
+Expand to fullscreen	Luaskan ke layar penuh
+Open in cinema mode	Buka dalam mode bioskop
+Open Miniplayer	Buka Pemutar Mini
+Close Miniplayer	Tutup Pemutar Mini
+Miniplayer settings	Pengaturan Pemutar Mini
+Background color	Warna latar belakang
+Audio quality	Kualitas audio
+Playing quality	Kualitas pemutaran
+Change quality settings	Ubah pengaturan kualitas
+Highest track quality available	Kualitas tertinggi untuk trek ini
+Highest quality this device can play	Kualitas tertinggi yang bisa diputar perangkat ini
+Show Canvas	Tampilkan Canvas
+Hide Canvas	Sembunyikan Canvas
+Switch to audio	Beralih ke audio
+Switch to video	Beralih ke video
+Hide song	Sembunyikan lagu
+Based on {0}	Berdasarkan {0}
+About the artist	Tentang artis
+About the author	Tentang penulis
+About the episode	Tentang episode
+About the podcast	Tentang podcast
+Related tracks	Trek terkait
+Related music videos	Video musik terkait
+Credits	Kredit
+On tour	Sedang tur
+Advertisement	Iklan
+Like advertisement	Sukai iklan
+Dislike advertisement	Tidak suka iklan
+Includes promotional content	Berisi konten promosi
+See what you've listened to	Lihat yang sudah kamu dengarkan
+Your listening history will appear here	Riwayat mendengarkanmu akan muncul di sini
+Can't play the current song.	Lagu saat ini tidak bisa diputar.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Output suara tidak ditemukan, jadi tidak ada yang terdengar. Jalankan PipeWire atau PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Output suara tidak ditemukan, jadi tidak ada yang terdengar. Hubungkan headphone atau speaker.
+The player didn't start, so nothing can be played.	Pemutar tidak berjalan, jadi tidak ada yang bisa diputar.
+Unable to play	Tidak bisa diputar
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify sedang membatasi pemutaran lagu baru. Mencoba lagi dalam {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify sedang membatasi pemutaran lagu baru. Coba lagi dalam {0}.
+# Devices
+Connect	Hubungkan
+Connect to a device	Hubungkan ke perangkat
+Current device	Perangkat saat ini
+Select another device	Pilih perangkat lain
+This computer	Komputer ini
+Wired Connection	Koneksi Kabel
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Logout dari perangkat ini
+No other devices found	Perangkat lain tidak ditemukan
+No devices found on this network	Tidak ada perangkat di jaringan ini
+On other networks	Di jaringan lain
+Don’t see your device?	Perangkatmu tidak terlihat?
+What can I connect to?	Bisa terhubung ke perangkat apa saja?
+Choose how to connect	Pilih cara menghubungkan
+Check your WiFi	Periksa Wi-Fi kamu
+Connect the devices you’re using to the same WiFi.	Hubungkan semua perangkat yang kamu pakai ke Wi-Fi yang sama.
+Play from another device	Putar dari perangkat lain
+It will automatically appear here.	Perangkat itu akan otomatis muncul di sini.
+Restart your speaker	Mulai ulang speaker
+Or follow setup instructions if it’s a new device.	Atau ikuti petunjuk penyiapan kalau perangkatnya baru.
+Get Spotify Premium to listen	Dapatkan Spotify Premium untuk mendengarkan
+Install Spotify to listen	Instal Spotify untuk mendengarkan
+Can’t play this track	Trek ini tidak bisa diputar
+Update this device and the Spotify app	Perbarui perangkat ini dan aplikasi Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	Izinkan “Nyalakan dari Spotify” di pengaturan hemat daya
+This ad will end soon	Iklan ini segera berakhir
+DJ segment will end soon	Segmen DJ segera berakhir
+Waking up...	Membangunkan perangkat...
+Connect to WiFi and wake device	Hubungkan ke Wi-Fi dan bangunkan perangkat
+Not available for your account	Tidak tersedia untuk akunmu
+No longer works with Spotify	Tidak lagi mendukung Spotify
+Try restarting this device	Coba mulai ulang perangkat ini
+Sorry, we can’t connect to this device	Maaf, tidak bisa terhubung ke perangkat ini
+This device is restricted, please try again later.	Perangkat ini dibatasi, coba lagi nanti.
+Not available while connected to this device	Tidak tersedia saat terhubung ke perangkat ini
+Continue on this computer	Lanjutkan di komputer ini
+# Menus
+Add to playlist	Tambahkan ke playlist
+Add to other playlist	Tambahkan ke playlist lain
+Add to queue	Tambahkan ke antrean
+Remove from queue	Hapus dari antrean
+Add to Liked Songs	Tambahkan ke Lagu yang Disukai
+Remove from Liked Songs	Hapus dari Lagu yang Disukai
+Remove from your Liked Songs	Hapus dari Lagu yang Disukai
+Save to your Liked Songs	Simpan ke Lagu yang Disukai
+Add to Your Episodes	Tambahkan ke Episode Kamu
+Save to Your Episodes	Simpan ke Episode Kamu
+Remove from Your Episodes	Hapus dari Episode Kamu
+Add to Your Library	Tambahkan ke Koleksi Kamu
+Save to Your Library	Simpan ke Koleksi Kamu
+Remove from Your Library	Hapus dari Koleksi Kamu
+Save on Spotify	Simpan di Spotify
+Remove from this playlist	Hapus dari playlist ini
+Remove from profile	Hapus dari profil
+Remove from folders	Keluarkan dari folder
+Remove suggestion	Hapus saran
+Move to folder	Pindahkan ke folder
+Add to folder	Tambahkan ke folder
+Find a folder	Cari folder
+Find a playlist	Cari playlist
+Follow	Ikuti
+Unfollow	Berhenti mengikuti
+Following	Mengikuti
+Block	Blokir
+Unblock	Buka blokir
+Unhide	Tampilkan lagi
+Hide in this playlist	Sembunyikan di playlist ini
+Hide in this album	Sembunyikan di album ini
+Go to artist	Buka artis
+Go to album	Buka album
+Go to song radio	Buka radio lagu
+Go to artist radio	Buka radio artis
+View credits	Lihat kredit
+See Episode Description	Lihat Deskripsi Episode
+Add contribution note	Tambahkan catatan kontribusi
+Mark as finished	Tandai sudah selesai
+Mark as not started	Tandai belum dimulai
+Include in your taste profile	Sertakan di profil selera
+Exclude from your taste profile	Kecualikan dari profil selera
+Don't play this artist	Jangan putar artis ini
+Allow to play this artist	Izinkan memutar artis ini
+Rate show	Beri rating acara
+Rate this audiobook	Beri rating buku audio ini
+Invite collaborators	Undang kolaborator
+Invite collaborators to {0}	Undang kolaborator ke {0}
+Show their activity	Tampilkan aktivitasnya
+Hide their activity	Sembunyikan aktivitasnya
+Turn on mix	Aktifkan mix
+Turn off mix	Nonaktifkan mix
+Make public	Jadikan publik
+Make private	Jadikan pribadi
+Edit details	Edit detail
+Edit profile	Edit profil
+Copy link	Salin link
+Copy Link	Salin Link
+Copy link to Song	Salin link Lagu
+Copy link to Episode	Salin link Episode
+Copy link to Album	Salin link Album
+Copy link to artist	Salin link artis
+Copy link to playlist	Salin link playlist
+Copy link to Podcast	Salin link Podcast
+Copy link to Audiobook	Salin link Buku Audio
+Copy link to author	Salin link penulis
+Copy link to profile	Salin link profil
+Copy Spotify URI	Salin URI Spotify
+Embed track	Embed trek
+Embed album	Embed album
+Embed artist	Embed artis
+Embed playlist	Embed playlist
+Embed episode	Embed episode
+Embed show	Embed acara
+Embed audiobook	Embed buku audio
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Jika disetel ke 100%, lebar pemutar otomatis menyesuaikan tata letak seluler dan desktop.
+Start at	Mulai dari
+Show code	Tampilkan kode
+Preview	Pratinjau
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Dengan meng-embed pemutar Spotify di situsmu, kamu menyetujui {0} dan {1}
+Spotify's Developer Terms	Ketentuan Developer Spotify
+Spotify Platform Rules	Aturan Platform Spotify
+# Messages
+Added to {0}	Ditambahkan ke {0}
+Added to Playlist	Ditambahkan ke Playlist
+Added to Your Library	Ditambahkan ke Koleksi Kamu
+Added to queue	Ditambahkan ke antrean
+Removed from Your Episodes	Dihapus dari Episode Kamu
+Removed from Liked Songs	Dihapus dari Lagu yang Disukai
+Removed from Your Library	Dihapus dari Koleksi Kamu
+You have blocked this account.	Kamu telah memblokir akun ini.
+You have unblocked this account.	Kamu telah membuka blokir akun ini.
+Added Smart Shuffle recommendations to Queue.	Rekomendasi Smart Shuffle ditambahkan ke Antrean.
+Removed Smart Shuffle recommendations.	Rekomendasi Smart Shuffle dihapus.
+Hidden in {0}.	Disembunyikan di {0}.
+The selected songs are still loading. Try again in a moment.	Lagu yang dipilih masih dimuat. Coba lagi sebentar lagi.
+Hidden from {0}	Disembunyikan dari {0}
+Removed. We won't recommend this song in this playlist.	Dihapus. Kami tidak akan merekomendasikan lagu ini di playlist ini.
+Ok, we won’t play music from this artist again.	Oke, kami tidak akan memutar musik dari artis ini lagi.
+You asked us not to play this artist.	Kamu meminta agar artis ini tidak diputar.
+OK, your sleep timer is set.	Oke, timer tidurmu sudah disetel.
+Link copied to clipboard	Link disalin ke clipboard
+URI copied to clipboard	URI disalin ke clipboard
+Playlist has been made public.	Playlist dijadikan publik.
+Playlist has been made private.	Playlist dijadikan pribadi.
+This Mix is set to Custom order.	Mix ini disetel ke Urutan kustom.
+Playlist has been mixed and reordered for smooth transitions	Playlist sudah di-mix dan diurutkan ulang agar transisinya mulus
+Mix turned off for you	Mix dinonaktifkan untukmu
+Heads up, transitions won't play on this device.	Perlu diketahui, transisi tidak akan diputar di perangkat ini.
+Video can’t be enabled when playlist is Mixed	Video tidak bisa diaktifkan saat playlist di-mix
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Episode, buku audio, dan beberapa trek di Spotify tidak bisa di-mix. Coba ganti dengan yang lain.
+We're having trouble playing this transition. Please check your connection and try again.	Transisi ini tidak bisa diputar. Periksa koneksimu, lalu coba lagi.
+We're having trouble saving this transition. Please check your connection and try again.	Transisi ini tidak bisa disimpan. Periksa koneksimu, lalu coba lagi.
+{0} was made, but not all songs could be added.	{0} sudah dibuat, tetapi tidak semua lagu bisa ditambahkan.
+Couldn't duplicate this mix. Please try again.	Mix ini tidak bisa diduplikat. Coba lagi.
+# Jam
+Start a Jam	Mulai Jam
+Guest	Tamu
+Host	Host
+Join	Gabung
+Join Jam	Gabung ke Jam
+Invite	Undang
+End	Akhiri
+{0}’s Jam	Jam {0}
+Join {0}’s Jam	Gabung ke Jam {0}
+In this Jam	Di Jam ini
+Listen with friends anywhere	Dengarkan bersama teman di mana saja
+Listen and add songs together in real time, from anywhere.	Dengarkan dan tambahkan lagu bersama secara langsung, dari mana saja.
+Invite others to your Jam, and listen together from anywhere.	Undang orang lain ke Jam kamu, dan dengarkan bersama dari mana saja.
+Remove {0} from this Jam	Keluarkan {0} dari Jam ini
+Remove all guests	Keluarkan semua tamu
+Are you sure you want to remove {0} from the Jam?	Yakin ingin mengeluarkan {0} dari Jam?
+People in the Jam can see your username and profile picture.	Orang di Jam bisa melihat nama pengguna dan foto profilmu.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Orang di Jam akan melihat nama pengguna, foto profil, dan saran lagu berdasarkan profil seleramu.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Selama di Jam, kamu bisa memutar trek tertentu, menambahkan ke Antrean, dan mengubah urutan lagu.
+You're now sharing control of {0}'s Jam	Kamu sekarang ikut mengontrol Jam {0}
+End Jam	Akhiri Jam
+Leave Jam	Keluar dari Jam
+You'll no longer be listening together.	Kalian tidak akan mendengarkan bersama lagi.
+You'll no longer be listening together, and your Queue will be cleared.	Kalian tidak akan mendengarkan bersama lagi, dan Antreanmu akan dikosongkan.
+You're no longer listening together, and the Queue has been cleared.	Kalian tidak lagi mendengarkan bersama, dan Antrean sudah dikosongkan.
+Are you sure you want to end the Jam for everyone?	Yakin ingin mengakhiri Jam untuk semua orang?
+Are you sure you want to leave the Jam?	Yakin ingin keluar dari Jam?
+The host has ended the Jam	Host mengakhiri Jam
+This Jam is full	Jam ini penuh
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Jumlah pendengar di Jam ini sudah maksimal. Coba gabung nanti, atau mulai Jam sendiri.
+Wait a moment and try again.	Tunggu sebentar, lalu coba lagi.
+Play from {0}’s speaker	Putar dari speaker {0}
+Take over this speaker	Ambil alih speaker ini
+Choose if you're joining remotely	Pilih ini kalau kamu bergabung dari jauh
+Choose if you're joining in person	Pilih ini kalau kamu bergabung di tempat
+Auto-invite people nearby to a Jam	Undang otomatis orang di sekitar ke Jam
+Let others change what's playing	Izinkan orang lain mengubah yang diputar
+Let others change the volume	Izinkan orang lain mengubah volume
+You can start a Jam anytime by using the right-click menu.	Kamu bisa memulai Jam kapan saja lewat menu klik kanan.
+Only the host can do this. You can right click on a track to add it to the queue.	Hanya host yang bisa melakukan ini. Kamu bisa mengeklik kanan trek untuk menambahkannya ke antrean.
+You’ve left the Jam.	Kamu sudah keluar dari Jam.
+{0} ended the Jam	{0} mengakhiri Jam
+Someone joined the Jam	Seseorang bergabung ke Jam
+{0} joined your Jam	{0} bergabung ke Jam kamu
+{0} others joined your Jam	{0} orang lain bergabung ke Jam kamu
+Someone left the Jam	Seseorang keluar dari Jam
+{0} left the Jam	{0} keluar dari Jam
+{0} + {1} left the Jam	{0} + {1} keluar dari Jam
+{0} + {1} others left your Jam	{0} + {1} orang lain keluar dari Jam kamu
+Everyone can now control what's playing and add to the Queue.	Sekarang semua orang bisa mengontrol yang diputar dan menambahkan ke Antrean.
+Only you can control what's playing now. Guests can still add to the Queue.	Sekarang hanya kamu yang bisa mengontrol yang diputar. Tamu tetap bisa menambahkan ke Antrean.
+You can now control what's playing and add to the Queue.	Sekarang kamu bisa mengontrol yang diputar dan menambahkan ke Antrean.
+Only the host can control what's playing now. You can still add to the Queue.	Sekarang hanya host yang bisa mengontrol yang diputar. Kamu tetap bisa menambahkan ke Antrean.
+Everyone on this speaker can now change its volume.	Sekarang semua orang di speaker ini bisa mengubah volumenya.
+Only you can change the speaker volume for this session.	Hanya kamu yang bisa mengubah volume speaker untuk sesi ini.
+Only the host can change the speaker volume.	Hanya host yang bisa mengubah volume speaker.
+# Questions and forms
+Delete from Your Library?	Hapus dari Koleksi Kamu?
+This will delete {0} from Your Library.	{0} akan dihapus dari Koleksi Kamu.
+Do you really want to delete this folder and all playlists inside?	Yakin ingin menghapus folder ini beserta semua playlist di dalamnya?
+Remove from Your Library?	Hapus dari Koleksi Kamu?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Playlist ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Album ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Artis ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Acara ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Penulis ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Buku audio ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Ini akan dihapus dari Koleksi Kamu, tetapi kamu masih bisa mencarinya di Spotify.
+Clear cache	Hapus cache
+Clear cache?	Hapus cache?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Lagu dan gambar yang disimpan gravify di perangkat ini akan dihapus. Semuanya dimuat lagi saat kamu membutuhkannya.
+Block {0}?	Blokir {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} tidak akan bisa lagi melihat profilmu, mengikutimu, atau melihat aktivitas mendengarkanmu.
+This contains explicit content	Ini berisi konten eksplisit
+To play it, go to Settings and allow explicit content.	Untuk memutarnya, buka Pengaturan dan izinkan konten eksplisit.
+This episode is for subscribers only	Episode ini khusus untuk pelanggan
+Go to Settings	Buka Pengaturan
+Go to settings	Buka pengaturan
+Make '{0}' private?	Jadikan “{0}” pribadi?
+Only you and people you invite will be able to view your playlist.	Hanya kamu dan orang yang kamu undang yang bisa melihat playlist kamu.
+Folder name is required	Nama folder wajib diisi
+Folder name can't be longer than 100 characters.	Nama folder tidak boleh lebih dari 100 karakter.
+HTML isn't supported in playlist description.	HTML tidak didukung di deskripsi playlist.
+Playlist name is required.	Nama playlist wajib diisi.
+Playlist name can't be longer than 100 characters.	Nama playlist tidak boleh lebih dari 100 karakter.
+Description can't be longer than 300 characters.	Deskripsi tidak boleh lebih dari 300 karakter.
+Line breaks aren't supported in the description.	Baris baru tidak didukung di deskripsi.
+Image too large. Please select an image below 10MB.	Gambar terlalu besar. Pilih gambar di bawah 10MB.
+Image too small. Images must be at least 300x300.	Gambar terlalu kecil. Ukuran gambar minimal 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Gambar terlalu besar. Ukurannya harus di bawah 10000 x 10000 piksel.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	File yang kamu pilih tidak didukung. Pilih file JPG atau PNG.
+Failed to upload image. Please try again.	Gagal mengupload gambar. Coba lagi.
+Press save to keep changes you've made.	Tekan simpan untuk menyimpan perubahanmu.
+No internet connection found. Changes to description and image will not be saved.	Tidak ada koneksi internet. Perubahan deskripsi dan gambar tidak akan disimpan.
+Add a name	Tambahkan nama
+Add an optional description	Tambahkan deskripsi (opsional)
+Description	Deskripsi
+Choose photo	Pilih foto
+Change photo	Ubah foto
+Remove photo	Hapus foto
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Dengan melanjutkan, kamu setuju memberi Spotify akses ke gambar yang kamu upload. Pastikan kamu berhak mengupload gambar tersebut.
+Profile details	Detail profil
+Add a display name	Tambahkan nama tampilan
+Display name is required.	Nama tampilan wajib diisi.
+Failed to save profile changes. Please try again.	Gagal menyimpan perubahan profil. Coba lagi.
+Discard changes?	Buang perubahan?
+Discard	Buang
+Keep editing	Lanjut mengedit
+Keyboard Shortcuts	Pintasan Keyboard
+Sources	Sumber
+Report error	Laporkan masalah
+# Mixing
+Mix	Mix
+Turn on mixing	Aktifkan mix
+Turn off mixing	Nonaktifkan mix
+Turn on Mix	Aktifkan Mix
+Duplicate Mix	Duplikat Mix
+Shuffle anyway	Tetap acak
+Turn off shuffle	Matikan acak
+Mixing this playlist will change the track order and turn off video	Mix pada playlist ini akan mengubah urutan trek dan mematikan video
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Playlist ini akan beralih ke urutan trek kustom dan video tidak diputar selama Mix aktif
+Mixing this playlist will turn off video	Mix pada playlist ini akan mematikan video
+This playlist won’t play videos while Mix is on	Playlist ini tidak memutar video selama Mix aktif
+Mixing will change your current sort order	Mix akan mengubah urutanmu saat ini
+If you continue and mix this playlist, your sort order will be changed to custom order.	Kalau kamu melanjutkan dan mengaktifkan mix di playlist ini, urutannya akan berubah ke urutan kustom.
+Disconnect from {0} if you would like to edit this transition.	Putuskan koneksi dari {0} kalau kamu ingin mengedit transisi ini.
+You can't edit the transitions in this playlist	Kamu tidak bisa mengedit transisi di playlist ini
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Duplikat Mix ini atau klik Mix di playlist milikmu untuk bereksperimen dengan transisi
+Editing transitions is coming to desktop soon	Pengeditan transisi segera hadir di desktop
+To make changes, you can use the Spotify mobile app.	Untuk membuat perubahan, gunakan aplikasi seluler Spotify.
+Only the playlist creator can edit transitions	Hanya pembuat playlist yang bisa mengedit transisi
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Gunakan aplikasi seluler dan ketuk Mix di playlist milikmu untuk mencoba transisi.
+Mixed playlists sound better in order	Playlist mix lebih enak didengar sesuai urutan
+Some transitions may not play while in Shuffle.	Beberapa transisi mungkin tidak diputar saat Acak aktif.
+If you turn Mix off now, you'll lose your changes.	Kalau kamu mematikan Mix sekarang, perubahanmu akan hilang.
+If you go back now, you'll lose your changes.	Kalau kamu kembali sekarang, perubahanmu akan hilang.
+Select a transition to edit.	Pilih transisi untuk diedit.
+Edit transition	Edit transisi
+Play transition	Putar transisi
+No transition	Tanpa transisi
+Wave	Ombak
+Melt	Leleh
+Fade	Pudar
+Rise	Naik
+Slam	Hantam
+Dissolve	Larut
+Surge	Gelora
+Afterglow	Senja
+Bass Swap Filter Out	Tukar Bass, Filter Keluar
+Bass Swap Echo	Tukar Bass, Echo
+Bass And Mid Swap	Tukar Bass dan Mid
+Filter Fade Out	Filter Fade Out
+Filter Fade In	Filter Fade In
+Filter Fade In Out	Filter Fade In Out
+Reverb Cut	Potong dengan Reverb
+Riser Cut	Potong dengan Riser
+Reverb Riser Cut	Potong dengan Reverb Riser
+Echo Cut	Potong dengan Echo
+Bass Swap At End	Tukar Bass di Akhir
+Bass Swap Low Pass Filter Out	Tukar Bass, Low Pass Filter Keluar
+Low Pass Filter Fade In Out	Low Pass Filter Fade In Out
+Previous transition	Transisi sebelumnya
+Next transition	Transisi berikutnya
+Outgoing	Keluar
+Incoming	Masuk
+Outgoing track position	Posisi trek keluar
+Incoming track position	Posisi trek masuk
+Beatmatching	Penyelarasan ketukan
+Beatmatch unavailable	Penyelarasan ketukan tidak tersedia
+Length	Panjang
+{0} bar	{0} birama
+{0} bars	{0} birama
+Ingredients	Bahan
+EQ	EQ
+Effects	Efek
+Looping	Looping
+Customise	Sesuaikan
+Vol out	Vol keluar
+Vol in	Vol masuk
+Filter out	Filter keluar
+Filter in	Filter masuk
+EQ out	EQ keluar
+EQ in	EQ masuk
+Center cut	Potong di tengah
+Slow in fast out	Masuk pelan, keluar cepat
+Fast in slow out	Masuk cepat, keluar pelan
+Fade in fade out	Fade in, fade out
+Smooth crossfade	Crossfade halus
+Overlap	Tumpang tindih
+Switcheroo	Tukar tempat
+Fade in cut out	Fade in, langsung putus
+Cut in fade out	Langsung masuk, fade out
+Fade in fast out	Fade in, keluar cepat
+3-band fade	Fade 3 band
+Bass fade in	Bass fade in
+Bass crossfade	Crossfade bass
+Center bass swap	Tukar bass di tengah
+Bass and mid swap	Tukar bass dan mid
+Mid swap	Tukar mid
+Hi swap	Tukar high
+End bass swap	Tukar bass di akhir
+Start bass swap	Tukar bass di awal
+Quick bass cut	Potong bass singkat
+Long bass cut	Potong bass panjang
+Start fade out	Fade out di awal
+Bass fade out	Bass fade out
+Echo	Echo
+Reverb	Reverb
+Riser	Riser
+Reverb Riser	Reverb Riser
+High pass filter in	High pass filter masuk
+High pass filter out	High pass filter keluar
+High pass filter in high pass filter out	High pass filter masuk, high pass filter keluar
+Echo At End	Echo di Akhir
+Low pass filter in	Low pass filter masuk
+Low pass filter out	Low pass filter keluar
+Low pass filter in low pass filter out	Low pass filter masuk, low pass filter keluar
+High pass filter in low pass filter out	High pass filter masuk, low pass filter keluar
+Low pass filter in high pass filter out	Low pass filter masuk, high pass filter keluar
+High-pass filter half out	High pass filter setengah keluar
+Noise out end	Noise keluar di akhir
+Reverb out center	Reverb keluar di tengah
+Reverb cut end	Reverb putus di akhir
+Reverb out end	Reverb keluar di akhir
+Echo ½ cut end	Echo ½ putus di akhir
+Echo ½ out end	Echo ½ keluar di akhir
+Echo ¾ cut end	Echo ¾ putus di akhir
+Echo ¾ out end	Echo ¾ keluar di akhir
+Delay ½ cut end	Delay ½ putus di akhir
+Delay ¾ cut end	Delay ¾ putus di akhir
+Echo 1 cut end	Echo 1 putus di akhir
+Echo 1 out end	Echo 1 keluar di akhir
+1 beat loop	Loop 1 ketukan
+2 beat loop	Loop 2 ketukan
+4 beat loop	Loop 4 ketukan
+8 beat loop	Loop 8 ketukan
+16 beat loop	Loop 16 ketukan
+Loop halving	Loop makin pendek
+Sine	Sinus
+Triangle	Segitiga
+Ramp up	Naik bertahap
+Ramp down	Turun bertahap
+Square	Kotak
+BPM	BPM
+Waveform	Bentuk gelombang
+Key	Nada dasar
+Camelot key	Nada dasar Camelot
+Standard key notation	Notasi nada dasar standar
+# Pages
+Popular	Populer
+Popular releases	Rilisan populer
+Singles and EPs	Single dan EP
+Compilations	Kompilasi
+Discography	Diskografi
+See discography	Lihat diskografi
+Latest Release	Rilisan Terbaru
+Latest releases	Rilisan terbaru
+Latest episodes	Episode terbaru
+Filter in latest episodes	Filter di episode terbaru
+Artist pick	Pilihan artis
+Artist Playlists	Playlist Artis
+Artist badges	Lencana artis
+Artist details	Detail artis
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Artis ini sudah punya basis penggemar aktif sehingga layak ditinjau, dan memenuhi kriteria keaslian profil dari Spotify. {0}
+Monthly Listeners	Pendengar Bulanan
+Verified Artist	Artis Terverifikasi
+Verified by Spotify	Diverifikasi oleh Spotify
+On Tour	Sedang Tur
+Merch	Merchandise
+Posted By {0}	Diposting oleh {0}
+You Liked	Kamu Sukai
+Liked Songs by {0}	Lagu {0} yang Disukai
+Liked releases	Rilisan yang disukai
+Liked releases by {0}	Rilisan {0} yang disukai
+Fans also like	Penggemar juga menyukai
+Featuring {0}	Menampilkan {0}
+Appears on	Muncul di
+Discovered on	Ditemukan di
+Watch more from {0}	Tonton lainnya dari {0}
+More by {0}	Lainnya dari {0}
+Upcoming Album	Album Mendatang
+Upcoming Single	Single Mendatang
+Upcoming EP	EP Mendatang
+Release countdown	Hitung mundur rilis
+Releases on {0}	Dirilis {0}
+Go to audiobook	Buka buku audio
+Pre-save	Pre-save
+Pre-saved	Sudah di-pre-save
+Tracklist preview	Pratinjau daftar trek
+Listen now	Dengarkan sekarang
+View all upcoming concerts ({0})	Lihat semua konser mendatang ({0})
+Concerts near {0}	Konser di dekat {0}
+Other concerts	Konser lain
+Change location	Ubah lokasi
+Share concert list	Bagikan daftar konser
+No upcoming events.	Tidak ada event mendatang.
+No upcoming events near this location.	Tidak ada event mendatang di dekat lokasi ini.
+Browse all events	Jelajahi semua event
+Find more concerts near you	Temukan lebih banyak konser di dekatmu
+Find nearby concerts	Temukan konser terdekat
+View event	Lihat event
+We couldn't find the concert you're looking for.	Konser yang kamu cari tidak ditemukan.
+Narrated By {0}	Dinarasikan oleh {0}
+About	Tentang
+Save episodes to this playlist by tapping the plus icon.	Simpan episode ke playlist ini dengan mengeklik ikon plus.
+Find podcasts	Cari podcast
+Listen to local files	Dengarkan file lokal
+Add a source or turn off local files in Settings.	Tambahkan sumber atau nonaktifkan file lokal di Pengaturan.
+Episode Description	Deskripsi Episode
+Transcript	Transkrip
+Transcript provided by the creator.	Transkrip disediakan oleh kreator.
+This transcript was generated automatically. Its accuracy may vary.	Transkrip ini dibuat otomatis. Keakuratannya bisa bervariasi.
+See all episodes	Lihat semua episode
+You're all caught up	Kamu sudah melihat semuanya
+There are no more new releases from artists you follow.	Tidak ada lagi rilisan baru dari artis yang kamu ikuti.
+There are no more new releases from creators you follow.	Tidak ada lagi rilisan baru dari kreator yang kamu ikuti.
+New episode	Episode baru
+Songs you like will appear here	Lagu yang kamu sukai akan muncul di sini
+Save songs by tapping the heart icon.	Simpan lagu dengan mengeklik ikon hati.
+Find songs	Cari lagu
+Couldn't load the lyrics for this song. Try again later.	Lirik lagu ini tidak bisa dimuat. Coba lagi nanti.
+Looks like we don't have the lyrics for this song.	Sepertinya kami belum punya lirik lagu ini.
+These lyrics aren't synced to the song yet.	Lirik ini belum disinkronkan dengan lagunya.
+Lyrics provided by {0}	Lirik disediakan oleh {0}
+Sync	Sinkronkan
+Explore {0}	Jelajahi {0}
+Your Updates	Kabar Terbaru
+Public Playlist	Playlist Publik
+Private Playlist	Playlist Pribadi
+Public Playlists	Playlist Publik
+It's pretty quiet here	Masih sepi di sini
+Name & details	Nama & detail
+Find more	Cari lainnya
+Let's find something for your playlist	Yuk, cari sesuatu untuk playlist kamu
+Search for songs or episodes	Cari lagu atau episode
+Recommended	Direkomendasikan
+Based on your listening	Berdasarkan yang kamu dengarkan
+Based on what's in this playlist	Berdasarkan isi playlist ini
+Followers	Pengikut
+(Follows you)	(Mengikuti kamu)
+No recent activity.	Tidak ada aktivitas terbaru.
+Only visible to you	Hanya terlihat olehmu
+Top artists this month	Artis teratas bulan ini
+Top tracks this month	Trek teratas bulan ini
+Newest to Oldest	Terbaru ke Terlama
+Oldest to Newest	Terlama ke Terbaru
+All Episodes	Semua Episode
+In Progress	Sedang Berjalan
+In progress	Sedang berjalan
+Unplayed	Belum diputar
+Played	Sudah diputar
+No ratings	Belum ada rating
+Sample	Cuplikan
+Trailer	Trailer
+You haven't followed any podcasts yet.	Kamu belum mengikuti podcast apa pun.
+Follow your favorites to stay up to date.	Ikuti favoritmu agar tidak ketinggalan.
+No episodes available	Tidak ada episode
+Try adjusting your filters or follow more podcasts.	Coba sesuaikan filter atau ikuti lebih banyak podcast.
+Browse podcasts	Jelajahi podcast
+Collapse {0}	Ciutkan {0}
+Expand {0}	Luaskan {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Mencari yang terbaru dari kreator yang kamu ikuti? Lihat feed Musik atau Podcast di Beranda
+The latest releases from artists, podcasts, and shows you follow.	Rilisan terbaru dari artis, podcast, dan acara yang kamu ikuti.
+We don't have any updates for you yet	Belum ada kabar terbaru untukmu
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Kalau ada kabar, kami akan menampilkannya di sini. Ikuti artis dan podcast favoritmu agar tidak ketinggalan.
+Nothing new in music	Belum ada yang baru di musik
+Follow your favorite artists and we'll keep you updated on them.	Ikuti artis favoritmu, dan kami akan terus mengabarimu.
+Nothing new in podcasts	Belum ada yang baru di podcast
+Follow your favorite podcasts and we'll keep you updated on them.	Ikuti podcast favoritmu, dan kami akan terus mengabarimu.
+Let friends and followers on Spotify see what you're listening to.	Izinkan teman dan pengikut di Spotify melihat apa yang kamu dengarkan.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Buka Pengaturan > Visibilitas mendengarkan, lalu aktifkan Aktivitas mendengarkan. Kamu bisa menonaktifkannya kapan saja.
+Watch this space for news on your followers, playlists, events and more.	Kabar tentang pengikut, playlist, event, dan lainnya akan muncul di sini.
+# Signing in
+Log in to gravify	Login ke gravify
+Use your Spotify account to continue.	Gunakan akun Spotify kamu untuk melanjutkan.
+Continue to Spotify	Lanjutkan ke Spotify
+Check your code	Periksa kodemu
+Opening your browser…	Membuka browser…
+Open browser again	Buka browser lagi
+Make sure this code matches the one in your browser before you approve.	Pastikan kode ini sama dengan yang ada di browser sebelum kamu menyetujuinya.
+This code expired. Try again to get a new one.	Kode ini sudah kedaluwarsa. Coba lagi untuk mendapatkan yang baru.
+You declined the login in your browser.	Kamu menolak login di browser.
+We couldn’t log you in. Please try again.	Login gagal. Coba lagi.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Keychain tidak tersedia, jadi gravify tidak bisa menyimpan sesimu dengan aman. Buka kunci Keychain, lalu coba lagi.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Keyring sistem (Secret Service) tidak tersedia, jadi gravify tidak bisa menyimpan sesimu dengan aman. Jalankan atau buka kunci layanan keyring, lalu coba lagi.
+# Extensions
+Extensions	Ekstensi
+New extension	Ekstensi baru
+No extensions installed	Belum ada ekstensi terinstal
+Install an extension from a folder or create your own.	Instal ekstensi dari folder atau buat sendiri.
+Open folder	Buka folder
+Read your playback and queue	Membaca pemutaran dan antreanmu
+Control playback, volume and queue	Mengontrol pemutaran, volume, dan antrean
+Add menu items and read items you select	Menambahkan item menu dan membaca item yang kamu pilih
+Show notifications	Menampilkan notifikasi
+Add commands, buttons and shortcuts	Menambahkan perintah, tombol, dan pintasan
+Display pages and receive your input	Menampilkan halaman dan menerima inputmu
+Change interface colors	Mengubah warna antarmuka
+Store data on this computer	Menyimpan data di komputer ini
+No permissions requested.	Tidak meminta izin apa pun.
+Only allow extensions you trust.	Izinkan hanya ekstensi yang kamu percayai.
+Allow this extension?	Izinkan ekstensi ini?
+Folder, manifest.json or main script	Folder, manifest.json, atau skrip utama
+Paste a local path	Tempel jalur lokal
+gravify runs the files in this folder and reloads changes.	gravify menjalankan file di folder ini dan memuat ulang setiap perubahan.
+Install an extension	Instal ekstensi
+Remove extension?	Hapus ekstensi?
+This stops the extension and keeps its source files.	Ekstensi akan dihentikan, tetapi file sumbernya tetap ada.
+This extension is disabled or unavailable.	Ekstensi ini dinonaktifkan atau tidak tersedia.
+The extension service stopped.	Layanan ekstensi berhenti.
+Granted permissions · {0}	Izin yang diberikan · {0}
+Send and receive data over HTTPS with {0}	Mengirim dan menerima data lewat HTTPS dengan {0}
+The extension folder, manifest or script is invalid.	Folder, manifes, atau skrip ekstensi tidak valid.
+Couldn't save the extension settings.	Pengaturan ekstensi tidak bisa disimpan.
+Some playback commands were ignored because the extension sent too many.	Beberapa perintah pemutaran diabaikan karena ekstensi mengirim terlalu banyak.
+Remove an extension before installing another.	Hapus satu ekstensi sebelum menginstal yang lain.
+An extension with this ID is already installed.	Ekstensi dengan ID ini sudah terinstal.
+Couldn't watch the extension folder.	Folder ekstensi tidak bisa dipantau.
+Couldn't open the folder.	Folder tidak bisa dibuka.
+The extension isn't responding.	Ekstensi tidak merespons.
+Stopped because the extension took too long.	Dihentikan karena ekstensi berjalan terlalu lama.
+Stopped because the extension sent too many messages.	Dihentikan karena ekstensi mengirim terlalu banyak pesan.
+Stopped because the extension used too much memory.	Dihentikan karena ekstensi memakai terlalu banyak memori.
+New permissions required.	Perlu izin baru.
+Stopped because the script couldn't load.	Dihentikan karena skrip tidak bisa dimuat.
+Stopped because the extension crashed.	Dihentikan karena ekstensi mengalami crash.
+An extension action failed.	Tindakan ekstensi gagal.
+Couldn't reach the extension service. Try again.	Layanan ekstensi tidak bisa dihubungi. Coba lagi.
+# About, updates, native windows
+About gravify	Tentang gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Lisensinya punya pengecualian untuk satu modul, lihat lisensi pihak ketiga.
+Version {0}	Versi {0}
+Copy version	Salin versi
+Press {0} {1} or {2} to toggle this modal.	Tekan {0} {1} atau {2} untuk membuka atau menutup jendela ini.
+gravify is not affiliated with or endorsed by Spotify.	gravify tidak berafiliasi dengan Spotify dan tidak didukung olehnya.
+An update is ready.	Pembaruan sudah siap.
+A newer version is available.	Versi yang lebih baru tersedia.
+Restart to install update	Mulai ulang untuk menginstal pembaruan
+Update gravify now	Perbarui gravify sekarang
+Third-party licenses	Lisensi pihak ketiga
+Support on Patreon	Dukung di Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	File ini tidak bisa dipakai sebagai ikon. Pilih file PNG atau ICO.
+Choose a folder	Pilih folder
+Choose an icon	Pilih ikon
+Choose a picture	Pilih gambar
+Icons and PNG files	Ikon dan file PNG
+Image files	File gambar
+All files	Semua file
+Hardware Acceleration	Akselerasi Hardware
+&Minimize to Tray	&Minimalkan ke Baki Sistem
+&Show gravify	&Tampilkan gravify
+&Open Miniplayer	&Buka Pemutar Mini
+Disable &Hardware Acceleration and Restart	Nonaktifkan Akselerasi &Hardware dan Mulai Ulang
+Enable &Hardware Acceleration and Restart	Aktifkan Akselerasi &Hardware dan Mulai Ulang
+&Reload	Muat &Ulang
+Reset &App Data and Restart	Reset &Data Aplikasi dan Mulai Ulang
+&Troubleshooting	&Pemecahan Masalah
+E&xit	&Keluar
+# The menu of the window
+File	File
+View	Tampilan
+Playback	Pemutaran
+Help	Bantuan
+New Playlist	Playlist Baru
+New Playlist Folder	Folder Playlist Baru
+Private Session	Sesi Pribadi
+Private session	Sesi pribadi
+Offline Mode	Mode Offline
+Log Out	Logout
+Log out	Logout
+Exit	Keluar
+Cut	Potong
+Paste	Tempel
+Select All	Pilih Semua
+Select all	Pilih semua
+Preferences...	Preferensi...
+Preferences	Preferensi
+Zoom In	Perbesar
+Zoom Out	Perkecil
+Reset Zoom	Reset Zoom
+Seek Forward	Maju
+Seek Backward	Mundur
+Volume Up	Naikkan Volume
+Volume Down	Turunkan Volume
+Shuffle	Acak
+Repeat	Ulangi
+Spotify Help	Bantuan Spotify
+Spotify Community	Komunitas Spotify
+Your Account	Akun Kamu
+Third-party Software	Software Pihak Ketiga
+Troubleshooting	Pemecahan Masalah
+Report Issue...	Laporkan Masalah...
+Disable Hardware Acceleration and Restart	Nonaktifkan Akselerasi Hardware dan Mulai Ulang
+Enable Hardware Acceleration and Restart	Aktifkan Akselerasi Hardware dan Mulai Ulang
+Reset App Data and Restart	Reset Data Aplikasi dan Mulai Ulang
+Account	Akun
+Support	Dukungan
+# Keyboard shortcuts
+Basic	Dasar
+Navigation	Navigasi
+Layout	Tata letak
+Create new playlist	Buat playlist baru
+Create new folder	Buat folder baru
+Open context menu	Buka menu konteks
+Open Quick Search	Buka Pencarian Cepat
+Play / Pause	Putar / Jeda
+Like	Suka
+Skip to next	Lewati ke berikutnya
+Skip to previous	Lewati ke sebelumnya
+Seek backward	Mundur
+Seek forward	Maju
+Raise volume	Naikkan volume
+Lower volume	Turunkan volume
+Decrease playback speed	Kurangi kecepatan putar
+Increase playback speed	Tambah kecepatan putar
+Back in history	Mundur di riwayat
+Forward in history	Maju di riwayat
+Liked songs	Lagu yang disukai
+Made for you	Dibuat untukmu
+New releases	Rilisan baru
+Charts	Tangga lagu
+Your playlists	Playlist kamu
+Your podcasts	Podcast kamu
+Your artists	Artis kamu
+Your albums	Album kamu
+Your audiobooks	Buku audio kamu
+Your authors	Penulis kamu
+Events	Event
+Toggle left sidebar	Tampilkan / sembunyikan bilah sisi kiri
+Decrease left sidebar width	Persempit bilah sisi kiri
+Increase left sidebar width	Perlebar bilah sisi kiri
+Toggle right sidebar	Tampilkan / sembunyikan bilah sisi kanan
+Decrease right sidebar width	Persempit bilah sisi kanan
+Increase right sidebar width	Perlebar bilah sisi kanan
+Toggle subtitles	Tampilkan / sembunyikan subtitel
+# Settings: sections and rows in the order of the page
+Search settings	Cari pengaturan
+Restart App	Mulai Ulang Aplikasi
+Login methods	Metode login
+Manage how you log in to Spotify.	Kelola caramu login ke Spotify.
+Display preferences	Preferensi tampilan
+App language	Bahasa aplikasi
+Zoom level	Tingkat zoom
+Adjust the size of text and elements.	Sesuaikan ukuran teks dan elemen.
+You can also zoom in or out by pressing {0} or {1}.	Kamu juga bisa memperbesar atau memperkecil dengan menekan {0} atau {1}.
+Reduce motion	Kurangi gerakan
+Pages, menus and covers change without moving, and clips do not play.	Halaman, menu, dan sampul berganti tanpa animasi, dan klip tidak diputar.
+Compact library	Koleksi ringkas
+Use a compact library layout.	Gunakan tata letak koleksi yang ringkas.
+Show the now playing view when you click play.	Tampilkan Sedang Diputar saat kamu mengeklik putar.
+Notification on song change	Notifikasi saat lagu berganti
+Show a desktop notification when the track changes.	Tampilkan notifikasi desktop saat trek berganti.
+Enable notifications in your system settings to receive desktop notifications when track changes	Aktifkan notifikasi di pengaturan sistem untuk menerima notifikasi desktop saat trek berganti
+Notifications settings	Pengaturan notifikasi
+Media overlay	Overlay media
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Tampilkan yang sedang diputar di overlay desktop saat kamu memakai tombol media di keyboard.
+See what your friends are playing	Lihat apa yang diputar temanmu
+Enable keyboard shortcuts in context menus	Aktifkan pintasan keyboard di menu konteks
+Audio output	Output audio
+Device	Perangkat
+System default	Default sistem
+Enable exclusive mode	Aktifkan mode eksklusif
+Give gravify exclusive access to your audio device for bit-perfect playback.	Beri gravify akses eksklusif ke perangkat audiomu untuk pemutaran bit-perfect.
+While on, some content may not play and other apps won’t be able to play audio.	Saat aktif, beberapa konten mungkin tidak diputar dan aplikasi lain tidak bisa memutar audio.
+Set gravify to maximum volume	Setel gravify ke volume maksimum
+Keeps the gravify volume at maximum to control the volume on an external device.	Volume gravify tetap maksimum agar kamu bisa mengatur volume di perangkat eksternal.
+Streaming quality	Kualitas streaming
+Quality changes on next track	Kualitas berubah di trek berikutnya
+Automatic	Otomatis
+Low	Rendah
+High	Tinggi
+Very high	Sangat tinggi
+Auto-adjust quality	Sesuaikan kualitas otomatis
+Recommended setting: On	Pengaturan yang disarankan: Aktif
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Kami menyesuaikan kualitas audio saat internetmu lambat. Kalau dinonaktifkan, pemutaran bisa terputus-putus.
+Volume controls	Kontrol volume
+Volume normalisation	Normalisasi volume
+Set the same volume level across everything you play.	Setel tingkat volume yang sama untuk semua yang kamu putar.
+Volume level	Tingkat volume
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Pilih tingkat volume yang cocok dengan sekitarmu. “Keras” bisa menurunkan kualitas audio.
+Quiet	Pelan
+Loud	Keras
+Equalizer	Ekualiser
+Presets	Preset
+Save preset	Simpan preset
+Delete preset	Hapus preset
+Enter preset name	Masukkan nama preset
+A preset with this name already exists	Preset dengan nama ini sudah ada
+Flat	Datar
+Acoustic	Akustik
+Bass booster	Penguat bass
+Bass reducer	Pengurang bass
+Classical	Klasik
+Dance	Dance
+Deep	Deep
+Electronic	Elektronik
+HipHop	Hip-Hop
+Jazz	Jazz
+Latin	Latin
+Loudness	Loudness
+Lounge	Lounge
+Piano	Piano
+Pop	Pop
+RnB	R&B
+Rock	Rock
+Small speakers	Speaker kecil
+Spoken word	Ucapan
+Treble booster	Penguat treble
+Treble reducer	Pengurang treble
+Vocal booster	Penguat vokal
+Library preferences	Preferensi koleksi
+Local audio files	File audio lokal
+Show local audio files in library.	Tampilkan file audio lokal di koleksi.
+Show songs from	Tampilkan lagu dari
+Add a source	Tambahkan sumber
+Import	Impor
+Import library	Impor koleksi
+Import music from other apps	Impor musik dari aplikasi lain
+Content preferences	Preferensi konten
+Allow explicit content	Izinkan konten eksplisit
+Explicit content (labeled with the {0} tag) is playable.	Konten eksplisit (berlabel {0}) bisa diputar.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Saat nonaktif, musik dan podcast eksplisit dilewati, dan buku audio eksplisit (jika tersedia) disembunyikan.
+It may take some time for your experience to update.	Mungkin perlu waktu sampai perubahannya terlihat.
+Video and Canvas	Video dan Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Visual pendek berulang saat trek diputar.
+Other videos	Video lainnya
+Clips that play on Home when you point at a card or watch the feed.	Klip yang diputar di Beranda saat kamu menunjuk kartu atau melihat feed.
+Profile visibility	Visibilitas profil
+Recently played artists	Artis yang baru diputar
+Let others see artists you’ve recently listened to on your profile.	Izinkan orang lain melihat artis yang baru kamu dengarkan di profilmu.
+Followers and following	Pengikut dan yang diikuti
+Let others see who follows you and who you follow on your profile.	Izinkan orang lain melihat siapa pengikutmu dan siapa yang kamu ikuti di profilmu.
+Default playlist visibility	Visibilitas default playlist
+New playlists you create will be visible on your profile by default.	Playlist baru yang kamu buat akan terlihat di profilmu secara default.
+This only applies to playlists you create after changing this setting.	Ini hanya berlaku untuk playlist yang kamu buat setelah mengubah pengaturan ini.
+Let others see the playlists you’ve added to your profile.	Izinkan orang lain melihat playlist yang kamu tambahkan ke profilmu.
+Account privacy	Privasi akun
+ on the Account Privacy page on the web.	 di halaman Privasi Akun di web.
+Listening visibility	Visibilitas mendengarkan
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Menyembunyikan aktivitas mendengarkanmu di mana saja untuk sementara, dan berakhir setelah 6 jam.
+Listening activity	Aktivitas mendengarkan
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Pengguna Spotify bisa melihat musik yang kamu putar, statistik kecocokan selera kalian, dan mengajakmu ke Jam.
+Who can view your activity	Yang bisa melihat aktivitasmu
+All followers	Semua pengikut
+People you choose	Orang yang kamu pilih
+People you choose ({0})	Orang yang kamu pilih ({0})
+Anyone who follows you can see your activity	Semua yang mengikutimu bisa melihat aktivitasmu
+Use the mobile app to change who can see your activity and compare tastes	Gunakan aplikasi seluler untuk mengubah siapa yang bisa melihat aktivitasmu dan membandingkan selera
+Connected apps	Aplikasi terhubung
+Manage third-party apps with access to your listening data.	Kelola aplikasi pihak ketiga yang punya akses ke data mendengarkanmu.
+Listening controls	Kontrol mendengarkan
+Autoplay	Putar otomatis
+Similar content will play when what you're listening to ends.	Konten serupa akan diputar saat yang kamu dengarkan selesai.
+Mono audio	Audio mono
+Left and right speakers play the same audio.	Speaker kiri dan kanan memutar audio yang sama.
+Pick your preferred Shuffle style.	Pilih gaya Acak yang kamu suka.
+Fewer repeats	Lebih sedikit pengulangan
+Standard	Standar
+Include Smart Shuffle in play modes	Sertakan Smart Shuffle di mode putar
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Kalau dinonaktifkan, opsi Smart Shuffle akan hilang. Kamu tetap bisa memakai mode putar lain, seperti “Putar berurutan” atau “Acak”.
+Track transitions	Transisi trek
+Gapless playback	Pemutaran tanpa jeda
+Removes any gaps or pauses that may occur in between tracks.	Menghilangkan jeda yang mungkin muncul di antara trek.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Izinkan transisi mulus antarlagu di playlist tertentu.
+Crossfade	Crossfade
+Adjust the length of fading and overlap in between tracks.	Atur lamanya fade dan tumpang tindih di antara trek.
+Crossfade duration	Durasi crossfade
+Startup and window behaviour	Perilaku saat mulai dan jendela
+Open gravify automatically after you log into the computer	Buka gravify otomatis setelah kamu login ke komputer
+Minimized	Diminimalkan
+Close button should minimize the gravify window	Tombol tutup meminimalkan jendela gravify
+Open spotify: links with gravify	Buka link spotify: dengan gravify
+Links on web pages and in other apps open here.	Link di halaman web dan aplikasi lain terbuka di sini.
+Compatibility	Kompatibilitas
+Hardware acceleration	Akselerasi hardware
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Gunakan prosesor grafis komputermu untuk visual yang lebih halus. Kalau tampilannya bermasalah, coba nonaktifkan ini.
+Changes will be applied after restarting the app	Perubahan diterapkan setelah aplikasi dimulai ulang
+Storage	Penyimpanan
+Cache:	Cache:
+Temporary files that gravify stores for a faster experience on slow networks.	File sementara yang disimpan gravify agar tetap lancar di jaringan lambat.
+Cache location	Lokasi cache
+Cache size	Ukuran cache
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Lagu boleh memakai ruang sebanyak ini, ditambah gambar hingga 256 MB. Yang paling lama tidak dipakai dihapus lebih dulu.
+Proxy settings	Pengaturan proxy
+Proxy type	Jenis proxy
+Host Port Username Password	Host Port Nama pengguna Sandi
+Host name	Nama host
+Port	Port
+Username	Nama pengguna
+Password	Sandi
+Auto-detect settings	Deteksi pengaturan otomatis
+No proxy	Tanpa proxy
+App icon	Ikon aplikasi
+gravify, Spotify or your own file	gravify, Spotify, atau file milikmu
+Your own file	File milikmu
+The Spotify logo is a trademark of Spotify AB.	Logo Spotify adalah merek dagang Spotify AB.
+Choose a PNG or ICO file	Pilih file PNG atau ICO
+Check for updates automatically	Periksa pembaruan otomatis
+Support gravify	Dukung gravify
+Turn off Private session to change how you share your listening activity.	Nonaktifkan Sesi pribadi untuk mengubah cara kamu membagikan aktivitas mendengarkan.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Nonaktifkan Sesi pribadi dan aktifkan Aktivitas mendengarkan untuk memilih siapa yang bisa melihat aktivitasmu.
+Turn off Private session to choose who can view your activity.	Nonaktifkan Sesi pribadi untuk memilih siapa yang bisa melihat aktivitasmu.
+Turn off Private session to show recently played artists on your profile.	Nonaktifkan Sesi pribadi untuk menampilkan artis yang baru diputar di profilmu.
+Turn on Listening activity to choose who can view your activity.	Aktifkan Aktivitas mendengarkan untuk memilih siapa yang bisa melihat aktivitasmu.
+Your plan manager has turned off explicit content.	Pengelola paketmu telah menonaktifkan konten eksplisit.
+Your plan manager controls this setting.	Pengaturan ini dikontrol oleh pengelola paketmu.
+Turn on Volume normalization to change your volume level.	Aktifkan Normalisasi volume untuk mengubah tingkat volume.
+Automatic streaming quality always adjusts.	Kualitas streaming otomatis selalu menyesuaikan.
+Turn on Crossfade to change the duration.	Aktifkan Crossfade untuk mengubah durasinya.
+This setting is unavailable on the current device.	Pengaturan ini tidak tersedia di perangkat saat ini.
+Nothing to remove	Tidak ada yang bisa dihapus
+# Translating lyrics
+Lyrics translation	Terjemahan lirik
+Translate lyrics	Terjemahkan lirik
+Downloading	Mendownload
+Translating…	Menerjemahkan…
+Translating to {0}	Menerjemahkan ke {0}
+Do not translate	Jangan terjemahkan
+Hire Me on SoundBetter	Rekrut Saya di SoundBetter
+WhatsApp Channel	Channel WhatsApp
+Copy line	Salin baris
+Copy verse	Salin bait
+Instrumental	Instrumental
+API key	Kunci API
+Lyrics are too long to translate.	Lirik terlalu panjang untuk diterjemahkan.
+Couldn’t read or save the translation files.	File terjemahan tidak bisa dibaca atau disimpan.
+Couldn’t reach the translation service.	Layanan terjemahan tidak bisa dihubungi.
+Translation cancelled.	Terjemahan dibatalkan.
+Check the language, service address and API key in Settings.	Periksa bahasa, alamat layanan, dan kunci API di Pengaturan.
+Online translation is disabled in replay.	Terjemahan online tidak tersedia di putar ulang.
+Translation stopped unexpectedly.	Terjemahan berhenti tiba-tiba.
+Translation limit reached. Try again later.	Batas terjemahan tercapai. Coba lagi nanti.
+The translation service refused this request.	Layanan terjemahan menolak permintaan ini.
+The downloaded translation model failed verification.	Model terjemahan yang didownload gagal diverifikasi.
+No offline model for these languages. Choose another service in Settings.	Tidak ada model offline untuk bahasa ini. Pilih layanan lain di Pengaturan.
+A line could not be translated.	Ada baris yang tidak bisa diterjemahkan.
+This line exceeds the MyMemory limit.	Baris ini melebihi batas MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory tidak tersedia atau batas terjemahannya sudah tercapai.
+Translate to	Terjemahkan ke
+Downloaded models	Model yang didownload
+No models downloaded	Belum ada model yang didownload
+Couldn’t identify the song language.	Bahasa lagu tidak bisa dikenali.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Terjemahan dari Spotify dipakai lebih dulu. Pilih kode bahasa dan layanan untuk lagu tanpa terjemahan.
+Language code, for example en, tr or ja	Kode bahasa, misalnya en, tr, atau ja
+On this device · Mozilla	Di perangkat ini · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Model didownload saat dibutuhkan. Lirik tetap di perangkat ini. Beberapa bahasa memakai bahasa Inggris sebagai perantara.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory menerima teks setiap baris unik dan pasangan bahasanya. Terjemahan bisa disimpan dan dipakai ulang secara publik. Ada batas harian.
+DeepL receives the lyric lines, languages and your API key.	DeepL menerima baris lirik, bahasa, dan kunci API kamu.
+The server you choose receives the lyric lines, languages and any key you enter.	Server yang kamu pilih menerima baris lirik, bahasa, dan kunci yang kamu masukkan.
+LibreTranslate server URL	URL server LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Kosongkan kolom untuk tetap memakai kredensial tersimpan. Mengganti layanan akan menghapusnya.
+# Themes
+Themes	Tema
+Colors, shapes and backgrounds, with a picture of each	Warna, bentuk, dan latar belakang, lengkap dengan gambarnya
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Arahkan kursor ke tema untuk melihatnya di seluruh jendela. Pratinjau membawanya ke halaman lain. Klik untuk memakainya. Titik-titik adalah warnanya.
+Preview of {0}	Pratinjau {0}
+Keep	Pakai
+End preview	Akhiri pratinjau
+Your themes	Tema kamu
+After well-known looks	Terinspirasi tampilan terkenal
+Make your own	Buat sendiri
+Export	Ekspor
+Delete it for good	Hapus permanen
+Accent from the playing cover	Warna aksen dari sampul yang diputar
+This file can't be used. {0}	File ini tidak bisa dipakai. {0}
+There is no room for another theme of your own. Delete one first.	Tidak ada tempat lagi untuk tema buatanmu. Hapus satu dulu.
+Saved as {0}. A picture of your own is not part of the file.	Disimpan sebagai {0}. Gambar milikmu tidak ikut di dalam file.
+{0} color scheme taken over.	{0} skema warna diimpor.
+{0} color schemes taken over.	{0} skema warna diimpor.
+Left out because colors are missing: {0}.	Tidak disertakan karena ada warna yang kurang: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Isi user.css dari tema ini tidak bisa diimpor: font, ukuran, bagian yang dipindah atau disembunyikan, animasi, dan gambar. Sebagian besar bisa diatur di editor.
+The file is too large for a theme.	File terlalu besar untuk sebuah tema.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Style sheet tidak bisa dipakai di sini. Pilih color.ini yang menyertainya.
+No colors were found in this file.	Tidak ada warna di file ini.
+Colors from a Spicetify theme.	Warna dari tema Spicetify.
+It was made for a newer version of gravify.	Dibuat untuk versi gravify yang lebih baru.
+It has no colors.	Tidak punya warna.
+Edit theme	Edit tema
+My {0}	{0} Saya
+Every change is seen in the whole window at once. You can look at other pages and come back.	Setiap perubahan langsung terlihat di seluruh jendela. Kamu bisa melihat halaman lain, lalu kembali.
+Colors	Warna
+Accent	Aksen
+Background	Latar belakang
+Panels	Panel
+Text	Teks
+Color code	Kode warna
+Hue	Rona
+Strength	Kepekatan
+Brightness	Kecerahan
+Text and signs that would be hard to see are adjusted by gravify.	Teks dan simbol yang sulit terlihat akan disesuaikan oleh gravify.
+Six digits from 0 to f.	Enam digit dari 0 sampai f.
+Behind the panels	Di belakang panel
+Picture	Gambar
+Choose	Pilih
+See-through panels	Panel tembus pandang
+Blur	Blur
+Cover color on pages	Warna sampul di halaman
+Shape	Bentuk
+Space between panels	Jarak antarpanel
+Corners of panels	Sudut panel
+Corners of cards	Sudut kartu
+Corners of covers	Sudut sampul
+Player	Pemutar
+Library	Koleksi
+Rows	Baris
+Font	Font
+Play button	Tombol putar
+Circle	Lingkaran
+Grave	Grave
+What plays	Yang diputar
+Bars	Batang
+Open page	Halaman aktif
+Lighter	Lebih terang
+With a line	Dengan garis
+Menu button	Tombol menu
+Dots	Titik
+With the logo	Dengan logo
+Change smoothly	Berganti dengan halus
+Line and light	Garis dan cahaya
+Progress line	Garis progres
+Even	Rata
+As loud as the song	Sekeras lagunya
+Handle	Gagang
+Ball	Bola
+Eye	Mata
+Color of the open page	Warna halaman aktif
+Shortcuts	Pintasan
+Color of the cover	Warna sampul
+Plain	Polos
+Floating	Melayang
+Outlined	Bergaris tepi
+Full width	Lebar penuh
+Rounded	Membulat
+Under the panels	Di bawah panel
+Panel	Panel
+No panel	Tanpa panel
+Open	Buka
+To the edge	Sampai tepi
+Roomy	Lapang
+System	Sistem
+Monospace	Monospace
+Serif	Serif
+Gradient	Gradien
+Playing cover	Sampul yang diputar
+Light of the song	Cahaya dari lagu
+Own picture	Gambar sendiri
+One raised sheet on a tinted window, after the Fluent design of Windows.	Selembar kartu terangkat di atas jendela berwarna, mengikuti desain Fluent dari Windows.
+Soft pastels in four flavours, from dark to light.	Pastel lembut dalam empat varian, dari gelap ke terang.
+Large round panels close together, for a long evening.	Panel besar membulat yang saling berdekatan, untuk malam yang panjang.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Tema gelap dengan ungu, merah muda, dan sian. Alucard adalah versi terangnya.
+The library on the colored window, the page as a sheet on it.	Koleksi di atas jendela berwarna, dengan halaman seperti lembaran di atasnya.
+A warm fire in the dark: the glow comes from below the panels.	Api hangat dalam gelap: cahayanya datang dari bawah panel.
+Retro, warm and easy on the eyes.	Retro, hangat, dan nyaman di mata.
+The playing cover, blurred, behind clear panels.	Sampul yang diputar, dibuat blur, di belakang panel bening.
+Arctic and quiet: blue greys with a frosty accent.	Sejuk dan tenang seperti Arktik: abu-abu kebiruan dengan aksen sedingin es.
+The look of the official client.	Tampilan aplikasi resmi.
+Ink on paper, with thin lines and a serif font.	Tinta di atas kertas, dengan garis tipis dan font serif.
+All natural pine, faux fur and a bit of soho.	Kayu pinus alami, bulu imitasi, dan sedikit gaya Soho.
+Flat and quiet, one strong color on a deep ground.	Datar dan tenang, satu warna kuat di atas dasar gelap.
+A night sky behind clear panels.	Langit malam di belakang panel bening.
+A terminal: monospace, square, thin lines and no decoration.	Terminal: monospace, bersudut, garis tipis, tanpa hiasan.
+The lights of Tokyo at night, and one scheme for the day.	Lampu-lampu Tokyo di malam hari, dan satu skema untuk siang.
+Large round fields in tinted greys, with roomy lists.	Bidang besar membulat dalam abu-abu berwarna, dengan daftar yang lapang.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Aturan lewati, pintasan keyboard, sisa waktu antrean, dan lainnya
+Come with gravify	Bawaan gravify
+Written by others or you	Dibuat orang lain atau kamu
+Small programs in JavaScript. gravify asks before one may do anything.	Program kecil dalam JavaScript. gravify selalu bertanya dulu sebelum program itu boleh melakukan apa pun.
+Skip songs	Lewati lagu
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Melewati rekaman live, remix, lagu tertentu, atau semua lagu seorang artis, sesuai aturan pilihanmu.
+A button in the player that stops the music after some minutes or at the end of the song.	Tombol di pemutar yang menghentikan musik setelah beberapa menit atau di akhir lagu.
+Jump to playing song	Lompat ke lagu yang diputar
+A button in the player that opens the list that is playing, at the song that is playing.	Tombol di pemutar yang membuka daftar yang sedang diputar, tepat di lagu yang sedang diputar.
+Go to the playing song	Buka lagu yang diputar
+Find an extension	Cari ekstensi
+No extension that comes with gravify is about this.	Tidak ada ekstensi bawaan gravify tentang ini.
+While music plays	Selama musik diputar
+Lists and songs	Daftar dan lagu
+Pages and keys	Halaman dan tombol
+Loop a part	Ulangi satu bagian
+A button in the player that plays a part of the song again and again, from one place to another.	Tombol di pemutar yang memutar satu bagian lagu berulang-ulang, dari satu titik ke titik lain.
+A part can be repeated when a song plays on this device	Satu bagian bisa diulang saat lagu diputar di perangkat ini
+Repeat a part: start here	Ulangi bagian: mulai di sini
+Repeat a part: end here	Ulangi bagian: akhiri di sini
+Play the whole song again	Putar seluruh lagu lagi
+Repeat from {0}	Ulangi dari {0}
+Repeat up to {0}	Ulangi sampai {0}
+Marks in songs	Penanda di lagu
+Named places on the progress line, kept for every song. A click on one goes there.	Titik bernama di garis progres, disimpan untuk setiap lagu. Klik untuk langsung ke sana.
+Marks in this song	Penanda di lagu ini
+Mark {0}	Penanda {0}
+Name, for example: solo	Nama, misalnya: solo
+Save the queue	Simpan antrean
+A button at the top of the queue that makes a private playlist of it.	Tombol di atas antrean yang menjadikannya playlist pribadi.
+Save as playlist	Simpan sebagai playlist
+Queue of {0}	Antrean {0}
+Fair shuffle	Acak adil
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Dadu di samping tombol acak yang memutar daftar terbuka dalam urutan acak, dengan peluang yang sama untuk setiap lagu.
+Play {0} in a fair random order	Putar {0} dalam urutan acak yang adil
+Song details	Detail lagu
+Release date, label, ISRC, tempo and key of a song, from its menu.	Tanggal rilis, label, ISRC, tempo, dan nada dasar lagu, dari menunya.
+Released	Dirilis
+Label	Label
+Popularity	Popularitas
+{0} of 100	{0} dari 100
+Tempo	Tempo
+Not known	Tidak diketahui
+More ways to sort	Lebih banyak cara mengurutkan
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Mengurutkan playlist dan Lagu yang Disukai menurut jumlah pemutaran, tempo, atau nada dasar, dari menu urutan.
+100 songs at most	Maksimal 100 lagu
+Copy lyrics	Salin lirik
+All lyrics of the song that plays, from its menu or with a right click on a line.	Semua lirik lagu yang diputar, dari menunya atau dengan klik kanan di sebuah baris.
+Copy all lyrics	Salin semua lirik
+Listening numbers	Statistik mendengarkan
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Yang kamu putar di PC ini, dihitung hanya di sini: jam, lagu, dan artis, di halamannya sendiri.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Lagu di PC ini sejak {0}. Data ini tetap di sini dan tidak dikirim ke mana pun.
+Songs on this PC. This stays here and is sent nowhere.	Lagu di PC ini. Data ini tetap di sini dan tidak dikirim ke mana pun.
+Nothing is counted while this is off.	Tidak ada yang dihitung selama ini nonaktif.
+A song counts after 30 seconds.	Lagu dihitung setelah 30 detik.
+Turn on	Aktifkan
+Last 7 days	7 hari terakhir
+Altogether	Total
+{0} play	{0} kali diputar
+{0} plays	{0} kali diputar
+The last {0} day	{0} hari terakhir
+The last {0} days	{0} hari terakhir
+Forget these numbers	Hapus statistik ini
+Yes, forget all of it	Ya, hapus semuanya
+Your own keys	Tombolmu sendiri
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Tombol pilihanmu untuk putar, lewati, volume, suka, dan lainnya. Berfungsi selama gravify ada di depan.
+Click on one and press the key for it. Backspace takes it away.	Klik salah satu, lalu tekan tombol untuknya. Backspace menghapusnya.
+{0} does something else already.	{0} sudah dipakai untuk hal lain.
+Press a key	Tekan sebuah tombol
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium. Kamu bisa memilih perangkatmu yang lain.
+Music from Spotify plays on this PC only with Premium.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium.
+Show devices	Tampilkan perangkat
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Musik dari Spotify hanya bisa diputar di PC ini dengan Premium. File di PC ini bisa diputar tanpa Premium. Pilih perangkat di bawah dan gravify akan mengontrolnya, sejauh yang diizinkan Spotify.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify memutar iklan di {0}. Musik berlanjut setelahnya.
+It comes from Spotify. The music goes on afterwards.	Iklan ini dari Spotify. Musik berlanjut setelahnya.
+Queue time	Waktu antrean
+Shows at the top of the queue for how long the songs in it still play.	Menampilkan di atas antrean berapa lama lagi lagu di dalamnya akan diputar.
+{0} of music in the queue	{0} musik di antrean
+Volume percentage	Persentase volume
+The volume as a number beside its slider.	Volume sebagai angka di samping penggesernya.
+Full release date	Tanggal rilis lengkap
+The day an album came out instead of only the year.	Hari album dirilis, bukan hanya tahunnya.
+Copy song info	Salin info lagu
+Copies title and artists from the menu of a song, also of many songs at once.	Menyalin judul dan artis dari menu lagu, juga untuk banyak lagu sekaligus.
+Copy title and artist	Salin judul dan artis
+Remove duplicates	Hapus duplikat
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Menemukan lagu yang muncul lebih dari sekali di playlist atau Lagu yang Disukai, dari menu daftar.
+Looking for duplicates	Mencari duplikat
+The whole list is read for this.	Seluruh daftar perlu dibaca untuk ini.
+No duplicates	Tidak ada duplikat
+Every song is in this list once.	Setiap lagu hanya muncul sekali di daftar ini.
+{0} more	{0} lainnya
+Remove {0} duplicate?	Hapus {0} duplikat?
+Remove {0} duplicates?	Hapus {0} duplikat?
+One of each stays in the list: {0}.	Masing-masing tetap ada satu di daftar: {0}.
+Hide podcasts on Home	Sembunyikan podcast di Beranda
+Only music on Home: no shows, episodes or audiobooks.	Hanya musik di Beranda: tanpa acara, episode, atau buku audio.
+Vim keys	Tombol Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J dan K menggulir, D dan U setengah halaman, G dan Shift+G ke ujung, H dan L mundur dan maju.
+Live recordings	Rekaman live
+Remixes	Remix
+Sped up or slowed	Dipercepat atau diperlambat
+Karaoke and instrumentals	Karaoke dan instrumental
+Explicit songs	Lagu eksplisit
+Shorter than one minute	Kurang dari satu menit
+Songs with these words in the title or the artist, separated by commas	Lagu dengan kata-kata ini di judul atau nama artisnya, dipisahkan koma
+For example: choir, acoustic	Misalnya: paduan suara, akustik
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Lagu dan artis tertentu ditambahkan dari menunya. Lagu yang kamu pilih sendiri selalu diputar.
+Stop skipping {0}	Berhenti melewati {0}
+Always skip {0}	Selalu lewati {0}
+Turn off	Nonaktifkan
+# Lyrics
+Classic lyrics	Lirik klasik
+Show lyrics the way the official client does	Tampilkan lirik seperti di aplikasi resmi
+Progress line shows how loud the song is	Garis progres menunjukkan keras pelannya lagu
+Loud parts are thicker, in themes that have it, such as gravify	Bagian yang keras lebih tebal, di tema yang mendukungnya, seperti gravify
+Large Grave in the player	Grave besar di pemutar
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Dia mengangguk mengikuti musik di samping lagu, di tema yang memilikinya, seperti gravify. Yang kecil di daftar tetap ada.
+Word by word	Kata demi kata
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Minta lirik per kata dari LRCLIB. LRCLIB menerima judul, artis, album, dan durasi lagumu.
+Lyrics in Latin letters	Lirik dalam huruf Latin
+Shown below the line, where Spotify has them	Ditampilkan di bawah baris, jika Spotify menyediakannya
+# Updates
+Version	Versi
+Check for updates	Periksa pembaruan
+Checking for updates	Memeriksa pembaruan
+Not checked yet	Belum diperiksa
+Up to date, checked just now	Sudah versi terbaru, baru saja diperiksa
+Up to date, checked {0} minute ago	Sudah versi terbaru, diperiksa {0} menit lalu
+Up to date, checked {0} minutes ago	Sudah versi terbaru, diperiksa {0} menit lalu
+Up to date, checked {0} hour ago	Sudah versi terbaru, diperiksa {0} jam lalu
+Up to date, checked {0} hours ago	Sudah versi terbaru, diperiksa {0} jam lalu
+Last checked {0} day ago	Terakhir diperiksa {0} hari lalu
+Last checked {0} days ago	Terakhir diperiksa {0} hari lalu
+Check now	Periksa sekarang
+Get the update	Dapatkan pembaruan
+Restart to update	Mulai ulang untuk memperbarui
+Update channel	Saluran pembaruan
+Stable	Stabil
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly mendapat setiap perubahan lebih dulu dan bisa punya lebih banyak masalah.
+Update automatically	Perbarui otomatis
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify memberi tahu kalau ada versi yang lebih baru. Salinan ini tidak bisa mengganti dirinya sendiri, jadi kamu perlu mendownload dan memasangnya.
+This copy doesn't look for updates. Get newer versions where you got this one.	Salinan ini tidak memeriksa pembaruan. Dapatkan versi baru dari tempat kamu mendapatkan yang ini.
+Checks at every start and once per hour.	Memeriksa setiap kali dibuka dan sekali per jam.
+Downloading {0}	Mendownload {0}
+Downloading gravify {0}	Mendownload gravify {0}
+Opening gravify {0}	Membuka gravify {0}
+{0} is ready	{0} sudah siap
+{0} is available. This copy does not replace itself.	{0} tersedia. Salinan ini tidak mengganti dirinya sendiri.
+GitHub could not be reached	GitHub tidak bisa dihubungi
+GitHub has had too many questions from this network. The next check is in an hour.	Terlalu banyak permintaan ke GitHub dari jaringan ini. Pemeriksaan berikutnya satu jam lagi.
+GitHub gave no useful answer	GitHub tidak memberi jawaban yang berguna
+The download was damaged and has been deleted	File yang didownload rusak dan sudah dihapus
+There is not enough space for the update	Ruang tidak cukup untuk pembaruan
+The update could not be written	Pembaruan tidak bisa ditulis
+The newer version did not start, so this one is back	Versi yang lebih baru tidak mau berjalan, jadi versi ini dikembalikan
+# The window about an artist
+Other	Lainnya
+Listening activity is hidden.	Aktivitas mendengarkan disembunyikan.
+# The sheet with the places of a song, and what was saved
+Saved in	Disimpan di
+Recently updated	Baru diperbarui
+Alphabetical	Sesuai abjad
+Creator	Pembuat
+By you	Oleh kamu
+By Spotify	Oleh Spotify
+No playlists in this folder	Tidak ada playlist di folder ini
+No results found for “{0}”	Tidak ada hasil untuk “{0}”
+Try searching again using a different spelling or keyword.	Coba cari lagi dengan ejaan atau kata kunci lain.
+{0} folder	{0} folder
+{0} folders	{0} folder
+Added to {0}.	Ditambahkan ke {0}.
+Removed from {0}.	Dihapus dari {0}.
+Added to Your Library.	Ditambahkan ke Koleksi Kamu.
+Changes saved.	Perubahan disimpan.
+Copied to clipboard	Disalin ke clipboard
+Lyrics copied to clipboard	Lirik disalin ke clipboard
+Skipped {0}	{0} dilewati
+Many songs in a row matched your skip rules, so this one plays	Banyak lagu berturut-turut cocok dengan aturan lewatimu, jadi yang ini diputar
+Key & tempo	Nada dasar & tempo
+Key & tempo: {0}	Nada dasar & tempo: {0}
+Key & tempo · {0}	Nada dasar & tempo · {0}
+Key & tempo (this computer only)	Nada dasar & tempo (hanya komputer ini)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Ubah nada dasar dan tempo pemutaran (50–200%) dari bilah pemutar atau pemutar besar.
+{0} major	{0} mayor
+{0} minor	{0} minor
+As recorded	Sesuai rekaman
+Recorded in {0}	Direkam dalam {0}
+Key not known for this song	Nada dasar lagu ini tidak diketahui
+Listening to the song	Mendengarkan lagu
+Listening to the song for its key and tempo	Mendengarkan lagu untuk menemukan nada dasar dan temponya
+Works on this computer only. Switch playback here to adjust.	Hanya berfungsi di komputer ini. Alihkan pemutaran ke sini untuk mengaturnya.
+{0} st	{0} st
+Semitone down	Turun setengah nada
+Semitone up	Naik setengah nada
+Fine tune down by 5 cents, with Shift by 1	Setel halus turun 5 sen, dengan Shift 1 sen
+Fine tune up by 5 cents, with Shift by 1	Setel halus naik 5 sen, dengan Shift 1 sen
+Fine tune back to 0	Kembalikan setelan halus ke 0
+Tap	Ketuk
+Tap {0}	Ketuk {0}
+Slower	Lebih lambat
+Faster	Lebih cepat
+{0} BPM	{0} BPM
+Type the tempo	Ketik temponya
+Drag horizontally or click to type	Seret ke samping atau klik untuk mengetik
+Vinyl (pitch follows tempo)	Vinil (nada mengikuti tempo)
+This song	Lagu ini
+All songs	Semua lagu
+# Watch feed and viewer
+Nothing to show here yet	Belum ada yang bisa ditampilkan di sini
+Copy Song Link	Salin Link Lagu
+Using your keyboard	Menggunakan keyboard
+Go to previous	Ke sebelumnya
+Go to next	Ke berikutnya
+Esc	Esc
+# Live events
+Live Events	Event Live
+Live events	Event live
+{0} event	{0} event
+{0} events	{0} event
+{0} and more	{0} dan lainnya
+{0} at {1}	{0} pukul {1}
+Select dates	Pilih tanggal
+This weekend	Akhir pekan ini
+Next weekend	Akhir pekan depan
+What dates are you looking for?	Tanggal berapa yang kamu cari?
+Su	Mg
+Mo	Sn
+Tu	Sl
+We	Rb
+Th	Km
+Fr	Jm
+Sa	Sb
+Genres	Genre
+Your top genres	Genre teratasmu
+All genres	Semua genre
+Show events	Tampilkan event
+Show {0} events	Tampilkan {0} event
+Recommended for you	Direkomendasikan untukmu
+Popular concerts	Konser populer
+Discover concerts near you	Temukan konser di dekatmu
+Venues we think you'll like	Venue yang mungkin kamu suka
+Recently viewed	Baru dilihat
+We couldn't find concerts in your location.	Tidak ada konser di lokasimu.
+We couldn't find concerts in {0}.	Tidak ada konser di {0}.
+Load more	Muat lainnya
+{0} concerts near {1}	{0} konser di dekat {1}
+# Change location
+Location	Lokasi
+Your Location	Lokasi Kamu
+Preferred location	Lokasi pilihan
+Search locations	Cari lokasi
+We could not find the location you're looking for.	Lokasi yang kamu cari tidak ditemukan.
+Your preferred location is used to recommend live events near you.	Lokasi pilihanmu dipakai untuk merekomendasikan event live di dekatmu.
+Browse events by location	Jelajahi event menurut lokasi
+Set radius	Atur radius
+Only show events within a certain distance	Tampilkan hanya event dalam jarak tertentu
+{0} km	{0} km
+Set location radius	Atur radius lokasi
+Confirm	Konfirmasi
+Couldn't update your location, please try again.	Lokasimu tidak bisa diperbarui, coba lagi.
+Couldn't clear your location, please try again.	Lokasimu tidak bisa dihapus, coba lagi.
+Sure you want to update your preferred location to {0}?	Yakin ingin mengubah lokasi pilihanmu ke {0}?
+This will update your recommendations for live events.	Rekomendasi event live untukmu akan diperbarui.
+# One concert
+{0}+ save	{0}+ kali disimpan
+{0}+ saves	{0}+ kali disimpan
+Want to save an event for later? Tap here.	Ingin menyimpan event untuk nanti? Klik di sini.
+Setlist	Setlist
+Cancelled	Dibatalkan
+Sold out	Tiket habis
+Few left	Sisa sedikit
+On sale soon	Segera dijual
+On sale	Sedang dijual
+Presale	Presale
+from {0}	mulai {0}
+Buy tickets	Beli tiket
+Find tickets	Cari tiket
+Tickets available on	Tiket tersedia di
+Event ended	Event selesai
+Check out more upcoming events for more recommendations	Lihat lebih banyak event mendatang untuk rekomendasi lainnya
+Spotify earns commissions from ticket sales on our platform.	Spotify mendapat komisi dari penjualan tiket di platform kami.
+All times are local to the venue timezone.	Semua waktu mengikuti zona waktu venue.
+Lineup	Line-up
+Next concert near {0}:	Konser berikutnya di dekat {0}:
+On tour:	Sedang tur:
+Venue	Venue
+Doors at {0}	Pintu dibuka {0}
+Show at {0}	Mulai {0}
+See more events in {0}	Lihat event lainnya di {0}
+Browse more concerts	Jelajahi konser lainnya
+Similar events	Event serupa
+# All concerts of an artist
+{0} Tour Dates	Tanggal Tur {0}
+All events	Semua event
+Near {0}	Di dekat {0}
+Other locations	Lokasi lain
+The artist has no upcoming events.	Artis ini tidak punya event mendatang.
+Copy link to Concert	Salin link Konser
+# Menu and messages
+Not interested in this event	Tidak tertarik dengan event ini
+Not interested in this artist	Tidak tertarik dengan artis ini
+Saved to Your Library. We'll remind you about this event.	Disimpan ke Koleksi Kamu. Kami akan mengingatkanmu tentang event ini.
+Removed from Your Library.	Dihapus dari Koleksi Kamu.
+You won't see recommendations for this event	Kamu tidak akan melihat rekomendasi untuk event ini
+You won't see recommendations for this artist	Kamu tidak akan melihat rekomendasi untuk artis ini
+There was an issue saving your preferences	Preferensimu tidak bisa disimpan
+Explicit content can't be played on this Family account	Konten eksplisit tidak bisa diputar di akun Family ini
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Transisi
+Filters	Filter
+Rounder and calmer, with the player in line with the panels.	Lebih bulat dan lebih tenang, dengan pemutar sejajar dengan panel.

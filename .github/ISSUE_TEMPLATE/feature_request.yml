@@ -1,0 +1,28 @@
+name: Idea
+description: Something that gravify should be able to do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to do?
+      description: Describe what you do today and where it stops. If the official desktop client or another program can do it, say how.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - Something the official desktop client has and gravify does not
+        - Something new
+        - Themes
+        - Extensions
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        gravify does not download music from Spotify, does not remove ads and does not go around the limits of an account. Ideas for that are closed.

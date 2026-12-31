@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "text",
+  "name": "Text",
+  "about": "A terminal: monospace, square, thin lines and no decoration.",
+  "credit": "Colors and idea by darkthemer and the authors of spicetify-themes.",
+  "source": "https://github.com/spicetify/spicetify-themes",
+  "license": "MIT",
+  "style": {
+    "font": "mono",
+    "panels": "outlined",
+    "player": "full",
+    "density": "compact",
+    "gap": 8,
+    "panel_radius": 0,
+    "card_radius": 0,
+    "control_radius": 0,
+    "cover_radius": 0,
+    "tint": 0,
+    "animated": false
+  },
+  "schemes": [
+    {
+      "name": "Spotify",
+      "window": "#121212",
+      "panel": "#121212",
+      "raised": "#202020",
+      "hover": "#2a2a2a",
+      "text": "#ffffff",
+      "subdued": "#b3b3b3",
+      "accent": "#1ed760",
+      "line": "#535353",
+      "error": "#e22134"
+    },
+    {
+      "name": "Rigel",
+      "window": "#002635",
+      "panel": "#002635",
+      "raised": "#003143",
+      "hover": "#00384d",
+      "text": "#b7cff9",
+      "subdued": "#77929e",
+      "accent": "#00ffff",
+      "line": "#517f8d",
+      "error": "#ff5a67"
+    },
+    {
+      "name": "Solarized",
+      "window": "#002b36",
+      "panel": "#002b36",
+      "raised": "#04323d",
+      "hover": "#073642",
+      "text": "#839496",
+      "subdued": "#586e75",
+      "accent": "#859900",
+      "line": "#2a5561",
+      "error": "#dc322f"
+    },
+    {
+      "name": "Kanagawa",
+      "window": "#1f1f28",
+      "panel": "#1f1f28",
+      "raised": "#2d2d3a",
+      "hover": "#363646",
+      "text": "#dcd7ba",
+      "subdued": "#c8c093",
+      "accent": "#98bb6c",
+      "line": "#54546d",
+      "error": "#e82424"
+    },
+    {
+      "name": "Everforest",
+      "window": "#272e33",
+      "panel": "#272e33",
+      "raised": "#343e3b",
+      "hover": "#3c4841",
+      "text": "#d3c6aa",
+      "subdued": "#859289",
+      "accent": "#a7c080",
+      "line": "#4f5b58",
+      "error": "#e67e80"
+    },
+    {
+      "name": "Flexoki light",
+      "window": "#fffcf0",
+      "panel": "#fffcf0",
+      "raised": "#f6f1de",
+      "hover": "#f0e9d2",
+      "text": "#100f0f",
+      "subdued": "#6f6e69",
+      "accent": "#24837b",
+      "line": "#cecdc3",
+      "error": "#af3029"
+    },
+    {
+      "name": "Blood Moon",
+      "window": "#0d0d0f",
+      "panel": "#0d0d0f",
+      "raised": "#1f0f13",
+      "hover": "#2b1115",
+      "text": "#f4ecec",
+      "subdued": "#b59b9e",
+      "accent": "#ff4466",
+      "line": "#5a262d",
+      "error": "#ff3344"
+    }
+  ]
+}

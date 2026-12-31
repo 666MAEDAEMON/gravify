@@ -1,0 +1,1802 @@
+# Common words
+Close	Închide
+Back	Înapoi
+Done	Gata
+Cancel	Anulează
+Save	Salvează
+Save...	Se salvează...
+Saving…	Se salvează…
+Remove	Elimină
+Delete	Șterge
+Edit	Editează
+Add	Adaugă
+Undo	Anulează acțiunea
+Redo	Refă
+Copy	Copiază
+Copied	Copiat
+Copied!	Copiat!
+Clear	Golește
+Continue	Continuă
+Change	Schimbă
+Manage	Gestionează
+Create	Creează
+Rename	Redenumește
+Dismiss	Închide
+Refresh	Actualizează
+Reload	Reîncarcă
+Reset	Resetează
+Share	Distribuie
+Report	Raportează
+Install	Instalează
+Allow	Permite
+Allowed	Permis
+Requested	Solicitat
+Disable	Dezactivează
+On	Activat
+Off	Dezactivat
+None	Niciunul
+Yes	Da
+No	Nu
+OK	OK
+Got it	Am înțeles
+Leave playlist	Ieși din playlist
+This is a private playlist. If you leave you will no longer have access to it.	Acesta este un playlist privat. Dacă ieși, nu vei mai avea acces la el.
+If you leave this playlist, you won’t be able to add songs to it.	Dacă ieși din acest playlist, nu vei mai putea adăuga melodii în el.
+If this playlist is made private you won’t have access to it.	Dacă acest playlist devine privat, nu vei mai avea acces la el.
+Not now	Nu acum
+Try again	Încearcă din nou
+Learn more	Află mai multe
+Show all	Afișează tot
+Show all ({0})	Afișează tot ({0})
+See all	Vezi tot
+Show more	Afișează mai mult
+Show less	Afișează mai puțin
+See more	Vezi mai mult
+More	Mai mult
+More options	Mai multe opțiuni
+More options for {0}	Mai multe opțiuni pentru {0}
+View more options	Vezi mai multe opțiuni
+Loading	Se încarcă
+Loading...	Se încarcă...
+Unavailable	Indisponibil
+Unknown	Necunoscut
+Auto	Auto
+Custom	Personalizat
+Default	Implicit
+Normal	Normal
+Name	Nume
+Color	Culoare
+Size	Dimensiune
+New	Nou
+now	acum
+Live	Live
+Beta	Beta
+Something went wrong	Ceva n-a mers bine
+Something went wrong.	Ceva n-a mers bine.
+Something went wrong. Please try again.	Ceva n-a mers bine. Încearcă din nou.
+Are you sure?	Sigur vrei asta?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Sigur vrei să dezactivezi accelerarea hardware? Aplicația va reporni.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Sigur vrei să activezi accelerarea hardware? Aplicația va reporni.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Sigur vrei să resetezi datele aplicației? Aplicația va reveni la starea inițială și va reporni. Te vom deconecta și va trebui să te conectezi din nou.
+gravify could not start: {0}	gravify nu a putut porni: {0}
+gravify could not open its window: {0}	gravify nu și-a putut deschide fereastra: {0}
+You can't undo this.	Acțiunea nu poate fi anulată.
+You're offline	Ești offline
+You're offline.	Ești offline.
+Home couldn't be updated. This is how it looked last time.	Pagina Acasă nu a putut fi actualizată. Așa arăta ultima dată.
+Not available while you're offline.	Indisponibil cât timp ești offline.
+Check your internet connection and try again	Verifică conexiunea la internet și încearcă din nou
+Check your internet connection and try again.	Verifică conexiunea la internet și încearcă din nou.
+Make sure you're online. Spotify works best with an internet connection.	Verifică dacă ești online. Spotify funcționează cel mai bine cu o conexiune la internet.
+This content is unavailable.	Acest conținut nu este disponibil.
+Explore Premium	Descoperă Premium
+Premium	Premium
+# Time
+Today	Azi
+Yesterday	Ieri
+Earlier	Mai demult
+Monday	Luni
+Tuesday	Marți
+Wednesday	Miercuri
+Thursday	Joi
+Friday	Vineri
+Saturday	Sâmbătă
+Sunday	Duminică
+{0} min	{0} min
+{0} hr	{0} h
+{0} sec	{0} s
+{0} w	{0} săpt.
+{0} d	{0} z
+1 hour	1 oră
+{0} second	{0} secundă
+{0} seconds	{0} secundă|{0} secunde|{0} de secunde
+{0} minute	{0} minut
+{0} minutes	{0} minut|{0} minute|{0} de minute
+{0} second ago	acum {0} secundă
+{0} seconds ago	acum {0} secundă|acum {0} secunde|acum {0} de secunde
+{0} minute ago	acum {0} minut
+{0} minutes ago	acum {0} minut|acum {0} minute|acum {0} de minute
+{0} hour ago	acum {0} oră
+{0} hours ago	acum {0} oră|acum {0} ore|acum {0} de ore
+{0} day ago	acum {0} zi
+{0} days ago	acum {0} zi|acum {0} zile|acum {0} de zile
+{0} week ago	acum {0} săptămână
+{0} weeks ago	acum {0} săptămână|acum {0} săptămâni|acum {0} de săptămâni
+{0} month ago	acum {0} lună
+{0} months ago	acum {0} lună|acum {0} luni|acum {0} de luni
+{0} year ago	acum {0} an
+{0} years ago	acum {0} an|acum {0} ani|acum {0} de ani
+{0} left	Au mai rămas {0}
+in {0} second	peste {0} s
+in {0} seconds	peste {0} s
+in {0} minute	peste {0} min
+in {0} minutes	peste {0} min
+in {0} hour	peste {0} h
+in {0} hours	peste {0} h
+in {0} day	peste {0} zi
+in {0} days	peste {0} zi|peste {0} zile|peste {0} de zile
+in {0} week	peste {0} săptămână
+in {0} weeks	peste {0} săptămână|peste {0} săptămâni|peste {0} de săptămâni
+Finished	Terminat
+# The history of what was played
+{0} song played	{0} melodie redată
+{0} songs played	{0} melodie redată|{0} melodii redate|{0} de melodii redate
+{0} episode played	{0} episod redat
+{0} episodes played	{0} episod redat|{0} episoade redate|{0} de episoade redate
+{0} audiobook played	{0} carte audio redată
+{0} audiobooks played	{0} carte audio redată|{0} cărți audio redate|{0} de cărți audio redate
+{0} item played	{0} element redat
+{0} items played	{0} element redat|{0} elemente redate|{0} de elemente redate
+{0} song added	{0} melodie adăugată
+{0} songs added	{0} melodie adăugată|{0} melodii adăugate|{0} de melodii adăugate
+{0} episode added	{0} episod adăugat
+{0} episodes added	{0} episod adăugat|{0} episoade adăugate|{0} de episoade adăugate
+{0} audiobook added	{0} carte audio adăugată
+{0} audiobooks added	{0} carte audio adăugată|{0} cărți audio adăugate|{0} de cărți audio adăugate
+{0} item added	{0} element adăugat
+{0} items added	{0} element adăugat|{0} elemente adăugate|{0} de elemente adăugate
+{0} share	{0} distribuire
+{0} shares	Distribuiri: {0}
+Album added	Album adăugat
+Audiobook added	Carte audio adăugată
+Playlist added	Playlist adăugat
+# What there is, and how much of it
+Song	Melodie
+Songs	Melodii
+Album	Album
+Albums	Albume
+Single	Single
+EP	EP
+Compilation	Compilație
+Artist	Artist
+Artists	Artiști
+Playlist	Playlist
+Playlists	Playlisturi
+Episode	Episod
+Episodes	Episoade
+Podcast	Podcast
+Podcasts	Podcasturi
+Podcasts & Shows	Podcasturi și emisiuni
+Podcast & Shows	Podcast și emisiuni
+Podcast Episode	Episod de podcast
+Show	Emisiune
+SHOW	EMISIUNE
+Audiobook	Carte audio
+Audiobooks	Cărți audio
+Author	Autor
+Authors	Autori
+Profile	Profil
+Profiles	Profiluri
+Folder	Folder
+Genre	Gen
+Genres & Moods	Genuri și stări
+Music	Muzică
+Music video	Videoclip
+Music Videos	Videoclipuri
+Video	Video
+All	Toate
+Chapters	Capitole
+Song • 	Melodie • 
+Episode • 	Episod • 
+Chapter • 	Capitol • 
+{0} song	{0} melodie
+{0} songs	{0} melodie|{0} melodii|{0} de melodii
+ • {0} song	 • {0} melodie
+ • {0} songs	 • {0} melodie| • {0} melodii| • {0} de melodii
+{0} episode	{0} episod
+{0} episodes	{0} episod|{0} episoade|{0} de episoade
+{0} release	{0} lansare
+{0} releases	{0} lansare|{0} lansări|{0} de lansări
+{0} more release	Încă {0} lansare
+{0} more releases	Încă {0} lansare|Încă {0} lansări|Încă {0} de lansări
+{0} playlist	{0} playlist
+{0} playlists	{0} playlist|{0} playlisturi|{0} de playlisturi
+{0} save	{0} salvare
+{0} saves	{0} salvare|{0} salvări|{0} de salvări
+{0} person	{0} persoană
+{0} people	{0} persoană|{0} persoane|{0} de persoane
+{0} listener	{0} ascultător
+{0} listeners	{0} ascultător|{0} ascultători|{0} de ascultători
+{0} monthly listener	{0} ascultător lunar
+{0} monthly listeners	{0} ascultător lunar|{0} ascultători lunari|{0} de ascultători lunari
+{0} Follower	{0} urmăritor
+{0} Followers	{0} urmăritor|{0} urmăritori|{0} de urmăritori
+{0} Following	{0} urmăriți
+{0} Public Playlist	{0} playlist public
+{0} Public Playlists	{0} playlist public|{0} playlisturi publice|{0} de playlisturi publice
+{0} tour dates	Date din turneu: {0}
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Discul {0}
+By {0}	De {0}
+Made for	Creat pentru
+# Window, navigation, library
+Home	Acasă
+Search	Caută
+Browse	Explorează
+Browse all	Explorează tot
+Your Library	Biblioteca ta
+Open Your Library	Deschide Biblioteca ta
+Collapse Your Library	Restrânge Biblioteca ta
+Expand Your Library	Extinde Biblioteca ta
+Minimize Your Library	Minimizează Biblioteca ta
+Search in Your Library	Caută în Biblioteca ta
+Search in {0}	Caută în {0}
+Search in playlist	Caută în playlist
+What do you want to play?	Ce vrei să asculți?
+Clear search field	Golește căutarea
+Recents	Recente
+Recent searches	Căutări recente
+Clear recent searches	Șterge căutările recente
+This will clear all recent searches.	Toate căutările recente vor fi șterse.
+View all results for ‘{0}’	Vezi toate rezultatele pentru „{0}”
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Navighează     ↵  Deschide     Shift + ↵  Redă
+↑ ↓  Navigate     ↵  Search	↑ ↓  Navighează     ↵  Caută
+Couldn’t find ‘{0}’	Nu am găsit „{0}”
+Couldn't find “{0}”	Nu am găsit „{0}”
+No results found	Niciun rezultat
+No results found for {0}	Niciun rezultat pentru {0}
+No results found for "{0}"	Niciun rezultat pentru „{0}”
+No results for “{0}”	Niciun rezultat pentru „{0}”
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Verifică dacă ai scris corect cuvintele sau folosește mai puține cuvinte ori altele.
+Go online and search again.	Conectează-te la internet și caută din nou.
+Go online to search again.	Conectează-te la internet ca să cauți din nou.
+Go online to see this page.	Conectează-te la internet ca să vezi pagina.
+Search for something else?	Cauți altceva?
+Couldn't find that album	Nu am găsit albumul
+Couldn't find that playlist	Nu am găsit playlistul
+Couldn't find that podcast	Nu am găsit podcastul
+Couldn't find that page	Nu am găsit pagina
+Skip to content	Sari la conținut
+Resize sidebar	Redimensionează bara laterală
+Go back	Înapoi
+Go forward	Înainte
+Menu	Meniu
+Minimize	Minimizează
+Maximize	Maximizează
+Restore	Restaurează
+What's New	Noutăți
+Settings	Setări
+Filter	Filtrează
+Clear filters	Șterge filtrele
+Sort by	Sortează după
+View as	Vezi ca
+List	Listă
+Grid	Grilă
+Compact	Compact
+Compact list	Listă compactă
+Compact grid	Grilă compactă
+Dense	Dens
+Spacious	Aerisit
+Recently added	Adăugate recent
+Recently played	Redate recent
+Recently Played	Redate recent
+Custom order	Ordine personalizată
+Title	Titlu
+Date added	Data adăugării
+Added by	Adăugat de
+Added by {0}	Adăugat de {0}
+Duration	Durată
+Plays	Redări
+Columns	Coloane
+Release date	Data lansării
+Publish date	Data publicării
+Show name	Numele emisiunii
+Create playlist	Creează playlist
+Create folder	Creează folder
+New playlist	Playlist nou
+New folder	Folder nou
+New Folder	Folder nou
+Rename Folder	Redenumește folderul
+My Playlist	Playlistul meu
+My Playlist #{0}	Playlistul meu nr. {0}
+Create your first playlist	Creează primul tău playlist
+Create a playlist with songs or episodes	Creează un playlist cu melodii sau episoade
+Mixed Playlist	Playlist mixat
+Mix songs with smooth transitions	Mixează melodii cu tranziții line
+Blend	Blend
+Organize your playlists	Organizează-ți playlisturile
+Jam	Jam
+Listen together from anywhere	Ascultați împreună de oriunde
+Liked Songs	Melodii apreciate
+Your Episodes	Episoadele tale
+Saved episodes	Episoade salvate
+Local Files	Fișiere locale
+Pin show	Fixează emisiunea
+Unpin show	Anulează fixarea
+Pin playlist	Fixează playlistul
+Unpin playlist	Anulează fixarea
+Pin folder	Fixează folderul
+Unpin folder	Anulează fixarea
+Pin album	Fixează albumul
+Unpin album	Anulează fixarea
+Pin artist	Fixează artistul
+Unpin artist	Anulează fixarea
+Pin author	Fixează autorul
+Unpin author	Anulează fixarea
+Pin audiobook	Fixează cartea audio
+Unpin audiobook	Anulează fixarea
+Pin event	Fixează evenimentul
+Unpin event	Anulează fixarea
+Space	Spațiu
+Ctrl+Right	Ctrl+Dreapta
+Ctrl+Left	Ctrl+Stânga
+Ctrl+Up	Ctrl+Sus
+Ctrl+Down	Ctrl+Jos
+Shift+Right	Shift+Dreapta
+Shift+Left	Shift+Stânga
+in the world	în lume
+# Playing
+Play	Redă
+Pause	Pauză
+Previous	Anterior
+Next	Următor
+Skip	Sari peste
+Skip back 15 seconds	15 secunde înapoi
+Skip forward 15 seconds	15 secunde înainte
+Mute	Oprește sunetul
+Unmute	Pornește sunetul
+Volume	Volum
+Change volume	Schimbă volumul
+Change progress	Schimbă poziția
+Change speed	Schimbă viteza
+Sleep timer	Temporizator
+End of track	Finalul melodiei
+End of song	Finalul melodiei
+End of episode	Finalul episodului
+End of chapter	Finalul capitolului
+Turn off timer	Oprește temporizatorul
+Enable shuffle	Activează redarea aleatorie
+Enable Shuffle	Activează redarea aleatorie
+Disable Shuffle	Dezactivează redarea aleatorie
+Enable Smart Shuffle	Activează Smart Shuffle
+Disable Smart Shuffle	Dezactivează Smart Shuffle
+Enable Shuffle for {0}	Activează redarea aleatorie pentru {0}
+Disable Shuffle for {0}	Dezactivează redarea aleatorie pentru {0}
+Enable Smart Shuffle for {0}	Activează Smart Shuffle pentru {0}
+Disable Smart Shuffle for {0}	Dezactivează Smart Shuffle pentru {0}
+Enable repeat	Activează repetarea
+Enable repeat one	Repetă o melodie
+Disable repeat	Dezactivează repetarea
+Smart Shuffle	Smart Shuffle
+Smart Shuffle recommendation	Recomandare Smart Shuffle
+Lyrics	Versuri
+Lyrics preview	Previzualizare versuri
+Show lyrics	Afișează versurile
+Show artwork	Afișează coperta
+Show artist image	Afișează imaginea artistului
+Queue	Coadă
+Open queue	Deschide coada
+Clear queue	Golește coada
+Clear queue?	Golești coada?
+Next in queue	Urmează în coadă
+Next up	Urmează
+Next from: 	Urmează din: 
+Your queue is empty	Coada ta este goală
+Search for something new	Caută ceva nou
+Add to your queue	Adaugă în coada ta
+Tap "Add to queue" from a track's menu to see it here	Apasă pe „Adaugă în coadă” din meniul unei melodii ca să o vezi aici
+Tap 	Apasă pe 
+ from a track's menu to see it here	 din meniul unei melodii ca să o vezi aici
+Find something to play	Găsește ceva de ascultat
+Nothing playing	Nu se redă nimic
+Choose a song, an album or a playlist, and it appears here.	Alege o melodie, un album sau un playlist și va apărea aici.
+Nothing is playing. Start a song to see its lyrics.	Nu se redă nimic. Pornește o melodie ca să-i vezi versurile.
+Nothing here yet	Încă nu e nimic aici
+Play something, and Spotify will suggest more like it.	Ascultă ceva, iar Spotify îți va sugera lucruri asemănătoare.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify răspunde greu. Conținutul apare imediat ce răspunde.
+Your session has ended. Log in again to go on.	Sesiunea ta s-a încheiat. Conectează-te din nou ca să continui.
+Waiting for the password store of your system. Unlock it if it asks you to.	Se așteaptă managerul de parole al sistemului. Deblochează-l dacă îți cere asta.
+Now playing	Se redă acum
+Playing	Se redă
+Playing on {0}	Se redă pe {0}
+Connecting to {0}	Se conectează la {0}
+Currently playing	Se redă acum
+Now playing view	Panoul Se redă acum
+Show Now Playing view	Afișează panoul Se redă acum
+Hide Now Playing view	Ascunde panoul Se redă acum
+Expand Now Playing view	Extinde panoul Se redă acum
+Minimize Now Playing view	Minimizează panoul Se redă acum
+Enter full screen	Ecran complet
+Enter Full screen	Ecran complet
+Exit full screen	Ieși din ecran complet
+Exit fullscreen	Ieși din ecran complet
+Expand to fullscreen	Extinde pe tot ecranul
+Open in cinema mode	Deschide în modul cinema
+Open Miniplayer	Deschide miniplayerul
+Close Miniplayer	Închide miniplayerul
+Miniplayer settings	Setările miniplayerului
+Background color	Culoarea fundalului
+Audio quality	Calitatea audio
+Playing quality	Calitatea redării
+Change quality settings	Schimbă setările de calitate
+Highest track quality available	Cea mai bună calitate disponibilă a melodiei
+Highest quality this device can play	Cea mai bună calitate pe care o poate reda dispozitivul
+Show Canvas	Afișează Canvas
+Hide Canvas	Ascunde Canvas
+Switch to audio	Treci la audio
+Switch to video	Treci la video
+Hide song	Ascunde melodia
+Based on {0}	Pe baza: {0}
+About the artist	Despre artist
+About the author	Despre autor
+About the episode	Despre episod
+About the podcast	Despre podcast
+Related tracks	Melodii similare
+Related music videos	Videoclipuri similare
+Credits	Credite
+On tour	În turneu
+Advertisement	Reclamă
+Like advertisement	Îmi place reclama
+Dislike advertisement	Nu-mi place reclama
+Includes promotional content	Include conținut promoțional
+See what you've listened to	Vezi ce ai ascultat
+Your listening history will appear here	Istoricul ascultărilor va apărea aici
+Can't play the current song.	Melodia nu poate fi redată.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Nu am găsit nicio ieșire audio, așa că nu se aude nimic. Pornește PipeWire sau PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Nu am găsit nicio ieșire audio, așa că nu se aude nimic. Conectează căști sau boxe.
+The player didn't start, so nothing can be played.	Playerul nu a pornit, așa că nu se poate reda nimic.
+Unable to play	Nu se poate reda
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify limitează melodiile noi în acest moment. Reîncercăm peste {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify limitează melodiile noi în acest moment. Încearcă din nou peste {0}.
+# Devices
+Connect	Conectează
+Connect to a device	Conectează-te la un dispozitiv
+Current device	Dispozitivul curent
+Select another device	Alege alt dispozitiv
+This computer	Acest computer
+Wired Connection	Conexiune prin cablu
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Ieși din cont pe acest dispozitiv
+No other devices found	Niciun alt dispozitiv găsit
+No devices found on this network	Niciun dispozitiv găsit în această rețea
+On other networks	În alte rețele
+Don’t see your device?	Nu-ți vezi dispozitivul?
+What can I connect to?	La ce mă pot conecta?
+Choose how to connect	Alege cum te conectezi
+Check your WiFi	Verifică rețeaua Wi-Fi
+Connect the devices you’re using to the same WiFi.	Conectează dispozitivele pe care le folosești la aceeași rețea Wi-Fi.
+Play from another device	Pornește redarea de pe alt dispozitiv
+It will automatically appear here.	Va apărea aici automat.
+Restart your speaker	Repornește boxa
+Or follow setup instructions if it’s a new device.	Sau urmează instrucțiunile de configurare dacă e un dispozitiv nou.
+Get Spotify Premium to listen	Ia-ți Spotify Premium ca să asculți
+Install Spotify to listen	Instalează Spotify ca să asculți
+Can’t play this track	Melodia nu poate fi redată
+Update this device and the Spotify app	Actualizează acest dispozitiv și aplicația Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	Permite „Pornire din Spotify” în setările de economisire a energiei
+This ad will end soon	Reclama se termină în curând
+DJ segment will end soon	Segmentul DJ se termină în curând
+Waking up...	Se activează...
+Connect to WiFi and wake device	Conectează-te la Wi-Fi și activează dispozitivul
+Not available for your account	Indisponibil pentru contul tău
+No longer works with Spotify	Nu mai funcționează cu Spotify
+Try restarting this device	Încearcă să repornești dispozitivul
+Sorry, we can’t connect to this device	Nu ne putem conecta la acest dispozitiv
+This device is restricted, please try again later.	Acest dispozitiv este restricționat. Încearcă din nou mai târziu.
+Not available while connected to this device	Indisponibil cât timp folosești acest dispozitiv
+Continue on this computer	Continuă pe acest computer
+# Menus
+Add to playlist	Adaugă în playlist
+Add to other playlist	Adaugă în alt playlist
+Add to queue	Adaugă în coadă
+Remove from queue	Elimină din coadă
+Add to Liked Songs	Adaugă la Melodii apreciate
+Remove from Liked Songs	Elimină din Melodii apreciate
+Remove from your Liked Songs	Elimină din Melodii apreciate
+Save to your Liked Songs	Salvează la Melodii apreciate
+Add to Your Episodes	Adaugă la Episoadele tale
+Save to Your Episodes	Salvează la Episoadele tale
+Remove from Your Episodes	Elimină din Episoadele tale
+Add to Your Library	Adaugă în Biblioteca ta
+Save to Your Library	Salvează în Biblioteca ta
+Remove from Your Library	Elimină din Biblioteca ta
+Save on Spotify	Salvează pe Spotify
+Remove from this playlist	Elimină din acest playlist
+Remove from profile	Elimină din profil
+Remove from folders	Elimină din foldere
+Remove suggestion	Elimină sugestia
+Move to folder	Mută în folder
+Add to folder	Adaugă în folder
+Find a folder	Caută un folder
+Find a playlist	Caută un playlist
+Follow	Urmărește
+Unfollow	Nu mai urmări
+Following	Urmărești
+Block	Blochează
+Unblock	Deblochează
+Unhide	Afișează din nou
+Hide in this playlist	Ascunde în acest playlist
+Hide in this album	Ascunde în acest album
+Go to artist	Mergi la artist
+Go to album	Mergi la album
+Go to song radio	Mergi la radioul melodiei
+Go to artist radio	Mergi la radioul artistului
+View credits	Vezi creditele
+See Episode Description	Vezi descrierea episodului
+Add contribution note	Adaugă o notă de contribuție
+Mark as finished	Marchează ca terminat
+Mark as not started	Marchează ca neînceput
+Include in your taste profile	Include în profilul tău de gusturi
+Exclude from your taste profile	Exclude din profilul tău de gusturi
+Don't play this artist	Nu reda acest artist
+Allow to play this artist	Permite redarea artistului
+Rate show	Evaluează emisiunea
+Rate this audiobook	Evaluează cartea audio
+Invite collaborators	Invită colaboratori
+Invite collaborators to {0}	Invită colaboratori la {0}
+Show their activity	Afișează activitatea persoanei
+Hide their activity	Ascunde activitatea persoanei
+Turn on mix	Activează Mix
+Turn off mix	Dezactivează Mix
+Make public	Fă public
+Make private	Fă privat
+Edit details	Editează detaliile
+Edit profile	Editează profilul
+Copy link	Copiază linkul
+Copy Link	Copiază linkul
+Copy link to Song	Copiază linkul melodiei
+Copy link to Episode	Copiază linkul episodului
+Copy link to Album	Copiază linkul albumului
+Copy link to artist	Copiază linkul artistului
+Copy link to playlist	Copiază linkul playlistului
+Copy link to Podcast	Copiază linkul podcastului
+Copy link to Audiobook	Copiază linkul cărții audio
+Copy link to author	Copiază linkul autorului
+Copy link to profile	Copiază linkul profilului
+Copy Spotify URI	Copiază URI-ul Spotify
+Embed track	Încorporează melodia
+Embed album	Încorporează albumul
+Embed artist	Încorporează artistul
+Embed playlist	Încorporează playlistul
+Embed episode	Încorporează episodul
+Embed show	Încorporează emisiunea
+Embed audiobook	Încorporează cartea audio
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	La 100%, lățimea playerului se adaptează automat la telefoane și computere.
+Start at	Începe de la
+Show code	Afișează codul
+Preview	Previzualizare
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Dacă încorporezi un player Spotify pe site-ul tău, ești de acord cu {0} și cu {1}
+Spotify's Developer Terms	Termenii Spotify pentru dezvoltatori
+Spotify Platform Rules	Regulile platformei Spotify
+# Messages
+Added to {0}	Adăugat în {0}
+Added to Playlist	Adăugat în playlist
+Added to Your Library	Adăugat în Biblioteca ta
+Added to queue	Adăugat în coadă
+Removed from Your Episodes	Eliminat din Episoadele tale
+Removed from Liked Songs	Eliminat din Melodii apreciate
+Removed from Your Library	Eliminat din Biblioteca ta
+You have blocked this account.	Ai blocat acest cont.
+You have unblocked this account.	Ai deblocat acest cont.
+Added Smart Shuffle recommendations to Queue.	Recomandările Smart Shuffle au fost adăugate în coadă.
+Removed Smart Shuffle recommendations.	Recomandările Smart Shuffle au fost eliminate.
+Hidden in {0}.	Ascunsă în {0}.
+The selected songs are still loading. Try again in a moment.	Melodiile selectate încă se încarcă. Încearcă din nou în câteva momente.
+Hidden from {0}	Ascuns în {0}
+Removed. We won't recommend this song in this playlist.	Eliminată. Nu vom mai recomanda melodia în acest playlist.
+Ok, we won’t play music from this artist again.	OK, nu vom mai reda muzică de la acest artist.
+You asked us not to play this artist.	Ne-ai cerut să nu redăm acest artist.
+OK, your sleep timer is set.	OK, temporizatorul e setat.
+Link copied to clipboard	Link copiat în clipboard
+URI copied to clipboard	URI copiat în clipboard
+Playlist has been made public.	Playlistul este acum public.
+Playlist has been made private.	Playlistul este acum privat.
+This Mix is set to Custom order.	Acest Mix este în ordine personalizată.
+Playlist has been mixed and reordered for smooth transitions	Playlistul a fost mixat și reordonat pentru tranziții line
+Mix turned off for you	Am dezactivat Mix pentru tine
+Heads up, transitions won't play on this device.	Atenție, tranzițiile nu se redau pe acest dispozitiv.
+Video can’t be enabled when playlist is Mixed	Nu poți activa videoul când playlistul este mixat
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Episoadele, cărțile audio și unele melodii de pe Spotify nu pot fi mixate. Încearcă să le înlocuiești cu altceva.
+We're having trouble playing this transition. Please check your connection and try again.	Nu am putut reda această tranziție. Verifică-ți conexiunea și încearcă din nou.
+We're having trouble saving this transition. Please check your connection and try again.	Nu am putut salva această tranziție. Verifică-ți conexiunea și încearcă din nou.
+{0} was made, but not all songs could be added.	Playlistul {0} a fost creat, dar nu toate melodiile au putut fi adăugate.
+Couldn't duplicate this mix. Please try again.	Acest Mix nu a putut fi duplicat. Încearcă din nou.
+# Jam
+Start a Jam	Pornește un Jam
+Guest	Invitat
+Host	Gazdă
+Join	Intră
+Join Jam	Intră în Jam
+Invite	Invită
+End	Încheie
+{0}’s Jam	Jam cu {0}
+Join {0}’s Jam	Intră în Jam cu {0}
+In this Jam	În acest Jam
+Listen with friends anywhere	Ascultă cu prietenii de oriunde
+Listen and add songs together in real time, from anywhere.	Ascultați și adăugați melodii împreună, în timp real, de oriunde.
+Invite others to your Jam, and listen together from anywhere.	Invită-i pe alții în Jam și ascultați împreună de oriunde.
+Remove {0} from this Jam	Elimină {0} din acest Jam
+Remove all guests	Elimină toți invitații
+Are you sure you want to remove {0} from the Jam?	Sigur vrei să elimini {0} din Jam?
+People in the Jam can see your username and profile picture.	Persoanele din Jam îți pot vedea numele de utilizator și poza de profil.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Persoanele din Jam îți vor vedea numele de utilizator, poza de profil și melodiile sugerate pe baza profilului tău de gusturi.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Cât ești în Jam, poți reda anumite melodii, poți adăuga în coadă și poți schimba ordinea.
+You're now sharing control of {0}'s Jam	Acum controlezi și tu acest Jam: {0}
+End Jam	Încheie Jamul
+Leave Jam	Ieși din Jam
+You'll no longer be listening together.	Nu veți mai asculta împreună.
+You'll no longer be listening together, and your Queue will be cleared.	Nu veți mai asculta împreună, iar coada ta va fi golită.
+You're no longer listening together, and the Queue has been cleared.	Nu mai ascultați împreună, iar coada a fost golită.
+Are you sure you want to end the Jam for everyone?	Sigur vrei să închei Jamul pentru toată lumea?
+Are you sure you want to leave the Jam?	Sigur vrei să ieși din Jam?
+The host has ended the Jam	Gazda a încheiat Jamul
+This Jam is full	Acest Jam este plin
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Acest Jam are deja numărul maxim de ascultători. Încearcă mai târziu sau pornește propriul Jam.
+Wait a moment and try again.	Așteaptă puțin și încearcă din nou.
+Play from {0}’s speaker	Redă pe boxa de la {0}
+Take over this speaker	Preia controlul acestei boxe
+Choose if you're joining remotely	Alege această opțiune dacă participi de la distanță
+Choose if you're joining in person	Alege această opțiune dacă participi în persoană
+Auto-invite people nearby to a Jam	Invită automat într-un Jam persoanele din apropiere
+Let others change what's playing	Lasă-i pe alții să schimbe ce se redă
+Let others change the volume	Lasă-i pe alții să schimbe volumul
+You can start a Jam anytime by using the right-click menu.	Poți porni oricând un Jam din meniul de clic dreapta.
+Only the host can do this. You can right click on a track to add it to the queue.	Doar gazda poate face asta. Dă clic dreapta pe o melodie ca să o adaugi în coadă.
+You’ve left the Jam.	Ai ieșit din Jam.
+{0} ended the Jam	{0} a încheiat Jamul
+Someone joined the Jam	Cineva a intrat în Jam
+{0} joined your Jam	{0} a intrat în Jamul tău
+{0} others joined your Jam	Încă {0} persoană a intrat în Jamul tău|Încă {0} persoane au intrat în Jamul tău|Încă {0} de persoane au intrat în Jamul tău
+Someone left the Jam	Cineva a ieșit din Jam
+{0} left the Jam	{0} a ieșit din Jam
+{0} + {1} left the Jam	{0} și {1} au ieșit din Jam
+{0} + {1} others left your Jam	{0} și încă {1} persoană au ieșit din Jamul tău|{0} și încă {1} persoane au ieșit din Jamul tău|{0} și încă {1} de persoane au ieșit din Jamul tău
+Everyone can now control what's playing and add to the Queue.	Acum toată lumea poate controla ce se redă și poate adăuga în coadă.
+Only you can control what's playing now. Guests can still add to the Queue.	Acum doar tu poți controla ce se redă. Invitații pot adăuga în continuare în coadă.
+You can now control what's playing and add to the Queue.	Acum poți controla ce se redă și poți adăuga în coadă.
+Only the host can control what's playing now. You can still add to the Queue.	Acum doar gazda poate controla ce se redă. Poți adăuga în continuare în coadă.
+Everyone on this speaker can now change its volume.	Acum toți cei de pe această boxă îi pot schimba volumul.
+Only you can change the speaker volume for this session.	Doar tu poți schimba volumul boxei în această sesiune.
+Only the host can change the speaker volume.	Doar gazda poate schimba volumul boxei.
+# Questions and forms
+Delete from Your Library?	Ștergi din Biblioteca ta?
+This will delete {0} from Your Library.	{0} va fi șters din Biblioteca ta.
+Do you really want to delete this folder and all playlists inside?	Sigur vrei să ștergi acest folder și toate playlisturile din el?
+Remove from Your Library?	Elimini din Biblioteca ta?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina acest playlist din Biblioteca ta, dar îl vei putea căuta în continuare pe Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina acest album din Biblioteca ta, dar îl vei putea căuta în continuare pe Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina acest artist din Biblioteca ta, dar îl vei putea căuta în continuare pe Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina această emisiune din Biblioteca ta, dar o vei putea căuta în continuare pe Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina acest autor din Biblioteca ta, dar îl vei putea căuta în continuare pe Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina această carte audio din Biblioteca ta, dar o vei putea căuta în continuare pe Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Vom elimina acest element din Biblioteca ta, dar îl vei putea căuta în continuare pe Spotify.
+Clear cache	Golește cache-ul
+Clear cache?	Golești cache-ul?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Melodiile și imaginile păstrate de gravify pe acest dispozitiv vor fi eliminate. Se încarcă din nou când ai nevoie de ele.
+Block {0}?	Blochezi {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} nu va mai putea să-ți vadă profilul, să te urmărească sau să vadă ce asculți.
+This contains explicit content	Are conținut explicit
+To play it, go to Settings and allow explicit content.	Ca să redai, mergi la Setări și permite conținutul explicit.
+This episode is for subscribers only	Acest episod este doar pentru abonați
+Go to Settings	Mergi la Setări
+Go to settings	Mergi la setări
+Make '{0}' private?	Faci privat playlistul „{0}”?
+Only you and people you invite will be able to view your playlist.	Doar tu și persoanele pe care le inviți veți putea vedea playlistul.
+Folder name is required	Numele folderului este obligatoriu
+Folder name can't be longer than 100 characters.	Numele folderului nu poate depăși 100 de caractere.
+HTML isn't supported in playlist description.	Descrierea playlistului nu poate conține HTML.
+Playlist name is required.	Numele playlistului este obligatoriu.
+Playlist name can't be longer than 100 characters.	Numele playlistului nu poate depăși 100 de caractere.
+Description can't be longer than 300 characters.	Descrierea nu poate depăși 300 de caractere.
+Line breaks aren't supported in the description.	Descrierea nu poate avea mai multe rânduri.
+Image too large. Please select an image below 10MB.	Imaginea ocupă prea mult spațiu. Alege una sub 10 MB.
+Image too small. Images must be at least 300x300.	Imaginea este prea mică. Trebuie să aibă cel puțin 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Imaginea este prea mare. Trebuie să aibă sub 10000 pe 10000 de pixeli.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Fișierul ales nu este acceptat. Alege un fișier JPG sau PNG.
+Failed to upload image. Please try again.	Imaginea nu a putut fi încărcată. Încearcă din nou.
+Press save to keep changes you've made.	Apasă pe Salvează ca să păstrezi modificările.
+No internet connection found. Changes to description and image will not be saved.	Nu există conexiune la internet. Modificările descrierii și ale imaginii nu vor fi salvate.
+Add a name	Adaugă un nume
+Add an optional description	Adaugă o descriere opțională
+Description	Descriere
+Choose photo	Alege o poză
+Change photo	Schimbă poza
+Remove photo	Elimină poza
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Dacă continui, ești de acord ca Spotify să aibă acces la imaginea pe care o încarci. Asigură-te că ai dreptul să o încarci.
+Profile details	Detaliile profilului
+Add a display name	Adaugă un nume afișat
+Display name is required.	Numele afișat este obligatoriu.
+Failed to save profile changes. Please try again.	Modificările profilului nu au putut fi salvate. Încearcă din nou.
+Discard changes?	Renunți la modificări?
+Discard	Renunță
+Keep editing	Continuă editarea
+Keyboard Shortcuts	Comenzi rapide de la tastatură
+Sources	Surse
+Report error	Raportează o eroare
+# Mixing
+Mix	Mix
+Turn on mixing	Activează Mix
+Turn off mixing	Dezactivează Mix
+Turn on Mix	Activează Mix
+Duplicate Mix	Duplică Mixul
+Shuffle anyway	Redă totuși aleatoriu
+Turn off shuffle	Dezactivează redarea aleatorie
+Mixing this playlist will change the track order and turn off video	Mixarea playlistului va schimba ordinea melodiilor și va dezactiva videoul
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Playlistul va trece la o ordine personalizată, iar videoclipurile nu se redau cât timp Mix este activat
+Mixing this playlist will turn off video	Mixarea playlistului va dezactiva videoul
+This playlist won’t play videos while Mix is on	Playlistul nu redă videoclipuri cât timp Mix este activat
+Mixing will change your current sort order	Mixarea va schimba ordinea actuală
+If you continue and mix this playlist, your sort order will be changed to custom order.	Dacă continui și mixezi acest playlist, ordinea va deveni personalizată.
+Disconnect from {0} if you would like to edit this transition.	Deconectează-te de la {0} dacă vrei să editezi tranziția.
+You can't edit the transitions in this playlist	Nu poți edita tranzițiile din acest playlist
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Duplică acest Mix sau apasă pe Mix în playlisturile tale ca să încerci tranzițiile
+Editing transitions is coming to desktop soon	Editarea tranzițiilor ajunge în curând pe computer
+To make changes, you can use the Spotify mobile app.	Ca să faci modificări, folosește aplicația Spotify de pe telefon.
+Only the playlist creator can edit transitions	Doar cine a creat playlistul poate edita tranzițiile
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Folosește aplicația de pe telefon și apasă pe Mix în playlistul tău ca să încerci tranzițiile.
+Mixed playlists sound better in order	Playlisturile mixate sună mai bine în ordine
+Some transitions may not play while in Shuffle.	Unele tranziții s-ar putea să nu se audă la redarea aleatorie.
+If you turn Mix off now, you'll lose your changes.	Dacă dezactivezi Mix acum, pierzi modificările.
+If you go back now, you'll lose your changes.	Dacă te întorci acum, pierzi modificările.
+Select a transition to edit.	Alege o tranziție ca să o editezi.
+Edit transition	Editează tranziția
+Play transition	Redă tranziția
+No transition	Fără tranziție
+Wave	Val
+Melt	Topire
+Fade	Fade
+Rise	Urcare
+Slam	Izbire
+Dissolve	Dizolvare
+Surge	Avânt
+Afterglow	Strălucire
+Bass Swap Filter Out	Schimb de bași cu filtru la ieșire
+Bass Swap Echo	Schimb de bași cu ecou
+Bass And Mid Swap	Schimb de bași și medii
+Filter Fade Out	Fade-out cu filtru
+Filter Fade In	Fade-in cu filtru
+Filter Fade In Out	Fade-in și fade-out cu filtru
+Reverb Cut	Tăietură cu reverb
+Riser Cut	Tăietură cu riser
+Reverb Riser Cut	Tăietură cu reverb și riser
+Echo Cut	Tăietură cu ecou
+Bass Swap At End	Schimb de bași la final
+Bass Swap Low Pass Filter Out	Schimb de bași cu trece-jos la ieșire
+Low Pass Filter Fade In Out	Fade-in și fade-out cu trece-jos
+Previous transition	Tranziția anterioară
+Next transition	Tranziția următoare
+Outgoing	Iese
+Incoming	Intră
+Outgoing track position	Poziția melodiei care iese
+Incoming track position	Poziția melodiei care intră
+Beatmatching	Sincronizare pe ritm
+Beatmatch unavailable	Sincronizarea pe ritm nu e disponibilă
+Length	Durată
+{0} bar	{0} măsură
+{0} bars	{0} măsură|{0} măsuri|{0} de măsuri
+Ingredients	Ingrediente
+EQ	EQ
+Effects	Efecte
+Looping	Buclă
+Customise	Personalizează
+Vol out	Vol. ieșire
+Vol in	Vol. intrare
+Filter out	Filtru ieșire
+Filter in	Filtru intrare
+EQ out	EQ ieșire
+EQ in	EQ intrare
+Center cut	Tăietură la mijloc
+Slow in fast out	Intrare lentă, ieșire rapidă
+Fast in slow out	Intrare rapidă, ieșire lentă
+Fade in fade out	Fade-in și fade-out
+Smooth crossfade	Crossfade lin
+Overlap	Suprapunere
+Switcheroo	Schimb
+Fade in cut out	Fade-in, ieșire tăiată
+Cut in fade out	Intrare tăiată, fade-out
+Fade in fast out	Fade-in, ieșire rapidă
+3-band fade	Fade pe 3 benzi
+Bass fade in	Fade-in de bași
+Bass crossfade	Crossfade de bași
+Center bass swap	Schimb de bași la mijloc
+Bass and mid swap	Schimb de bași și medii
+Mid swap	Schimb de medii
+Hi swap	Schimb de înalte
+End bass swap	Schimb de bași la final
+Start bass swap	Schimb de bași la început
+Quick bass cut	Tăietură scurtă de bași
+Long bass cut	Tăietură lungă de bași
+Start fade out	Fade-out de la început
+Bass fade out	Fade-out de bași
+Echo	Ecou
+Reverb	Reverb
+Riser	Riser
+Reverb Riser	Reverb și riser
+High pass filter in	Trece-sus la intrare
+High pass filter out	Trece-sus la ieșire
+High pass filter in high pass filter out	Trece-sus la intrare și ieșire
+Echo At End	Ecou la final
+Low pass filter in	Trece-jos la intrare
+Low pass filter out	Trece-jos la ieșire
+Low pass filter in low pass filter out	Trece-jos la intrare și ieșire
+High pass filter in low pass filter out	Trece-sus la intrare, trece-jos la ieșire
+Low pass filter in high pass filter out	Trece-jos la intrare, trece-sus la ieșire
+High-pass filter half out	Trece-sus, jumătate la ieșire
+Noise out end	Zgomot la final
+Reverb out center	Ieșire cu reverb la mijloc
+Reverb cut end	Tăietură cu reverb la final
+Reverb out end	Ieșire cu reverb la final
+Echo ½ cut end	Tăietură cu ecou ½ la final
+Echo ½ out end	Ieșire cu ecou ½ la final
+Echo ¾ cut end	Tăietură cu ecou ¾ la final
+Echo ¾ out end	Ieșire cu ecou ¾ la final
+Delay ½ cut end	Tăietură cu delay ½ la final
+Delay ¾ cut end	Tăietură cu delay ¾ la final
+Echo 1 cut end	Tăietură cu ecou 1 la final
+Echo 1 out end	Ieșire cu ecou 1 la final
+1 beat loop	Buclă de 1 bătaie
+2 beat loop	Buclă de 2 bătăi
+4 beat loop	Buclă de 4 bătăi
+8 beat loop	Buclă de 8 bătăi
+16 beat loop	Buclă de 16 bătăi
+Loop halving	Buclă tot mai scurtă
+Sine	Sinus
+Triangle	Triunghi
+Ramp up	Rampă urcătoare
+Ramp down	Rampă coborâtoare
+Square	Pătrat
+BPM	BPM
+Waveform	Formă de undă
+Key	Tonalitate
+Camelot key	Tonalitate Camelot
+Standard key notation	Notație standard
+# Pages
+Popular	Populare
+Popular releases	Lansări populare
+Singles and EPs	Single-uri și EP-uri
+Compilations	Compilații
+Discography	Discografie
+See discography	Vezi discografia
+Latest Release	Ultima lansare
+Latest releases	Ultimele lansări
+Latest episodes	Ultimele episoade
+Filter in latest episodes	Filtrează ultimele episoade
+Artist pick	Alegerea artistului
+Artist Playlists	Playlisturile artistului
+Artist badges	Insignele artistului
+Artist details	Detalii despre artist
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Acest artist și-a format o comunitate de fani destul de activă ca să fie evaluat și îndeplinește criteriile Spotify pentru autenticitatea profilului. {0}
+Monthly Listeners	Ascultători lunari
+Verified Artist	Artist verificat
+Verified by Spotify	Verificat de Spotify
+On Tour	În turneu
+Merch	Merch
+Posted By {0}	Publicat de {0}
+You Liked	Ai apreciat
+Liked Songs by {0}	Melodii apreciate de la {0}
+Liked releases	Lansări apreciate
+Liked releases by {0}	Lansări apreciate de la {0}
+Fans also like	Fanilor le mai plac
+Featuring {0}	Cu {0}
+Appears on	Apare pe
+Discovered on	Descoperit pe
+Watch more from {0}	Mai multe videoclipuri cu {0}
+More by {0}	Mai multe de la {0}
+Upcoming Album	Album în curând
+Upcoming Single	Single în curând
+Upcoming EP	EP în curând
+Release countdown	Până la lansare
+Releases on {0}	Lansare: {0}
+Go to audiobook	Mergi la cartea audio
+Pre-save	Salvează în avans
+Pre-saved	Salvat în avans
+Tracklist preview	Previzualizare melodii
+Listen now	Ascultă acum
+View all upcoming concerts ({0})	Vezi toate concertele viitoare ({0})
+Concerts near {0}	Concerte lângă {0}
+Other concerts	Alte concerte
+Change location	Schimbă locația
+Share concert list	Distribuie lista de concerte
+No upcoming events.	Niciun eveniment viitor.
+No upcoming events near this location.	Niciun eveniment viitor lângă această locație.
+Browse all events	Vezi toate evenimentele
+Find more concerts near you	Găsește mai multe concerte în apropiere
+Find nearby concerts	Găsește concerte în apropiere
+View event	Vezi evenimentul
+We couldn't find the concert you're looking for.	Nu am găsit concertul pe care îl cauți.
+Narrated By {0}	Narator: {0}
+About	Despre
+Save episodes to this playlist by tapping the plus icon.	Apasă pe pictograma plus ca să salvezi episoade în acest playlist.
+Find podcasts	Găsește podcasturi
+Listen to local files	Ascultă fișiere locale
+Add a source or turn off local files in Settings.	Adaugă o sursă sau dezactivează fișierele locale în Setări.
+Episode Description	Descrierea episodului
+Transcript	Transcriere
+Transcript provided by the creator.	Transcriere oferită de creator.
+This transcript was generated automatically. Its accuracy may vary.	Această transcriere a fost generată automat. Poate conține greșeli.
+See all episodes	Vezi toate episoadele
+You're all caught up	Ești la zi cu toate
+There are no more new releases from artists you follow.	Nu mai sunt lansări noi de la artiștii pe care îi urmărești.
+There are no more new releases from creators you follow.	Nu mai sunt lansări noi de la creatorii pe care îi urmărești.
+New episode	Episod nou
+Songs you like will appear here	Melodiile care îți plac vor apărea aici
+Save songs by tapping the heart icon.	Apasă pe inimioară ca să salvezi melodii.
+Find songs	Găsește melodii
+Couldn't load the lyrics for this song. Try again later.	Versurile acestei melodii nu au putut fi încărcate. Încearcă din nou mai târziu.
+Looks like we don't have the lyrics for this song.	Se pare că nu avem versurile acestei melodii.
+These lyrics aren't synced to the song yet.	Versurile nu sunt încă sincronizate cu melodia.
+Lyrics provided by {0}	Versuri oferite de {0}
+Sync	Sincronizează
+Explore {0}	Explorează {0}
+Your Updates	Noutățile tale
+Public Playlist	Playlist public
+Private Playlist	Playlist privat
+Public Playlists	Playlisturi publice
+It's pretty quiet here	E cam liniște aici
+Name & details	Nume și detalii
+Find more	Găsește mai multe
+Let's find something for your playlist	Hai să găsim ceva pentru playlistul tău
+Search for songs or episodes	Caută melodii sau episoade
+Recommended	Recomandări
+Based on your listening	Pe baza a ceea ce asculți
+Based on what's in this playlist	Pe baza conținutului din playlist
+Followers	Urmăritori
+(Follows you)	(Te urmărește)
+No recent activity.	Nicio activitate recentă.
+Only visible to you	Vizibil doar pentru tine
+Top artists this month	Artiștii tăi de top luna aceasta
+Top tracks this month	Melodiile tale de top luna aceasta
+Newest to Oldest	De la cele mai noi
+Oldest to Newest	De la cele mai vechi
+All Episodes	Toate episoadele
+In Progress	În curs
+In progress	În curs
+Unplayed	Neascultate
+Played	Ascultat
+No ratings	Nicio evaluare
+Sample	Mostră
+Trailer	Trailer
+You haven't followed any podcasts yet.	Încă nu urmărești niciun podcast.
+Follow your favorites to stay up to date.	Urmărește-ți preferatele ca să fii la curent.
+No episodes available	Niciun episod disponibil
+Try adjusting your filters or follow more podcasts.	Încearcă să schimbi filtrele sau urmărește mai multe podcasturi.
+Browse podcasts	Explorează podcasturi
+Collapse {0}	Restrânge {0}
+Expand {0}	Extinde {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Cauți noutăți de la creatorii pe care îi urmărești? Vezi secțiunile Muzică sau Podcasturi din Acasă
+The latest releases from artists, podcasts, and shows you follow.	Cele mai noi lansări de la artiștii, podcasturile și emisiunile pe care le urmărești.
+We don't have any updates for you yet	Încă nu avem noutăți pentru tine
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Când apar vești, le vei găsi aici. Urmărește-ți artiștii și podcasturile preferate ca să fii la curent și cu ele.
+Nothing new in music	Nimic nou în muzică
+Follow your favorite artists and we'll keep you updated on them.	Urmărește-ți artiștii preferați și te ținem la curent.
+Nothing new in podcasts	Nimic nou în podcasturi
+Follow your favorite podcasts and we'll keep you updated on them.	Urmărește-ți podcasturile preferate și te ținem la curent.
+Let friends and followers on Spotify see what you're listening to.	Lasă-ți prietenii și urmăritorii de pe Spotify să vadă ce asculți.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Mergi la Setări și activează Activitatea de ascultare. O poți dezactiva oricând.
+Watch this space for news on your followers, playlists, events and more.	Aici vei găsi vești despre urmăritorii tăi, playlisturi, evenimente și altele.
+# Signing in
+Log in to gravify	Conectează-te la gravify
+Use your Spotify account to continue.	Folosește contul tău Spotify ca să continui.
+Continue to Spotify	Continuă cu Spotify
+Check your code	Verifică codul
+Opening your browser…	Se deschide browserul…
+Open browser again	Deschide din nou browserul
+Make sure this code matches the one in your browser before you approve.	Înainte să aprobi, verifică dacă acest cod este același cu cel din browser.
+This code expired. Try again to get a new one.	Codul a expirat. Încearcă din nou ca să primești altul.
+You declined the login in your browser.	Ai refuzat conectarea în browser.
+We couldn’t log you in. Please try again.	Nu te-am putut conecta. Încearcă din nou.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Portcheiul nu este disponibil, așa că gravify nu a putut salva sesiunea în siguranță. Deblochează portcheiul și încearcă din nou.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Nu este disponibil niciun portchei de sistem (Secret Service), așa că gravify nu a putut salva sesiunea în siguranță. Pornește sau deblochează un serviciu de portchei și încearcă din nou.
+# Extensions
+Extensions	Extensii
+New extension	Extensie nouă
+No extensions installed	Nicio extensie instalată
+Install an extension from a folder or create your own.	Instalează o extensie dintr-un folder sau creează una.
+Open folder	Deschide folderul
+Read your playback and queue	Să citească ce se redă și coada ta
+Control playback, volume and queue	Să controleze redarea, volumul și coada
+Add menu items and read items you select	Să adauge elemente în meniu și să citească elementele pe care le selectezi
+Show notifications	Să afișeze notificări
+Add commands, buttons and shortcuts	Să adauge comenzi, butoane și comenzi rapide
+Display pages and receive your input	Să afișeze pagini și să primească ce introduci
+Change interface colors	Să schimbe culorile interfeței
+Store data on this computer	Să stocheze date pe acest computer
+No permissions requested.	Nicio permisiune solicitată.
+Only allow extensions you trust.	Permite doar extensii în care ai încredere.
+Allow this extension?	Permiți această extensie?
+Folder, manifest.json or main script	Folder, manifest.json sau scriptul principal
+Paste a local path	Lipește o cale locală
+gravify runs the files in this folder and reloads changes.	gravify rulează fișierele din acest folder și reîncarcă modificările.
+Install an extension	Instalează o extensie
+Remove extension?	Elimini extensia?
+This stops the extension and keeps its source files.	Extensia va fi oprită, iar fișierele sursă rămân.
+This extension is disabled or unavailable.	Această extensie este dezactivată sau indisponibilă.
+The extension service stopped.	Serviciul de extensii s-a oprit.
+Granted permissions · {0}	Permisiuni acordate · {0}
+Send and receive data over HTTPS with {0}	Să trimită și să primească date prin HTTPS cu {0}
+The extension folder, manifest or script is invalid.	Folderul, manifestul sau scriptul extensiei nu este valid.
+Couldn't save the extension settings.	Setările extensiei nu au putut fi salvate.
+Some playback commands were ignored because the extension sent too many.	Unele comenzi de redare au fost ignorate, pentru că extensia a trimis prea multe.
+Remove an extension before installing another.	Elimină o extensie înainte să instalezi alta.
+An extension with this ID is already installed.	O extensie cu acest ID este deja instalată.
+Couldn't watch the extension folder.	Folderul extensiei nu a putut fi monitorizat.
+Couldn't open the folder.	Folderul nu a putut fi deschis.
+The extension isn't responding.	Extensia nu răspunde.
+Stopped because the extension took too long.	Oprită pentru că a durat prea mult.
+Stopped because the extension sent too many messages.	Oprită pentru că extensia a trimis prea multe mesaje.
+Stopped because the extension used too much memory.	Oprită pentru că extensia a folosit prea multă memorie.
+New permissions required.	Sunt necesare permisiuni noi.
+Stopped because the script couldn't load.	Oprită pentru că scriptul nu a putut fi încărcat.
+Stopped because the extension crashed.	Oprită pentru că extensia s-a blocat.
+An extension action failed.	O acțiune a extensiei a eșuat.
+Couldn't reach the extension service. Try again.	Serviciul de extensii nu a putut fi contactat. Încearcă din nou.
+# About, updates, native windows
+About gravify	Despre gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Licența are o excepție pentru un modul, vezi licențele terților.
+Version {0}	Versiunea {0}
+Copy version	Copiază versiunea
+Press {0} {1} or {2} to toggle this modal.	Apasă pe {0} {1} sau {2} ca să afișezi sau să ascunzi această fereastră.
+gravify is not affiliated with or endorsed by Spotify.	gravify nu este afiliat cu Spotify și nici aprobat de Spotify.
+An update is ready.	O actualizare este gata.
+A newer version is available.	Este disponibilă o versiune mai nouă.
+Restart to install update	Repornește pentru actualizare
+Update gravify now	Actualizează gravify acum
+Third-party licenses	Licențe terțe
+Support on Patreon	Susține pe Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Acest fișier nu poate fi folosit ca pictogramă. Alege un fișier PNG sau ICO.
+Choose a folder	Alege un folder
+Choose an icon	Alege o pictogramă
+Choose a picture	Alege o imagine
+Icons and PNG files	Pictograme și fișiere PNG
+Image files	Fișiere imagine
+All files	Toate fișierele
+Hardware Acceleration	Accelerare hardware
+&Minimize to Tray	&Minimizează în zona de notificare
+&Show gravify	Afișează &gravify
+&Open Miniplayer	&Deschide miniplayerul
+Disable &Hardware Acceleration and Restart	Dezactivează accelerarea &hardware și repornește
+Enable &Hardware Acceleration and Restart	Activează accelerarea &hardware și repornește
+&Reload	&Reîncarcă
+Reset &App Data and Restart	Resetează datele &aplicației și repornește
+&Troubleshooting	De&panare
+E&xit	&Ieșire
+# The menu of the window
+File	Fișier
+View	Vizualizare
+Playback	Redare
+Help	Ajutor
+New Playlist	Playlist nou
+New Playlist Folder	Folder de playlisturi nou
+Private Session	Sesiune privată
+Private session	Sesiune privată
+Offline Mode	Mod offline
+Log Out	Deconectează-te
+Log out	Deconectează-te
+Exit	Ieșire
+Cut	Decupează
+Paste	Lipește
+Select All	Selectează tot
+Select all	Selectează tot
+Preferences...	Preferințe...
+Preferences	Preferințe
+Zoom In	Mărește
+Zoom Out	Micșorează
+Reset Zoom	Resetează zoomul
+Seek Forward	Derulează înainte
+Seek Backward	Derulează înapoi
+Volume Up	Volum mai mare
+Volume Down	Volum mai mic
+Shuffle	Redare aleatorie
+Repeat	Repetă
+Spotify Help	Ajutor Spotify
+Spotify Community	Comunitatea Spotify
+Your Account	Contul tău
+Third-party Software	Software terț
+Troubleshooting	Depanare
+Report Issue...	Raportează o problemă...
+Disable Hardware Acceleration and Restart	Dezactivează accelerarea hardware și repornește
+Enable Hardware Acceleration and Restart	Activează accelerarea hardware și repornește
+Reset App Data and Restart	Resetează datele aplicației și repornește
+Account	Cont
+Support	Asistență
+# Keyboard shortcuts
+Basic	De bază
+Navigation	Navigare
+Layout	Aspect
+Create new playlist	Creează un playlist nou
+Create new folder	Creează un folder nou
+Open context menu	Deschide meniul contextual
+Open Quick Search	Deschide căutarea rapidă
+Play / Pause	Redă / Pauză
+Like	Apreciază
+Skip to next	Treci la melodia următoare
+Skip to previous	Treci la melodia anterioară
+Seek backward	Derulează înapoi
+Seek forward	Derulează înainte
+Raise volume	Mărește volumul
+Lower volume	Micșorează volumul
+Decrease playback speed	Micșorează viteza de redare
+Increase playback speed	Mărește viteza de redare
+Back in history	Înapoi în istoric
+Forward in history	Înainte în istoric
+Liked songs	Melodii apreciate
+Made for you	Create pentru tine
+New releases	Lansări noi
+Charts	Topuri
+Your playlists	Playlisturile tale
+Your podcasts	Podcasturile tale
+Your artists	Artiștii tăi
+Your albums	Albumele tale
+Your audiobooks	Cărțile tale audio
+Your authors	Autorii tăi
+Events	Evenimente
+Toggle left sidebar	Afișează sau ascunde bara din stânga
+Decrease left sidebar width	Îngustează bara din stânga
+Increase left sidebar width	Lățește bara din stânga
+Toggle right sidebar	Afișează sau ascunde bara din dreapta
+Decrease right sidebar width	Îngustează bara din dreapta
+Increase right sidebar width	Lățește bara din dreapta
+Toggle subtitles	Comută subtitrările
+# Settings: sections and rows in the order of the page
+Search settings	Caută în setări
+Restart App	Repornește aplicația
+Login methods	Metode de conectare
+Manage how you log in to Spotify.	Gestionează cum te conectezi la Spotify.
+Display preferences	Preferințe de afișare
+App language	Limba aplicației
+Zoom level	Nivel de zoom
+Adjust the size of text and elements.	Ajustează dimensiunea textului și a elementelor.
+You can also zoom in or out by pressing {0} or {1}.	Poți mări sau micșora și cu {0} sau {1}.
+Reduce motion	Redu animațiile
+Pages, menus and covers change without moving, and clips do not play.	Paginile, meniurile și copertele se schimbă fără mișcare, iar clipurile nu se redau.
+Compact library	Bibliotecă compactă
+Use a compact library layout.	Folosește un aspect compact pentru bibliotecă.
+Show the now playing view when you click play.	Afișează panoul Se redă acum când apeși pe Redă.
+Notification on song change	Notificare la schimbarea melodiei
+Show a desktop notification when the track changes.	Afișează o notificare pe desktop când se schimbă melodia.
+Enable notifications in your system settings to receive desktop notifications when track changes	Activează notificările în setările sistemului ca să primești notificări pe desktop când se schimbă melodia
+Notifications settings	Setări pentru notificări
+Media overlay	Panou media
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Afișează ce se redă într-un panou pe desktop când folosești tastele media.
+See what your friends are playing	Vezi ce ascultă prietenii tăi
+Enable keyboard shortcuts in context menus	Activează comenzile rapide în meniurile contextuale
+Audio output	Ieșire audio
+Device	Dispozitiv
+System default	Implicit în sistem
+Enable exclusive mode	Activează modul exclusiv
+Give gravify exclusive access to your audio device for bit-perfect playback.	Oferă-i lui gravify acces exclusiv la dispozitivul audio pentru redare bit-perfect.
+While on, some content may not play and other apps won’t be able to play audio.	Cât timp e activat, unele conținuturi s-ar putea să nu se redea, iar alte aplicații nu vor putea reda sunet.
+Set gravify to maximum volume	Setează gravify la volum maxim
+Keeps the gravify volume at maximum to control the volume on an external device.	Păstrează volumul gravify la maximum, ca să reglezi volumul de pe un dispozitiv extern.
+Streaming quality	Calitatea streamingului
+Quality changes on next track	Calitatea se schimbă de la următoarea melodie
+Automatic	Automată
+Low	Scăzută
+High	Ridicată
+Very high	Foarte ridicată
+Auto-adjust quality	Ajustează automat calitatea
+Recommended setting: On	Setare recomandată: Activat
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Ajustăm calitatea audio când internetul e lent. Dacă dezactivezi opțiunea, pot apărea întreruperi.
+Volume controls	Controale pentru volum
+Volume normalisation	Normalizarea volumului
+Set the same volume level across everything you play.	Folosește același nivel de volum pentru tot ce asculți.
+Volume level	Nivelul volumului
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Alege un nivel potrivit pentru locul în care ești. Nivelul Tare poate reduce calitatea audio.
+Quiet	Încet
+Loud	Tare
+Equalizer	Egalizator
+Presets	Presetări
+Save preset	Salvează presetarea
+Delete preset	Șterge presetarea
+Enter preset name	Introdu numele presetării
+A preset with this name already exists	Există deja o presetare cu acest nume
+Flat	Plat
+Acoustic	Acustic
+Bass booster	Amplificare bași
+Bass reducer	Reducere bași
+Classical	Clasic
+Dance	Dance
+Deep	Deep
+Electronic	Electronic
+HipHop	HipHop
+Jazz	Jazz
+Latin	Latino
+Loudness	Loudness
+Lounge	Lounge
+Piano	Pian
+Pop	Pop
+RnB	RnB
+Rock	Rock
+Small speakers	Boxe mici
+Spoken word	Vorbire
+Treble booster	Amplificare înalte
+Treble reducer	Reducere înalte
+Vocal booster	Amplificare voce
+Library preferences	Preferințe pentru bibliotecă
+Local audio files	Fișiere audio locale
+Show local audio files in library.	Afișează fișierele audio locale în bibliotecă.
+Show songs from	Afișează melodii din
+Add a source	Adaugă o sursă
+Import	Importă
+Import library	Importă biblioteca
+Import music from other apps	Importă muzică din alte aplicații
+Content preferences	Preferințe de conținut
+Allow explicit content	Permite conținutul explicit
+Explicit content (labeled with the {0} tag) is playable.	Conținutul explicit (cu eticheta {0}) poate fi redat.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Când e dezactivat, muzica și podcasturile explicite sunt sărite, iar cărțile audio explicite (unde sunt disponibile) sunt ascunse.
+It may take some time for your experience to update.	Poate dura puțin până vezi schimbarea.
+Video and Canvas	Video și Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Imagini scurte, în buclă, în timpul melodiilor.
+Other videos	Alte videoclipuri
+Clips that play on Home when you point at a card or watch the feed.	Clipuri care se redau în Acasă când ții cursorul pe un card sau te uiți la flux.
+Profile visibility	Vizibilitatea profilului
+Recently played artists	Artiști ascultați recent
+Let others see artists you’ve recently listened to on your profile.	Lasă-i pe alții să vadă pe profilul tău artiștii pe care i-ai ascultat recent.
+Followers and following	Urmăritori și urmăriți
+Let others see who follows you and who you follow on your profile.	Lasă-i pe alții să vadă pe profilul tău cine te urmărește și pe cine urmărești.
+Default playlist visibility	Vizibilitatea implicită a playlisturilor
+New playlists you create will be visible on your profile by default.	Playlisturile noi pe care le creezi vor fi vizibile implicit pe profilul tău.
+This only applies to playlists you create after changing this setting.	Se aplică doar playlisturilor create după ce schimbi această setare.
+Let others see the playlists you’ve added to your profile.	Lasă-i pe alții să vadă playlisturile adăugate pe profilul tău.
+Account privacy	Confidențialitatea contului
+ on the Account Privacy page on the web.	 pe pagina Confidențialitatea contului de pe web.
+Listening visibility	Vizibilitatea ascultării
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Îți ascunde temporar activitatea de ascultare peste tot și se încheie după 6 ore.
+Listening activity	Activitatea de ascultare
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Persoanele de pe Spotify pot vedea muzica pe care o asculți și cât de bine vi se potrivesc gusturile și îți pot cere un Jam.
+Who can view your activity	Cine îți poate vedea activitatea
+All followers	Toți urmăritorii
+People you choose	Persoane alese de tine
+People you choose ({0})	Persoane alese de tine ({0})
+Anyone who follows you can see your activity	Oricine te urmărește îți poate vedea activitatea
+Use the mobile app to change who can see your activity and compare tastes	Folosește aplicația de pe telefon ca să schimbi cine îți poate vedea activitatea și vă poate compara gusturile
+Connected apps	Aplicații conectate
+Manage third-party apps with access to your listening data.	Gestionează aplicațiile terțe cu acces la datele tale de ascultare.
+Listening controls	Controale de ascultare
+Autoplay	Redare automată
+Similar content will play when what you're listening to ends.	Când se termină ce asculți, se redă conținut similar.
+Mono audio	Audio mono
+Left and right speakers play the same audio.	Boxele din stânga și din dreapta redau același sunet.
+Pick your preferred Shuffle style.	Alege stilul preferat de redare aleatorie.
+Fewer repeats	Mai puține repetări
+Standard	Standard
+Include Smart Shuffle in play modes	Include Smart Shuffle în modurile de redare
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Dacă dezactivezi, opțiunea Smart Shuffle dispare. Vei putea folosi în continuare alte moduri, precum „Redare în ordine” sau „Redare aleatorie”.
+Track transitions	Tranziții între melodii
+Gapless playback	Redare fără pauze
+Removes any gaps or pauses that may occur in between tracks.	Elimină golurile sau pauzele care pot apărea între melodii.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Permite tranziții fluide între melodiile din anumite playlisturi.
+Crossfade	Crossfade
+Adjust the length of fading and overlap in between tracks.	Ajustează durata trecerii și a suprapunerii dintre melodii.
+Crossfade duration	Durata crossfade-ului
+Startup and window behaviour	Pornire și comportamentul ferestrei
+Open gravify automatically after you log into the computer	Deschide gravify automat după ce te conectezi la computer
+Minimized	Minimizat
+Close button should minimize the gravify window	Butonul Închide minimizează fereastra gravify
+Open spotify: links with gravify	Deschide linkurile spotify: cu gravify
+Links on web pages and in other apps open here.	Linkurile din pagini web și din alte aplicații se deschid aici.
+Compatibility	Compatibilitate
+Hardware acceleration	Accelerare hardware
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Folosește procesorul grafic al computerului pentru o imagine mai fluidă. Dacă ai probleme de afișare, încearcă să o dezactivezi.
+Changes will be applied after restarting the app	Modificările se aplică după repornirea aplicației
+Storage	Spațiu de stocare
+Cache:	Cache:
+Temporary files that gravify stores for a faster experience on slow networks.	Fișiere temporare păstrate de gravify ca să meargă mai repede pe rețele lente.
+Cache location	Locație cache
+Cache size	Dimensiune cache
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Melodiile pot ocupa atât, iar imaginile încă până la 256 MB. Ce nu a fost folosit de cel mai mult timp se șterge primul.
+Proxy settings	Setări proxy
+Proxy type	Tip de proxy
+Host Port Username Password	Gazdă Port Nume de utilizator Parolă
+Host name	Numele gazdei
+Port	Port
+Username	Nume de utilizator
+Password	Parolă
+Auto-detect settings	Detectează automat setările
+No proxy	Fără proxy
+App icon	Pictograma aplicației
+gravify, Spotify or your own file	gravify, Spotify sau un fișier propriu
+Your own file	Fișier propriu
+The Spotify logo is a trademark of Spotify AB.	Logoul Spotify este o marcă comercială a Spotify AB.
+Choose a PNG or ICO file	Alege un fișier PNG sau ICO
+Check for updates automatically	Caută automat actualizări
+Support gravify	Susține gravify
+Turn off Private session to change how you share your listening activity.	Dezactivează Sesiunea privată ca să schimbi cum îți distribui activitatea de ascultare.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Dezactivează Sesiunea privată și activează Activitatea de ascultare ca să alegi cine îți poate vedea activitatea.
+Turn off Private session to choose who can view your activity.	Dezactivează Sesiunea privată ca să alegi cine îți poate vedea activitatea.
+Turn off Private session to show recently played artists on your profile.	Dezactivează Sesiunea privată ca să afișezi pe profil artiștii ascultați recent.
+Turn on Listening activity to choose who can view your activity.	Activează Activitatea de ascultare ca să alegi cine îți poate vedea activitatea.
+Your plan manager has turned off explicit content.	Administratorul abonamentului tău a dezactivat conținutul explicit.
+Your plan manager controls this setting.	Administratorul abonamentului tău controlează această setare.
+Turn on Volume normalization to change your volume level.	Activează Normalizarea volumului ca să schimbi nivelul volumului.
+Automatic streaming quality always adjusts.	Calitatea automată a streamingului se ajustează mereu.
+Turn on Crossfade to change the duration.	Activează Crossfade ca să schimbi durata.
+This setting is unavailable on the current device.	Această setare nu este disponibilă pe dispozitivul curent.
+Nothing to remove	Nimic de eliminat
+# Translating lyrics
+Lyrics translation	Traducerea versurilor
+Translate lyrics	Tradu versurile
+Downloading	Se descarcă
+Translating…	Se traduce…
+Translating to {0}	Traducere: {0}
+Do not translate	Nu traduce
+Hire Me on SoundBetter	Angajează-mă pe SoundBetter
+WhatsApp Channel	Canal WhatsApp
+Copy line	Copiază versul
+Copy verse	Copiază strofa
+Instrumental	Instrumental
+API key	Cheie API
+Lyrics are too long to translate.	Versurile sunt prea lungi pentru a fi traduse.
+Couldn’t read or save the translation files.	Fișierele de traducere nu au putut fi citite sau salvate.
+Couldn’t reach the translation service.	Serviciul de traducere nu a putut fi contactat.
+Translation cancelled.	Traducere anulată.
+Check the language, service address and API key in Settings.	Verifică limba, adresa serviciului și cheia API în Setări.
+Online translation is disabled in replay.	Traducerea online este dezactivată în modul replay.
+Translation stopped unexpectedly.	Traducerea s-a oprit pe neașteptate.
+Translation limit reached. Try again later.	Ai atins limita de traducere. Încearcă din nou mai târziu.
+The translation service refused this request.	Serviciul de traducere a refuzat această cerere.
+The downloaded translation model failed verification.	Modelul de traducere descărcat nu a trecut verificarea.
+No offline model for these languages. Choose another service in Settings.	Nu există un model offline pentru aceste limbi. Alege alt serviciu în Setări.
+A line could not be translated.	Un vers nu a putut fi tradus.
+This line exceeds the MyMemory limit.	Acest vers depășește limita MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory este indisponibil sau i s-a atins limita de traducere.
+Translate to	Tradu în
+Downloaded models	Modele descărcate
+No models downloaded	Niciun model descărcat
+Couldn’t identify the song language.	Limba melodiei nu a putut fi identificată.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Traducerile Spotify sunt folosite primele. Alege un cod de limbă și un serviciu pentru melodiile fără traducere.
+Language code, for example en, tr or ja	Cod de limbă, de exemplu en, tr sau ja
+On this device · Mozilla	Pe acest dispozitiv · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Modelele se descarcă atunci când e nevoie. Versurile rămân pe acest dispozitiv. Unele limbi trec prin engleză.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory primește textul fiecărui vers diferit și perechea de limbi. Poate păstra traducerile și le poate refolosi public. Există limite zilnice.
+DeepL receives the lyric lines, languages and your API key.	DeepL primește versurile, limbile și cheia ta API.
+The server you choose receives the lyric lines, languages and any key you enter.	Serverul ales de tine primește versurile, limbile și cheia pe care o introduci.
+LibreTranslate server URL	Adresa URL a serverului LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Lasă câmpurile goale ca să păstrezi datele de acces salvate. Dacă schimbi serviciul, acestea se șterg.
+# Themes
+Themes	Teme
+Colors, shapes and backgrounds, with a picture of each	Culori, forme și fundaluri, cu o imagine pentru fiecare
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Ține cursorul pe o temă ca să vezi toată fereastra cu ea. Previzualizarea o duce și pe celelalte pagini. Dă clic ca să o folosești. Punctele sunt culorile ei.
+Preview of {0}	Previzualizare: {0}
+Keep	Folosește
+End preview	Ieși din previzualizare
+Your themes	Temele tale
+After well-known looks	Inspirate din stiluri cunoscute
+Make your own	Creează-ți tema
+Export	Exportă
+Delete it for good	Șterge definitiv
+Accent from the playing cover	Accent din coperta care se redă
+This file can't be used. {0}	Acest fișier nu poate fi folosit. {0}
+There is no room for another theme of your own. Delete one first.	Nu mai este loc pentru încă o temă proprie. Șterge una mai întâi.
+Saved as {0}. A picture of your own is not part of the file.	Salvat ca {0}. Imaginea ta proprie nu face parte din fișier.
+{0} color scheme taken over.	{0} schemă de culori preluată.
+{0} color schemes taken over.	{0} schemă de culori preluată.|{0} scheme de culori preluate.|{0} de scheme de culori preluate.
+Left out because colors are missing: {0}.	Au rămas pe dinafară pentru că lipsesc culori: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Ce face tema în user.css nu poate fi preluat: fonturi, dimensiuni, părți mutate sau ascunse, animații și imagini. Editorul are setări pentru majoritatea.
+The file is too large for a theme.	Fișierul este prea mare pentru o temă.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Foile de stil nu pot fi folosite aici. Alege fișierul color.ini care îi aparține.
+No colors were found in this file.	Nu s-au găsit culori în acest fișier.
+Colors from a Spicetify theme.	Culori dintr-o temă Spicetify.
+It was made for a newer version of gravify.	A fost făcută pentru o versiune mai nouă de gravify.
+It has no colors.	Nu are culori.
+Edit theme	Editează tema
+My {0}	{0} (a mea)
+Every change is seen in the whole window at once. You can look at other pages and come back.	Fiecare schimbare se vede imediat în toată fereastra. Poți să te uiți pe alte pagini și să revii.
+Colors	Culori
+Accent	Accent
+Background	Fundal
+Panels	Panouri
+Text	Text
+Color code	Codul culorii
+Hue	Nuanță
+Strength	Saturație
+Brightness	Luminozitate
+Text and signs that would be hard to see are adjusted by gravify.	Textele și semnele greu de văzut sunt ajustate de gravify.
+Six digits from 0 to f.	Șase caractere de la 0 la f.
+Behind the panels	În spatele panourilor
+Picture	Imagine
+Choose	Alege
+See-through panels	Panouri transparente
+Blur	Estompare
+Cover color on pages	Culoarea copertei pe pagini
+Shape	Formă
+Space between panels	Spațiul dintre panouri
+Corners of panels	Colțurile panourilor
+Corners of cards	Colțurile cardurilor
+Corners of covers	Colțurile copertelor
+Player	Player
+Library	Bibliotecă
+Rows	Rânduri
+Font	Font
+Play button	Butonul Redă
+Circle	Cerc
+Grave	Grave
+What plays	Semnul de redare
+Bars	Bare
+Open page	Pagina deschisă
+Lighter	Mai luminoasă
+With a line	Cu o linie
+Menu button	Butonul de meniu
+Dots	Puncte
+With the logo	Cu logoul
+Change smoothly	Schimbări line
+Line and light	Linie și lumină
+Progress line	Linia de progres
+Even	Uniformă
+As loud as the song	După volumul melodiei
+Handle	Mâner
+Ball	Bilă
+Eye	Ochi
+Color of the open page	Culoarea paginii deschise
+Shortcuts	Scurtături
+Color of the cover	Culoarea copertei
+Plain	Simplu
+Floating	Plutitor
+Outlined	Cu contur
+Full width	Lățime completă
+Rounded	Rotunjit
+Under the panels	Sub panouri
+Panel	Panou
+No panel	Fără panou
+Open	Deschide
+To the edge	Până la margine
+Roomy	Spațios
+System	Sistem
+Monospace	Monospațiat
+Serif	Cu serife
+Gradient	Degrade
+Playing cover	Coperta care se redă
+Light of the song	Lumina melodiei
+Own picture	Imagine proprie
+One raised sheet on a tinted window, after the Fluent design of Windows.	O singură foaie ridicată pe o fereastră colorată, după designul Fluent din Windows.
+Soft pastels in four flavours, from dark to light.	Pasteluri blânde în patru variante, de la închis la deschis.
+Large round panels close together, for a long evening.	Panouri mari și rotunde, apropiate între ele, pentru o seară lungă.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Tema închisă cu mov, roz și cyan. Alucard este jumătatea ei luminoasă.
+The library on the colored window, the page as a sheet on it.	Biblioteca pe fereastra colorată, iar pagina ca o foaie deasupra.
+A warm fire in the dark: the glow comes from below the panels.	Un foc cald în întuneric: strălucirea vine de sub panouri.
+Retro, warm and easy on the eyes.	Retro, cald și odihnitor pentru ochi.
+The playing cover, blurred, behind clear panels.	Coperta care se redă, estompată, în spatele unor panouri transparente.
+Arctic and quiet: blue greys with a frosty accent.	Arctic și liniștit: griuri albăstrui cu un accent înghețat.
+The look of the official client.	Aspectul aplicației oficiale.
+Ink on paper, with thin lines and a serif font.	Cerneală pe hârtie, cu linii subțiri și font cu serife.
+All natural pine, faux fur and a bit of soho.	Pin natural, blană artificială și puțin Soho.
+Flat and quiet, one strong color on a deep ground.	Plat și liniștit, o singură culoare puternică pe un fundal adânc.
+A night sky behind clear panels.	Un cer de noapte în spatele unor panouri transparente.
+A terminal: monospace, square, thin lines and no decoration.	Un terminal: font monospațiat, colțuri drepte, linii subțiri și niciun ornament.
+The lights of Tokyo at night, and one scheme for the day.	Luminile din Tokyo noaptea și o schemă pentru zi.
+Large round fields in tinted greys, with roomy lists.	Câmpuri mari și rotunde în griuri colorate, cu liste spațioase.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Reguli de sărit melodii, comenzi rapide, timpul rămas în coadă și altele
+Come with gravify	Vin cu gravify
+Written by others or you	Scrise de alții sau de tine
+Small programs in JavaScript. gravify asks before one may do anything.	Programe mici în JavaScript. gravify te întreabă înainte ca vreunul să poată face ceva.
+Skip songs	Sari peste melodii
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Sare peste înregistrări live, remixuri, anumite melodii sau artiști întregi, după reguli alese de tine.
+A button in the player that stops the music after some minutes or at the end of the song.	Un buton în player care oprește muzica după câteva minute sau la finalul melodiei.
+Jump to playing song	Mergi la melodia care se redă
+A button in the player that opens the list that is playing, at the song that is playing.	Un buton în player care deschide lista care se redă, chiar la melodia care se redă.
+Go to the playing song	Mergi la melodia care se redă
+Find an extension	Găsește o extensie
+No extension that comes with gravify is about this.	Nicio extensie inclusă în gravify nu se ocupă de asta.
+While music plays	În timpul muzicii
+Lists and songs	Liste și melodii
+Pages and keys	Pagini și taste
+Loop a part	Repetă un fragment
+A button in the player that plays a part of the song again and again, from one place to another.	Un buton în player care redă iar și iar un fragment din melodie, dintr-un loc în altul.
+A part can be repeated when a song plays on this device	Un fragment poate fi repetat când o melodie se redă pe acest dispozitiv
+Repeat a part: start here	Repetă un fragment: începe aici
+Repeat a part: end here	Repetă un fragment: termină aici
+Play the whole song again	Redă din nou toată melodia
+Repeat from {0}	Repetă de la {0}
+Repeat up to {0}	Repetă până la {0}
+Marks in songs	Marcaje în melodii
+Named places on the progress line, kept for every song. A click on one goes there.	Locuri cu nume pe linia de progres, păstrate pentru fiecare melodie. Dă clic pe unul ca să ajungi acolo.
+Marks in this song	Marcaje în această melodie
+Mark {0}	Marchează {0}
+Name, for example: solo	Nume, de exemplu: solo
+Save the queue	Salvează coada
+A button at the top of the queue that makes a private playlist of it.	Un buton în partea de sus a cozii care face din ea un playlist privat.
+Save as playlist	Salvează ca playlist
+Queue of {0}	Coada din {0}
+Fair shuffle	Aleatoriu echitabil
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Un zar lângă butonul de redare aleatorie, care redă lista deschisă într-o ordine aleatorie în care fiecare melodie are aceeași șansă.
+Play {0} in a fair random order	Redă {0} într-o ordine aleatorie echitabilă
+Song details	Detaliile melodiei
+Release date, label, ISRC, tempo and key of a song, from its menu.	Data lansării, casa de discuri, ISRC-ul, tempoul și tonalitatea unei melodii, din meniul ei.
+Released	Lansare
+Label	Casă de discuri
+Popularity	Popularitate
+{0} of 100	{0} din 100
+Tempo	Tempo
+Not known	Necunoscut
+More ways to sort	Mai multe sortări
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Sortează un playlist și Melodii apreciate după redări, tempo sau tonalitate, din meniul cu celelalte sortări.
+100 songs at most	cel mult 100 de melodii
+Copy lyrics	Copiază versurile
+All lyrics of the song that plays, from its menu or with a right click on a line.	Toate versurile melodiei care se redă, din meniul ei sau cu clic dreapta pe un vers.
+Copy all lyrics	Copiază toate versurile
+Listening numbers	Ascultările tale în cifre
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Ce asculți pe acest computer, numărat doar aici: ore, melodii și artiști, pe o pagină separată.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Melodii pe acest computer, începând din {0}. Datele rămân aici și nu sunt trimise nicăieri.
+Songs on this PC. This stays here and is sent nowhere.	Melodii pe acest computer. Datele rămân aici și nu sunt trimise nicăieri.
+Nothing is counted while this is off.	Cât timp e dezactivat, nu se numără nimic.
+A song counts after 30 seconds.	O melodie se numără după 30 de secunde.
+Turn on	Activează
+Last 7 days	Ultimele 7 zile
+Altogether	În total
+{0} play	{0} redare
+{0} plays	{0} redare|{0} redări|{0} de redări
+The last {0} day	Ultima zi ({0})
+The last {0} days	Ultima zi ({0})|Ultimele {0} zile|Ultimele {0} de zile
+Forget these numbers	Uită aceste cifre
+Yes, forget all of it	Da, uită tot
+Your own keys	Tastele tale
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Taste alese de tine pentru redare, salt, volum, apreciere și altele. Funcționează cât timp gravify este în prim-plan.
+Click on one and press the key for it. Backspace takes it away.	Dă clic pe o acțiune și apasă tasta dorită. Backspace o elimină.
+{0} does something else already.	{0} face deja altceva.
+Press a key	Apasă o tastă
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Muzica din Spotify se redă pe acest computer doar cu Premium. Poți alege în schimb alt dispozitiv de-al tău.
+Music from Spotify plays on this PC only with Premium.	Muzica din Spotify se redă pe acest computer doar cu Premium.
+Show devices	Afișează dispozitivele
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Muzica din Spotify se redă pe acest computer doar cu Premium. Fișierele de pe acest computer se redau și fără. Alege un dispozitiv de mai jos și gravify îl controlează, atât cât permite Spotify.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify redă asta pe {0}. Muzica continuă după aceea.
+It comes from Spotify. The music goes on afterwards.	Vine de la Spotify. Muzica continuă după aceea.
+Queue time	Durata cozii
+Shows at the top of the queue for how long the songs in it still play.	Arată în partea de sus a cozii cât timp mai durează melodiile din ea.
+{0} of music in the queue	{0} de muzică în coadă
+Volume percentage	Procentul volumului
+The volume as a number beside its slider.	Volumul ca număr, lângă cursorul lui.
+Full release date	Data completă a lansării
+The day an album came out instead of only the year.	Ziua în care a apărut un album, nu doar anul.
+Copy song info	Copiază datele melodiei
+Copies title and artists from the menu of a song, also of many songs at once.	Copiază titlul și artiștii din meniul unei melodii, chiar și pentru mai multe melodii deodată.
+Copy title and artist	Copiază titlul și artistul
+Remove duplicates	Elimină duplicatele
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Găsește melodiile care apar de mai multe ori într-un playlist sau în Melodii apreciate, din meniul listei.
+Looking for duplicates	Se caută duplicate
+The whole list is read for this.	Pentru asta se citește toată lista.
+No duplicates	Niciun duplicat
+Every song is in this list once.	Fiecare melodie apare o singură dată în listă.
+{0} more	încă {0}
+Remove {0} duplicate?	Elimini {0} duplicat?
+Remove {0} duplicates?	Elimini {0} duplicat?|Elimini {0} duplicate?|Elimini {0} de duplicate?
+One of each stays in the list: {0}.	Câte una din fiecare rămâne în listă: {0}.
+Hide podcasts on Home	Ascunde podcasturile din Acasă
+Only music on Home: no shows, episodes or audiobooks.	Doar muzică în Acasă: fără emisiuni, episoade sau cărți audio.
+Vim keys	Taste Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J și K derulează, D și U câte o jumătate de pagină, G și Shift+G duc la capete, H și L merg înapoi și înainte.
+Live recordings	Înregistrări live
+Remixes	Remixuri
+Sped up or slowed	Accelerate sau încetinite
+Karaoke and instrumentals	Karaoke și instrumentale
+Explicit songs	Melodii explicite
+Shorter than one minute	Mai scurte de un minut
+Songs with these words in the title or the artist, separated by commas	Melodii cu aceste cuvinte în titlu sau la artist, separate prin virgule
+For example: choir, acoustic	De exemplu: cor, acustic
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Anumite melodii și anumiți artiști se adaugă din meniul lor. O melodie pe care o alegi chiar tu se redă mereu.
+Stop skipping {0}	Nu mai sări peste {0}
+Always skip {0}	Sari mereu peste {0}
+Turn off	Dezactivează
+# Lyrics
+Classic lyrics	Versuri clasice
+Show lyrics the way the official client does	Afișează versurile ca în aplicația oficială
+Progress line shows how loud the song is	Linia de progres arată cât de tare e melodia
+Loud parts are thicker, in themes that have it, such as gravify	Părțile mai tari sunt mai groase, în temele care au asta, cum e gravify
+Large Grave in the player	Grave mare în player
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Dă din cap pe muzică lângă melodie, în temele în care apare, cum e gravify. Cel mic din liste rămâne.
+Word by word	Cuvânt cu cuvânt
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Cere de la LRCLIB versuri cu timpul fiecărui cuvânt. Acesta primește titlul, artistul, albumul și durata melodiilor tale.
+Lyrics in Latin letters	Versuri cu litere latine
+Shown below the line, where Spotify has them	Apar sub vers, acolo unde Spotify le are
+# Updates
+Version	Versiune
+Check for updates	Caută actualizări
+Checking for updates	Se caută actualizări
+Not checked yet	Încă nu s-a verificat
+Up to date, checked just now	La zi, verificat chiar acum
+Up to date, checked {0} minute ago	La zi, verificat acum {0} minut
+Up to date, checked {0} minutes ago	La zi, verificat acum {0} minut|La zi, verificat acum {0} minute|La zi, verificat acum {0} de minute
+Up to date, checked {0} hour ago	La zi, verificat acum {0} oră
+Up to date, checked {0} hours ago	La zi, verificat acum {0} oră|La zi, verificat acum {0} ore|La zi, verificat acum {0} de ore
+Last checked {0} day ago	Ultima verificare acum {0} zi
+Last checked {0} days ago	Ultima verificare acum {0} zi|Ultima verificare acum {0} zile|Ultima verificare acum {0} de zile
+Check now	Verifică acum
+Get the update	Descarcă actualizarea
+Restart to update	Repornește pentru actualizare
+Update channel	Canal de actualizare
+Stable	Stabil
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly primește primul fiecare schimbare și poate avea mai multe erori.
+Update automatically	Actualizează automat
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify te anunță când există o versiune mai nouă. Această copie nu se poate înlocui singură, așa că descarcă tu versiunea nouă și pune-o în loc.
+This copy doesn't look for updates. Get newer versions where you got this one.	Această copie nu caută actualizări. Ia versiunile noi de unde ai luat-o pe aceasta.
+Checks at every start and once per hour.	Verifică la fiecare pornire și o dată pe oră.
+Downloading {0}	Se descarcă {0}
+Downloading gravify {0}	Se descarcă gravify {0}
+Opening gravify {0}	Se deschide gravify {0}
+{0} is ready	{0} este gata
+{0} is available. This copy does not replace itself.	{0} este disponibilă. Această copie nu se înlocuiește singură.
+GitHub could not be reached	GitHub nu a putut fi contactat
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub a primit prea multe cereri din această rețea. Următoarea verificare este peste o oră.
+GitHub gave no useful answer	GitHub nu a dat un răspuns util
+The download was damaged and has been deleted	Descărcarea era deteriorată și a fost ștearsă
+There is not enough space for the update	Nu este destul spațiu pentru actualizare
+The update could not be written	Actualizarea nu a putut fi scrisă
+The newer version did not start, so this one is back	Versiunea mai nouă nu a pornit, așa că aceasta a revenit
+# The window about an artist
+Other	Altele
+Listening activity is hidden.	Activitatea de ascultare este ascunsă.
+# The sheet with the places of a song, and what was saved
+Saved in	Salvată în
+Recently updated	Actualizate recent
+Alphabetical	Alfabetic
+Creator	Creator
+By you	Ale tale
+By Spotify	De la Spotify
+No playlists in this folder	Niciun playlist în acest folder
+No results found for “{0}”	Niciun rezultat pentru „{0}”
+Try searching again using a different spelling or keyword.	Încearcă să cauți din nou cu altă scriere sau alt cuvânt.
+{0} folder	{0} folder
+{0} folders	{0} folder|{0} foldere|{0} de foldere
+Added to {0}.	Adăugat în {0}.
+Removed from {0}.	Eliminat din {0}.
+Added to Your Library.	Adăugat în Biblioteca ta.
+Changes saved.	Modificările au fost salvate.
+Copied to clipboard	Copiat în clipboard
+Lyrics copied to clipboard	Versuri copiate în clipboard
+Skipped {0}	Melodie sărită: {0}
+Many songs in a row matched your skip rules, so this one plays	Multe melodii la rând s-au potrivit cu regulile tale de sărit, așa că aceasta se redă
+Key & tempo	Tonalitate și tempo
+Key & tempo: {0}	Tonalitate și tempo: {0}
+Key & tempo · {0}	Tonalitate și tempo · {0}
+Key & tempo (this computer only)	Tonalitate și tempo (doar pe acest computer)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Schimbă tonalitatea și tempoul (50–200%) din bara playerului sau din playerul mare.
+{0} major	{0} major
+{0} minor	{0} minor
+As recorded	Ca în original
+Recorded in {0}	Tonalitatea originală: {0}
+Key not known for this song	Tonalitate necunoscută pentru această melodie
+Listening to the song	Se ascultă melodia
+Listening to the song for its key and tempo	Se ascultă melodia pentru a afla tonalitatea și tempoul
+Works on this computer only. Switch playback here to adjust.	Funcționează doar pe acest computer. Mută redarea aici ca să ajustezi.
+{0} st	{0} st
+Semitone down	Coboară un semiton
+Semitone up	Urcă un semiton
+Fine tune down by 5 cents, with Shift by 1	Coboară acordajul fin cu 5 cenți, cu Shift 1
+Fine tune up by 5 cents, with Shift by 1	Urcă acordajul fin cu 5 cenți, cu Shift 1
+Fine tune back to 0	Readu acordajul fin la 0
+Tap	Tap
+Tap {0}	Tap {0}
+Slower	Mai lent
+Faster	Mai rapid
+{0} BPM	{0} BPM
+Type the tempo	Scrie tempoul
+Drag horizontally or click to type	Trage pe orizontală sau dă clic ca să scrii
+Vinyl (pitch follows tempo)	Vinil (tonalitatea urmează tempoul)
+This song	Această melodie
+All songs	Toate melodiile
+# Watch feed and viewer
+Nothing to show here yet	Încă nu e nimic de afișat aici
+Copy Song Link	Copiază linkul melodiei
+Using your keyboard	De la tastatură
+Go to previous	Treci la cel anterior
+Go to next	Treci la cel următor
+Esc	Esc
+# Live events
+Live Events	Evenimente live
+Live events	Evenimente live
+{0} event	{0} eveniment
+{0} events	{0} eveniment|{0} evenimente|{0} de evenimente
+{0} and more	{0} și altele
+{0} at {1}	{0}, ora {1}
+Select dates	Alege datele
+This weekend	Weekendul acesta
+Next weekend	Weekendul viitor
+What dates are you looking for?	Ce date cauți?
+Su	Du
+Mo	Lu
+Tu	Ma
+We	Mi
+Th	Jo
+Fr	Vi
+Sa	Sâ
+Genres	Genuri
+Your top genres	Genurile tale de top
+All genres	Toate genurile
+Show events	Afișează evenimentele
+Show {0} events	Afișează {0} eveniment|Afișează {0} evenimente|Afișează {0} de evenimente
+Recommended for you	Recomandate pentru tine
+Popular concerts	Concerte populare
+Discover concerts near you	Descoperă concerte în apropiere
+Venues we think you'll like	Săli care ți-ar putea plăcea
+Recently viewed	Văzute recent
+We couldn't find concerts in your location.	Nu am găsit concerte în locația ta.
+We couldn't find concerts in {0}.	Nu am găsit concerte în această locație: {0}.
+Load more	Încarcă mai multe
+{0} concerts near {1}	{0} concert lângă {1}|{0} concerte lângă {1}|{0} de concerte lângă {1}
+# Change location
+Location	Locație
+Your Location	Locația ta
+Preferred location	Locația preferată
+Search locations	Caută locații
+We could not find the location you're looking for.	Nu am găsit locația pe care o cauți.
+Your preferred location is used to recommend live events near you.	Locația preferată este folosită ca să-ți recomandăm evenimente live în apropiere.
+Browse events by location	Vezi evenimente după locație
+Set radius	Setează raza
+Only show events within a certain distance	Afișează doar evenimente până la o anumită distanță
+{0} km	{0} km
+Set location radius	Setează raza locației
+Confirm	Confirmă
+Couldn't update your location, please try again.	Locația nu a putut fi actualizată. Încearcă din nou.
+Couldn't clear your location, please try again.	Locația nu a putut fi ștearsă. Încearcă din nou.
+Sure you want to update your preferred location to {0}?	Sigur vrei să schimbi locația preferată în {0}?
+This will update your recommendations for live events.	Recomandările de evenimente live se vor actualiza.
+# One concert
+{0}+ save	{0}+ salvare
+{0}+ saves	Salvări: {0}+
+Want to save an event for later? Tap here.	Vrei să salvezi un eveniment pentru mai târziu? Apasă aici.
+Setlist	Setlist
+Cancelled	Anulat
+Sold out	Epuizat
+Few left	Ultimele bilete
+On sale soon	În curând la vânzare
+On sale	La vânzare
+Presale	Presale
+from {0}	de la {0}
+Buy tickets	Cumpără bilete
+Find tickets	Găsește bilete
+Tickets available on	Bilete disponibile pe
+Event ended	Eveniment încheiat
+Check out more upcoming events for more recommendations	Vezi și alte evenimente viitoare pentru mai multe recomandări
+Spotify earns commissions from ticket sales on our platform.	Spotify câștigă comisioane din vânzarea biletelor pe platforma noastră.
+All times are local to the venue timezone.	Toate orele sunt în fusul orar al locului.
+Lineup	Line-up
+Next concert near {0}:	Următorul concert lângă {0}:
+On tour:	În turneu:
+Venue	Locul
+Doors at {0}	Deschiderea porților: {0}
+Show at {0}	Începe la {0}
+See more events in {0}	Vezi mai multe evenimente: {0}
+Browse more concerts	Vezi mai multe concerte
+Similar events	Evenimente similare
+# All concerts of an artist
+{0} Tour Dates	Datele turneului {0}
+All events	Toate evenimentele
+Near {0}	Lângă {0}
+Other locations	Alte locații
+The artist has no upcoming events.	Artistul nu are evenimente viitoare.
+Copy link to Concert	Copiază linkul concertului
+# Menu and messages
+Not interested in this event	Nu mă interesează acest eveniment
+Not interested in this artist	Nu mă interesează acest artist
+Saved to Your Library. We'll remind you about this event.	Salvat în Biblioteca ta. Îți vom aminti de acest eveniment.
+Removed from Your Library.	Eliminat din Biblioteca ta.
+You won't see recommendations for this event	Nu vei mai vedea recomandări pentru acest eveniment
+You won't see recommendations for this artist	Nu vei mai vedea recomandări pentru acest artist
+There was an issue saving your preferences	A apărut o problemă la salvarea preferințelor
+Explicit content can't be played on this Family account	Conținutul explicit nu poate fi redat în acest cont Family
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Tranziție
+Filters	Filtre
+Rounder and calmer, with the player in line with the panels.	Mai rotund și mai calm, cu playerul aliniat la panouri.

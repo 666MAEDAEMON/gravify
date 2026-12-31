@@ -1,0 +1,1802 @@
+# Common words
+Close	Закрыть
+Back	Назад
+Done	Готово
+Cancel	Отмена
+Save	Сохранить
+Save...	Сохранение...
+Saving…	Сохранение…
+Remove	Удалить
+Delete	Удалить
+Edit	Изменить
+Add	Добавить
+Undo	Отменить
+Redo	Повторить
+Copy	Копировать
+Copied	Скопировано
+Copied!	Скопировано!
+Clear	Очистить
+Continue	Продолжить
+Change	Изменить
+Manage	Управлять
+Create	Создать
+Rename	Переименовать
+Dismiss	Скрыть
+Refresh	Обновить
+Reload	Перезагрузить
+Reset	Сбросить
+Share	Поделиться
+Report	Пожаловаться
+Install	Установить
+Allow	Разрешить
+Allowed	Разрешено
+Requested	Запрошено
+Disable	Отключить
+On	Вкл.
+Off	Выкл.
+None	Нет
+Yes	Да
+No	Нет
+OK	ОК
+Got it	Понятно
+Leave playlist	Покинуть плейлист
+This is a private playlist. If you leave you will no longer have access to it.	Это закрытый плейлист. Если вы его покинете, доступа к нему больше не будет.
+If you leave this playlist, you won’t be able to add songs to it.	Если вы покинете этот плейлист, то не сможете добавлять в него треки.
+If this playlist is made private you won’t have access to it.	Если этот плейлист станет закрытым, доступа к нему у вас не будет.
+Not now	Не сейчас
+Try again	Повторить
+Learn more	Подробнее
+Show all	Показать все
+Show all ({0})	Показать все ({0})
+See all	Все
+Show more	Показать ещё
+Show less	Свернуть
+See more	Ещё
+More	Ещё
+More options	Другие действия
+More options for {0}	Другие действия: {0}
+View more options	Другие параметры
+Loading	Загрузка
+Loading...	Загрузка...
+Unavailable	Недоступно
+Unknown	Неизвестно
+Auto	Авто
+Custom	Вручную
+Default	По умолчанию
+Normal	Стандарт
+Name	Название
+Color	Цвет
+Size	Размер
+New	Новое
+now	сейчас
+Live	В эфире
+Beta	Бета
+Something went wrong	Что-то пошло не так
+Something went wrong.	Что-то пошло не так.
+Something went wrong. Please try again.	Что-то пошло не так. Попробуйте ещё раз.
+Are you sure?	Вы уверены?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Отключить аппаратное ускорение? Приложение перезапустится.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Включить аппаратное ускорение? Приложение перезапустится.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Сбросить данные приложения? Оно вернётся в исходное состояние и перезапустится. Вы выйдете из аккаунта, и нужно будет войти снова.
+gravify could not start: {0}	Не удалось запустить gravify: {0}
+gravify could not open its window: {0}	Не удалось открыть окно gravify: {0}
+You can't undo this.	Это действие нельзя отменить.
+You're offline	Нет интернета
+You're offline.	Нет интернета.
+Home couldn't be updated. This is how it looked last time.	Не удалось обновить главную страницу. Вы видите её такой, какой она была в прошлый раз.
+Not available while you're offline.	Недоступно без интернета.
+Check your internet connection and try again	Проверьте подключение к интернету и попробуйте ещё раз
+Check your internet connection and try again.	Проверьте подключение к интернету и попробуйте ещё раз.
+Make sure you're online. Spotify works best with an internet connection.	Проверьте, есть ли интернет. С ним Spotify работает лучше всего.
+This content is unavailable.	Этот контент недоступен.
+Explore Premium	Узнать о Premium
+Premium	Premium
+# Time
+Today	Сегодня
+Yesterday	Вчера
+Earlier	Ранее
+Monday	Понедельник
+Tuesday	Вторник
+Wednesday	Среда
+Thursday	Четверг
+Friday	Пятница
+Saturday	Суббота
+Sunday	Воскресенье
+{0} min	{0} мин
+{0} hr	{0} ч
+{0} sec	{0} с
+{0} w	{0} нед.
+{0} d	{0} дн.
+1 hour	1 час
+{0} second	{0} секунду
+{0} seconds	{0} секунду|{0} секунды|{0} секунд
+{0} minute	{0} минуту
+{0} minutes	{0} минуту|{0} минуты|{0} минут
+{0} second ago	{0} секунду назад
+{0} seconds ago	{0} секунду назад|{0} секунды назад|{0} секунд назад
+{0} minute ago	{0} минуту назад
+{0} minutes ago	{0} минуту назад|{0} минуты назад|{0} минут назад
+{0} hour ago	{0} час назад
+{0} hours ago	{0} час назад|{0} часа назад|{0} часов назад
+{0} day ago	{0} день назад
+{0} days ago	{0} день назад|{0} дня назад|{0} дней назад
+{0} week ago	{0} неделю назад
+{0} weeks ago	{0} неделю назад|{0} недели назад|{0} недель назад
+{0} month ago	{0} месяц назад
+{0} months ago	{0} месяц назад|{0} месяца назад|{0} месяцев назад
+{0} year ago	{0} год назад
+{0} years ago	{0} год назад|{0} года назад|{0} лет назад
+{0} left	Осталось {0}
+in {0} second	через {0} секунду
+in {0} seconds	через {0} секунду|через {0} секунды|через {0} секунд
+in {0} minute	через {0} минуту
+in {0} minutes	через {0} минуту|через {0} минуты|через {0} минут
+in {0} hour	через {0} час
+in {0} hours	через {0} час|через {0} часа|через {0} часов
+in {0} day	через {0} день
+in {0} days	через {0} день|через {0} дня|через {0} дней
+in {0} week	через {0} неделю
+in {0} weeks	через {0} неделю|через {0} недели|через {0} недель
+Finished	Прослушано
+# The history of what was played
+{0} song played	Прослушан {0} трек
+{0} songs played	Прослушан {0} трек|Прослушано {0} трека|Прослушано {0} треков
+{0} episode played	Прослушан {0} выпуск
+{0} episodes played	Прослушан {0} выпуск|Прослушано {0} выпуска|Прослушано {0} выпусков
+{0} audiobook played	Прослушана {0} аудиокнига
+{0} audiobooks played	Прослушана {0} аудиокнига|Прослушано {0} аудиокниги|Прослушано {0} аудиокниг
+{0} item played	Прослушано: {0}
+{0} items played	Прослушано: {0}
+{0} song added	Добавлен {0} трек
+{0} songs added	Добавлен {0} трек|Добавлено {0} трека|Добавлено {0} треков
+{0} episode added	Добавлен {0} выпуск
+{0} episodes added	Добавлен {0} выпуск|Добавлено {0} выпуска|Добавлено {0} выпусков
+{0} audiobook added	Добавлена {0} аудиокнига
+{0} audiobooks added	Добавлена {0} аудиокнига|Добавлено {0} аудиокниги|Добавлено {0} аудиокниг
+{0} item added	Добавлено: {0}
+{0} items added	Добавлено: {0}
+{0} share	Поделились: {0}
+{0} shares	Поделились: {0}
+Album added	Альбом добавлен
+Audiobook added	Аудиокнига добавлена
+Playlist added	Плейлист добавлен
+# What there is, and how much of it
+Song	Трек
+Songs	Треки
+Album	Альбом
+Albums	Альбомы
+Single	Сингл
+EP	EP
+Compilation	Сборник
+Artist	Исполнитель
+Artists	Исполнители
+Playlist	Плейлист
+Playlists	Плейлисты
+Episode	Выпуск
+Episodes	Выпуски
+Podcast	Подкаст
+Podcasts	Подкасты
+Podcasts & Shows	Подкасты и шоу
+Podcast & Shows	Подкасты и шоу
+Podcast Episode	Выпуск подкаста
+Show	Шоу
+SHOW	ШОУ
+Audiobook	Аудиокнига
+Audiobooks	Аудиокниги
+Author	Автор
+Authors	Авторы
+Profile	Профиль
+Profiles	Профили
+Folder	Папка
+Genre	Жанр
+Genres & Moods	Жанры и настроения
+Music	Музыка
+Music video	Клип
+Music Videos	Клипы
+Video	Видео
+All	Все
+Chapters	Главы
+Song • 	Трек • 
+Episode • 	Выпуск • 
+Chapter • 	Глава • 
+{0} song	{0} трек
+{0} songs	{0} трек|{0} трека|{0} треков
+ • {0} song	 • {0} трек
+ • {0} songs	 • {0} трек| • {0} трека| • {0} треков
+{0} episode	{0} выпуск
+{0} episodes	{0} выпуск|{0} выпуска|{0} выпусков
+{0} release	{0} релиз
+{0} releases	{0} релиз|{0} релиза|{0} релизов
+{0} more release	Ещё {0} релиз
+{0} more releases	Ещё {0} релиз|Ещё {0} релиза|Ещё {0} релизов
+{0} playlist	{0} плейлист
+{0} playlists	{0} плейлист|{0} плейлиста|{0} плейлистов
+{0} save	{0} сохранение
+{0} saves	{0} сохранение|{0} сохранения|{0} сохранений
+{0} person	{0} человек
+{0} people	{0} человек|{0} человека|{0} человек
+{0} listener	{0} слушатель
+{0} listeners	{0} слушатель|{0} слушателя|{0} слушателей
+{0} monthly listener	{0} слушатель за месяц
+{0} monthly listeners	{0} слушатель за месяц|{0} слушателя за месяц|{0} слушателей за месяц
+{0} Follower	{0} подписчик
+{0} Followers	{0} подписчик|{0} подписчика|{0} подписчиков
+{0} Following	{0} в подписках
+{0} Public Playlist	{0} открытый плейлист
+{0} Public Playlists	{0} открытый плейлист|{0} открытых плейлиста|{0} открытых плейлистов
+{0} tour dates	Концертов в туре: {0}
+{0} MB	{0} МБ
+{0} dB	{0} дБ
+{0}x	{0}x
+Disc {0}	Диск {0}
+By {0}	Автор: {0}
+Made for	Собрано для
+# Window, navigation, library
+Home	Главная
+Search	Поиск
+Browse	Обзор
+Browse all	Все категории
+Your Library	Моя медиатека
+Open Your Library	Открыть медиатеку
+Collapse Your Library	Свернуть медиатеку
+Expand Your Library	Развернуть медиатеку
+Minimize Your Library	Уменьшить медиатеку
+Search in Your Library	Искать в медиатеке
+Search in {0}	Искать в «{0}»
+Search in playlist	Искать в плейлисте
+What do you want to play?	Что хотите включить?
+Clear search field	Очистить поле поиска
+Recents	Недавнее
+Recent searches	Недавние запросы
+Clear recent searches	Очистить недавние запросы
+This will clear all recent searches.	Все недавние запросы будут удалены.
+View all results for ‘{0}’	Все результаты по запросу «{0}»
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Выбор     ↵  Открыть     Shift + ↵  Слушать
+↑ ↓  Navigate     ↵  Search	↑ ↓  Выбор     ↵  Поиск
+Couldn’t find ‘{0}’	Не удалось найти «{0}»
+Couldn't find “{0}”	Не удалось найти «{0}»
+No results found	Ничего не найдено
+No results found for {0}	По запросу «{0}» ничего не найдено
+No results found for "{0}"	По запросу «{0}» ничего не найдено
+No results for “{0}”	По запросу «{0}» ничего нет
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Проверьте, нет ли опечаток, или попробуйте другие слова.
+Go online and search again.	Подключитесь к интернету и повторите поиск.
+Go online to search again.	Чтобы повторить поиск, подключитесь к интернету.
+Go online to see this page.	Чтобы увидеть эту страницу, подключитесь к интернету.
+Search for something else?	Поискать что-нибудь другое?
+Couldn't find that album	Не удалось найти этот альбом
+Couldn't find that playlist	Не удалось найти этот плейлист
+Couldn't find that podcast	Не удалось найти этот подкаст
+Couldn't find that page	Не удалось найти эту страницу
+Skip to content	Перейти к содержанию
+Resize sidebar	Изменить ширину боковой панели
+Go back	Назад
+Go forward	Вперёд
+Menu	Меню
+Minimize	Свернуть
+Maximize	Развернуть
+Restore	Восстановить
+What's New	Что нового
+Settings	Настройки
+Filter	Фильтр
+Clear filters	Сбросить фильтры
+Sort by	Сортировка
+View as	Вид
+List	Список
+Grid	Сетка
+Compact	Компактно
+Compact list	Компактный список
+Compact grid	Компактная сетка
+Dense	Плотно
+Spacious	Свободно
+Recently added	Недавно добавленные
+Recently played	Недавно прослушанные
+Recently Played	Недавно прослушанные
+Custom order	Свой порядок
+Title	Название
+Date added	Дата добавления
+Added by	Кто добавил
+Added by {0}	Кто добавил: {0}
+Duration	Длительность
+Plays	Прослушивания
+Columns	Столбцы
+Release date	Дата выхода
+Publish date	Дата публикации
+Show name	Название шоу
+Create playlist	Создать плейлист
+Create folder	Создать папку
+New playlist	Новый плейлист
+New folder	Новая папка
+New Folder	Новая папка
+Rename Folder	Переименовать папку
+My Playlist	Мой плейлист
+My Playlist #{0}	Мой плейлист № {0}
+Create your first playlist	Создайте первый плейлист
+Create a playlist with songs or episodes	Создайте плейлист из треков или выпусков
+Mixed Playlist	Плейлист с миксом
+Mix songs with smooth transitions	Сводите треки с плавными переходами
+Blend	Blend
+Organize your playlists	Разложите плейлисты по местам
+Jam	Jam
+Listen together from anywhere	Слушайте вместе откуда угодно
+Liked Songs	Любимые треки
+Your Episodes	Мои выпуски
+Saved episodes	Сохранённые выпуски
+Local Files	Локальные файлы
+Pin show	Закрепить шоу
+Unpin show	Открепить шоу
+Pin playlist	Закрепить плейлист
+Unpin playlist	Открепить плейлист
+Pin folder	Закрепить папку
+Unpin folder	Открепить папку
+Pin album	Закрепить альбом
+Unpin album	Открепить альбом
+Pin artist	Закрепить исполнителя
+Unpin artist	Открепить исполнителя
+Pin author	Закрепить автора
+Unpin author	Открепить автора
+Pin audiobook	Закрепить аудиокнигу
+Unpin audiobook	Открепить аудиокнигу
+Pin event	Закрепить концерт
+Unpin event	Открепить концерт
+Space	Пробел
+Ctrl+Right	Ctrl+Вправо
+Ctrl+Left	Ctrl+Влево
+Ctrl+Up	Ctrl+Вверх
+Ctrl+Down	Ctrl+Вниз
+Shift+Right	Shift+Вправо
+Shift+Left	Shift+Влево
+in the world	в мире
+# Playing
+Play	Слушать
+Pause	Пауза
+Previous	Назад
+Next	Далее
+Skip	Пропустить
+Skip back 15 seconds	Назад на 15 секунд
+Skip forward 15 seconds	Вперёд на 15 секунд
+Mute	Выключить звук
+Unmute	Включить звук
+Volume	Громкость
+Change volume	Изменить громкость
+Change progress	Перемотать
+Change speed	Изменить скорость
+Sleep timer	Таймер сна
+End of track	В конце трека
+End of song	В конце трека
+End of episode	В конце выпуска
+End of chapter	В конце главы
+Turn off timer	Выключить таймер
+Enable shuffle	Включить перемешивание
+Enable Shuffle	Включить перемешивание
+Disable Shuffle	Выключить перемешивание
+Enable Smart Shuffle	Включить умное перемешивание
+Disable Smart Shuffle	Выключить умное перемешивание
+Enable Shuffle for {0}	Включить перемешивание: {0}
+Disable Shuffle for {0}	Выключить перемешивание: {0}
+Enable Smart Shuffle for {0}	Включить умное перемешивание: {0}
+Disable Smart Shuffle for {0}	Выключить умное перемешивание: {0}
+Enable repeat	Включить повтор
+Enable repeat one	Повторять один трек
+Disable repeat	Выключить повтор
+Smart Shuffle	Умное перемешивание
+Smart Shuffle recommendation	Рекомендация умного перемешивания
+Lyrics	Текст песни
+Lyrics preview	Из текста песни
+Show lyrics	Показать текст
+Show artwork	Показать обложку
+Show artist image	Показать фото исполнителя
+Queue	Очередь
+Open queue	Открыть очередь
+Clear queue	Очистить очередь
+Clear queue?	Очистить очередь?
+Next in queue	Далее в очереди
+Next up	Далее
+Next from: 	Далее из: 
+Your queue is empty	В очереди пусто
+Search for something new	Найдите что-нибудь новое
+Add to your queue	Добавьте треки в очередь
+Tap "Add to queue" from a track's menu to see it here	Нажмите «Добавить в очередь» в меню трека, и он появится здесь
+Tap 	Нажмите 
+ from a track's menu to see it here	 в меню трека, и он появится здесь
+Find something to play	Найти, что послушать
+Nothing playing	Ничего не играет
+Choose a song, an album or a playlist, and it appears here.	Выберите трек, альбом или плейлист, и он появится здесь.
+Nothing is playing. Start a song to see its lyrics.	Ничего не играет. Включите трек, чтобы увидеть его текст.
+Nothing here yet	Пока ничего нет
+Play something, and Spotify will suggest more like it.	Включите что-нибудь, и Spotify предложит похожее.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify долго не отвечает. Как только ответит, здесь всё появится.
+Your session has ended. Log in again to go on.	Сеанс завершён. Чтобы продолжить, войдите снова.
+Waiting for the password store of your system. Unlock it if it asks you to.	Ждём системное хранилище паролей. Если появится запрос, разблокируйте его.
+Now playing	Сейчас играет
+Playing	Играет
+Playing on {0}	Играет на: {0}
+Connecting to {0}	Подключаемся: {0}
+Currently playing	Сейчас играет
+Now playing view	Экран «Сейчас играет»
+Show Now Playing view	Показать экран «Сейчас играет»
+Hide Now Playing view	Скрыть экран «Сейчас играет»
+Expand Now Playing view	Развернуть экран «Сейчас играет»
+Minimize Now Playing view	Свернуть экран «Сейчас играет»
+Enter full screen	На весь экран
+Enter Full screen	На весь экран
+Exit full screen	Выйти из полного экрана
+Exit fullscreen	Выйти из полного экрана
+Expand to fullscreen	Развернуть на весь экран
+Open in cinema mode	Открыть в режиме кинотеатра
+Open Miniplayer	Открыть мини-плеер
+Close Miniplayer	Закрыть мини-плеер
+Miniplayer settings	Настройки мини-плеера
+Background color	Цвет фона
+Audio quality	Качество звука
+Playing quality	Текущее качество
+Change quality settings	Изменить качество
+Highest track quality available	Максимальное качество этого трека
+Highest quality this device can play	Максимальное качество для этого устройства
+Show Canvas	Показать Canvas
+Hide Canvas	Скрыть Canvas
+Switch to audio	Включить аудио
+Switch to video	Включить видео
+Hide song	Скрыть трек
+Based on {0}	На основе: {0}
+About the artist	Об исполнителе
+About the author	Об авторе
+About the episode	О выпуске
+About the podcast	О подкасте
+Related tracks	Похожие треки
+Related music videos	Похожие клипы
+Credits	Создатели
+On tour	В туре
+Advertisement	Реклама
+Like advertisement	Нравится реклама
+Dislike advertisement	Не нравится реклама
+Includes promotional content	Есть рекламные материалы
+See what you've listened to	Посмотрите, что вы слушали
+Your listening history will appear here	Здесь появится история прослушивания
+Can't play the current song.	Не удаётся включить этот трек.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Не найдено устройство вывода, поэтому звука нет. Запустите PipeWire или PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Не найдено устройство вывода, поэтому звука нет. Подключите наушники или колонки.
+The player didn't start, so nothing can be played.	Плеер не запустился, поэтому включить ничего нельзя.
+Unable to play	Не удаётся включить
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify сейчас ограничивает новые треки. Повторим через {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify сейчас ограничивает новые треки. Попробуйте ещё раз через {0}.
+# Devices
+Connect	Подключить
+Connect to a device	Подключиться к устройству
+Current device	Текущее устройство
+Select another device	Выберите другое устройство
+This computer	Этот компьютер
+Wired Connection	Проводное подключение
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Выйти на этом устройстве
+No other devices found	Других устройств не найдено
+No devices found on this network	В этой сети устройств не найдено
+On other networks	В других сетях
+Don’t see your device?	Не видите своё устройство?
+What can I connect to?	К чему можно подключиться?
+Choose how to connect	Выберите способ подключения
+Check your WiFi	Проверьте Wi-Fi
+Connect the devices you’re using to the same WiFi.	Подключите все устройства к одной сети Wi-Fi.
+Play from another device	Включите музыку на другом устройстве
+It will automatically appear here.	Оно само появится здесь.
+Restart your speaker	Перезапустите колонку
+Or follow setup instructions if it’s a new device.	Если устройство новое, следуйте инструкции по настройке.
+Get Spotify Premium to listen	Чтобы слушать, оформите Spotify Premium
+Install Spotify to listen	Чтобы слушать, установите Spotify
+Can’t play this track	Не удаётся включить этот трек
+Update this device and the Spotify app	Обновите это устройство и приложение Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	Разрешите «Включение через Spotify» в настройках энергосбережения
+This ad will end soon	Реклама скоро закончится
+DJ segment will end soon	Диджей скоро закончит
+Waking up...	Пробуждаем...
+Connect to WiFi and wake device	Подключитесь к Wi-Fi и разбудите устройство
+Not available for your account	Недоступно для вашего аккаунта
+No longer works with Spotify	Больше не работает со Spotify
+Try restarting this device	Попробуйте перезапустить устройство
+Sorry, we can’t connect to this device	Не удаётся подключиться к этому устройству
+This device is restricted, please try again later.	Доступ к устройству ограничен, попробуйте позже.
+Not available while connected to this device	Недоступно, пока подключено это устройство
+Continue on this computer	Продолжить на этом компьютере
+# Menus
+Add to playlist	Добавить в плейлист
+Add to other playlist	Добавить в другой плейлист
+Add to queue	Добавить в очередь
+Remove from queue	Убрать из очереди
+Add to Liked Songs	Добавить в любимые треки
+Remove from Liked Songs	Убрать из любимых треков
+Remove from your Liked Songs	Убрать из любимых треков
+Save to your Liked Songs	Сохранить в любимые треки
+Add to Your Episodes	Добавить в мои выпуски
+Save to Your Episodes	Сохранить в мои выпуски
+Remove from Your Episodes	Убрать из моих выпусков
+Add to Your Library	Добавить в медиатеку
+Save to Your Library	Сохранить в медиатеку
+Remove from Your Library	Убрать из медиатеки
+Save on Spotify	Сохранить в Spotify
+Remove from this playlist	Удалить из этого плейлиста
+Remove from profile	Убрать из профиля
+Remove from folders	Убрать из папок
+Remove suggestion	Убрать рекомендацию
+Move to folder	Переместить в папку
+Add to folder	Добавить в папку
+Find a folder	Найти папку
+Find a playlist	Найти плейлист
+Follow	Подписаться
+Unfollow	Отписаться
+Following	Вы подписаны
+Block	Заблокировать
+Unblock	Разблокировать
+Unhide	Не скрывать
+Hide in this playlist	Скрыть в этом плейлисте
+Hide in this album	Скрыть в этом альбоме
+Go to artist	К исполнителю
+Go to album	К альбому
+Go to song radio	К радио по треку
+Go to artist radio	К радио по исполнителю
+View credits	Создатели трека
+See Episode Description	Описание выпуска
+Add contribution note	Добавить комментарий
+Mark as finished	Отметить как прослушанное
+Mark as not started	Отметить как непрослушанное
+Include in your taste profile	Учитывать в профиле предпочтений
+Exclude from your taste profile	Не учитывать в профиле предпочтений
+Don't play this artist	Не включать этого исполнителя
+Allow to play this artist	Снова включать этого исполнителя
+Rate show	Оценить шоу
+Rate this audiobook	Оценить эту аудиокнигу
+Invite collaborators	Пригласить соавторов
+Invite collaborators to {0}	Пригласить соавторов: {0}
+Show their activity	Показывать активность
+Hide their activity	Скрыть активность
+Turn on mix	Включить микс
+Turn off mix	Выключить микс
+Make public	Сделать открытым
+Make private	Сделать закрытым
+Edit details	Изменить сведения
+Edit profile	Изменить профиль
+Copy link	Копировать ссылку
+Copy Link	Копировать ссылку
+Copy link to Song	Копировать ссылку на трек
+Copy link to Episode	Копировать ссылку на выпуск
+Copy link to Album	Копировать ссылку на альбом
+Copy link to artist	Копировать ссылку на исполнителя
+Copy link to playlist	Копировать ссылку на плейлист
+Copy link to Podcast	Копировать ссылку на подкаст
+Copy link to Audiobook	Копировать ссылку на аудиокнигу
+Copy link to author	Копировать ссылку на автора
+Copy link to profile	Копировать ссылку на профиль
+Copy Spotify URI	Копировать Spotify URI
+Embed track	Встроить трек
+Embed album	Встроить альбом
+Embed artist	Встроить исполнителя
+Embed playlist	Встроить плейлист
+Embed episode	Встроить выпуск
+Embed show	Встроить шоу
+Embed audiobook	Встроить аудиокнигу
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	При значении 100% плеер сам подстроится под ширину экрана телефона и компьютера.
+Start at	Начать с
+Show code	Показать код
+Preview	Просмотр
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Встраивая плеер Spotify на свой сайт, вы принимаете {0} и {1}
+Spotify's Developer Terms	Условия Spotify для разработчиков
+Spotify Platform Rules	Правила платформы Spotify
+# Messages
+Added to {0}	Добавлено в «{0}»
+Added to Playlist	Добавлено в плейлист
+Added to Your Library	Добавлено в медиатеку
+Added to queue	Добавлено в очередь
+Removed from Your Episodes	Удалено из моих выпусков
+Removed from Liked Songs	Удалено из любимых треков
+Removed from Your Library	Удалено из медиатеки
+You have blocked this account.	Аккаунт заблокирован.
+You have unblocked this account.	Аккаунт разблокирован.
+Added Smart Shuffle recommendations to Queue.	Рекомендации умного перемешивания добавлены в очередь.
+Removed Smart Shuffle recommendations.	Рекомендации умного перемешивания удалены.
+Hidden in {0}.	Скрыто в «{0}».
+The selected songs are still loading. Try again in a moment.	Выбранные треки ещё загружаются. Попробуйте через пару секунд.
+Hidden from {0}	Скрыто в «{0}»
+Removed. We won't recommend this song in this playlist.	Удалено. Мы не будем рекомендовать этот трек в этом плейлисте.
+Ok, we won’t play music from this artist again.	Хорошо, мы больше не будем включать этого исполнителя.
+You asked us not to play this artist.	Вы просили не включать этого исполнителя.
+OK, your sleep timer is set.	Готово, таймер сна установлен.
+Link copied to clipboard	Ссылка скопирована
+URI copied to clipboard	URI скопирован
+Playlist has been made public.	Плейлист теперь открытый.
+Playlist has been made private.	Плейлист теперь закрытый.
+This Mix is set to Custom order.	В этом миксе свой порядок треков.
+Playlist has been mixed and reordered for smooth transitions	Плейлист сведён, порядок треков изменён ради плавных переходов
+Mix turned off for you	Микс для вас выключен
+Heads up, transitions won't play on this device.	Обратите внимание: на этом устройстве переходов не будет.
+Video can’t be enabled when playlist is Mixed	В плейлисте с миксом нельзя включить видео
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Выпуски, аудиокниги и некоторые треки в Spotify нельзя сводить. Попробуйте заменить их чем-нибудь другим.
+We're having trouble playing this transition. Please check your connection and try again.	Не получается включить этот переход. Проверьте подключение и попробуйте ещё раз.
+We're having trouble saving this transition. Please check your connection and try again.	Не получается сохранить этот переход. Проверьте подключение и попробуйте ещё раз.
+{0} was made, but not all songs could be added.	Плейлист «{0}» создан, но добавить удалось не все треки.
+Couldn't duplicate this mix. Please try again.	Не удалось создать копию микса. Попробуйте ещё раз.
+# Jam
+Start a Jam	Начать Jam
+Guest	Гость
+Host	Организатор
+Join	Присоединиться
+Join Jam	Присоединиться к Jam
+Invite	Пригласить
+End	Завершить
+{0}’s Jam	Jam: {0}
+Join {0}’s Jam	Присоединиться к Jam: {0}
+In this Jam	В этом Jam
+Listen with friends anywhere	Слушайте с друзьями где угодно
+Listen and add songs together in real time, from anywhere.	Слушайте и добавляйте треки вместе в реальном времени, где бы вы ни были.
+Invite others to your Jam, and listen together from anywhere.	Пригласите других в свой Jam и слушайте вместе откуда угодно.
+Remove {0} from this Jam	Исключить из Jam: {0}
+Remove all guests	Исключить всех гостей
+Are you sure you want to remove {0} from the Jam?	Исключить участника {0} из Jam?
+People in the Jam can see your username and profile picture.	Участники Jam увидят ваше имя и фото профиля.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Участники Jam увидят ваше имя, фото профиля и треки, подобранные по вашему профилю предпочтений.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Во время Jam можно включать нужные треки, добавлять их в очередь и менять порядок.
+You're now sharing control of {0}'s Jam	Теперь вы тоже управляете Jam: {0}
+End Jam	Завершить Jam
+Leave Jam	Покинуть Jam
+You'll no longer be listening together.	Вы больше не будете слушать вместе.
+You'll no longer be listening together, and your Queue will be cleared.	Вы больше не будете слушать вместе, а ваша очередь очистится.
+You're no longer listening together, and the Queue has been cleared.	Вы больше не слушаете вместе, очередь очищена.
+Are you sure you want to end the Jam for everyone?	Завершить Jam для всех?
+Are you sure you want to leave the Jam?	Покинуть Jam?
+The host has ended the Jam	Организатор завершил Jam
+This Jam is full	В этом Jam нет мест
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Сейчас в этом Jam максимум слушателей. Попробуйте присоединиться позже или начните свой Jam.
+Wait a moment and try again.	Подождите немного и попробуйте ещё раз.
+Play from {0}’s speaker	Слушать на колонке: {0}
+Take over this speaker	Управлять этой колонкой
+Choose if you're joining remotely	Если вы подключаетесь удалённо
+Choose if you're joining in person	Если вы находитесь рядом
+Auto-invite people nearby to a Jam	Автоматически приглашать в Jam тех, кто рядом
+Let others change what's playing	Разрешить другим менять музыку
+Let others change the volume	Разрешить другим менять громкость
+You can start a Jam anytime by using the right-click menu.	Начать Jam можно в любой момент из контекстного меню.
+Only the host can do this. You can right click on a track to add it to the queue.	Это может только организатор. Чтобы добавить трек в очередь, нажмите на него правой кнопкой мыши.
+You’ve left the Jam.	Вы вышли из Jam.
+{0} ended the Jam	{0} завершает Jam
+Someone joined the Jam	В Jam новый участник
+{0} joined your Jam	{0} теперь в вашем Jam
+{0} others joined your Jam	К вашему Jam присоединился ещё {0} человек|К вашему Jam присоединились ещё {0} человека|К вашему Jam присоединились ещё {0} человек
+Someone left the Jam	Кто-то вышел из Jam
+{0} left the Jam	{0} больше не в Jam
+{0} + {1} left the Jam	{0} и {1} больше не в Jam
+{0} + {1} others left your Jam	Из вашего Jam вышли {0} и ещё {1} человек|Из вашего Jam вышли {0} и ещё {1} человека|Из вашего Jam вышли {0} и ещё {1} человек
+Everyone can now control what's playing and add to the Queue.	Теперь все могут управлять музыкой и добавлять треки в очередь.
+Only you can control what's playing now. Guests can still add to the Queue.	Теперь музыкой управляете только вы. Гости по-прежнему могут добавлять треки в очередь.
+You can now control what's playing and add to the Queue.	Теперь вы можете управлять музыкой и добавлять треки в очередь.
+Only the host can control what's playing now. You can still add to the Queue.	Теперь музыкой управляет только организатор. Вы по-прежнему можете добавлять треки в очередь.
+Everyone on this speaker can now change its volume.	Теперь все, кто слушает эту колонку, могут менять её громкость.
+Only you can change the speaker volume for this session.	В этом сеансе громкость колонки можете менять только вы.
+Only the host can change the speaker volume.	Менять громкость колонки может только организатор.
+# Questions and forms
+Delete from Your Library?	Удалить из медиатеки?
+This will delete {0} from Your Library.	Мы удалим «{0}» из вашей медиатеки.
+Do you really want to delete this folder and all playlists inside?	Удалить эту папку и все плейлисты в ней?
+Remove from Your Library?	Убрать из медиатеки?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём этот плейлист из медиатеки, но его по-прежнему можно будет найти в Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём этот альбом из медиатеки, но его по-прежнему можно будет найти в Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём этого исполнителя из медиатеки, но его по-прежнему можно будет найти в Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём это шоу из медиатеки, но его по-прежнему можно будет найти в Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём этого автора из медиатеки, но его по-прежнему можно будет найти в Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём эту аудиокнигу из медиатеки, но её по-прежнему можно будет найти в Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Мы уберём это из медиатеки, но в Spotify это по-прежнему можно будет найти.
+Clear cache	Очистить кэш
+Clear cache?	Очистить кэш?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Треки и картинки, которые gravify хранит на этом устройстве, будут удалены. Они загрузятся снова, когда понадобятся.
+Block {0}?	Заблокировать пользователя {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} больше не сможет видеть ваш профиль, подписываться на вас и видеть, что вы слушаете.
+This contains explicit content	Здесь есть ненормативная лексика
+To play it, go to Settings and allow explicit content.	Чтобы включить, разрешите ненормативную лексику в настройках.
+This episode is for subscribers only	Этот выпуск только для подписчиков
+Go to Settings	Открыть настройки
+Go to settings	Открыть настройки
+Make '{0}' private?	Сделать плейлист «{0}» закрытым?
+Only you and people you invite will be able to view your playlist.	Плейлист будете видеть только вы и те, кого вы пригласите.
+Folder name is required	Введите название папки
+Folder name can't be longer than 100 characters.	Название папки не может быть длиннее 100 символов.
+HTML isn't supported in playlist description.	В описании плейлиста нельзя использовать HTML.
+Playlist name is required.	Введите название плейлиста.
+Playlist name can't be longer than 100 characters.	Название плейлиста не может быть длиннее 100 символов.
+Description can't be longer than 300 characters.	Описание не может быть длиннее 300 символов.
+Line breaks aren't supported in the description.	В описании нельзя использовать переносы строк.
+Image too large. Please select an image below 10MB.	Картинка слишком большая. Выберите файл меньше 10 МБ.
+Image too small. Images must be at least 300x300.	Картинка слишком маленькая. Нужно не меньше 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Картинка слишком большая. Нужно меньше 10000 на 10000 пикселей.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Этот файл не поддерживается. Выберите JPG или PNG.
+Failed to upload image. Please try again.	Не удалось загрузить картинку. Попробуйте ещё раз.
+Press save to keep changes you've made.	Чтобы изменения не пропали, нажмите «Сохранить».
+No internet connection found. Changes to description and image will not be saved.	Нет подключения к интернету. Изменения в описании и картинке не сохранятся.
+Add a name	Введите название
+Add an optional description	Добавьте описание, если хотите
+Description	Описание
+Choose photo	Выбрать фото
+Change photo	Изменить фото
+Remove photo	Удалить фото
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Продолжая, вы даёте Spotify доступ к выбранной картинке. Убедитесь, что у вас есть право её загружать.
+Profile details	Данные профиля
+Add a display name	Введите имя
+Display name is required.	Введите имя.
+Failed to save profile changes. Please try again.	Не удалось сохранить профиль. Попробуйте ещё раз.
+Discard changes?	Не сохранять изменения?
+Discard	Не сохранять
+Keep editing	Вернуться
+Keyboard Shortcuts	Сочетания клавиш
+Sources	Источники
+Report error	Сообщить об ошибке
+# Mixing
+Mix	Микс
+Turn on mixing	Включить микс
+Turn off mixing	Выключить микс
+Turn on Mix	Включить микс
+Duplicate Mix	Создать копию микса
+Shuffle anyway	Всё равно перемешать
+Turn off shuffle	Выключить перемешивание
+Mixing this playlist will change the track order and turn off video	Микс изменит порядок треков в этом плейлисте и выключит видео
+This playlist will switch to a custom track order and videos won’t play while Mix is on	В плейлисте будет свой порядок треков, а видео не будет, пока включён микс
+Mixing this playlist will turn off video	Микс выключит видео в этом плейлисте
+This playlist won’t play videos while Mix is on	Пока включён микс, видео в этом плейлисте не будет
+Mixing will change your current sort order	Микс изменит текущую сортировку
+If you continue and mix this playlist, your sort order will be changed to custom order.	Если продолжить, сортировка этого плейлиста сменится на свой порядок.
+Disconnect from {0} if you would like to edit this transition.	Чтобы изменить этот переход, отключитесь от устройства: {0}.
+You can't edit the transitions in this playlist	В этом плейлисте нельзя менять переходы
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Создайте копию этого микса или нажмите «Микс» в своём плейлисте, чтобы попробовать переходы
+Editing transitions is coming to desktop soon	Скоро переходы можно будет менять и на компьютере
+To make changes, you can use the Spotify mobile app.	Изменения можно внести в мобильном приложении Spotify.
+Only the playlist creator can edit transitions	Менять переходы может только создатель плейлиста
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Чтобы попробовать переходы, нажмите «Микс» в своём плейлисте в мобильном приложении.
+Mixed playlists sound better in order	Плейлисты с миксом лучше звучат по порядку
+Some transitions may not play while in Shuffle.	При перемешивании некоторых переходов может не быть.
+If you turn Mix off now, you'll lose your changes.	Если выключить микс сейчас, изменения пропадут.
+If you go back now, you'll lose your changes.	Если вернуться сейчас, изменения пропадут.
+Select a transition to edit.	Выберите переход, который хотите изменить.
+Edit transition	Изменить переход
+Play transition	Включить переход
+No transition	Без перехода
+Wave	Волна
+Melt	Таяние
+Fade	Затухание
+Rise	Подъём
+Slam	Удар
+Dissolve	Растворение
+Surge	Прилив
+Afterglow	Послесвечение
+Bass Swap Filter Out	Смена баса, выход через фильтр
+Bass Swap Echo	Смена баса и эхо
+Bass And Mid Swap	Смена баса и середины
+Filter Fade Out	Затухание с фильтром
+Filter Fade In	Нарастание с фильтром
+Filter Fade In Out	Нарастание и затухание с фильтром
+Reverb Cut	Реверберация и срез
+Riser Cut	Райзер и срез
+Reverb Riser Cut	Реверберация, райзер и срез
+Echo Cut	Эхо и срез
+Bass Swap At End	Смена баса в конце
+Bass Swap Low Pass Filter Out	Смена баса, выход через ФНЧ
+Low Pass Filter Fade In Out	Нарастание и затухание с ФНЧ
+Previous transition	Предыдущий переход
+Next transition	Следующий переход
+Outgoing	Уходящий
+Incoming	Входящий
+Outgoing track position	Позиция уходящего трека
+Incoming track position	Позиция входящего трека
+Beatmatching	Подгонка темпа
+Beatmatch unavailable	Подогнать темп нельзя
+Length	Длина
+{0} bar	{0} такт
+{0} bars	{0} такт|{0} такта|{0} тактов
+Ingredients	Составляющие
+EQ	EQ
+Effects	Эффекты
+Looping	Петля
+Customise	Настроить
+Vol out	Звук, уход
+Vol in	Звук, вход
+Filter out	Фильтр, уход
+Filter in	Фильтр, вход
+EQ out	EQ, уход
+EQ in	EQ, вход
+Center cut	Срез в центре
+Slow in fast out	Плавный вход, быстрый уход
+Fast in slow out	Быстрый вход, плавный уход
+Fade in fade out	Нарастание и затухание
+Smooth crossfade	Плавный кроссфейд
+Overlap	Наложение
+Switcheroo	Рокировка
+Fade in cut out	Нарастание, затем срез
+Cut in fade out	Резкий вход, затухание
+Fade in fast out	Нарастание, быстрый уход
+3-band fade	3-полосный переход
+Bass fade in	Нарастание баса
+Bass crossfade	Кроссфейд баса
+Center bass swap	Смена баса в центре
+Bass and mid swap	Смена баса и середины
+Mid swap	Смена середины
+Hi swap	Смена верхов
+End bass swap	Смена баса в конце
+Start bass swap	Смена баса в начале
+Quick bass cut	Короткий срез баса
+Long bass cut	Длинный срез баса
+Start fade out	Затухание с начала
+Bass fade out	Затухание баса
+Echo	Эхо
+Reverb	Реверберация
+Riser	Райзер
+Reverb Riser	Реверберация и райзер
+High pass filter in	ФВЧ на входе
+High pass filter out	ФВЧ на выходе
+High pass filter in high pass filter out	ФВЧ на входе и выходе
+Echo At End	Эхо в конце
+Low pass filter in	ФНЧ на входе
+Low pass filter out	ФНЧ на выходе
+Low pass filter in low pass filter out	ФНЧ на входе и выходе
+High pass filter in low pass filter out	ФВЧ на входе, ФНЧ на выходе
+Low pass filter in high pass filter out	ФНЧ на входе, ФВЧ на выходе
+High-pass filter half out	ФВЧ, половина на выходе
+Noise out end	Шум в конце
+Reverb out center	Реверберация в центре
+Reverb cut end	Реверберация и срез в конце
+Reverb out end	Реверберация в конце
+Echo ½ cut end	Эхо ½ и срез в конце
+Echo ½ out end	Эхо ½ в конце
+Echo ¾ cut end	Эхо ¾ и срез в конце
+Echo ¾ out end	Эхо ¾ в конце
+Delay ½ cut end	Дилэй ½ и срез в конце
+Delay ¾ cut end	Дилэй ¾ и срез в конце
+Echo 1 cut end	Эхо 1 и срез в конце
+Echo 1 out end	Эхо 1 в конце
+1 beat loop	Петля в 1 долю
+2 beat loop	Петля в 2 доли
+4 beat loop	Петля в 4 доли
+8 beat loop	Петля в 8 долей
+16 beat loop	Петля в 16 долей
+Loop halving	Петля с делением пополам
+Sine	Синус
+Triangle	Треугольник
+Ramp up	Подъём
+Ramp down	Спад
+Square	Квадрат
+BPM	BPM
+Waveform	Форма волны
+Key	Тональность
+Camelot key	Тональность Camelot
+Standard key notation	Обычная запись тональности
+# Pages
+Popular	Популярное
+Popular releases	Популярные релизы
+Singles and EPs	Синглы и EP
+Compilations	Сборники
+Discography	Дискография
+See discography	Вся дискография
+Latest Release	Последний релиз
+Latest releases	Последние релизы
+Latest episodes	Последние выпуски
+Filter in latest episodes	Фильтр по последним выпускам
+Artist pick	Выбор исполнителя
+Artist Playlists	Плейлисты исполнителя
+Artist badges	Значки исполнителя
+Artist details	Сведения об исполнителе
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	У этого исполнителя достаточно активных поклонников, чтобы пройти проверку, и он соответствует критериям подлинности профиля Spotify. {0}
+Monthly Listeners	Слушатели за месяц
+Verified Artist	Проверенный исполнитель
+Verified by Spotify	Проверено Spotify
+On Tour	В туре
+Merch	Мерч
+Posted By {0}	Опубликовано: {0}
+You Liked	Вам понравилось
+Liked Songs by {0}	Любимые треки: {0}
+Liked releases	Любимые релизы
+Liked releases by {0}	Любимые релизы: {0}
+Fans also like	Поклонникам также нравится
+Featuring {0}	При участии: {0}
+Appears on	Участие в релизах
+Discovered on	Есть в плейлистах
+Watch more from {0}	Другие видео: {0}
+More by {0}	Ещё от {0}
+Upcoming Album	Скоро выйдет альбом
+Upcoming Single	Скоро выйдет сингл
+Upcoming EP	Скоро выйдет EP
+Release countdown	До релиза осталось
+Releases on {0}	Дата выхода: {0}
+Go to audiobook	К аудиокниге
+Pre-save	Сохранить заранее
+Pre-saved	Сохранено заранее
+Tracklist preview	Треки будущего релиза
+Listen now	Слушать сейчас
+View all upcoming concerts ({0})	Все будущие концерты ({0})
+Concerts near {0}	Концерты рядом: {0}
+Other concerts	Другие концерты
+Change location	Изменить место
+Share concert list	Поделиться списком концертов
+No upcoming events.	Концертов пока нет.
+No upcoming events near this location.	Рядом с этим местом концертов пока нет.
+Browse all events	Все концерты
+Find more concerts near you	Найти ещё концерты рядом
+Find nearby concerts	Найти концерты рядом
+View event	О концерте
+We couldn't find the concert you're looking for.	Не удалось найти этот концерт.
+Narrated By {0}	Читает: {0}
+About	Информация
+Save episodes to this playlist by tapping the plus icon.	Чтобы сохранять выпуски в этот плейлист, нажимайте на плюс.
+Find podcasts	Найти подкасты
+Listen to local files	Слушайте локальные файлы
+Add a source or turn off local files in Settings.	Добавьте источник или отключите локальные файлы в настройках.
+Episode Description	Описание выпуска
+Transcript	Расшифровка
+Transcript provided by the creator.	Расшифровка предоставлена автором.
+This transcript was generated automatically. Its accuracy may vary.	Расшифровка создана автоматически и может быть неточной.
+See all episodes	Все выпуски
+You're all caught up	Вы всё посмотрели
+There are no more new releases from artists you follow.	Новых релизов от ваших исполнителей больше нет.
+There are no more new releases from creators you follow.	Новых релизов от ваших авторов больше нет.
+New episode	Новый выпуск
+Songs you like will appear here	Здесь появятся треки, которые вам понравились
+Save songs by tapping the heart icon.	Чтобы сохранить трек, нажмите на сердечко.
+Find songs	Найти треки
+Couldn't load the lyrics for this song. Try again later.	Не удалось загрузить текст этого трека. Попробуйте позже.
+Looks like we don't have the lyrics for this song.	Похоже, у нас нет текста этого трека.
+These lyrics aren't synced to the song yet.	Текст пока не синхронизирован с треком.
+Lyrics provided by {0}	Текст предоставлен: {0}
+Sync	Синхронизировать
+Explore {0}	Открыть: {0}
+Your Updates	Ваши новости
+Public Playlist	Открытый плейлист
+Private Playlist	Закрытый плейлист
+Public Playlists	Открытые плейлисты
+It's pretty quiet here	Здесь пока тихо
+Name & details	Название и сведения
+Find more	Найти ещё
+Let's find something for your playlist	Давайте подберём что-нибудь для вашего плейлиста
+Search for songs or episodes	Поиск треков или выпусков
+Recommended	Рекомендации
+Based on your listening	На основе того, что вы слушаете
+Based on what's in this playlist	На основе того, что есть в плейлисте
+Followers	Подписчики
+(Follows you)	(Ваш подписчик)
+No recent activity.	Недавней активности нет.
+Only visible to you	Видно только вам
+Top artists this month	Любимые исполнители месяца
+Top tracks this month	Любимые треки этого месяца
+Newest to Oldest	Сначала новые
+Oldest to Newest	Сначала старые
+All Episodes	Все выпуски
+In Progress	Начатые
+In progress	Начатые
+Unplayed	Непрослушанные
+Played	Прослушано
+No ratings	Нет оценок
+Sample	Фрагмент
+Trailer	Трейлер
+You haven't followed any podcasts yet.	Вы пока не подписаны на подкасты.
+Follow your favorites to stay up to date.	Подпишитесь на любимые, чтобы ничего не пропустить.
+No episodes available	Выпусков нет
+Try adjusting your filters or follow more podcasts.	Попробуйте изменить фильтры или подпишитесь на другие подкасты.
+Browse podcasts	Обзор подкастов
+Collapse {0}	Свернуть: {0}
+Expand {0}	Развернуть: {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Ищете новинки от тех, на кого подписаны? Загляните в ленты «Музыка» и «Подкасты» на главной странице
+The latest releases from artists, podcasts, and shows you follow.	Новинки от исполнителей, подкастов и шоу, на которые вы подписаны.
+We don't have any updates for you yet	Новостей для вас пока нет
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Когда появятся новости, вы увидите их здесь. Подпишитесь на любимых исполнителей и подкасты, чтобы следить и за ними.
+Nothing new in music	В музыке пока ничего нового
+Follow your favorite artists and we'll keep you updated on them.	Подпишитесь на любимых исполнителей, и мы будем сообщать вам новости.
+Nothing new in podcasts	В подкастах пока ничего нового
+Follow your favorite podcasts and we'll keep you updated on them.	Подпишитесь на любимые подкасты, и мы будем сообщать вам новости.
+Let friends and followers on Spotify see what you're listening to.	Пусть друзья и подписчики в Spotify видят, что вы слушаете.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	В настройках откройте раздел «Видимость прослушивания» и включите музыкальную активность. Отключить её можно в любой момент.
+Watch this space for news on your followers, playlists, events and more.	Здесь появятся новости о ваших подписчиках, плейлистах, концертах и не только.
+# Signing in
+Log in to gravify	Вход в gravify
+Use your Spotify account to continue.	Чтобы продолжить, войдите в аккаунт Spotify.
+Continue to Spotify	Перейти к Spotify
+Check your code	Проверьте код
+Opening your browser…	Открываем браузер…
+Open browser again	Открыть браузер снова
+Make sure this code matches the one in your browser before you approve.	Прежде чем подтвердить вход, убедитесь, что в браузере тот же код.
+This code expired. Try again to get a new one.	Срок действия кода истёк. Попробуйте ещё раз, чтобы получить новый.
+You declined the login in your browser.	Вы отклонили вход в браузере.
+We couldn’t log you in. Please try again.	Не удалось войти. Попробуйте ещё раз.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Связка ключей недоступна, поэтому gravify не может надёжно сохранить сеанс. Разблокируйте связку ключей и попробуйте ещё раз.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Системное хранилище ключей (Secret Service) недоступно, поэтому gravify не может надёжно сохранить сеанс. Запустите или разблокируйте его и попробуйте ещё раз.
+# Extensions
+Extensions	Расширения
+New extension	Новое расширение
+No extensions installed	Расширений пока нет
+Install an extension from a folder or create your own.	Установите расширение из папки или создайте своё.
+Open folder	Открыть папку
+Read your playback and queue	Чтение текущего трека и очереди
+Control playback, volume and queue	Управление воспроизведением, громкостью и очередью
+Add menu items and read items you select	Добавление пунктов меню и чтение выбранных объектов
+Show notifications	Показ уведомлений
+Add commands, buttons and shortcuts	Добавление команд, кнопок и сочетаний клавиш
+Display pages and receive your input	Показ страниц и получение того, что вы вводите
+Change interface colors	Изменение цветов интерфейса
+Store data on this computer	Хранение данных на этом компьютере
+No permissions requested.	Разрешения не требуются.
+Only allow extensions you trust.	Разрешайте только те расширения, которым доверяете.
+Allow this extension?	Разрешить это расширение?
+Folder, manifest.json or main script	Папка, manifest.json или основной скрипт
+Paste a local path	Вставьте путь на этом компьютере
+gravify runs the files in this folder and reloads changes.	gravify запускает файлы из этой папки и подхватывает изменения.
+Install an extension	Установить расширение
+Remove extension?	Удалить расширение?
+This stops the extension and keeps its source files.	Расширение остановится, его исходные файлы останутся.
+This extension is disabled or unavailable.	Это расширение отключено или недоступно.
+The extension service stopped.	Служба расширений остановлена.
+Granted permissions · {0}	Выданные разрешения · {0}
+Send and receive data over HTTPS with {0}	Обмен данными по HTTPS с {0}
+The extension folder, manifest or script is invalid.	Папка, манифест или скрипт расширения содержат ошибку.
+Couldn't save the extension settings.	Не удалось сохранить настройки расширения.
+Some playback commands were ignored because the extension sent too many.	Расширение отправило слишком много команд воспроизведения, часть из них пропущена.
+Remove an extension before installing another.	Чтобы установить новое расширение, удалите одно из старых.
+An extension with this ID is already installed.	Расширение с таким ID уже установлено.
+Couldn't watch the extension folder.	Не удалось следить за папкой расширения.
+Couldn't open the folder.	Не удалось открыть папку.
+The extension isn't responding.	Расширение не отвечает.
+Stopped because the extension took too long.	Остановлено: расширение работало слишком долго.
+Stopped because the extension sent too many messages.	Остановлено: расширение отправило слишком много сообщений.
+Stopped because the extension used too much memory.	Остановлено: расширение заняло слишком много памяти.
+New permissions required.	Нужны новые разрешения.
+Stopped because the script couldn't load.	Остановлено: не удалось загрузить скрипт.
+Stopped because the extension crashed.	Остановлено: сбой расширения.
+An extension action failed.	Действие расширения не удалось.
+Couldn't reach the extension service. Try again.	Служба расширений недоступна. Попробуйте ещё раз.
+# About, updates, native windows
+About gravify	О gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	В лицензии есть исключение для одного модуля, подробнее в лицензиях сторонних компонентов.
+Version {0}	Версия {0}
+Copy version	Копировать версию
+Press {0} {1} or {2} to toggle this modal.	Чтобы открыть или закрыть это окно, нажмите {0} {1} или {2}.
+gravify is not affiliated with or endorsed by Spotify.	Приложение gravify не связано со Spotify и не одобрено Spotify.
+An update is ready.	Обновление готово.
+A newer version is available.	Есть новая версия.
+Restart to install update	Перезапустить и обновить
+Update gravify now	Обновить gravify сейчас
+Third-party licenses	Лицензии сторонних компонентов
+Support on Patreon	Поддержать на Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Этот файл не подходит для значка. Выберите PNG или ICO.
+Choose a folder	Выберите папку
+Choose an icon	Выберите значок
+Choose a picture	Выберите картинку
+Icons and PNG files	Значки и файлы PNG
+Image files	Картинки
+All files	Все файлы
+Hardware Acceleration	Аппаратное ускорение
+&Minimize to Tray	&Свернуть в трей
+&Show gravify	&Показать gravify
+&Open Miniplayer	&Открыть мини-плеер
+Disable &Hardware Acceleration and Restart	Отключить &аппаратное ускорение и перезапустить
+Enable &Hardware Acceleration and Restart	Включить &аппаратное ускорение и перезапустить
+&Reload	Пере&загрузить
+Reset &App Data and Restart	Сбросить &данные приложения и перезапустить
+&Troubleshooting	&Устранение неполадок
+E&xit	В&ыход
+# The menu of the window
+File	Файл
+View	Вид
+Playback	Воспроизведение
+Help	Справка
+New Playlist	Новый плейлист
+New Playlist Folder	Новая папка плейлистов
+Private Session	Приватный сеанс
+Private session	Приватный сеанс
+Offline Mode	Офлайн-режим
+Log Out	Выйти
+Log out	Выйти
+Exit	Выход
+Cut	Вырезать
+Paste	Вставить
+Select All	Выделить всё
+Select all	Выделить всё
+Preferences...	Настройки...
+Preferences	Настройки
+Zoom In	Увеличить масштаб
+Zoom Out	Уменьшить масштаб
+Reset Zoom	Сбросить масштаб
+Seek Forward	Перемотать вперёд
+Seek Backward	Перемотать назад
+Volume Up	Громче
+Volume Down	Тише
+Shuffle	Перемешать
+Repeat	Повтор
+Spotify Help	Справка Spotify
+Spotify Community	Сообщество Spotify
+Your Account	Ваш аккаунт
+Third-party Software	Стороннее ПО
+Troubleshooting	Устранение неполадок
+Report Issue...	Сообщить о проблеме...
+Disable Hardware Acceleration and Restart	Отключить аппаратное ускорение и перезапустить
+Enable Hardware Acceleration and Restart	Включить аппаратное ускорение и перезапустить
+Reset App Data and Restart	Сбросить данные приложения и перезапустить
+Account	Аккаунт
+Support	Поддержка
+# Keyboard shortcuts
+Basic	Основные
+Navigation	Навигация
+Layout	Расположение
+Create new playlist	Создать плейлист
+Create new folder	Создать папку
+Open context menu	Открыть контекстное меню
+Open Quick Search	Открыть быстрый поиск
+Play / Pause	Слушать / Пауза
+Like	Нравится
+Skip to next	Следующий трек
+Skip to previous	Предыдущий трек
+Seek backward	Перемотать назад
+Seek forward	Перемотать вперёд
+Raise volume	Громче
+Lower volume	Тише
+Decrease playback speed	Замедлить воспроизведение
+Increase playback speed	Ускорить воспроизведение
+Back in history	На страницу назад
+Forward in history	На страницу вперёд
+Liked songs	Любимые треки
+Made for you	Собрано для вас
+New releases	Новинки
+Charts	Чарты
+Your playlists	Ваши плейлисты
+Your podcasts	Ваши подкасты
+Your artists	Ваши исполнители
+Your albums	Ваши альбомы
+Your audiobooks	Ваши аудиокниги
+Your authors	Ваши авторы
+Events	Концерты
+Toggle left sidebar	Показать или скрыть левую панель
+Decrease left sidebar width	Сузить левую панель
+Increase left sidebar width	Расширить левую панель
+Toggle right sidebar	Показать или скрыть правую панель
+Decrease right sidebar width	Сузить правую панель
+Increase right sidebar width	Расширить правую панель
+Toggle subtitles	Включить или выключить субтитры
+# Settings: sections and rows in the order of the page
+Search settings	Поиск в настройках
+Restart App	Перезапустить приложение
+Login methods	Способы входа
+Manage how you log in to Spotify.	Настройте, как вы входите в Spotify.
+Display preferences	Внешний вид
+App language	Язык приложения
+Zoom level	Масштаб
+Adjust the size of text and elements.	Измените размер текста и элементов.
+You can also zoom in or out by pressing {0} or {1}.	Масштаб также можно менять клавишами {0} и {1}.
+Reduce motion	Меньше движения
+Pages, menus and covers change without moving, and clips do not play.	Страницы, меню и обложки меняются без анимации, а ролики не проигрываются.
+Compact library	Компактная медиатека
+Use a compact library layout.	Показывать медиатеку в компактном виде.
+Show the now playing view when you click play.	Показывать экран «Сейчас играет» при включении музыки.
+Notification on song change	Уведомление о смене трека
+Show a desktop notification when the track changes.	Показывать уведомление на рабочем столе, когда меняется трек.
+Enable notifications in your system settings to receive desktop notifications when track changes	Чтобы получать уведомления о смене трека, включите их в настройках системы
+Notifications settings	Настройки уведомлений
+Media overlay	Медиапанель
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Показывать, что играет, поверх других окон, когда вы нажимаете медиаклавиши.
+See what your friends are playing	Что слушают ваши друзья
+Enable keyboard shortcuts in context menus	Показывать сочетания клавиш в контекстных меню
+Audio output	Вывод звука
+Device	Устройство
+System default	Как в системе
+Enable exclusive mode	Включить монопольный режим
+Give gravify exclusive access to your audio device for bit-perfect playback.	Только gravify получит доступ к аудиоустройству, и звук пойдёт на него без изменений.
+While on, some content may not play and other apps won’t be able to play audio.	В этом режиме другие приложения не смогут воспроизводить звук, а часть контента может не включаться.
+Set gravify to maximum volume	Держать громкость gravify на максимуме
+Keeps the gravify volume at maximum to control the volume on an external device.	Громкость gravify всегда на максимуме, чтобы регулировать её на внешнем устройстве.
+Streaming quality	Качество стриминга
+Quality changes on next track	Качество изменится со следующего трека
+Automatic	Автоматически
+Low	Низкое
+High	Высокое
+Very high	Очень высокое
+Auto-adjust quality	Автонастройка качества
+Recommended setting: On	Рекомендуем включить
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Мы меняем качество звука, когда интернет медленный. Если отключить, музыка может прерываться.
+Volume controls	Настройки громкости
+Volume normalisation	Выравнивание громкости
+Set the same volume level across everything you play.	Всё, что вы слушаете, будет звучать одинаково громко.
+Volume level	Уровень громкости
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Выберите громкость под обстановку. При значении «Громко» качество звука может снизиться.
+Quiet	Тихо
+Loud	Громко
+Equalizer	Эквалайзер
+Presets	Пресеты
+Save preset	Сохранить пресет
+Delete preset	Удалить пресет
+Enter preset name	Введите название пресета
+A preset with this name already exists	Пресет с таким названием уже есть
+Flat	Ровно
+Acoustic	Акустика
+Bass booster	Больше баса
+Bass reducer	Меньше баса
+Classical	Классика
+Dance	Танцевальная
+Deep	Глубокий звук
+Electronic	Электроника
+HipHop	Хип-хоп
+Jazz	Джаз
+Latin	Латина
+Loudness	Тонкомпенсация
+Lounge	Лаундж
+Piano	Фортепиано
+Pop	Поп
+RnB	R&B
+Rock	Рок
+Small speakers	Маленькие колонки
+Spoken word	Речь
+Treble booster	Больше верхов
+Treble reducer	Меньше верхов
+Vocal booster	Больше вокала
+Library preferences	Медиатека
+Local audio files	Локальные аудиофайлы
+Show local audio files in library.	Показывать локальные аудиофайлы в медиатеке.
+Show songs from	Показывать треки из папок
+Add a source	Добавить источник
+Import	Импорт
+Import library	Импорт медиатеки
+Import music from other apps	Перенесите музыку из других приложений
+Content preferences	Контент
+Allow explicit content	Разрешить ненормативную лексику
+Explicit content (labeled with the {0} tag) is playable.	Контент с ненормативной лексикой (с пометкой {0}) можно включать.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Если выключить, музыка и подкасты с ненормативной лексикой будут пропускаться, а такие аудиокниги (где они есть) скрываться.
+It may take some time for your experience to update.	Изменения могут появиться не сразу.
+Video and Canvas	Видео и Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Короткие зацикленные видео во время трека.
+Other videos	Другие видео
+Clips that play on Home when you point at a card or watch the feed.	Ролики на главной странице, когда вы наводите курсор на карточку или смотрите ленту.
+Profile visibility	Видимость профиля
+Recently played artists	Недавние исполнители
+Let others see artists you’ve recently listened to on your profile.	Другие увидят в вашем профиле, каких исполнителей вы недавно слушали.
+Followers and following	Подписчики и подписки
+Let others see who follows you and who you follow on your profile.	Другие увидят в вашем профиле, кто подписан на вас и на кого подписаны вы.
+Default playlist visibility	Видимость плейлистов по умолчанию
+New playlists you create will be visible on your profile by default.	Новые плейлисты будут сразу видны в вашем профиле.
+This only applies to playlists you create after changing this setting.	Относится только к плейлистам, созданным после изменения этой настройки.
+Let others see the playlists you’ve added to your profile.	Другие увидят плейлисты, которые вы добавили в профиль.
+Account privacy	Конфиденциальность аккаунта
+ on the Account Privacy page on the web.	 на веб-странице конфиденциальности аккаунта.
+Listening visibility	Видимость прослушивания
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Временно скрывает везде, что вы слушаете. Отключается через 6 часов.
+Listening activity	Музыкальная активность
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Люди в Spotify увидят, что вы слушаете и насколько совпадают ваши вкусы, и смогут позвать вас в Jam.
+Who can view your activity	Кто видит вашу активность
+All followers	Все подписчики
+People you choose	Выбранные люди
+People you choose ({0})	Выбранные люди ({0})
+Anyone who follows you can see your activity	Вашу активность видят все, кто на вас подписан
+Use the mobile app to change who can see your activity and compare tastes	Выбрать, кто видит вашу активность и сравнивает вкусы, можно в мобильном приложении
+Connected apps	Подключённые приложения
+Manage third-party apps with access to your listening data.	Управляйте сторонними приложениями, которым доступны данные о том, что вы слушаете.
+Listening controls	Воспроизведение
+Autoplay	Автовоспроизведение
+Similar content will play when what you're listening to ends.	Когда всё закончится, включится что-нибудь похожее.
+Mono audio	Моно
+Left and right speakers play the same audio.	В левой и правой колонке звучит одно и то же.
+Pick your preferred Shuffle style.	Выберите, как перемешивать треки.
+Fewer repeats	Меньше повторов
+Standard	Обычное
+Include Smart Shuffle in play modes	Умное перемешивание в режимах воспроизведения
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Если выключить, умное перемешивание исчезнет из списка. Другие режимы, например «По порядку» и «Перемешать», останутся.
+Track transitions	Переходы между треками
+Gapless playback	Без пауз между треками
+Removes any gaps or pauses that may occur in between tracks.	Убирает паузы, которые могут возникать между треками.
+Automix	Автомикс
+Allow seamless transitions between songs on certain playlists.	Плавные переходы между треками в некоторых плейлистах.
+Crossfade	Кроссфейд
+Adjust the length of fading and overlap in between tracks.	Настройте, насколько долго треки перетекают один в другой.
+Crossfade duration	Длительность кроссфейда
+Startup and window behaviour	Запуск и окно
+Open gravify automatically after you log into the computer	Открывать gravify при входе в систему
+Minimized	В свёрнутом виде
+Close button should minimize the gravify window	Кнопка закрытия сворачивает окно gravify
+Open spotify: links with gravify	Открывать ссылки spotify: в gravify
+Links on web pages and in other apps open here.	Ссылки с сайтов и из других приложений откроются здесь.
+Compatibility	Совместимость
+Hardware acceleration	Аппаратное ускорение
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Графический процессор сделает изображение плавнее. Если картинка отображается с ошибками, попробуйте отключить.
+Changes will be applied after restarting the app	Изменения вступят в силу после перезапуска приложения
+Storage	Хранилище
+Cache:	Кэш:
+Temporary files that gravify stores for a faster experience on slow networks.	Временные файлы, с которыми gravify работает быстрее в медленных сетях.
+Cache location	Папка кэша
+Cache size	Размер кэша
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Столько места могут занять треки, и ещё до 256 МБ картинки. Первым удаляется то, что дольше всего не использовалось.
+Proxy settings	Настройки прокси
+Proxy type	Тип прокси
+Host Port Username Password	Хост Порт Имя пользователя Пароль
+Host name	Имя хоста
+Port	Порт
+Username	Имя пользователя
+Password	Пароль
+Auto-detect settings	Определять автоматически
+No proxy	Без прокси
+App icon	Значок приложения
+gravify, Spotify or your own file	gravify, Spotify или свой файл
+Your own file	Свой файл
+The Spotify logo is a trademark of Spotify AB.	Логотип Spotify является товарным знаком Spotify AB.
+Choose a PNG or ICO file	Выберите файл PNG или ICO
+Check for updates automatically	Проверять обновления автоматически
+Support gravify	Поддержать gravify
+Turn off Private session to change how you share your listening activity.	Чтобы изменить, как вы делитесь активностью, выключите приватный сеанс.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Чтобы выбрать, кто видит вашу активность, выключите приватный сеанс и включите музыкальную активность.
+Turn off Private session to choose who can view your activity.	Чтобы выбрать, кто видит вашу активность, выключите приватный сеанс.
+Turn off Private session to show recently played artists on your profile.	Чтобы показывать недавних исполнителей в профиле, выключите приватный сеанс.
+Turn on Listening activity to choose who can view your activity.	Чтобы выбрать, кто видит вашу активность, включите музыкальную активность.
+Your plan manager has turned off explicit content.	Администратор подписки запретил ненормативную лексику.
+Your plan manager controls this setting.	Этой настройкой управляет администратор подписки.
+Turn on Volume normalization to change your volume level.	Чтобы изменить уровень громкости, включите выравнивание громкости.
+Automatic streaming quality always adjusts.	При автоматическом качестве подстройка всегда включена.
+Turn on Crossfade to change the duration.	Чтобы изменить длительность, включите кроссфейд.
+This setting is unavailable on the current device.	На этом устройстве настройка недоступна.
+Nothing to remove	Удалять нечего
+# Translating lyrics
+Lyrics translation	Перевод текста
+Translate lyrics	Перевести текст
+Downloading	Загрузка
+Translating…	Переводим…
+Translating to {0}	Язык перевода: {0}
+Do not translate	Не переводить
+Hire Me on SoundBetter	Нанять на SoundBetter
+WhatsApp Channel	Канал WhatsApp
+Copy line	Копировать строку
+Copy verse	Копировать куплет
+Instrumental	Инструментал
+API key	Ключ API
+Lyrics are too long to translate.	Текст слишком длинный для перевода.
+Couldn’t read or save the translation files.	Не удалось прочитать или сохранить файлы перевода.
+Couldn’t reach the translation service.	Сервис перевода недоступен.
+Translation cancelled.	Перевод отменён.
+Check the language, service address and API key in Settings.	Проверьте язык, адрес сервиса и ключ API в настройках.
+Online translation is disabled in replay.	При воспроизведении записи онлайн-перевод отключён.
+Translation stopped unexpectedly.	Перевод неожиданно остановился.
+Translation limit reached. Try again later.	Лимит перевода исчерпан. Попробуйте позже.
+The translation service refused this request.	Сервис перевода отклонил запрос.
+The downloaded translation model failed verification.	Загруженная модель перевода не прошла проверку.
+No offline model for these languages. Choose another service in Settings.	Для этих языков нет офлайн-модели. Выберите другой сервис в настройках.
+A line could not be translated.	Не удалось перевести одну из строк.
+This line exceeds the MyMemory limit.	Строка слишком длинная для MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory недоступен или исчерпан его лимит перевода.
+Translate to	Переводить на
+Downloaded models	Загруженные модели
+No models downloaded	Загруженных моделей нет
+Couldn’t identify the song language.	Не удалось определить язык трека.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Сначала используются переводы Spotify. Для треков без перевода выберите код языка и сервис.
+Language code, for example en, tr or ja	Код языка, например en, tr или ja
+On this device · Mozilla	На этом устройстве · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Модели загружаются по мере надобности. Тексты остаются на этом устройстве. Некоторые языки переводятся через английский.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory получает текст каждой неповторяющейся строки и языковую пару. Сервис может хранить переводы и открыто использовать их. Есть дневной лимит.
+DeepL receives the lyric lines, languages and your API key.	DeepL получает строки текста, языки и ваш ключ API.
+The server you choose receives the lyric lines, languages and any key you enter.	Выбранный сервер получает строки текста, языки и ключ, если вы его ввели.
+LibreTranslate server URL	Адрес сервера LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Чтобы оставить сохранённые данные, не заполняйте поля. При смене сервиса данные удаляются.
+# Themes
+Themes	Темы
+Colors, shapes and backgrounds, with a picture of each	Цвета, формы и фоны, у каждой темы есть картинка
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Наведите курсор на тему, чтобы увидеть в ней всё окно. В режиме просмотра она видна и на других страницах. Нажмите, чтобы оставить её. Точки показывают её цвета.
+Preview of {0}	Просмотр: {0}
+Keep	Оставить
+End preview	Закончить просмотр
+Your themes	Ваши темы
+After well-known looks	По мотивам известных тем
+Make your own	Создать свою
+Export	Экспорт
+Delete it for good	Удалить навсегда
+Accent from the playing cover	Акцент из обложки трека
+This file can't be used. {0}	Этот файл не подходит. {0}
+There is no room for another theme of your own. Delete one first.	Места для ещё одной своей темы нет. Сначала удалите одну из них.
+Saved as {0}. A picture of your own is not part of the file.	Сохранено как {0}. Ваша картинка в файл не входит.
+{0} color scheme taken over.	Перенесена {0} цветовая схема.
+{0} color schemes taken over.	Перенесена {0} цветовая схема.|Перенесены {0} цветовые схемы.|Перенесено {0} цветовых схем.
+Left out because colors are missing: {0}.	Пропущено, потому что не хватает цветов: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	То, что тема делает в своём user.css, перенести нельзя: шрифты, размеры, сдвинутые или скрытые части, анимации и картинки. Почти для всего этого есть настройки в редакторе.
+The file is too large for a theme.	Файл слишком большой для темы.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Таблицы стилей здесь не подходят. Выберите color.ini из той же темы.
+No colors were found in this file.	В этом файле нет цветов.
+Colors from a Spicetify theme.	Цвета из темы Spicetify.
+It was made for a newer version of gravify.	Она сделана для более новой версии gravify.
+It has no colors.	В ней нет цветов.
+Edit theme	Изменить тему
+My {0}	{0} (моя)
+Every change is seen in the whole window at once. You can look at other pages and come back.	Каждое изменение сразу видно во всём окне. Можно посмотреть другие страницы и вернуться.
+Colors	Цвета
+Accent	Акцент
+Background	Фон
+Panels	Панели
+Text	Текст
+Color code	Код цвета
+Hue	Тон
+Strength	Насыщенность
+Brightness	Яркость
+Text and signs that would be hard to see are adjusted by gravify.	Если текст или значки будет плохо видно, gravify подправит их цвет.
+Six digits from 0 to f.	Шесть знаков от 0 до f.
+Behind the panels	За панелями
+Picture	Картинка
+Choose	Выбрать
+See-through panels	Прозрачность панелей
+Blur	Размытие
+Cover color on pages	Цвет обложки на страницах
+Shape	Форма
+Space between panels	Расстояние между панелями
+Corners of panels	Углы панелей
+Corners of cards	Углы карточек
+Corners of covers	Углы обложек
+Player	Плеер
+Library	Медиатека
+Rows	Строки
+Font	Шрифт
+Play button	Кнопка «Слушать»
+Circle	Круг
+Grave	Grave
+What plays	Знак у трека
+Bars	Столбики
+Open page	Открытая страница
+Lighter	Светлее
+With a line	С линией
+Menu button	Кнопка меню
+Dots	Точки
+With the logo	С логотипом
+Change smoothly	Плавные изменения
+Line and light	Линия и свет
+Progress line	Линия воспроизведения
+Even	Ровно
+As loud as the song	По громкости трека
+Handle	Бегунок
+Ball	Шарик
+Eye	Глаз
+Color of the open page	Цвет открытой страницы
+Shortcuts	Быстрый доступ
+Color of the cover	Цвет обложки
+Plain	Просто
+Floating	Над фоном
+Outlined	С контуром
+Full width	На всю ширину
+Rounded	Закруглённый
+Under the panels	Под панелями
+Panel	Панель
+No panel	Без панели
+Open	Открыть
+To the edge	До края
+Roomy	Просторно
+System	Системный
+Monospace	Моноширинный
+Serif	С засечками
+Gradient	Градиент
+Playing cover	Обложка трека
+Light of the song	Свет трека
+Own picture	Своя картинка
+One raised sheet on a tinted window, after the Fluent design of Windows.	Один приподнятый лист на цветном окне, в духе Fluent от Windows.
+Soft pastels in four flavours, from dark to light.	Мягкая пастель в четырёх вариантах, от тёмного до светлого.
+Large round panels close together, for a long evening.	Большие круглые панели близко друг к другу, для долгого вечера.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Тёмная тема с фиолетовым, розовым и голубым. Её светлая половина называется Alucard.
+The library on the colored window, the page as a sheet on it.	Медиатека на цветном окне, а страница лежит на нём листом.
+A warm fire in the dark: the glow comes from below the panels.	Тёплый огонь в темноте: свет идёт из-под панелей.
+Retro, warm and easy on the eyes.	Ретро: тёплая тема, от которой не устают глаза.
+The playing cover, blurred, behind clear panels.	Размытая обложка трека за прозрачными панелями.
+Arctic and quiet: blue greys with a frosty accent.	Арктика и тишина: серо-голубые тона с морозным акцентом.
+The look of the official client.	Как в официальном приложении.
+Ink on paper, with thin lines and a serif font.	Чернила на бумаге, тонкие линии и шрифт с засечками.
+All natural pine, faux fur and a bit of soho.	Натуральная сосна, искусственный мех и немного Сохо.
+Flat and quiet, one strong color on a deep ground.	Плоско и тихо, один яркий цвет на глубоком фоне.
+A night sky behind clear panels.	Ночное небо за прозрачными панелями.
+A terminal: monospace, square, thin lines and no decoration.	Терминал: моноширинный шрифт, прямые углы, тонкие линии и никаких украшений.
+The lights of Tokyo at night, and one scheme for the day.	Огни ночного Токио и одна схема для дня.
+Large round fields in tinted greys, with roomy lists.	Большие круглые поля в оттенках серого и просторные списки.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Правила пропуска, сочетания клавиш, оставшееся время очереди и не только
+Come with gravify	В составе gravify
+Written by others or you	Созданные вами или другими
+Small programs in JavaScript. gravify asks before one may do anything.	Небольшие программы на JavaScript. Прежде чем программа что-то сделает, gravify спросит вас.
+Skip songs	Пропуск треков
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Пропускает концертные записи, ремиксы, отдельные треки или исполнителей по вашим правилам.
+A button in the player that stops the music after some minutes or at the end of the song.	Кнопка в плеере, которая остановит музыку через несколько минут или в конце трека.
+Jump to playing song	Переход к текущему треку
+A button in the player that opens the list that is playing, at the song that is playing.	Кнопка в плеере, которая открывает текущий плейлист на том треке, который играет.
+Go to the playing song	Перейти к текущему треку
+Find an extension	Найти расширение
+No extension that comes with gravify is about this.	Среди расширений gravify такого нет.
+While music plays	Пока играет музыка
+Lists and songs	Плейлисты и треки
+Pages and keys	Страницы и клавиши
+Loop a part	Повтор фрагмента
+A button in the player that plays a part of the song again and again, from one place to another.	Кнопка в плеере, которая повторяет часть трека от одного места до другого.
+A part can be repeated when a song plays on this device	Повторить фрагмент можно, когда трек играет на этом устройстве
+Repeat a part: start here	Повтор фрагмента: начало здесь
+Repeat a part: end here	Повтор фрагмента: конец здесь
+Play the whole song again	Снова слушать весь трек
+Repeat from {0}	Повторять с {0}
+Repeat up to {0}	Повторять до {0}
+Marks in songs	Метки в треках
+Named places on the progress line, kept for every song. A click on one goes there.	Места с названиями на линии воспроизведения, свои у каждого трека. Нажмите на метку, чтобы перейти к ней.
+Marks in this song	Метки в этом треке
+Mark {0}	Метка на {0}
+Name, for example: solo	Название, например: соло
+Save the queue	Сохранение очереди
+A button at the top of the queue that makes a private playlist of it.	Кнопка над очередью, которая делает из неё закрытый плейлист.
+Save as playlist	Сохранить как плейлист
+Queue of {0}	Очередь от {0}
+Fair shuffle	Честное перемешивание
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Кубик рядом с кнопкой перемешивания. Включает открытый плейлист в случайном порядке, где у всех треков равные шансы.
+Play {0} in a fair random order	Включить в честном случайном порядке: {0}
+Song details	Сведения о треке
+Release date, label, ISRC, tempo and key of a song, from its menu.	Дата выхода, лейбл, ISRC, темп и тональность трека в его меню.
+Released	Дата выхода
+Label	Лейбл
+Popularity	Популярность
+{0} of 100	{0} из 100
+Tempo	Темп
+Not known	Неизвестно
+More ways to sort	Больше сортировок
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Сортирует плейлисты и любимые треки по прослушиваниям, темпу или тональности в обычном меню сортировки.
+100 songs at most	не больше 100 треков
+Copy lyrics	Копирование текста
+All lyrics of the song that plays, from its menu or with a right click on a line.	Весь текст трека, который играет: из его меню или правым щелчком по строке.
+Copy all lyrics	Копировать весь текст
+Listening numbers	Ваша статистика
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Что вы слушаете на этом компьютере: часы, треки и исполнители на отдельной странице. Подсчёт идёт только здесь.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Треки на этом компьютере, начало отсчёта: {0}. Эти данные остаются здесь и никуда не отправляются.
+Songs on this PC. This stays here and is sent nowhere.	Треки на этом компьютере. Эти данные остаются здесь и никуда не отправляются.
+Nothing is counted while this is off.	Пока это выключено, ничего не считается.
+A song counts after 30 seconds.	Трек засчитывается через 30 секунд.
+Turn on	Включить
+Last 7 days	Последние 7 дней
+Altogether	Всего
+{0} play	{0} прослушивание
+{0} plays	{0} прослушивание|{0} прослушивания|{0} прослушиваний
+The last {0} day	Последний {0} день
+The last {0} days	Последний {0} день|Последние {0} дня|Последние {0} дней
+Forget these numbers	Стереть эту статистику
+Yes, forget all of it	Да, стереть всё
+Your own keys	Свои клавиши
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Выберите клавиши для воспроизведения, пропуска, громкости, лайка и не только. Они работают, пока окно gravify активно.
+Click on one and press the key for it. Backspace takes it away.	Нажмите на действие, а затем на клавишу для него. Backspace её убирает.
+{0} does something else already.	{0} уже делает что-то другое.
+Press a key	Нажмите клавишу
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Музыка из Spotify играет на этом компьютере только с Premium. Но можно выбрать другое своё устройство.
+Music from Spotify plays on this PC only with Premium.	Музыка из Spotify играет на этом компьютере только с Premium.
+Show devices	Показать устройства
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Музыка из Spotify играет на этом компьютере только с Premium. Файлы с компьютера играют и без него. Выберите устройство ниже, и gravify будет управлять им, насколько это позволяет Spotify.
+Spotify plays it on {0}. The music goes on afterwards.	Это от Spotify, играет на: {0}. Потом музыка продолжится.
+It comes from Spotify. The music goes on afterwards.	Это от Spotify. Потом музыка продолжится.
+Queue time	Время очереди
+Shows at the top of the queue for how long the songs in it still play.	Показывает над очередью, сколько ещё будут играть её треки.
+{0} of music in the queue	Музыки в очереди: {0}
+Volume percentage	Громкость в процентах
+The volume as a number beside its slider.	Громкость числом рядом с регулятором.
+Full release date	Полная дата выхода
+The day an album came out instead of only the year.	День выхода альбома, а не только год.
+Copy song info	Копирование сведений о треке
+Copies title and artists from the menu of a song, also of many songs at once.	Копирует название и исполнителей из меню трека, можно и для многих треков сразу.
+Copy title and artist	Копировать название и исполнителя
+Remove duplicates	Удалить повторы
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Находит треки, которые есть в плейлисте или в любимых треках больше одного раза. Ищите в меню списка.
+Looking for duplicates	Ищем повторы
+The whole list is read for this.	Для этого нужно прочитать весь список.
+No duplicates	Повторов нет
+Every song is in this list once.	Каждый трек есть в списке один раз.
+{0} more	ещё {0}
+Remove {0} duplicate?	Удалить {0} повтор?
+Remove {0} duplicates?	Удалить {0} повтор?|Удалить {0} повтора?|Удалить {0} повторов?
+One of each stays in the list: {0}.	По одному экземпляру останется в списке: {0}.
+Hide podcasts on Home	Скрыть подкасты на главной
+Only music on Home: no shows, episodes or audiobooks.	На главной только музыка: без шоу, выпусков и аудиокниг.
+Vim keys	Клавиши Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J и K прокручивают, D и U сдвигают на полстраницы, G и Shift+G ведут в начало и конец, H и L назад и вперёд.
+Live recordings	Концертные записи
+Remixes	Ремиксы
+Sped up or slowed	Ускоренные и замедленные
+Karaoke and instrumentals	Караоке и инструменталы
+Explicit songs	Треки с ненормативной лексикой
+Shorter than one minute	Короче одной минуты
+Songs with these words in the title or the artist, separated by commas	Треки с этими словами в названии или имени исполнителя, через запятую
+For example: choir, acoustic	Например: хор, акустика
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Отдельные треки и исполнителей можно добавить через их меню. Трек, который вы выбрали сами, включится всегда.
+Stop skipping {0}	Не пропускать: {0}
+Always skip {0}	Всегда пропускать: {0}
+Turn off	Выключить
+# Lyrics
+Classic lyrics	Классический вид текста
+Show lyrics the way the official client does	Показывать текст песни как в официальном приложении
+Progress line shows how loud the song is	Громкость трека на линии воспроизведения
+Loud parts are thicker, in themes that have it, such as gravify	Громкие места толще. В темах, где это есть, например gravify
+Large Grave in the player	Большой Grave в плеере
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Он кивает в такт рядом с треком. В темах, где он есть, например gravify. Маленький Grave в списках останется.
+Word by word	Слово за словом
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Запрашивать у LRCLIB тексты с временем каждого слова. Сервис получит название, исполнителя, альбом и длительность ваших треков.
+Lyrics in Latin letters	Текст латиницей
+Shown below the line, where Spotify has them	Под строкой, если он есть в Spotify
+# Updates
+Version	Версия
+Check for updates	Проверить обновления
+Checking for updates	Проверяем обновления
+Not checked yet	Проверки ещё не было
+Up to date, checked just now	Обновлений нет, проверено только что
+Up to date, checked {0} minute ago	Обновлений нет, проверено {0} минуту назад
+Up to date, checked {0} minutes ago	Обновлений нет, проверено {0} минуту назад|Обновлений нет, проверено {0} минуты назад|Обновлений нет, проверено {0} минут назад
+Up to date, checked {0} hour ago	Обновлений нет, проверено {0} час назад
+Up to date, checked {0} hours ago	Обновлений нет, проверено {0} час назад|Обновлений нет, проверено {0} часа назад|Обновлений нет, проверено {0} часов назад
+Last checked {0} day ago	Последняя проверка {0} день назад
+Last checked {0} days ago	Последняя проверка {0} день назад|Последняя проверка {0} дня назад|Последняя проверка {0} дней назад
+Check now	Проверить сейчас
+Get the update	Скачать обновление
+Restart to update	Перезапустить и обновить
+Update channel	Канал обновлений
+Stable	Стабильный
+Nightly	Ночной
+Nightly gets every change first and can have more faults.	Ночной канал первым получает все изменения, но и ошибок в нём может быть больше.
+Update automatically	Обновлять автоматически
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Когда выйдет новая версия, gravify сообщит вам. Эта копия не может заменить себя сама, поэтому новую нужно скачать и поставить вручную.
+This copy doesn't look for updates. Get newer versions where you got this one.	Эта копия не ищет обновления. Берите новые версии там же, где взяли эту.
+Checks at every start and once per hour.	Проверяет при каждом запуске и раз в час.
+Downloading {0}	Загрузка {0}
+Downloading gravify {0}	Загрузка gravify {0}
+Opening gravify {0}	Открываем gravify {0}
+{0} is ready	Версия {0} готова
+{0} is available. This copy does not replace itself.	Вышла версия {0}. Эта копия не заменяет себя сама.
+GitHub could not be reached	Не удалось связаться с GitHub
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub получил из этой сети слишком много запросов. Следующая проверка через час.
+GitHub gave no useful answer	GitHub не дал полезного ответа
+The download was damaged and has been deleted	Загруженный файл был повреждён и удалён
+There is not enough space for the update	Для обновления не хватает места
+The update could not be written	Не удалось записать обновление
+The newer version did not start, so this one is back	Новая версия не запустилась, поэтому вернулась эта
+# The window about an artist
+Other	Другое
+Listening activity is hidden.	Музыкальная активность скрыта.
+# The sheet with the places of a song, and what was saved
+Saved in	Где сохранено
+Recently updated	Недавно обновлённые
+Alphabetical	По алфавиту
+Creator	Автор
+By you	Ваши
+By Spotify	От Spotify
+No playlists in this folder	В этой папке нет плейлистов
+No results found for “{0}”	По запросу «{0}» ничего не найдено
+Try searching again using a different spelling or keyword.	Попробуйте написать иначе или введите другое слово.
+{0} folder	{0} папка
+{0} folders	{0} папка|{0} папки|{0} папок
+Added to {0}.	Добавлено в «{0}».
+Removed from {0}.	Удалено из «{0}».
+Added to Your Library.	Добавлено в медиатеку.
+Changes saved.	Изменения сохранены.
+Copied to clipboard	Скопировано
+Lyrics copied to clipboard	Текст песни скопирован
+Skipped {0}	Пропущено: {0}
+Many songs in a row matched your skip rules, so this one plays	Слишком много треков подряд попало под ваши правила пропуска, поэтому играет этот
+Key & tempo	Тональность и темп
+Key & tempo: {0}	Тональность и темп: {0}
+Key & tempo · {0}	Тональность и темп · {0}
+Key & tempo (this computer only)	Тональность и темп (только на этом компьютере)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Меняйте тональность и темп (50–200%) на панели плеера или в большом плеере.
+{0} major	{0} мажор
+{0} minor	{0} минор
+As recorded	Как в записи
+Recorded in {0}	В записи: {0}
+Key not known for this song	Тональность этого трека неизвестна
+Listening to the song	Прослушивание трека
+Listening to the song for its key and tempo	Прослушивание трека для определения тональности и темпа
+Works on this computer only. Switch playback here to adjust.	Работает только на этом компьютере. Чтобы настроить, переключите воспроизведение сюда.
+{0} st	{0} пт
+Semitone down	На полутон ниже
+Semitone up	На полутон выше
+Fine tune down by 5 cents, with Shift by 1	Точная настройка: ниже на 5 центов, с Shift на 1
+Fine tune up by 5 cents, with Shift by 1	Точная настройка: выше на 5 центов, с Shift на 1
+Fine tune back to 0	Сбросить точную настройку
+Tap	Тап
+Tap {0}	Тап {0}
+Slower	Медленнее
+Faster	Быстрее
+{0} BPM	{0} BPM
+Type the tempo	Введите темп
+Drag horizontally or click to type	Потяните вбок или нажмите, чтобы ввести
+Vinyl (pitch follows tempo)	Винил (высота тона зависит от темпа)
+This song	Этот трек
+All songs	Все треки
+# Watch feed and viewer
+Nothing to show here yet	Здесь пока ничего нет
+Copy Song Link	Копировать ссылку на трек
+Using your keyboard	Управление с клавиатуры
+Go to previous	К предыдущему
+Go to next	К следующему
+Esc	Esc
+# Live events
+Live Events	Концерты
+Live events	Концерты
+{0} event	{0} концерт
+{0} events	{0} концерт|{0} концерта|{0} концертов
+{0} and more	{0} и не только
+{0} at {1}	{0}, {1}
+Select dates	Выбрать даты
+This weekend	Эти выходные
+Next weekend	Следующие выходные
+What dates are you looking for?	Какие даты вас интересуют?
+Su	Вс
+Mo	Пн
+Tu	Вт
+We	Ср
+Th	Чт
+Fr	Пт
+Sa	Сб
+Genres	Жанры
+Your top genres	Ваши любимые жанры
+All genres	Все жанры
+Show events	Показать концерты
+Show {0} events	Показать {0} концерт|Показать {0} концерта|Показать {0} концертов
+Recommended for you	Рекомендации для вас
+Popular concerts	Популярные концерты
+Discover concerts near you	Концерты рядом с вами
+Venues we think you'll like	Площадки, которые могут вам понравиться
+Recently viewed	Недавно просмотренные
+We couldn't find concerts in your location.	Концертов в вашем городе не нашлось.
+We couldn't find concerts in {0}.	Не нашлось концертов: {0}.
+Load more	Загрузить ещё
+{0} concerts near {1}	{0} концерт рядом: {1}|{0} концерта рядом: {1}|{0} концертов рядом: {1}
+# Change location
+Location	Место
+Your Location	Ваше местоположение
+Preferred location	Выбранное место
+Search locations	Поиск места
+We could not find the location you're looking for.	Не удалось найти это место.
+Your preferred location is used to recommend live events near you.	По этому месту мы рекомендуем концерты рядом с вами.
+Browse events by location	Концерты по местам
+Set radius	Задать радиус
+Only show events within a certain distance	Показывать концерты только в пределах этого расстояния
+{0} km	{0} км
+Set location radius	Радиус поиска
+Confirm	Подтвердить
+Couldn't update your location, please try again.	Не удалось обновить место, попробуйте ещё раз.
+Couldn't clear your location, please try again.	Не удалось удалить место, попробуйте ещё раз.
+Sure you want to update your preferred location to {0}?	Сменить выбранное место на «{0}»?
+This will update your recommendations for live events.	От этого зависят рекомендации концертов.
+# One concert
+{0}+ save	Сохранили: {0}+
+{0}+ saves	Сохранили: {0}+
+Want to save an event for later? Tap here.	Хотите сохранить концерт на потом? Нажмите здесь.
+Setlist	Сет-лист
+Cancelled	Отменён
+Sold out	Билетов нет
+Few left	Мало билетов
+On sale soon	Скоро в продаже
+On sale	В продаже
+Presale	Предпродажа
+from {0}	от {0}
+Buy tickets	Купить билеты
+Find tickets	Найти билеты
+Tickets available on	Где купить билеты
+Event ended	Концерт уже прошёл
+Check out more upcoming events for more recommendations	Посмотрите другие концерты, чтобы найти ещё что-нибудь по вкусу
+Spotify earns commissions from ticket sales on our platform.	Spotify получает комиссию с продажи билетов на нашей платформе.
+All times are local to the venue timezone.	Указано местное время площадки.
+Lineup	Кто выступает
+Next concert near {0}:	Следующий концерт рядом ({0}):
+On tour:	В туре:
+Venue	Площадка
+Doors at {0}	Вход с {0}
+Show at {0}	Начало в {0}
+See more events in {0}	Другие концерты: {0}
+Browse more concerts	Другие концерты
+Similar events	Похожие концерты
+# All concerts of an artist
+{0} Tour Dates	{0}: даты тура
+All events	Все концерты
+Near {0}	Рядом: {0}
+Other locations	Другие места
+The artist has no upcoming events.	У исполнителя нет запланированных концертов.
+Copy link to Concert	Копировать ссылку на концерт
+# Menu and messages
+Not interested in this event	Не интересует этот концерт
+Not interested in this artist	Не интересует этот исполнитель
+Saved to Your Library. We'll remind you about this event.	Сохранено в медиатеку. Мы напомним вам об этом концерте.
+Removed from Your Library.	Удалено из медиатеки.
+You won't see recommendations for this event	Этот концерт больше не будет в рекомендациях
+You won't see recommendations for this artist	Этого исполнителя больше не будет в рекомендациях
+There was an issue saving your preferences	Не удалось сохранить ваш выбор
+Explicit content can't be played on this Family account	В этом семейном аккаунте нельзя включать треки с ненормативной лексикой
+
+# Later texts
+{0} GB	{0} ГБ
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Переход
+Filters	Фильтры
+Rounder and calmer, with the player in line with the panels.	Круглее и спокойнее, плеер на одной линии с панелями.

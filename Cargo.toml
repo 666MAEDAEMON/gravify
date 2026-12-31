@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = ["crates/*", "borrowed/rustify-core", "borrowed/rustify-player", "borrowed/rustify-audio"]
+exclude = ["vendor"]
+
+[workspace.package]
+version = "0.9.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[patch.crates-io]
+symphonia-codec-vorbis = { path = "vendor/symphonia-codec-vorbis" }
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# With ALPN one connection to a server carries all requests at once (HTTP/2), as in the official client.
+reqwest = { version = "0.12", features = ["json", "socks", "gzip", "native-tls-alpn"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync"] }
+gravify-model = { path = "crates/gravify-model" }
+gravify-beat = { path = "crates/gravify-beat" }
+gravify-pitch = { path = "crates/gravify-pitch" }
+gravify-audio = { path = "crates/gravify-audio" }
+gravify-api = { path = "crates/gravify-api" }
+gravify-engine = { path = "crates/gravify-engine" }
+gravify-runtime = { path = "crates/gravify-runtime" }
+gravify-video = { path = "crates/gravify-video" }
+gravify-state = { path = "crates/gravify-state" }
+gravify-ext = { path = "crates/gravify-ext" }
+gravify-ui = { path = "crates/gravify-ui", default-features = false }
+
+[profile.dev.package."*"]
+opt-level = 2
+
+# Real-time audio decoding and mixing tests need optimized DSP even in dev builds.
+[profile.dev.package.gravify-audio]
+opt-level = 2
+
+[profile.dev.package.gravify-pitch]
+opt-level = 2
+
+[profile.dev.package.gravify-beat]
+opt-level = 2
+
+[profile.dev.package.rustify-audio]
+opt-level = 2
+
+# What it does to open a song takes seconds without, and the tests open hundreds.
+[profile.dev.package.rustify-core]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# Inference must also be usable in debug builds.
+[profile.dev.package.gravify-translate]
+opt-level = 3

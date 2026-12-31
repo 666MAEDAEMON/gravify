@@ -1,0 +1,10 @@
+[
+  {"point": "card-image"}, {"wait": 400},
+  {"film": 3}, {"wait": 700},
+  {"tap": "card-image"}, {"wait": 1300},
+  {"wheel": 2}, {"wait": 250}, {"wheel": 3}, {"wait": 250}, {"wheel": 3}, {"wait": 700}, {"wheel": -9}, {"wait": 700},
+  {"theme": "ember"},
+  {"theme": "nord/Snow Storm"},
+  "back", {"wait": 900},
+  {"film": 0}
+]

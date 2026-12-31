@@ -1,0 +1,1802 @@
+# Common words
+Close	닫기
+Back	뒤로
+Done	완료
+Cancel	취소
+Save	저장
+Save...	저장 중...
+Saving…	저장 중…
+Remove	삭제
+Delete	삭제
+Edit	수정
+Add	추가
+Undo	실행 취소
+Redo	다시 실행
+Copy	복사
+Copied	복사됨
+Copied!	복사했어요!
+Clear	지우기
+Continue	계속
+Change	변경
+Manage	관리
+Create	만들기
+Rename	이름 변경
+Dismiss	닫기
+Refresh	새로고침
+Reload	다시 불러오기
+Reset	초기화
+Share	공유
+Report	신고
+Install	설치
+Allow	허용
+Allowed	허용됨
+Requested	요청됨
+Disable	사용 안 함
+On	켜짐
+Off	꺼짐
+None	없음
+Yes	예
+No	아니요
+OK	확인
+Got it	알겠어요
+Leave playlist	플레이리스트 나가기
+This is a private playlist. If you leave you will no longer have access to it.	비공개 플레이리스트예요. 나가면 더 이상 볼 수 없어요.
+If you leave this playlist, you won’t be able to add songs to it.	이 플레이리스트에서 나가면 곡을 추가할 수 없어요.
+If this playlist is made private you won’t have access to it.	이 플레이리스트가 비공개로 바뀌면 볼 수 없어요.
+Not now	나중에
+Try again	다시 시도
+Learn more	자세히 알아보기
+Show all	모두 보기
+Show all ({0})	모두 보기({0})
+See all	모두 보기
+Show more	더 보기
+Show less	간략히 보기
+See more	더 보기
+More	더 보기
+More options	옵션 더 보기
+More options for {0}	{0} 옵션 더 보기
+View more options	옵션 더 보기
+Loading	불러오는 중
+Loading...	불러오는 중...
+Unavailable	사용할 수 없음
+Unknown	알 수 없음
+Auto	자동
+Custom	사용자 지정
+Default	기본값
+Normal	보통
+Name	이름
+Color	색상
+Size	크기
+New	신규
+now	지금
+Live	라이브
+Beta	베타
+Something went wrong	문제가 발생했어요
+Something went wrong.	문제가 발생했어요.
+Something went wrong. Please try again.	문제가 발생했어요. 다시 시도해 주세요.
+Are you sure?	계속할까요?
+Are you sure you want to disable hardware acceleration? This will restart the app.	하드웨어 가속을 끌까요? 앱이 다시 시작돼요.
+Are you sure you want to enable hardware acceleration? This will restart the app.	하드웨어 가속을 켤까요? 앱이 다시 시작돼요.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	앱 데이터를 초기화할까요? 앱이 처음 상태로 돌아가고 다시 시작돼요. 로그아웃되므로 다시 로그인해야 해요.
+gravify could not start: {0}	gravify를 시작하지 못했어요: {0}
+gravify could not open its window: {0}	gravify 창을 열지 못했어요: {0}
+You can't undo this.	이 작업은 되돌릴 수 없어요.
+You're offline	오프라인 상태예요
+You're offline.	오프라인 상태예요.
+Home couldn't be updated. This is how it looked last time.	홈을 업데이트하지 못했어요. 지난번에 본 화면이에요.
+Not available while you're offline.	오프라인에서는 사용할 수 없어요.
+Check your internet connection and try again	인터넷 연결을 확인하고 다시 시도해 주세요
+Check your internet connection and try again.	인터넷 연결을 확인하고 다시 시도해 주세요.
+Make sure you're online. Spotify works best with an internet connection.	온라인 상태인지 확인해 주세요. Spotify는 인터넷에 연결되어 있을 때 가장 좋아요.
+This content is unavailable.	이 콘텐츠는 이용할 수 없어요.
+Explore Premium	Premium 알아보기
+Premium	Premium
+# Time
+Today	오늘
+Yesterday	어제
+Earlier	이전
+Monday	월요일
+Tuesday	화요일
+Wednesday	수요일
+Thursday	목요일
+Friday	금요일
+Saturday	토요일
+Sunday	일요일
+{0} min	{0}분
+{0} hr	{0}시간
+{0} sec	{0}초
+{0} w	{0}주
+{0} d	{0}일
+1 hour	1시간
+{0} second	{0}초
+{0} seconds	{0}초
+{0} minute	{0}분
+{0} minutes	{0}분
+{0} second ago	{0}초 전
+{0} seconds ago	{0}초 전
+{0} minute ago	{0}분 전
+{0} minutes ago	{0}분 전
+{0} hour ago	{0}시간 전
+{0} hours ago	{0}시간 전
+{0} day ago	{0}일 전
+{0} days ago	{0}일 전
+{0} week ago	{0}주 전
+{0} weeks ago	{0}주 전
+{0} month ago	{0}개월 전
+{0} months ago	{0}개월 전
+{0} year ago	{0}년 전
+{0} years ago	{0}년 전
+{0} left	{0} 남음
+in {0} second	{0}초 후
+in {0} seconds	{0}초 후
+in {0} minute	{0}분 후
+in {0} minutes	{0}분 후
+in {0} hour	{0}시간 후
+in {0} hours	{0}시간 후
+in {0} day	{0}일 후
+in {0} days	{0}일 후
+in {0} week	{0}주 후
+in {0} weeks	{0}주 후
+Finished	다 들음
+# The history of what was played
+{0} song played	{0}곡 재생함
+{0} songs played	{0}곡 재생함
+{0} episode played	에피소드 {0}개 재생함
+{0} episodes played	에피소드 {0}개 재생함
+{0} audiobook played	오디오북 {0}권 재생함
+{0} audiobooks played	오디오북 {0}권 재생함
+{0} item played	항목 {0}개 재생함
+{0} items played	항목 {0}개 재생함
+{0} song added	{0}곡 추가함
+{0} songs added	{0}곡 추가함
+{0} episode added	에피소드 {0}개 추가함
+{0} episodes added	에피소드 {0}개 추가함
+{0} audiobook added	오디오북 {0}권 추가함
+{0} audiobooks added	오디오북 {0}권 추가함
+{0} item added	항목 {0}개 추가함
+{0} items added	항목 {0}개 추가함
+{0} share	공유 {0}회
+{0} shares	공유 {0}회
+Album added	앨범 추가함
+Audiobook added	오디오북 추가함
+Playlist added	플레이리스트 추가함
+# What there is, and how much of it
+Song	곡
+Songs	곡
+Album	앨범
+Albums	앨범
+Single	싱글
+EP	EP
+Compilation	컴필레이션
+Artist	아티스트
+Artists	아티스트
+Playlist	플레이리스트
+Playlists	플레이리스트
+Episode	에피소드
+Episodes	에피소드
+Podcast	팟캐스트
+Podcasts	팟캐스트
+Podcasts & Shows	팟캐스트 및 프로그램
+Podcast & Shows	팟캐스트 및 프로그램
+Podcast Episode	팟캐스트 에피소드
+Show	프로그램
+SHOW	프로그램
+Audiobook	오디오북
+Audiobooks	오디오북
+Author	저자
+Authors	저자
+Profile	프로필
+Profiles	프로필
+Folder	폴더
+Genre	장르
+Genres & Moods	장르 및 분위기
+Music	음악
+Music video	뮤직비디오
+Music Videos	뮤직비디오
+Video	동영상
+All	전체
+Chapters	챕터
+Song • 	곡 • 
+Episode • 	에피소드 • 
+Chapter • 	챕터 • 
+{0} song	{0}곡
+{0} songs	{0}곡
+ • {0} song	 • {0}곡
+ • {0} songs	 • {0}곡
+{0} episode	에피소드 {0}개
+{0} episodes	에피소드 {0}개
+{0} release	음반 {0}개
+{0} releases	음반 {0}개
+{0} more release	음반 {0}개 더
+{0} more releases	음반 {0}개 더
+{0} playlist	플레이리스트 {0}개
+{0} playlists	플레이리스트 {0}개
+{0} save	저장 {0}회
+{0} saves	저장 {0}회
+{0} person	{0}명
+{0} people	{0}명
+{0} listener	청취자 {0}명
+{0} listeners	청취자 {0}명
+{0} monthly listener	월별 청취자 {0}명
+{0} monthly listeners	월별 청취자 {0}명
+{0} Follower	팔로워 {0}명
+{0} Followers	팔로워 {0}명
+{0} Following	{0} 팔로잉
+{0} Public Playlist	공개 플레이리스트 {0}개
+{0} Public Playlists	공개 플레이리스트 {0}개
+{0} tour dates	투어 일정 {0}개
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	디스크 {0}
+By {0}	제작: {0}
+Made for	맞춤 플레이리스트:
+# Window, navigation, library
+Home	홈
+Search	검색
+Browse	둘러보기
+Browse all	모두 둘러보기
+Your Library	내 라이브러리
+Open Your Library	내 라이브러리 열기
+Collapse Your Library	내 라이브러리 접기
+Expand Your Library	내 라이브러리 펼치기
+Minimize Your Library	내 라이브러리 최소화
+Search in Your Library	내 라이브러리에서 검색
+Search in {0}	{0}에서 검색
+Search in playlist	플레이리스트에서 검색
+What do you want to play?	어떤 콘텐츠를 감상하고 싶으세요?
+Clear search field	검색창 지우기
+Recents	최근 항목
+Recent searches	최근 검색
+Clear recent searches	최근 검색 지우기
+This will clear all recent searches.	최근 검색 기록이 모두 삭제돼요.
+View all results for ‘{0}’	‘{0}’ 검색 결과 모두 보기
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  이동     ↵  열기     Shift + ↵  재생
+↑ ↓  Navigate     ↵  Search	↑ ↓  이동     ↵  검색
+Couldn’t find ‘{0}’	‘{0}’ 검색 결과가 없어요
+Couldn't find “{0}”	“{0}” 검색 결과가 없어요
+No results found	검색 결과가 없어요
+No results found for {0}	{0} 검색 결과가 없어요
+No results found for "{0}"	"{0}" 검색 결과가 없어요
+No results for “{0}”	“{0}” 검색 결과가 없어요
+Please make sure your words are spelled correctly, or use fewer or different keywords.	맞춤법이 맞는지 확인하거나, 검색어를 줄이거나 바꿔 보세요.
+Go online and search again.	온라인으로 전환한 뒤 다시 검색해 주세요.
+Go online to search again.	다시 검색하려면 온라인으로 전환해 주세요.
+Go online to see this page.	이 페이지를 보려면 온라인으로 전환해 주세요.
+Search for something else?	다른 걸 검색해 볼까요?
+Couldn't find that album	앨범을 찾지 못했어요
+Couldn't find that playlist	플레이리스트를 찾지 못했어요
+Couldn't find that podcast	팟캐스트를 찾지 못했어요
+Couldn't find that page	페이지를 찾지 못했어요
+Skip to content	콘텐츠로 건너뛰기
+Resize sidebar	사이드바 크기 조절
+Go back	뒤로 가기
+Go forward	앞으로 가기
+Menu	메뉴
+Minimize	최소화
+Maximize	최대화
+Restore	이전 크기로 복원
+What's New	새로운 소식
+Settings	설정
+Filter	필터
+Clear filters	필터 지우기
+Sort by	정렬 기준
+View as	보기 방식
+List	목록
+Grid	그리드
+Compact	간단히
+Compact list	간단한 목록
+Compact grid	간단한 그리드
+Dense	좁게
+Spacious	넓게
+Recently added	최근 추가한 항목
+Recently played	최근 재생한 항목
+Recently Played	최근 재생한 항목
+Custom order	사용자 지정 순서
+Title	제목
+Date added	추가한 날짜
+Added by	추가한 사람
+Added by {0}	{0}님이 추가함
+Duration	길이
+Plays	재생 횟수
+Columns	열
+Release date	발매일
+Publish date	게시일
+Show name	프로그램 이름
+Create playlist	플레이리스트 만들기
+Create folder	폴더 만들기
+New playlist	새 플레이리스트
+New folder	새 폴더
+New Folder	새 폴더
+Rename Folder	폴더 이름 변경
+My Playlist	내 플레이리스트
+My Playlist #{0}	내 플레이리스트 #{0}
+Create your first playlist	첫 플레이리스트를 만들어 보세요
+Create a playlist with songs or episodes	곡이나 에피소드로 플레이리스트를 만들어 보세요
+Mixed Playlist	믹스 플레이리스트
+Mix songs with smooth transitions	곡을 부드럽게 이어서 믹스해 보세요
+Blend	블렌드
+Organize your playlists	플레이리스트 정리
+Jam	Jam
+Listen together from anywhere	어디서나 함께 들어보세요
+Liked Songs	좋아요 표시한 곡
+Your Episodes	내 에피소드
+Saved episodes	저장한 에피소드
+Local Files	로컬 파일
+Pin show	프로그램 고정
+Unpin show	프로그램 고정 해제
+Pin playlist	플레이리스트 고정
+Unpin playlist	플레이리스트 고정 해제
+Pin folder	폴더 고정
+Unpin folder	폴더 고정 해제
+Pin album	앨범 고정
+Unpin album	앨범 고정 해제
+Pin artist	아티스트 고정
+Unpin artist	아티스트 고정 해제
+Pin author	저자 고정
+Unpin author	저자 고정 해제
+Pin audiobook	오디오북 고정
+Unpin audiobook	오디오북 고정 해제
+Pin event	이벤트 고정
+Unpin event	이벤트 고정 해제
+Space	Space
+Ctrl+Right	Ctrl+→
+Ctrl+Left	Ctrl+←
+Ctrl+Up	Ctrl+↑
+Ctrl+Down	Ctrl+↓
+Shift+Right	Shift+→
+Shift+Left	Shift+←
+in the world	세계 순위
+# Playing
+Play	재생
+Pause	일시정지
+Previous	이전
+Next	다음
+Skip	건너뛰기
+Skip back 15 seconds	15초 뒤로
+Skip forward 15 seconds	15초 앞으로
+Mute	음소거
+Unmute	음소거 해제
+Volume	볼륨
+Change volume	볼륨 변경
+Change progress	재생 위치 변경
+Change speed	속도 변경
+Sleep timer	취침 타이머
+End of track	트랙이 끝날 때
+End of song	곡이 끝날 때
+End of episode	에피소드가 끝날 때
+End of chapter	챕터가 끝날 때
+Turn off timer	타이머 끄기
+Enable shuffle	셔플 켜기
+Enable Shuffle	셔플 켜기
+Disable Shuffle	셔플 끄기
+Enable Smart Shuffle	스마트 셔플 켜기
+Disable Smart Shuffle	스마트 셔플 끄기
+Enable Shuffle for {0}	{0} 셔플 켜기
+Disable Shuffle for {0}	{0} 셔플 끄기
+Enable Smart Shuffle for {0}	{0} 스마트 셔플 켜기
+Disable Smart Shuffle for {0}	{0} 스마트 셔플 끄기
+Enable repeat	반복 켜기
+Enable repeat one	한 곡 반복 켜기
+Disable repeat	반복 끄기
+Smart Shuffle	스마트 셔플
+Smart Shuffle recommendation	스마트 셔플 추천
+Lyrics	가사
+Lyrics preview	가사 미리보기
+Show lyrics	가사 보기
+Show artwork	커버 보기
+Show artist image	아티스트 이미지 보기
+Queue	대기열
+Open queue	대기열 열기
+Clear queue	대기열 비우기
+Clear queue?	대기열을 비울까요?
+Next in queue	대기열의 다음 곡
+Next up	다음 곡
+Next from: 	다음 재생 출처: 
+Your queue is empty	대기열이 비어 있어요
+Search for something new	새로운 음악 검색
+Add to your queue	대기열에 추가해 보세요
+Tap "Add to queue" from a track's menu to see it here	트랙 메뉴에서 "대기열에 추가"를 누르면 여기에 표시돼요
+Tap 	트랙 메뉴에서 
+ from a track's menu to see it here	 아이콘을 누르면 여기에 표시돼요
+Find something to play	들을 만한 콘텐츠 찾기
+Nothing playing	재생 중인 콘텐츠 없음
+Choose a song, an album or a playlist, and it appears here.	곡이나 앨범, 플레이리스트를 선택하면 여기에 표시돼요.
+Nothing is playing. Start a song to see its lyrics.	재생 중인 곡이 없어요. 곡을 재생하면 가사가 표시돼요.
+Nothing here yet	아직 아무것도 없어요
+Play something, and Spotify will suggest more like it.	음악을 재생하면 Spotify가 비슷한 콘텐츠를 추천해 드려요.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify의 응답이 늦어지고 있어요. 응답이 오면 바로 표시돼요.
+Your session has ended. Log in again to go on.	세션이 만료됐어요. 계속하려면 다시 로그인해 주세요.
+Waiting for the password store of your system. Unlock it if it asks you to.	시스템의 비밀번호 저장소를 기다리고 있어요. 잠금 해제를 요청하면 해제해 주세요.
+Now playing	지금 재생 중
+Playing	재생 중
+Playing on {0}	{0}에서 재생 중
+Connecting to {0}	{0}에 연결 중
+Currently playing	현재 재생 중
+Now playing view	지금 재생 중 화면
+Show Now Playing view	지금 재생 중 화면 보기
+Hide Now Playing view	지금 재생 중 화면 숨기기
+Expand Now Playing view	지금 재생 중 화면 펼치기
+Minimize Now Playing view	지금 재생 중 화면 최소화
+Enter full screen	전체 화면으로 보기
+Enter Full screen	전체 화면으로 보기
+Exit full screen	전체 화면 나가기
+Exit fullscreen	전체 화면 나가기
+Expand to fullscreen	전체 화면으로 확대
+Open in cinema mode	시네마 모드로 열기
+Open Miniplayer	미니 플레이어 열기
+Close Miniplayer	미니 플레이어 닫기
+Miniplayer settings	미니 플레이어 설정
+Background color	배경색
+Audio quality	음질
+Playing quality	재생 음질
+Change quality settings	음질 설정 변경
+Highest track quality available	이 트랙의 최고 음질
+Highest quality this device can play	이 기기에서 재생할 수 있는 최고 음질
+Show Canvas	Canvas 보기
+Hide Canvas	Canvas 숨기기
+Switch to audio	오디오로 전환
+Switch to video	동영상으로 전환
+Hide song	곡 숨기기
+Based on {0}	기준: {0}
+About the artist	아티스트 소개
+About the author	저자 소개
+About the episode	에피소드 소개
+About the podcast	팟캐스트 소개
+Related tracks	관련 트랙
+Related music videos	관련 뮤직비디오
+Credits	크레딧
+On tour	투어 중
+Advertisement	광고
+Like advertisement	광고 좋아요
+Dislike advertisement	광고 싫어요
+Includes promotional content	광고성 콘텐츠 포함
+See what you've listened to	그동안 들은 콘텐츠를 확인해 보세요
+Your listening history will appear here	청취 기록이 여기에 표시돼요
+Can't play the current song.	지금 곡을 재생할 수 없어요.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	오디오 출력을 찾지 못해 소리가 나지 않아요. PipeWire나 PulseAudio를 시작해 주세요.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	오디오 출력을 찾지 못해 소리가 나지 않아요. 헤드폰이나 스피커를 연결해 주세요.
+The player didn't start, so nothing can be played.	플레이어가 시작되지 않아 재생할 수 없어요.
+Unable to play	재생할 수 없음
+Spotify is limiting new songs right now. Trying again in {0}.	지금은 Spotify에서 새 곡 재생을 제한하고 있어요. {0} 후에 다시 시도할게요.
+Spotify is limiting new songs right now. Try again in {0}.	지금은 Spotify에서 새 곡 재생을 제한하고 있어요. {0} 후에 다시 시도해 주세요.
+# Devices
+Connect	연결
+Connect to a device	기기에 연결
+Current device	현재 기기
+Select another device	다른 기기 선택
+This computer	이 컴퓨터
+Wired Connection	유선 연결
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	이 기기에서 로그아웃
+No other devices found	다른 기기를 찾지 못했어요
+No devices found on this network	이 네트워크에서 기기를 찾지 못했어요
+On other networks	다른 네트워크
+Don’t see your device?	기기가 보이지 않나요?
+What can I connect to?	어떤 기기에 연결할 수 있나요?
+Choose how to connect	연결 방법 선택
+Check your WiFi	Wi-Fi 확인
+Connect the devices you’re using to the same WiFi.	사용 중인 기기를 같은 Wi-Fi에 연결해 주세요.
+Play from another device	다른 기기에서 재생
+It will automatically appear here.	여기에 자동으로 표시돼요.
+Restart your speaker	스피커 다시 시작
+Or follow setup instructions if it’s a new device.	새 기기라면 설정 안내를 따라 주세요.
+Get Spotify Premium to listen	들으려면 Spotify Premium이 필요해요
+Install Spotify to listen	들으려면 Spotify를 설치해 주세요
+Can’t play this track	이 트랙은 재생할 수 없어요
+Update this device and the Spotify app	이 기기와 Spotify 앱을 업데이트해 주세요
+Allow 'Turn On from Spotify' in Power Save Settings	절전 설정에서 ‘Spotify에서 켜기’를 허용해 주세요
+This ad will end soon	광고가 곧 끝나요
+DJ segment will end soon	DJ 멘트가 곧 끝나요
+Waking up...	켜는 중...
+Connect to WiFi and wake device	Wi-Fi에 연결하고 기기를 켜 주세요
+Not available for your account	회원님의 계정에서는 사용할 수 없어요
+No longer works with Spotify	더 이상 Spotify를 지원하지 않아요
+Try restarting this device	이 기기를 다시 시작해 보세요
+Sorry, we can’t connect to this device	이 기기에 연결할 수 없어요
+This device is restricted, please try again later.	제한된 기기예요. 나중에 다시 시도해 주세요.
+Not available while connected to this device	이 기기에 연결된 동안에는 사용할 수 없어요
+Continue on this computer	이 컴퓨터에서 계속하기
+# Menus
+Add to playlist	플레이리스트에 추가
+Add to other playlist	다른 플레이리스트에 추가
+Add to queue	대기열에 추가
+Remove from queue	대기열에서 삭제
+Add to Liked Songs	좋아요 표시한 곡에 추가
+Remove from Liked Songs	좋아요 표시한 곡에서 삭제
+Remove from your Liked Songs	좋아요 표시한 곡에서 삭제
+Save to your Liked Songs	좋아요 표시한 곡에 저장
+Add to Your Episodes	내 에피소드에 추가
+Save to Your Episodes	내 에피소드에 저장
+Remove from Your Episodes	내 에피소드에서 삭제
+Add to Your Library	내 라이브러리에 추가
+Save to Your Library	내 라이브러리에 저장
+Remove from Your Library	내 라이브러리에서 삭제
+Save on Spotify	Spotify에 저장
+Remove from this playlist	이 플레이리스트에서 삭제
+Remove from profile	프로필에서 삭제
+Remove from folders	폴더에서 빼기
+Remove suggestion	추천 삭제
+Move to folder	폴더로 이동
+Add to folder	폴더에 추가
+Find a folder	폴더 찾기
+Find a playlist	플레이리스트 찾기
+Follow	팔로우
+Unfollow	팔로우 취소
+Following	팔로잉
+Block	차단
+Unblock	차단 해제
+Unhide	숨기기 취소
+Hide in this playlist	이 플레이리스트에서 숨기기
+Hide in this album	이 앨범에서 숨기기
+Go to artist	아티스트로 이동
+Go to album	앨범으로 이동
+Go to song radio	곡 라디오로 이동
+Go to artist radio	아티스트 라디오로 이동
+View credits	크레딧 보기
+See Episode Description	에피소드 설명 보기
+Add contribution note	참여 메모 추가
+Mark as finished	다 들음으로 표시
+Mark as not started	듣지 않음으로 표시
+Include in your taste profile	취향 프로필에 포함
+Exclude from your taste profile	취향 프로필에서 제외
+Don't play this artist	이 아티스트 재생 안 함
+Allow to play this artist	이 아티스트 재생 허용
+Rate show	프로그램 평가
+Rate this audiobook	이 오디오북 평가
+Invite collaborators	공동 작업자 초대
+Invite collaborators to {0}	{0}에 공동 작업자 초대
+Show their activity	활동 보기
+Hide their activity	활동 숨기기
+Turn on mix	믹스 켜기
+Turn off mix	믹스 끄기
+Make public	공개로 전환
+Make private	비공개로 전환
+Edit details	세부정보 수정
+Edit profile	프로필 수정
+Copy link	링크 복사
+Copy Link	링크 복사
+Copy link to Song	곡 링크 복사
+Copy link to Episode	에피소드 링크 복사
+Copy link to Album	앨범 링크 복사
+Copy link to artist	아티스트 링크 복사
+Copy link to playlist	플레이리스트 링크 복사
+Copy link to Podcast	팟캐스트 링크 복사
+Copy link to Audiobook	오디오북 링크 복사
+Copy link to author	저자 링크 복사
+Copy link to profile	프로필 링크 복사
+Copy Spotify URI	Spotify URI 복사
+Embed track	트랙 퍼가기
+Embed album	앨범 퍼가기
+Embed artist	아티스트 퍼가기
+Embed playlist	플레이리스트 퍼가기
+Embed episode	에피소드 퍼가기
+Embed show	프로그램 퍼가기
+Embed audiobook	오디오북 퍼가기
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	100%로 설정하면 플레이어 너비가 모바일과 데스크톱 화면에 맞게 자동으로 늘어나요.
+Start at	시작 시간
+Show code	코드 보기
+Preview	미리보기
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	사이트에 Spotify 플레이어를 넣으면 {0} 및 {1}에 동의하게 돼요
+Spotify's Developer Terms	Spotify 개발자 약관
+Spotify Platform Rules	Spotify 플랫폼 규칙
+# Messages
+Added to {0}	{0}에 추가했어요
+Added to Playlist	플레이리스트에 추가했어요
+Added to Your Library	내 라이브러리에 추가했어요
+Added to queue	대기열에 추가했어요
+Removed from Your Episodes	내 에피소드에서 삭제했어요
+Removed from Liked Songs	좋아요 표시한 곡에서 삭제했어요
+Removed from Your Library	내 라이브러리에서 삭제했어요
+You have blocked this account.	이 계정을 차단했어요.
+You have unblocked this account.	이 계정의 차단을 해제했어요.
+Added Smart Shuffle recommendations to Queue.	스마트 셔플 추천을 대기열에 추가했어요.
+Removed Smart Shuffle recommendations.	스마트 셔플 추천을 삭제했어요.
+Hidden in {0}.	{0}에서 숨겼어요.
+The selected songs are still loading. Try again in a moment.	선택한 곡을 아직 불러오고 있어요. 잠시 후 다시 시도해 주세요.
+Hidden from {0}	{0}에서 숨겼어요
+Removed. We won't recommend this song in this playlist.	삭제했어요. 이 플레이리스트에서 이 곡을 추천하지 않을게요.
+Ok, we won’t play music from this artist again.	앞으로 이 아티스트의 음악은 재생하지 않을게요.
+You asked us not to play this artist.	재생하지 않도록 설정한 아티스트예요.
+OK, your sleep timer is set.	취침 타이머를 설정했어요.
+Link copied to clipboard	링크를 복사했어요
+URI copied to clipboard	URI를 복사했어요
+Playlist has been made public.	플레이리스트를 공개로 전환했어요.
+Playlist has been made private.	플레이리스트를 비공개로 전환했어요.
+This Mix is set to Custom order.	이 믹스는 사용자 지정 순서로 설정되어 있어요.
+Playlist has been mixed and reordered for smooth transitions	부드럽게 이어지도록 플레이리스트를 믹스하고 순서를 바꿨어요
+Mix turned off for you	믹스를 껐어요
+Heads up, transitions won't play on this device.	이 기기에서는 전환 효과가 재생되지 않아요.
+Video can’t be enabled when playlist is Mixed	플레이리스트를 믹스한 동안에는 동영상을 켤 수 없어요
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	에피소드와 오디오북, Spotify의 일부 트랙은 믹스할 수 없어요. 다른 콘텐츠로 바꿔 보세요.
+We're having trouble playing this transition. Please check your connection and try again.	이 전환 효과를 재생할 수 없어요. 연결을 확인하고 다시 시도해 주세요.
+We're having trouble saving this transition. Please check your connection and try again.	이 전환 효과를 저장할 수 없어요. 연결을 확인하고 다시 시도해 주세요.
+{0} was made, but not all songs could be added.	{0} 만들기를 마쳤지만 일부 곡은 추가하지 못했어요.
+Couldn't duplicate this mix. Please try again.	이 믹스를 복제하지 못했어요. 다시 시도해 주세요.
+# Jam
+Start a Jam	Jam 시작
+Guest	게스트
+Host	호스트
+Join	참여
+Join Jam	Jam 참여
+Invite	초대
+End	종료
+{0}’s Jam	{0}님의 Jam
+Join {0}’s Jam	{0}님의 Jam에 참여
+In this Jam	이 Jam에 있는 사람
+Listen with friends anywhere	어디서나 친구와 함께 들어보세요
+Listen and add songs together in real time, from anywhere.	어디서나 실시간으로 함께 듣고 곡을 추가해 보세요.
+Invite others to your Jam, and listen together from anywhere.	다른 사람을 Jam에 초대해서 어디서나 함께 들어보세요.
+Remove {0} from this Jam	이 Jam에서 {0}님 내보내기
+Remove all guests	모든 게스트 내보내기
+Are you sure you want to remove {0} from the Jam?	Jam에서 {0}님을 내보낼까요?
+People in the Jam can see your username and profile picture.	Jam에 있는 사람들이 회원님의 사용자 이름과 프로필 사진을 볼 수 있어요.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Jam에 있는 사람들이 회원님의 사용자 이름, 프로필 사진, 취향 프로필을 바탕으로 추천된 곡을 볼 수 있어요.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Jam에서는 원하는 트랙을 재생하고, 대기열에 추가하고, 곡 순서를 바꿀 수 있어요.
+You're now sharing control of {0}'s Jam	이제 {0}님의 Jam을 함께 조작할 수 있어요
+End Jam	Jam 종료
+Leave Jam	Jam 나가기
+You'll no longer be listening together.	함께 듣기가 종료돼요.
+You'll no longer be listening together, and your Queue will be cleared.	함께 듣기가 종료되고 대기열이 비워져요.
+You're no longer listening together, and the Queue has been cleared.	함께 듣기가 종료되고 대기열이 비워졌어요.
+Are you sure you want to end the Jam for everyone?	Jam을 종료할까요? 모든 참여자가 나가게 돼요.
+Are you sure you want to leave the Jam?	Jam에서 나갈까요?
+The host has ended the Jam	호스트가 Jam을 종료했어요
+This Jam is full	이 Jam은 가득 찼어요
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	지금은 이 Jam의 인원이 가득 찼어요. 나중에 참여하거나 직접 Jam을 시작해 보세요.
+Wait a moment and try again.	잠시 후 다시 시도해 주세요.
+Play from {0}’s speaker	{0}님의 스피커에서 재생
+Take over this speaker	이 스피커 넘겨받기
+Choose if you're joining remotely	멀리서 참여한다면 선택하세요
+Choose if you're joining in person	같은 곳에서 참여한다면 선택하세요
+Auto-invite people nearby to a Jam	근처 사람을 Jam에 자동으로 초대
+Let others change what's playing	다른 사람이 재생 중인 곡을 바꿀 수 있도록 허용
+Let others change the volume	다른 사람이 볼륨을 바꿀 수 있도록 허용
+You can start a Jam anytime by using the right-click menu.	마우스 오른쪽 버튼 메뉴에서 언제든지 Jam을 시작할 수 있어요.
+Only the host can do this. You can right click on a track to add it to the queue.	호스트만 할 수 있어요. 트랙을 마우스 오른쪽 버튼으로 클릭하면 대기열에 추가할 수 있어요.
+You’ve left the Jam.	Jam에서 나왔어요.
+{0} ended the Jam	{0}님이 Jam을 종료했어요
+Someone joined the Jam	누군가 Jam에 참여했어요
+{0} joined your Jam	{0}님이 Jam에 참여했어요
+{0} others joined your Jam	{0}명이 Jam에 참여했어요
+Someone left the Jam	누군가 Jam에서 나갔어요
+{0} left the Jam	{0}님이 Jam에서 나갔어요
+{0} + {1} left the Jam	{0}님과 {1}님이 Jam에서 나갔어요
+{0} + {1} others left your Jam	{0}님 외 {1}명이 Jam에서 나갔어요
+Everyone can now control what's playing and add to the Queue.	이제 모두가 재생을 조작하고 대기열에 추가할 수 있어요.
+Only you can control what's playing now. Guests can still add to the Queue.	이제 회원님만 재생을 조작할 수 있어요. 게스트는 계속 대기열에 추가할 수 있어요.
+You can now control what's playing and add to the Queue.	이제 재생을 조작하고 대기열에 추가할 수 있어요.
+Only the host can control what's playing now. You can still add to the Queue.	이제 호스트만 재생을 조작할 수 있어요. 대기열에는 계속 추가할 수 있어요.
+Everyone on this speaker can now change its volume.	이제 이 스피커를 쓰는 모두가 볼륨을 바꿀 수 있어요.
+Only you can change the speaker volume for this session.	이 세션에서는 회원님만 스피커 볼륨을 바꿀 수 있어요.
+Only the host can change the speaker volume.	호스트만 스피커 볼륨을 바꿀 수 있어요.
+# Questions and forms
+Delete from Your Library?	내 라이브러리에서 삭제할까요?
+This will delete {0} from Your Library.	내 라이브러리에서 {0} 항목이 삭제돼요.
+Do you really want to delete this folder and all playlists inside?	이 폴더와 안에 있는 플레이리스트를 모두 삭제할까요?
+Remove from Your Library?	내 라이브러리에서 삭제할까요?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 플레이리스트가 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 앨범이 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 아티스트가 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 프로그램이 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 저자가 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 오디오북이 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	내 라이브러리에서는 삭제되지만 Spotify에서 다시 검색할 수 있어요.
+Clear cache	캐시 지우기
+Clear cache?	캐시를 지울까요?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	gravify가 이 기기에 저장해 둔 곡과 이미지가 삭제돼요. 필요할 때 다시 불러와요.
+Block {0}?	{0}님을 차단할까요?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0}님은 더 이상 회원님의 프로필과 청취 활동을 보거나 회원님을 팔로우할 수 없어요.
+This contains explicit content	유해 콘텐츠가 포함되어 있어요
+To play it, go to Settings and allow explicit content.	재생하려면 설정에서 유해 콘텐츠를 허용해 주세요.
+This episode is for subscribers only	구독자 전용 에피소드예요
+Go to Settings	설정으로 이동
+Go to settings	설정으로 이동
+Make '{0}' private?	‘{0}’ 플레이리스트를 비공개로 전환할까요?
+Only you and people you invite will be able to view your playlist.	회원님과 회원님이 초대한 사람만 플레이리스트를 볼 수 있어요.
+Folder name is required	폴더 이름을 입력해 주세요
+Folder name can't be longer than 100 characters.	폴더 이름은 100자까지 입력할 수 있어요.
+HTML isn't supported in playlist description.	플레이리스트 설명에는 HTML을 쓸 수 없어요.
+Playlist name is required.	플레이리스트 이름을 입력해 주세요.
+Playlist name can't be longer than 100 characters.	플레이리스트 이름은 100자까지 입력할 수 있어요.
+Description can't be longer than 300 characters.	설명은 300자까지 입력할 수 있어요.
+Line breaks aren't supported in the description.	설명에는 줄바꿈을 쓸 수 없어요.
+Image too large. Please select an image below 10MB.	이미지가 너무 커요. 10MB보다 작은 이미지를 선택해 주세요.
+Image too small. Images must be at least 300x300.	이미지가 너무 작아요. 300x300 이상이어야 해요.
+Image too big. Size must be less than 10000 by 10000 pixels.	이미지가 너무 커요. 10000x10000픽셀보다 작아야 해요.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	지원하지 않는 파일이에요. JPG나 PNG 파일을 선택해 주세요.
+Failed to upload image. Please try again.	이미지를 업로드하지 못했어요. 다시 시도해 주세요.
+Press save to keep changes you've made.	변경한 내용을 유지하려면 저장을 눌러 주세요.
+No internet connection found. Changes to description and image will not be saved.	인터넷에 연결되어 있지 않아요. 설명과 이미지 변경 내용이 저장되지 않아요.
+Add a name	이름 추가
+Add an optional description	설명 추가(선택 사항)
+Description	설명
+Choose photo	사진 선택
+Change photo	사진 변경
+Remove photo	사진 삭제
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	계속하면 업로드하는 이미지에 Spotify가 접근하는 데 동의하게 돼요. 이미지를 업로드할 권리가 있는지 확인해 주세요.
+Profile details	프로필 세부정보
+Add a display name	표시 이름 추가
+Display name is required.	표시 이름을 입력해 주세요.
+Failed to save profile changes. Please try again.	프로필 변경 내용을 저장하지 못했어요. 다시 시도해 주세요.
+Discard changes?	변경 내용을 버릴까요?
+Discard	버리기
+Keep editing	계속 수정
+Keyboard Shortcuts	키보드 단축키
+Sources	출처
+Report error	오류 신고
+# Mixing
+Mix	믹스
+Turn on mixing	믹스 켜기
+Turn off mixing	믹스 끄기
+Turn on Mix	믹스 켜기
+Duplicate Mix	믹스 복제
+Shuffle anyway	그래도 셔플
+Turn off shuffle	셔플 끄기
+Mixing this playlist will change the track order and turn off video	이 플레이리스트를 믹스하면 트랙 순서가 바뀌고 동영상이 꺼져요
+This playlist will switch to a custom track order and videos won’t play while Mix is on	이 플레이리스트는 사용자 지정 순서로 바뀌고, 믹스가 켜져 있는 동안 동영상이 재생되지 않아요
+Mixing this playlist will turn off video	이 플레이리스트를 믹스하면 동영상이 꺼져요
+This playlist won’t play videos while Mix is on	믹스가 켜져 있는 동안 이 플레이리스트에서 동영상이 재생되지 않아요
+Mixing will change your current sort order	믹스하면 현재 정렬 순서가 바뀌어요
+If you continue and mix this playlist, your sort order will be changed to custom order.	이대로 플레이리스트를 믹스하면 정렬이 사용자 지정 순서로 바뀌어요.
+Disconnect from {0} if you would like to edit this transition.	이 전환 효과를 수정하려면 {0} 연결을 해제해 주세요.
+You can't edit the transitions in this playlist	이 플레이리스트의 전환 효과는 수정할 수 없어요
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	전환 효과를 직접 써 보려면 이 믹스를 복제하거나 내 플레이리스트에서 믹스를 눌러 보세요
+Editing transitions is coming to desktop soon	전환 효과 수정 기능이 곧 데스크톱에도 추가돼요
+To make changes, you can use the Spotify mobile app.	변경하려면 Spotify 모바일 앱을 이용해 주세요.
+Only the playlist creator can edit transitions	플레이리스트를 만든 사람만 전환 효과를 수정할 수 있어요
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	전환 효과를 직접 써 보려면 모바일 앱의 내 플레이리스트에서 믹스를 눌러 보세요.
+Mixed playlists sound better in order	믹스한 플레이리스트는 순서대로 들을 때 더 좋아요
+Some transitions may not play while in Shuffle.	셔플 중에는 일부 전환 효과가 재생되지 않을 수 있어요.
+If you turn Mix off now, you'll lose your changes.	지금 믹스를 끄면 변경 내용이 사라져요.
+If you go back now, you'll lose your changes.	지금 돌아가면 변경 내용이 사라져요.
+Select a transition to edit.	수정할 전환 효과를 선택해 주세요.
+Edit transition	전환 효과 수정
+Play transition	전환 효과 재생
+No transition	전환 효과 없음
+Wave	웨이브
+Melt	멜트
+Fade	페이드
+Rise	라이즈
+Slam	슬램
+Dissolve	디졸브
+Surge	서지
+Afterglow	애프터글로
+Bass Swap Filter Out	저음 교체 후 필터 아웃
+Bass Swap Echo	저음 교체 후 에코
+Bass And Mid Swap	저음 및 중음 교체
+Filter Fade Out	필터 페이드 아웃
+Filter Fade In	필터 페이드 인
+Filter Fade In Out	필터 페이드 인/아웃
+Reverb Cut	리버브 컷
+Riser Cut	라이저 컷
+Reverb Riser Cut	리버브 라이저 컷
+Echo Cut	에코 컷
+Bass Swap At End	끝에서 저음 교체
+Bass Swap Low Pass Filter Out	저음 교체 후 로우패스 필터 아웃
+Low Pass Filter Fade In Out	로우패스 필터 페이드 인/아웃
+Previous transition	이전 전환 효과
+Next transition	다음 전환 효과
+Outgoing	앞 곡
+Incoming	뒤 곡
+Outgoing track position	앞 곡 위치
+Incoming track position	뒤 곡 위치
+Beatmatching	비트 맞추기
+Beatmatch unavailable	비트를 맞출 수 없음
+Length	길이
+{0} bar	{0}마디
+{0} bars	{0}마디
+Ingredients	구성 요소
+EQ	EQ
+Effects	효과
+Looping	루프
+Customise	직접 설정
+Vol out	볼륨 아웃
+Vol in	볼륨 인
+Filter out	필터 아웃
+Filter in	필터 인
+EQ out	EQ 아웃
+EQ in	EQ 인
+Center cut	중앙 컷
+Slow in fast out	천천히 인, 빠르게 아웃
+Fast in slow out	빠르게 인, 천천히 아웃
+Fade in fade out	페이드 인, 페이드 아웃
+Smooth crossfade	부드러운 크로스페이드
+Overlap	겹치기
+Switcheroo	맞바꾸기
+Fade in cut out	페이드 인, 컷 아웃
+Cut in fade out	컷 인, 페이드 아웃
+Fade in fast out	페이드 인, 빠르게 아웃
+3-band fade	3밴드 페이드
+Bass fade in	저음 페이드 인
+Bass crossfade	저음 크로스페이드
+Center bass swap	중앙 저음 교체
+Bass and mid swap	저음 및 중음 교체
+Mid swap	중음 교체
+Hi swap	고음 교체
+End bass swap	끝 저음 교체
+Start bass swap	시작 저음 교체
+Quick bass cut	짧은 저음 컷
+Long bass cut	긴 저음 컷
+Start fade out	시작부터 페이드 아웃
+Bass fade out	저음 페이드 아웃
+Echo	에코
+Reverb	리버브
+Riser	라이저
+Reverb Riser	리버브 라이저
+High pass filter in	하이패스 필터 인
+High pass filter out	하이패스 필터 아웃
+High pass filter in high pass filter out	하이패스 필터 인, 하이패스 필터 아웃
+Echo At End	끝에서 에코
+Low pass filter in	로우패스 필터 인
+Low pass filter out	로우패스 필터 아웃
+Low pass filter in low pass filter out	로우패스 필터 인, 로우패스 필터 아웃
+High pass filter in low pass filter out	하이패스 필터 인, 로우패스 필터 아웃
+Low pass filter in high pass filter out	로우패스 필터 인, 하이패스 필터 아웃
+High-pass filter half out	하이패스 필터 절반 아웃
+Noise out end	끝 노이즈 아웃
+Reverb out center	중앙 리버브 아웃
+Reverb cut end	끝 리버브 컷
+Reverb out end	끝 리버브 아웃
+Echo ½ cut end	끝 에코 ½ 컷
+Echo ½ out end	끝 에코 ½ 아웃
+Echo ¾ cut end	끝 에코 ¾ 컷
+Echo ¾ out end	끝 에코 ¾ 아웃
+Delay ½ cut end	끝 딜레이 ½ 컷
+Delay ¾ cut end	끝 딜레이 ¾ 컷
+Echo 1 cut end	끝 에코 1 컷
+Echo 1 out end	끝 에코 1 아웃
+1 beat loop	1박 루프
+2 beat loop	2박 루프
+4 beat loop	4박 루프
+8 beat loop	8박 루프
+16 beat loop	16박 루프
+Loop halving	절반씩 줄어드는 루프
+Sine	사인파
+Triangle	삼각파
+Ramp up	상승
+Ramp down	하강
+Square	사각파
+BPM	BPM
+Waveform	파형
+Key	조성
+Camelot key	Camelot 조성
+Standard key notation	일반 조성 표기
+# Pages
+Popular	인기
+Popular releases	인기 음반
+Singles and EPs	싱글 및 EP
+Compilations	컴필레이션
+Discography	디스코그래피
+See discography	디스코그래피 보기
+Latest Release	최신 음반
+Latest releases	최신 음반
+Latest episodes	최신 에피소드
+Filter in latest episodes	최신 에피소드에서 필터링
+Artist pick	아티스트 추천
+Artist Playlists	아티스트 플레이리스트
+Artist badges	아티스트 배지
+Artist details	아티스트 세부정보
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	이 아티스트는 심사 대상이 될 만큼 활발한 팬층을 갖추었으며, 프로필 신뢰성에 관한 Spotify의 기준을 충족했어요. {0}
+Monthly Listeners	월별 청취자
+Verified Artist	인증된 아티스트
+Verified by Spotify	Spotify에서 인증함
+On Tour	투어 중
+Merch	굿즈
+Posted By {0}	게시자: {0}
+You Liked	좋아요 표시한 곡
+Liked Songs by {0}	내가 좋아요 표시한 {0}의 곡
+Liked releases	좋아요 표시한 음반
+Liked releases by {0}	내가 좋아요 표시한 {0}의 음반
+Fans also like	팬들이 좋아하는 다른 아티스트
+Featuring {0}	{0} 포함
+Appears on	참여 앨범
+Discovered on	발견된 플레이리스트
+Watch more from {0}	{0} 영상 더 보기
+More by {0}	{0}의 다른 음악
+Upcoming Album	발매 예정 앨범
+Upcoming Single	발매 예정 싱글
+Upcoming EP	발매 예정 EP
+Release countdown	발매 카운트다운
+Releases on {0}	{0} 발매
+Go to audiobook	오디오북으로 이동
+Pre-save	미리 저장
+Pre-saved	미리 저장됨
+Tracklist preview	수록곡 미리보기
+Listen now	지금 듣기
+View all upcoming concerts ({0})	예정된 콘서트 모두 보기({0})
+Concerts near {0}	{0} 근처 콘서트
+Other concerts	다른 콘서트
+Change location	위치 변경
+Share concert list	콘서트 목록 공유
+No upcoming events.	예정된 이벤트가 없어요.
+No upcoming events near this location.	이 위치 근처에 예정된 이벤트가 없어요.
+Browse all events	모든 이벤트 둘러보기
+Find more concerts near you	내 주변 콘서트 더 찾기
+Find nearby concerts	주변 콘서트 찾기
+View event	이벤트 보기
+We couldn't find the concert you're looking for.	찾으시는 콘서트가 없어요.
+Narrated By {0}	낭독: {0}
+About	소개
+Save episodes to this playlist by tapping the plus icon.	더하기 아이콘을 눌러 이 플레이리스트에 에피소드를 저장해 보세요.
+Find podcasts	팟캐스트 찾기
+Listen to local files	로컬 파일 듣기
+Add a source or turn off local files in Settings.	설정에서 소스를 추가하거나 로컬 파일을 꺼 주세요.
+Episode Description	에피소드 설명
+Transcript	스크립트
+Transcript provided by the creator.	크리에이터가 제공한 스크립트예요.
+This transcript was generated automatically. Its accuracy may vary.	자동으로 생성된 스크립트예요. 정확하지 않을 수 있어요.
+See all episodes	모든 에피소드 보기
+You're all caught up	모두 확인했어요
+There are no more new releases from artists you follow.	팔로우하는 아티스트의 새 음반을 모두 확인했어요.
+There are no more new releases from creators you follow.	팔로우하는 크리에이터의 새 콘텐츠를 모두 확인했어요.
+New episode	새 에피소드
+Songs you like will appear here	좋아요 표시한 곡이 여기에 표시돼요
+Save songs by tapping the heart icon.	하트 아이콘을 눌러 곡을 저장해 보세요.
+Find songs	곡 찾기
+Couldn't load the lyrics for this song. Try again later.	이 곡의 가사를 불러오지 못했어요. 나중에 다시 시도해 주세요.
+Looks like we don't have the lyrics for this song.	이 곡의 가사가 아직 없는 것 같아요.
+These lyrics aren't synced to the song yet.	이 가사는 아직 곡과 동기화되지 않았어요.
+Lyrics provided by {0}	가사 제공: {0}
+Sync	동기화
+Explore {0}	{0} 둘러보기
+Your Updates	내 소식
+Public Playlist	공개 플레이리스트
+Private Playlist	비공개 플레이리스트
+Public Playlists	공개 플레이리스트
+It's pretty quiet here	아직 조용하네요
+Name & details	이름 및 세부정보
+Find more	더 찾기
+Let's find something for your playlist	플레이리스트에 넣을 콘텐츠를 찾아보세요
+Search for songs or episodes	곡 또는 에피소드 검색
+Recommended	추천
+Based on your listening	내 청취 기록 기반 추천
+Based on what's in this playlist	이 플레이리스트 기반 추천
+Followers	팔로워
+(Follows you)	(나를 팔로우함)
+No recent activity.	최근 활동이 없어요.
+Only visible to you	나에게만 표시돼요
+Top artists this month	이번 달 많이 들은 아티스트
+Top tracks this month	이번 달 많이 들은 트랙
+Newest to Oldest	최신순
+Oldest to Newest	오래된 순
+All Episodes	모든 에피소드
+In Progress	듣는 중
+In progress	듣는 중
+Unplayed	재생 안 함
+Played	재생함
+No ratings	평가 없음
+Sample	샘플
+Trailer	예고편
+You haven't followed any podcasts yet.	아직 팔로우하는 팟캐스트가 없어요.
+Follow your favorites to stay up to date.	좋아하는 팟캐스트를 팔로우하고 새 소식을 받아 보세요.
+No episodes available	이용할 수 있는 에피소드가 없어요
+Try adjusting your filters or follow more podcasts.	필터를 바꾸거나 더 많은 팟캐스트를 팔로우해 보세요.
+Browse podcasts	팟캐스트 둘러보기
+Collapse {0}	{0} 접기
+Expand {0}	{0} 펼치기
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	팔로우하는 크리에이터의 최신 콘텐츠를 찾고 있나요? 홈의 음악 또는 팟캐스트 피드를 확인해 보세요
+The latest releases from artists, podcasts, and shows you follow.	팔로우하는 아티스트, 팟캐스트, 프로그램의 최신 콘텐츠예요.
+We don't have any updates for you yet	아직 새로운 소식이 없어요
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	소식이 있으면 여기에 알려 드릴게요. 좋아하는 아티스트와 팟캐스트를 팔로우하고 새 소식을 받아 보세요.
+Nothing new in music	새로운 음악 소식이 없어요
+Follow your favorite artists and we'll keep you updated on them.	좋아하는 아티스트를 팔로우하면 새 소식을 알려 드릴게요.
+Nothing new in podcasts	새로운 팟캐스트 소식이 없어요
+Follow your favorite podcasts and we'll keep you updated on them.	좋아하는 팟캐스트를 팔로우하면 새 소식을 알려 드릴게요.
+Let friends and followers on Spotify see what you're listening to.	지금 듣는 콘텐츠를 Spotify 친구와 팔로워에게 보여 주세요.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	설정 > 청취 공개 범위에서 청취 활동을 켜세요. 언제든지 끌 수 있어요.
+Watch this space for news on your followers, playlists, events and more.	팔로워, 플레이리스트, 이벤트 등의 소식이 여기에 표시돼요.
+# Signing in
+Log in to gravify	gravify에 로그인
+Use your Spotify account to continue.	Spotify 계정으로 계속하세요.
+Continue to Spotify	Spotify로 계속하기
+Check your code	코드 확인
+Opening your browser…	브라우저 여는 중…
+Open browser again	브라우저 다시 열기
+Make sure this code matches the one in your browser before you approve.	승인하기 전에 이 코드가 브라우저의 코드와 같은지 확인해 주세요.
+This code expired. Try again to get a new one.	코드가 만료됐어요. 다시 시도해서 새 코드를 받아 주세요.
+You declined the login in your browser.	브라우저에서 로그인을 거부했어요.
+We couldn’t log you in. Please try again.	로그인하지 못했어요. 다시 시도해 주세요.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	키체인을 사용할 수 없어 gravify가 세션을 안전하게 저장하지 못했어요. 키체인 잠금을 해제하고 다시 시도해 주세요.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	시스템 키링(Secret Service)을 사용할 수 없어 gravify가 세션을 안전하게 저장하지 못했어요. 키링 서비스를 시작하거나 잠금을 해제하고 다시 시도해 주세요.
+# Extensions
+Extensions	확장 프로그램
+New extension	새 확장 프로그램
+No extensions installed	설치된 확장 프로그램 없음
+Install an extension from a folder or create your own.	폴더에서 확장 프로그램을 설치하거나 직접 만들어 보세요.
+Open folder	폴더 열기
+Read your playback and queue	재생 상태와 대기열 읽기
+Control playback, volume and queue	재생, 볼륨, 대기열 조작
+Add menu items and read items you select	메뉴 항목 추가 및 선택한 항목 읽기
+Show notifications	알림 표시
+Add commands, buttons and shortcuts	명령, 버튼, 단축키 추가
+Display pages and receive your input	페이지 표시 및 입력 받기
+Change interface colors	화면 색상 변경
+Store data on this computer	이 컴퓨터에 데이터 저장
+No permissions requested.	요청한 권한이 없어요.
+Only allow extensions you trust.	신뢰하는 확장 프로그램만 허용하세요.
+Allow this extension?	이 확장 프로그램을 허용할까요?
+Folder, manifest.json or main script	폴더, manifest.json 또는 메인 스크립트
+Paste a local path	로컬 경로 붙여넣기
+gravify runs the files in this folder and reloads changes.	gravify가 이 폴더의 파일을 실행하고, 변경되면 다시 불러와요.
+Install an extension	확장 프로그램 설치
+Remove extension?	확장 프로그램을 삭제할까요?
+This stops the extension and keeps its source files.	확장 프로그램이 중지되고 원본 파일은 그대로 남아요.
+This extension is disabled or unavailable.	꺼져 있거나 사용할 수 없는 확장 프로그램이에요.
+The extension service stopped.	확장 프로그램 서비스가 중지됐어요.
+Granted permissions · {0}	허용한 권한 · {0}
+Send and receive data over HTTPS with {0}	HTTPS로 데이터 주고받기: {0}
+The extension folder, manifest or script is invalid.	확장 프로그램의 폴더, 매니페스트 또는 스크립트가 올바르지 않아요.
+Couldn't save the extension settings.	확장 프로그램 설정을 저장하지 못했어요.
+Some playback commands were ignored because the extension sent too many.	확장 프로그램이 재생 명령을 너무 많이 보내 일부를 무시했어요.
+Remove an extension before installing another.	다른 확장 프로그램을 설치하려면 먼저 하나를 삭제해 주세요.
+An extension with this ID is already installed.	같은 ID의 확장 프로그램이 이미 설치되어 있어요.
+Couldn't watch the extension folder.	확장 프로그램 폴더의 변경 사항을 확인하지 못했어요.
+Couldn't open the folder.	폴더를 열지 못했어요.
+The extension isn't responding.	확장 프로그램이 응답하지 않아요.
+Stopped because the extension took too long.	확장 프로그램이 너무 오래 걸려 중지했어요.
+Stopped because the extension sent too many messages.	확장 프로그램이 메시지를 너무 많이 보내 중지했어요.
+Stopped because the extension used too much memory.	확장 프로그램이 메모리를 너무 많이 써서 중지했어요.
+New permissions required.	새 권한이 필요해요.
+Stopped because the script couldn't load.	스크립트를 불러오지 못해 중지했어요.
+Stopped because the extension crashed.	확장 프로그램이 비정상 종료되어 중지했어요.
+An extension action failed.	확장 프로그램 작업에 실패했어요.
+Couldn't reach the extension service. Try again.	확장 프로그램 서비스에 연결하지 못했어요. 다시 시도해 주세요.
+# About, updates, native windows
+About gravify	gravify 정보
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	라이선스에 모듈 하나에 대한 예외가 있어요. 타사 라이선스를 확인해 주세요.
+Version {0}	버전 {0}
+Copy version	버전 복사
+Press {0} {1} or {2} to toggle this modal.	{0} {1} 또는 {2} 키를 누르면 이 창을 열고 닫을 수 있어요.
+gravify is not affiliated with or endorsed by Spotify.	gravify는 Spotify와 제휴 관계가 없으며 Spotify의 승인을 받지 않았어요.
+An update is ready.	업데이트가 준비됐어요.
+A newer version is available.	새 버전이 있어요.
+Restart to install update	다시 시작해서 업데이트
+Update gravify now	지금 gravify 업데이트
+Third-party licenses	타사 라이선스
+Support on Patreon	Patreon에서 후원하기
+This file can't be used as an icon. Choose a PNG or ICO file.	이 파일은 아이콘으로 쓸 수 없어요. PNG나 ICO 파일을 선택해 주세요.
+Choose a folder	폴더 선택
+Choose an icon	아이콘 선택
+Choose a picture	이미지 선택
+Icons and PNG files	아이콘 및 PNG 파일
+Image files	이미지 파일
+All files	모든 파일
+Hardware Acceleration	하드웨어 가속
+&Minimize to Tray	트레이로 최소화(&M)
+&Show gravify	gravify 보기(&S)
+&Open Miniplayer	미니 플레이어 열기(&O)
+Disable &Hardware Acceleration and Restart	하드웨어 가속 끄고 다시 시작(&H)
+Enable &Hardware Acceleration and Restart	하드웨어 가속 켜고 다시 시작(&H)
+&Reload	다시 불러오기(&R)
+Reset &App Data and Restart	앱 데이터 초기화하고 다시 시작(&A)
+&Troubleshooting	문제 해결(&T)
+E&xit	종료(&X)
+# The menu of the window
+File	파일
+View	보기
+Playback	재생
+Help	도움말
+New Playlist	새 플레이리스트
+New Playlist Folder	새 플레이리스트 폴더
+Private Session	비공개 세션
+Private session	비공개 세션
+Offline Mode	오프라인 모드
+Log Out	로그아웃
+Log out	로그아웃
+Exit	종료
+Cut	잘라내기
+Paste	붙여넣기
+Select All	모두 선택
+Select all	모두 선택
+Preferences...	환경설정...
+Preferences	환경설정
+Zoom In	확대
+Zoom Out	축소
+Reset Zoom	확대/축소 초기화
+Seek Forward	앞으로 탐색
+Seek Backward	뒤로 탐색
+Volume Up	볼륨 높이기
+Volume Down	볼륨 낮추기
+Shuffle	셔플
+Repeat	반복
+Spotify Help	Spotify 도움말
+Spotify Community	Spotify 커뮤니티
+Your Account	내 계정
+Third-party Software	타사 소프트웨어
+Troubleshooting	문제 해결
+Report Issue...	문제 신고...
+Disable Hardware Acceleration and Restart	하드웨어 가속 끄고 다시 시작
+Enable Hardware Acceleration and Restart	하드웨어 가속 켜고 다시 시작
+Reset App Data and Restart	앱 데이터 초기화하고 다시 시작
+Account	계정
+Support	지원
+# Keyboard shortcuts
+Basic	기본
+Navigation	이동
+Layout	레이아웃
+Create new playlist	새 플레이리스트 만들기
+Create new folder	새 폴더 만들기
+Open context menu	상황에 맞는 메뉴 열기
+Open Quick Search	빠른 검색 열기
+Play / Pause	재생 / 일시정지
+Like	좋아요
+Skip to next	다음으로 건너뛰기
+Skip to previous	이전으로 건너뛰기
+Seek backward	뒤로 탐색
+Seek forward	앞으로 탐색
+Raise volume	볼륨 높이기
+Lower volume	볼륨 낮추기
+Decrease playback speed	재생 속도 낮추기
+Increase playback speed	재생 속도 높이기
+Back in history	이전 페이지로
+Forward in history	다음 페이지로
+Liked songs	좋아요 표시한 곡
+Made for you	회원님을 위한 추천
+New releases	최신 음악
+Charts	차트
+Your playlists	내 플레이리스트
+Your podcasts	내 팟캐스트
+Your artists	내 아티스트
+Your albums	내 앨범
+Your audiobooks	내 오디오북
+Your authors	내 저자
+Events	이벤트
+Toggle left sidebar	왼쪽 사이드바 열기/닫기
+Decrease left sidebar width	왼쪽 사이드바 좁히기
+Increase left sidebar width	왼쪽 사이드바 넓히기
+Toggle right sidebar	오른쪽 사이드바 열기/닫기
+Decrease right sidebar width	오른쪽 사이드바 좁히기
+Increase right sidebar width	오른쪽 사이드바 넓히기
+Toggle subtitles	자막 켜기/끄기
+# Settings: sections and rows in the order of the page
+Search settings	설정 검색
+Restart App	앱 다시 시작
+Login methods	로그인 방법
+Manage how you log in to Spotify.	Spotify 로그인 방법을 관리해요.
+Display preferences	화면 설정
+App language	앱 언어
+Zoom level	확대/축소 비율
+Adjust the size of text and elements.	글자와 요소의 크기를 조절해요.
+You can also zoom in or out by pressing {0} or {1}.	{0} 또는 {1} 키로도 확대하거나 축소할 수 있어요.
+Reduce motion	움직임 줄이기
+Pages, menus and covers change without moving, and clips do not play.	페이지, 메뉴, 커버가 움직임 없이 바뀌고 클립이 재생되지 않아요.
+Compact library	간단한 라이브러리
+Use a compact library layout.	라이브러리를 간단한 레이아웃으로 표시해요.
+Show the now playing view when you click play.	재생을 클릭하면 지금 재생 중 화면을 표시해요.
+Notification on song change	곡이 바뀔 때 알림
+Show a desktop notification when the track changes.	트랙이 바뀌면 데스크톱 알림을 표시해요.
+Enable notifications in your system settings to receive desktop notifications when track changes	트랙이 바뀔 때 데스크톱 알림을 받으려면 시스템 설정에서 알림을 켜 주세요
+Notifications settings	알림 설정
+Media overlay	미디어 오버레이
+Show what's playing in a desktop overlay when using your keyboard's media controls.	키보드의 미디어 키를 사용할 때 재생 중인 콘텐츠를 데스크톱에 표시해요.
+See what your friends are playing	친구가 듣는 콘텐츠 보기
+Enable keyboard shortcuts in context menus	상황에 맞는 메뉴에서 키보드 단축키 사용
+Audio output	오디오 출력
+Device	기기
+System default	시스템 기본값
+Enable exclusive mode	단독 모드 사용
+Give gravify exclusive access to your audio device for bit-perfect playback.	gravify가 오디오 기기를 단독으로 사용해 비트 퍼펙트로 재생해요.
+While on, some content may not play and other apps won’t be able to play audio.	켜져 있는 동안 일부 콘텐츠가 재생되지 않을 수 있고, 다른 앱에서는 소리가 나지 않아요.
+Set gravify to maximum volume	gravify 볼륨을 최대로 설정
+Keeps the gravify volume at maximum to control the volume on an external device.	외부 기기에서 볼륨을 조절할 수 있도록 gravify 볼륨을 최대로 유지해요.
+Streaming quality	스트리밍 음질
+Quality changes on next track	음질은 다음 트랙부터 바뀌어요
+Automatic	자동
+Low	낮음
+High	높음
+Very high	매우 높음
+Auto-adjust quality	음질 자동 조절
+Recommended setting: On	권장 설정: 켜짐
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	인터넷 속도가 느릴 때 음질을 조절해요. 끄면 재생이 끊길 수 있어요.
+Volume controls	볼륨 조절
+Volume normalisation	볼륨 평준화
+Set the same volume level across everything you play.	모든 콘텐츠를 같은 볼륨으로 재생해요.
+Volume level	볼륨 수준
+Choose a volume level to suit your environment. Loud may reduce audio quality.	주변 환경에 맞는 볼륨 수준을 선택하세요. ‘크게’를 선택하면 음질이 떨어질 수 있어요.
+Quiet	작게
+Loud	크게
+Equalizer	이퀄라이저
+Presets	프리셋
+Save preset	프리셋 저장
+Delete preset	프리셋 삭제
+Enter preset name	프리셋 이름 입력
+A preset with this name already exists	같은 이름의 프리셋이 이미 있어요
+Flat	플랫
+Acoustic	어쿠스틱
+Bass booster	저음 강화
+Bass reducer	저음 감소
+Classical	클래식
+Dance	댄스
+Deep	딥
+Electronic	일렉트로닉
+HipHop	힙합
+Jazz	재즈
+Latin	라틴
+Loudness	라우드니스
+Lounge	라운지
+Piano	피아노
+Pop	팝
+RnB	R&B
+Rock	록
+Small speakers	소형 스피커
+Spoken word	음성
+Treble booster	고음 강화
+Treble reducer	고음 감소
+Vocal booster	보컬 강화
+Library preferences	라이브러리 설정
+Local audio files	로컬 오디오 파일
+Show local audio files in library.	라이브러리에 로컬 오디오 파일을 표시해요.
+Show songs from	곡을 표시할 위치
+Add a source	소스 추가
+Import	가져오기
+Import library	라이브러리 가져오기
+Import music from other apps	다른 앱에서 음악 가져오기
+Content preferences	콘텐츠 설정
+Allow explicit content	유해 콘텐츠 허용
+Explicit content (labeled with the {0} tag) is playable.	유해 콘텐츠({0} 태그로 표시됨)를 재생할 수 있어요.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	끄면 유해한 음악과 팟캐스트는 건너뛰고, 유해한 오디오북(제공되는 경우)은 숨겨져요.
+It may take some time for your experience to update.	적용되기까지 시간이 조금 걸릴 수 있어요.
+Video and Canvas	동영상 및 Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	트랙이 재생될 때 반복되는 짧은 영상이에요.
+Other videos	기타 동영상
+Clips that play on Home when you point at a card or watch the feed.	홈에서 카드에 마우스를 올리거나 피드를 볼 때 재생되는 클립이에요.
+Profile visibility	프로필 공개 범위
+Recently played artists	최근 재생한 아티스트
+Let others see artists you’ve recently listened to on your profile.	최근 들은 아티스트를 내 프로필에서 다른 사람이 볼 수 있어요.
+Followers and following	팔로워 및 팔로잉
+Let others see who follows you and who you follow on your profile.	내 팔로워와 내가 팔로우하는 사람을 내 프로필에서 다른 사람이 볼 수 있어요.
+Default playlist visibility	플레이리스트 기본 공개 설정
+New playlists you create will be visible on your profile by default.	새로 만드는 플레이리스트가 기본적으로 내 프로필에 표시돼요.
+This only applies to playlists you create after changing this setting.	이 설정을 바꾼 뒤에 만든 플레이리스트에만 적용돼요.
+Let others see the playlists you’ve added to your profile.	내 프로필에 추가한 플레이리스트를 다른 사람이 볼 수 있어요.
+Account privacy	계정 개인정보 보호
+ on the Account Privacy page on the web.	 (웹의 계정 개인정보 보호 페이지)
+Listening visibility	청취 공개 범위
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	청취 활동을 모든 곳에서 잠시 숨겨요. 6시간 후에 종료돼요.
+Listening activity	청취 활동
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Spotify에서 다른 사람이 내가 재생 중인 음악과 취향이 얼마나 비슷한지 보고 Jam을 요청할 수 있어요.
+Who can view your activity	내 활동을 볼 수 있는 사람
+All followers	모든 팔로워
+People you choose	선택한 사람
+People you choose ({0})	선택한 사람({0})
+Anyone who follows you can see your activity	나를 팔로우하는 모든 사람이 내 활동을 볼 수 있어요
+Use the mobile app to change who can see your activity and compare tastes	내 활동을 보고 취향을 비교할 수 있는 사람은 모바일 앱에서 변경할 수 있어요
+Connected apps	연결된 앱
+Manage third-party apps with access to your listening data.	청취 데이터에 접근할 수 있는 타사 앱을 관리해요.
+Listening controls	재생 설정
+Autoplay	자동 재생
+Similar content will play when what you're listening to ends.	듣던 콘텐츠가 끝나면 비슷한 콘텐츠를 재생해요.
+Mono audio	모노 오디오
+Left and right speakers play the same audio.	왼쪽과 오른쪽 스피커에서 같은 소리가 나요.
+Pick your preferred Shuffle style.	원하는 셔플 방식을 선택하세요.
+Fewer repeats	반복 줄이기
+Standard	표준
+Include Smart Shuffle in play modes	재생 모드에 스마트 셔플 포함
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	끄면 스마트 셔플 옵션이 사라져요. “순서대로 재생”이나 “셔플” 같은 다른 재생 모드는 계속 쓸 수 있어요.
+Track transitions	트랙 전환
+Gapless playback	끊김 없는 재생
+Removes any gaps or pauses that may occur in between tracks.	트랙 사이의 공백이나 끊김을 없애요.
+Automix	자동 믹스
+Allow seamless transitions between songs on certain playlists.	일부 플레이리스트에서 곡이 자연스럽게 이어져요.
+Crossfade	크로스페이드
+Adjust the length of fading and overlap in between tracks.	트랙 사이에서 소리가 겹치는 시간을 조절해요.
+Crossfade duration	크로스페이드 시간
+Startup and window behaviour	시작 및 창 동작
+Open gravify automatically after you log into the computer	컴퓨터에 로그인하면 자동으로 gravify 열기
+Minimized	최소화
+Close button should minimize the gravify window	닫기 버튼을 누르면 gravify 창 최소화
+Open spotify: links with gravify	spotify: 링크를 gravify로 열기
+Links on web pages and in other apps open here.	웹페이지와 다른 앱의 링크가 여기에서 열려요.
+Compatibility	호환성
+Hardware acceleration	하드웨어 가속
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	컴퓨터의 그래픽 프로세서를 사용해 화면을 더 부드럽게 표시해요. 화면에 문제가 있으면 꺼 보세요.
+Changes will be applied after restarting the app	변경 사항은 앱을 다시 시작하면 적용돼요
+Storage	저장 공간
+Cache:	캐시:
+Temporary files that gravify stores for a faster experience on slow networks.	느린 네트워크에서도 빠르게 사용할 수 있도록 gravify가 저장하는 임시 파일이에요.
+Cache location	캐시 위치
+Cache size	캐시 크기
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	곡에 쓸 수 있는 용량이에요. 이미지는 최대 256 MB를 더 써요. 가장 오래 쓰지 않은 것부터 삭제돼요.
+Proxy settings	프록시 설정
+Proxy type	프록시 유형
+Host Port Username Password	호스트 포트 사용자 이름 비밀번호
+Host name	호스트 이름
+Port	포트
+Username	사용자 이름
+Password	비밀번호
+Auto-detect settings	설정 자동 감지
+No proxy	프록시 없음
+App icon	앱 아이콘
+gravify, Spotify or your own file	gravify, Spotify 또는 내 파일
+Your own file	내 파일
+The Spotify logo is a trademark of Spotify AB.	Spotify 로고는 Spotify AB의 상표예요.
+Choose a PNG or ICO file	PNG 또는 ICO 파일 선택
+Check for updates automatically	자동으로 업데이트 확인
+Support gravify	gravify 후원하기
+Turn off Private session to change how you share your listening activity.	청취 활동을 공유하는 방식을 바꾸려면 비공개 세션을 꺼 주세요.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	내 활동을 볼 수 있는 사람을 선택하려면 비공개 세션을 끄고 청취 활동을 켜 주세요.
+Turn off Private session to choose who can view your activity.	내 활동을 볼 수 있는 사람을 선택하려면 비공개 세션을 꺼 주세요.
+Turn off Private session to show recently played artists on your profile.	최근 재생한 아티스트를 프로필에 표시하려면 비공개 세션을 꺼 주세요.
+Turn on Listening activity to choose who can view your activity.	내 활동을 볼 수 있는 사람을 선택하려면 청취 활동을 켜 주세요.
+Your plan manager has turned off explicit content.	요금제 관리자가 유해 콘텐츠를 껐어요.
+Your plan manager controls this setting.	요금제 관리자가 관리하는 설정이에요.
+Turn on Volume normalization to change your volume level.	볼륨 수준을 바꾸려면 볼륨 평준화를 켜 주세요.
+Automatic streaming quality always adjusts.	자동으로 설정하면 스트리밍 음질이 항상 조절돼요.
+Turn on Crossfade to change the duration.	시간을 바꾸려면 크로스페이드를 켜 주세요.
+This setting is unavailable on the current device.	현재 기기에서는 이 설정을 사용할 수 없어요.
+Nothing to remove	삭제할 항목 없음
+# Translating lyrics
+Lyrics translation	가사 번역
+Translate lyrics	가사 번역하기
+Downloading	다운로드 중
+Translating…	번역 중…
+Translating to {0}	번역 언어: {0}
+Do not translate	번역 안 함
+Hire Me on SoundBetter	SoundBetter에서 의뢰하기
+WhatsApp Channel	WhatsApp 채널
+Copy line	이 줄 복사
+Copy verse	이 단락 복사
+Instrumental	연주곡
+API key	API 키
+Lyrics are too long to translate.	가사가 너무 길어 번역할 수 없어요.
+Couldn’t read or save the translation files.	번역 파일을 읽거나 저장하지 못했어요.
+Couldn’t reach the translation service.	번역 서비스에 연결하지 못했어요.
+Translation cancelled.	번역을 취소했어요.
+Check the language, service address and API key in Settings.	설정에서 언어, 서비스 주소, API 키를 확인해 주세요.
+Online translation is disabled in replay.	기록 재생 중에는 온라인 번역을 사용할 수 없어요.
+Translation stopped unexpectedly.	번역이 예기치 않게 중단됐어요.
+Translation limit reached. Try again later.	번역 한도에 도달했어요. 나중에 다시 시도해 주세요.
+The translation service refused this request.	번역 서비스가 요청을 거부했어요.
+The downloaded translation model failed verification.	다운로드한 번역 모델을 확인하지 못했어요.
+No offline model for these languages. Choose another service in Settings.	이 언어의 오프라인 모델이 없어요. 설정에서 다른 서비스를 선택해 주세요.
+A line could not be translated.	번역하지 못한 줄이 있어요.
+This line exceeds the MyMemory limit.	이 줄은 MyMemory의 한도를 넘어요.
+MyMemory is unavailable or its translation limit was reached.	MyMemory를 사용할 수 없거나 번역 한도에 도달했어요.
+Translate to	번역할 언어
+Downloaded models	다운로드한 모델
+No models downloaded	다운로드한 모델 없음
+Couldn’t identify the song language.	곡의 언어를 알아내지 못했어요.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Spotify의 번역을 먼저 사용해요. 번역이 없는 곡에 사용할 언어 코드와 서비스를 선택하세요.
+Language code, for example en, tr or ja	언어 코드(예: en, tr, ja)
+On this device · Mozilla	이 기기에서 · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	모델은 필요할 때 다운로드돼요. 가사는 이 기기 밖으로 나가지 않아요. 일부 언어는 영어를 거쳐 번역해요.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory에는 중복을 뺀 각 줄의 텍스트와 언어 쌍이 전송돼요. 번역을 저장하고 공개적으로 재사용할 수 있어요. 하루 한도가 있어요.
+DeepL receives the lyric lines, languages and your API key.	DeepL에는 가사, 언어, API 키가 전송돼요.
+The server you choose receives the lyric lines, languages and any key you enter.	선택한 서버에는 가사, 언어, 입력한 키가 전송돼요.
+LibreTranslate server URL	LibreTranslate 서버 URL
+Leave fields blank to keep the saved credentials. Switching services removes them.	저장된 정보를 그대로 쓰려면 비워 두세요. 서비스를 바꾸면 삭제돼요.
+# Themes
+Themes	테마
+Colors, shapes and backgrounds, with a picture of each	색상, 모양, 배경을 그림과 함께 보여 드려요
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	테마에 마우스를 올려 두면 창 전체에 미리 적용돼요. ‘미리보기’를 누르면 다른 페이지에서도 볼 수 있어요. 클릭하면 적용돼요. 점은 테마의 색상이에요.
+Preview of {0}	{0} 미리보기
+Keep	적용
+End preview	미리보기 종료
+Your themes	내 테마
+After well-known looks	잘 알려진 디자인
+Make your own	직접 만들기
+Export	내보내기
+Delete it for good	완전히 삭제
+Accent from the playing cover	재생 중인 커버에서 강조 색상 가져오기
+This file can't be used. {0}	이 파일은 쓸 수 없어요. {0}
+There is no room for another theme of your own. Delete one first.	내 테마를 더 추가할 공간이 없어요. 먼저 하나를 삭제해 주세요.
+Saved as {0}. A picture of your own is not part of the file.	{0} 이름으로 저장했어요. 직접 고른 이미지는 파일에 포함되지 않아요.
+{0} color scheme taken over.	색상 구성 {0}개를 가져왔어요.
+{0} color schemes taken over.	색상 구성 {0}개를 가져왔어요.
+Left out because colors are missing: {0}.	색상이 부족해 제외했어요: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	테마의 user.css에 있는 내용은 가져올 수 없어요. 글꼴, 크기, 옮기거나 숨긴 부분, 애니메이션, 이미지가 해당돼요. 대부분은 편집기에서 설정할 수 있어요.
+The file is too large for a theme.	파일이 너무 커서 테마로 쓸 수 없어요.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	여기에서는 스타일시트를 쓸 수 없어요. 함께 있는 color.ini를 선택해 주세요.
+No colors were found in this file.	이 파일에서 색상을 찾지 못했어요.
+Colors from a Spicetify theme.	Spicetify 테마에서 가져온 색상이에요.
+It was made for a newer version of gravify.	더 최신 버전의 gravify용으로 만든 테마예요.
+It has no colors.	색상이 없어요.
+Edit theme	테마 수정
+My {0}	내 {0}
+Every change is seen in the whole window at once. You can look at other pages and come back.	변경하면 창 전체에 바로 적용돼요. 다른 페이지를 둘러보고 돌아와도 돼요.
+Colors	색상
+Accent	강조
+Background	배경
+Panels	패널
+Text	글자
+Color code	색상 코드
+Hue	색조
+Strength	채도
+Brightness	밝기
+Text and signs that would be hard to see are adjusted by gravify.	잘 보이지 않는 글자와 기호는 gravify가 조정해요.
+Six digits from 0 to f.	0부터 f까지의 여섯 자리예요.
+Behind the panels	패널 뒤
+Picture	이미지
+Choose	선택
+See-through panels	비치는 패널
+Blur	흐림
+Cover color on pages	페이지에 커버 색상 사용
+Shape	모양
+Space between panels	패널 사이 간격
+Corners of panels	패널 모서리
+Corners of cards	카드 모서리
+Corners of covers	커버 모서리
+Player	플레이어
+Library	라이브러리
+Rows	행
+Font	글꼴
+Play button	재생 버튼
+Circle	원
+Grave	Grave
+What plays	재생 중 표시
+Bars	막대
+Open page	열린 페이지
+Lighter	밝게
+With a line	선으로
+Menu button	메뉴 버튼
+Dots	점
+With the logo	로고와 함께
+Change smoothly	부드럽게 전환
+Line and light	선과 빛
+Progress line	진행 막대
+Even	일정하게
+As loud as the song	곡의 소리 크기만큼
+Handle	손잡이
+Ball	공
+Eye	눈
+Color of the open page	열린 페이지 색상
+Shortcuts	바로가기
+Color of the cover	커버 색상
+Plain	단순하게
+Floating	떠 있게
+Outlined	테두리
+Full width	전체 너비
+Rounded	둥글게
+Under the panels	패널 아래
+Panel	패널
+No panel	패널 없음
+Open	열기
+To the edge	가장자리까지
+Roomy	넉넉하게
+System	시스템
+Monospace	고정폭
+Serif	세리프
+Gradient	그라데이션
+Playing cover	재생 중인 커버
+Light of the song	곡의 빛
+Own picture	내 이미지
+One raised sheet on a tinted window, after the Fluent design of Windows.	색을 입힌 창 위에 떠 있는 한 장의 시트. Windows의 Fluent 디자인을 따랐어요.
+Soft pastels in four flavours, from dark to light.	어두운 색부터 밝은 색까지, 네 가지 부드러운 파스텔.
+Large round panels close together, for a long evening.	크고 둥근 패널을 가까이 모았어요. 긴 저녁에 어울려요.
+The dark theme with purple, pink and cyan. Alucard is its light half.	보라, 분홍, 청록의 어두운 테마. Alucard는 밝은 버전이에요.
+The library on the colored window, the page as a sheet on it.	색을 입힌 창 위에 라이브러리, 그 위에 시트처럼 놓인 페이지.
+A warm fire in the dark: the glow comes from below the panels.	어둠 속의 따뜻한 불. 패널 아래에서 빛이 올라와요.
+Retro, warm and easy on the eyes.	레트로하고 따뜻하며 눈이 편안해요.
+The playing cover, blurred, behind clear panels.	비치는 패널 뒤로 재생 중인 커버가 흐릿하게 보여요.
+Arctic and quiet: blue greys with a frosty accent.	북극처럼 고요한 청회색에 서리 같은 강조 색상.
+The look of the official client.	공식 앱의 모습이에요.
+Ink on paper, with thin lines and a serif font.	종이 위의 잉크. 가는 선과 세리프 글꼴.
+All natural pine, faux fur and a bit of soho.	천연 소나무, 인조 모피, 그리고 소호 한 스푼.
+Flat and quiet, one strong color on a deep ground.	평평하고 조용하게, 짙은 바탕에 강렬한 색 하나.
+A night sky behind clear panels.	비치는 패널 뒤로 펼쳐진 밤하늘.
+A terminal: monospace, square, thin lines and no decoration.	터미널처럼. 고정폭 글꼴, 각진 모양, 가는 선, 장식은 없어요.
+The lights of Tokyo at night, and one scheme for the day.	도쿄의 밤을 밝히는 불빛, 그리고 낮을 위한 구성 하나.
+Large round fields in tinted greys, with roomy lists.	색이 도는 회색의 크고 둥근 영역과 넉넉한 목록.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	건너뛰기 규칙, 키보드 단축키, 대기열의 남은 시간 등
+Come with gravify	gravify 기본 제공
+Written by others or you	다른 사람이나 내가 만든 것
+Small programs in JavaScript. gravify asks before one may do anything.	JavaScript로 만든 작은 프로그램이에요. 무엇이든 하기 전에 gravify가 먼저 물어봐요.
+Skip songs	곡 건너뛰기
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	라이브 녹음, 리믹스, 특정 곡이나 아티스트를 직접 정한 규칙에 따라 건너뛰어요.
+A button in the player that stops the music after some minutes or at the end of the song.	몇 분 뒤나 곡이 끝날 때 음악을 멈추는 버튼을 플레이어에 추가해요.
+Jump to playing song	재생 중인 곡으로 이동
+A button in the player that opens the list that is playing, at the song that is playing.	재생 중인 목록을 지금 곡의 위치에서 여는 버튼을 플레이어에 추가해요.
+Go to the playing song	재생 중인 곡으로 이동
+Find an extension	확장 프로그램 찾기
+No extension that comes with gravify is about this.	gravify에 포함된 확장 프로그램 중에는 없어요.
+While music plays	음악이 재생되는 동안
+Lists and songs	목록과 곡
+Pages and keys	페이지와 키
+Loop a part	구간 반복
+A button in the player that plays a part of the song again and again, from one place to another.	곡의 원하는 구간을 계속 반복해서 재생하는 버튼을 플레이어에 추가해요.
+A part can be repeated when a song plays on this device	구간 반복은 이 기기에서 곡을 재생할 때 쓸 수 있어요
+Repeat a part: start here	구간 반복: 여기서 시작
+Repeat a part: end here	구간 반복: 여기서 끝
+Play the whole song again	다시 곡 전체 재생
+Repeat from {0}	{0}부터 반복
+Repeat up to {0}	{0}까지 반복
+Marks in songs	곡 북마크
+Named places on the progress line, kept for every song. A click on one goes there.	진행 막대에 이름을 붙인 북마크를 남겨요. 곡마다 저장되고, 클릭하면 그 위치로 이동해요.
+Marks in this song	이 곡의 북마크
+Mark {0}	{0}에 북마크 추가
+Name, for example: solo	이름(예: 솔로)
+Save the queue	대기열 저장
+A button at the top of the queue that makes a private playlist of it.	대기열로 비공개 플레이리스트를 만드는 버튼을 대기열 위에 추가해요.
+Save as playlist	플레이리스트로 저장
+Queue of {0}	{0} 대기열
+Fair shuffle	공평한 셔플
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	셔플 버튼 옆에 주사위를 추가해요. 열려 있는 목록을 모든 곡이 같은 확률로 나오도록 무작위로 재생해요.
+Play {0} in a fair random order	{0} 공평하게 무작위 재생
+Song details	곡 세부정보
+Release date, label, ISRC, tempo and key of a song, from its menu.	곡의 발매일, 레이블, ISRC, 템포, 조성을 곡 메뉴에서 볼 수 있어요.
+Released	발매일
+Label	레이블
+Popularity	인기도
+{0} of 100	100점 만점에 {0}점
+Tempo	템포
+Not known	알 수 없음
+More ways to sort	더 많은 정렬 방식
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	플레이리스트와 좋아요 표시한 곡을 재생 횟수, 템포, 조성 순으로 정렬해요. 정렬 메뉴에서 선택할 수 있어요.
+100 songs at most	최대 100곡
+Copy lyrics	가사 복사
+All lyrics of the song that plays, from its menu or with a right click on a line.	재생 중인 곡의 가사를 모두 복사해요. 곡 메뉴나 가사 줄을 마우스 오른쪽 버튼으로 클릭해 쓸 수 있어요.
+Copy all lyrics	가사 모두 복사
+Listening numbers	청취 통계
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	이 PC에서 재생한 콘텐츠를 이 PC에서만 집계해요. 시간, 곡, 아티스트를 별도 페이지에서 볼 수 있어요.
+Songs on this PC since {0}. This stays here and is sent nowhere.	{0}부터 이 PC에서 재생한 곡이에요. 기록은 여기에만 남고 어디로도 전송되지 않아요.
+Songs on this PC. This stays here and is sent nowhere.	이 PC에서 재생한 곡이에요. 기록은 여기에만 남고 어디로도 전송되지 않아요.
+Nothing is counted while this is off.	꺼져 있는 동안에는 집계하지 않아요.
+A song counts after 30 seconds.	30초 이상 들으면 1회로 집계돼요.
+Turn on	켜기
+Last 7 days	지난 7일
+Altogether	전체
+{0} play	{0}회 재생
+{0} plays	{0}회 재생
+The last {0} day	지난 {0}일
+The last {0} days	지난 {0}일
+Forget these numbers	이 통계 지우기
+Yes, forget all of it	네, 모두 지울게요
+Your own keys	나만의 키
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	재생, 건너뛰기, 볼륨, 좋아요 등에 쓸 키를 직접 정해요. gravify가 맨 앞에 있을 때 작동해요.
+Click on one and press the key for it. Backspace takes it away.	항목을 클릭하고 사용할 키를 누르세요. Backspace를 누르면 지워져요.
+{0} does something else already.	{0} 키는 이미 다른 기능에 쓰이고 있어요.
+Press a key	키를 누르세요
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요. 대신 다른 기기를 선택할 수 있어요.
+Music from Spotify plays on this PC only with Premium.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요.
+Show devices	기기 보기
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	이 PC에서 Spotify 음악을 재생하려면 Premium이 필요해요. 이 PC에 있는 파일은 Premium 없이도 재생돼요. 아래에서 기기를 선택하면 Spotify가 허용하는 범위에서 gravify로 조작할 수 있어요.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify가 {0}에서 광고를 재생하고 있어요. 끝나면 음악이 이어져요.
+It comes from Spotify. The music goes on afterwards.	Spotify에서 나오는 광고예요. 끝나면 음악이 이어져요.
+Queue time	대기열 시간
+Shows at the top of the queue for how long the songs in it still play.	대기열에 있는 곡이 앞으로 얼마나 더 재생되는지 대기열 위에 표시해요.
+{0} of music in the queue	대기열에 음악 {0}
+Volume percentage	볼륨 백분율
+The volume as a number beside its slider.	볼륨을 슬라이더 옆에 숫자로 표시해요.
+Full release date	전체 발매일
+The day an album came out instead of only the year.	앨범이 나온 날짜를 연도만이 아니라 월일까지 표시해요.
+Copy song info	곡 정보 복사
+Copies title and artists from the menu of a song, also of many songs at once.	곡 메뉴에서 제목과 아티스트를 복사해요. 여러 곡도 한 번에 복사할 수 있어요.
+Copy title and artist	제목과 아티스트 복사
+Remove duplicates	중복 삭제
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	플레이리스트나 좋아요 표시한 곡에 두 번 이상 들어 있는 곡을 목록 메뉴에서 찾아요.
+Looking for duplicates	중복된 곡을 찾는 중
+The whole list is read for this.	전체 목록을 확인하고 있어요.
+No duplicates	중복된 곡 없음
+Every song is in this list once.	이 목록에는 모든 곡이 한 번씩만 있어요.
+{0} more	{0}개 더
+Remove {0} duplicate?	중복된 곡 {0}개를 삭제할까요?
+Remove {0} duplicates?	중복된 곡 {0}개를 삭제할까요?
+One of each stays in the list: {0}.	곡마다 하나씩은 목록에 남아요: {0}.
+Hide podcasts on Home	홈에서 팟캐스트 숨기기
+Only music on Home: no shows, episodes or audiobooks.	홈에 음악만 표시해요. 프로그램, 에피소드, 오디오북은 표시하지 않아요.
+Vim keys	Vim 키
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J와 K로 스크롤, D와 U로 반 페이지씩, G와 Shift+G로 양 끝으로, H와 L로 뒤로 가기와 앞으로 가기.
+Live recordings	라이브 녹음
+Remixes	리믹스
+Sped up or slowed	빠르게 하거나 느리게 한 곡
+Karaoke and instrumentals	노래방 및 연주곡
+Explicit songs	유해 콘텐츠가 있는 곡
+Shorter than one minute	1분보다 짧은 곡
+Songs with these words in the title or the artist, separated by commas	제목이나 아티스트에 다음 단어가 들어간 곡(쉼표로 구분)
+For example: choir, acoustic	예: 합창, 어쿠스틱
+Single songs and artists are added from their menu. A song you choose yourself always plays.	특정 곡과 아티스트는 해당 메뉴에서 추가할 수 있어요. 직접 선택한 곡은 항상 재생돼요.
+Stop skipping {0}	{0} 건너뛰기 해제
+Always skip {0}	{0} 항상 건너뛰기
+Turn off	끄기
+# Lyrics
+Classic lyrics	기존 방식 가사
+Show lyrics the way the official client does	공식 앱처럼 가사를 표시해요
+Progress line shows how loud the song is	진행 막대에 곡의 소리 크기 표시
+Loud parts are thicker, in themes that have it, such as gravify	소리가 큰 부분이 더 굵어져요. gravify처럼 지원하는 테마에서 쓸 수 있어요
+Large Grave in the player	플레이어에 큰 Grave 표시
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	곡 옆에서 음악에 맞춰 고개를 끄덕여요. gravify처럼 지원하는 테마에서 쓸 수 있어요. 목록의 작은 Grave는 그대로예요.
+Word by word	단어별로 표시
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	단어별 시간이 담긴 가사를 LRCLIB에 요청해요. 곡의 제목, 아티스트, 앨범, 길이가 전송돼요.
+Lyrics in Latin letters	로마자 가사
+Shown below the line, where Spotify has them	Spotify에 있으면 가사 아래에 표시돼요
+# Updates
+Version	버전
+Check for updates	업데이트 확인
+Checking for updates	업데이트 확인 중
+Not checked yet	아직 확인하지 않음
+Up to date, checked just now	최신 버전이에요. 방금 확인했어요
+Up to date, checked {0} minute ago	최신 버전이에요. {0}분 전에 확인했어요
+Up to date, checked {0} minutes ago	최신 버전이에요. {0}분 전에 확인했어요
+Up to date, checked {0} hour ago	최신 버전이에요. {0}시간 전에 확인했어요
+Up to date, checked {0} hours ago	최신 버전이에요. {0}시간 전에 확인했어요
+Last checked {0} day ago	마지막 확인: {0}일 전
+Last checked {0} days ago	마지막 확인: {0}일 전
+Check now	지금 확인
+Get the update	업데이트 받기
+Restart to update	다시 시작해서 업데이트
+Update channel	업데이트 채널
+Stable	안정화 버전
+Nightly	나이틀리
+Nightly gets every change first and can have more faults.	나이틀리에는 모든 변경 사항이 가장 먼저 들어가지만 오류가 더 많을 수 있어요.
+Update automatically	자동으로 업데이트
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	새 버전이 나오면 gravify가 알려 드려요. 이 버전은 스스로 교체할 수 없으므로 직접 다운로드해서 바꿔 주세요.
+This copy doesn't look for updates. Get newer versions where you got this one.	이 버전은 업데이트를 확인하지 않아요. 새 버전은 이 앱을 받은 곳에서 받아 주세요.
+Checks at every start and once per hour.	시작할 때마다, 그리고 한 시간에 한 번 확인해요.
+Downloading {0}	{0} 다운로드 중
+Downloading gravify {0}	gravify {0} 다운로드 중
+Opening gravify {0}	gravify {0} 여는 중
+{0} is ready	{0} 준비 완료
+{0} is available. This copy does not replace itself.	{0} 버전이 나왔어요. 이 앱은 스스로 교체되지 않아요.
+GitHub could not be reached	GitHub에 연결하지 못했어요
+GitHub has had too many questions from this network. The next check is in an hour.	이 네트워크에서 GitHub에 요청을 너무 많이 보냈어요. 한 시간 후에 다시 확인해요.
+GitHub gave no useful answer	GitHub에서 올바른 응답을 받지 못했어요
+The download was damaged and has been deleted	다운로드한 파일이 손상되어 삭제했어요
+There is not enough space for the update	업데이트할 공간이 부족해요
+The update could not be written	업데이트를 저장하지 못했어요
+The newer version did not start, so this one is back	새 버전이 시작되지 않아 이 버전으로 되돌렸어요
+# The window about an artist
+Other	기타
+Listening activity is hidden.	청취 활동이 숨겨져 있어요.
+# The sheet with the places of a song, and what was saved
+Saved in	저장된 위치
+Recently updated	최근 업데이트순
+Alphabetical	가나다순
+Creator	만든 사람
+By you	내가 만듦
+By Spotify	Spotify에서 만듦
+No playlists in this folder	이 폴더에 플레이리스트가 없어요
+No results found for “{0}”	“{0}” 검색 결과가 없어요
+Try searching again using a different spelling or keyword.	다른 맞춤법이나 검색어로 다시 검색해 보세요.
+{0} folder	폴더 {0}개
+{0} folders	폴더 {0}개
+Added to {0}.	{0}에 추가했어요.
+Removed from {0}.	{0}에서 삭제했어요.
+Added to Your Library.	내 라이브러리에 추가했어요.
+Changes saved.	변경 내용을 저장했어요.
+Copied to clipboard	복사했어요
+Lyrics copied to clipboard	가사를 복사했어요
+Skipped {0}	{0} 건너뜀
+Many songs in a row matched your skip rules, so this one plays	건너뛰기 규칙에 맞는 곡이 계속 이어져서 이 곡을 재생해요
+Key & tempo	조성 및 템포
+Key & tempo: {0}	조성 및 템포: {0}
+Key & tempo · {0}	조성 및 템포 · {0}
+Key & tempo (this computer only)	조성 및 템포(이 컴퓨터에서만)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	플레이어 바나 큰 플레이어에서 곡의 조성과 재생 템포(50~200%)를 바꿔요.
+{0} major	{0} 메이저
+{0} minor	{0} 마이너
+As recorded	원곡 그대로
+Recorded in {0}	원곡 조성: {0}
+Key not known for this song	이 곡의 조성을 알 수 없어요
+Listening to the song	곡을 듣는 중
+Listening to the song for its key and tempo	조성과 템포를 알아내려고 곡을 듣는 중
+Works on this computer only. Switch playback here to adjust.	이 컴퓨터에서만 작동해요. 조절하려면 이 컴퓨터에서 재생해 주세요.
+{0} st	{0}반음
+Semitone down	반음 내리기
+Semitone up	반음 올리기
+Fine tune down by 5 cents, with Shift by 1	5센트 내리기, Shift를 누르면 1센트
+Fine tune up by 5 cents, with Shift by 1	5센트 올리기, Shift를 누르면 1센트
+Fine tune back to 0	미세 조정 초기화
+Tap	탭
+Tap {0}	탭 {0}
+Slower	느리게
+Faster	빠르게
+{0} BPM	{0} BPM
+Type the tempo	템포 입력
+Drag horizontally or click to type	좌우로 드래그하거나 클릭해서 입력
+Vinyl (pitch follows tempo)	바이닐(템포에 따라 음높이가 바뀜)
+This song	이 곡
+All songs	모든 곡
+# Watch feed and viewer
+Nothing to show here yet	아직 표시할 내용이 없어요
+Copy Song Link	곡 링크 복사
+Using your keyboard	키보드 사용
+Go to previous	이전으로 이동
+Go to next	다음으로 이동
+Esc	Esc
+# Live events
+Live Events	라이브 이벤트
+Live events	라이브 이벤트
+{0} event	이벤트 {0}개
+{0} events	이벤트 {0}개
+{0} and more	{0} 외
+{0} at {1}	{0} {1}
+Select dates	날짜 선택
+This weekend	이번 주말
+Next weekend	다음 주말
+What dates are you looking for?	언제 열리는 이벤트를 찾으세요?
+Su	일
+Mo	월
+Tu	화
+We	수
+Th	목
+Fr	금
+Sa	토
+Genres	장르
+Your top genres	자주 듣는 장르
+All genres	모든 장르
+Show events	이벤트 보기
+Show {0} events	이벤트 {0}개 보기
+Recommended for you	회원님을 위한 추천
+Popular concerts	인기 콘서트
+Discover concerts near you	내 주변 콘서트 찾아보기
+Venues we think you'll like	좋아하실 만한 공연장
+Recently viewed	최근 본 항목
+We couldn't find concerts in your location.	회원님의 위치에서 콘서트를 찾지 못했어요.
+We couldn't find concerts in {0}.	{0}에서 콘서트를 찾지 못했어요.
+Load more	더 불러오기
+{0} concerts near {1}	{1} 근처 콘서트 {0}개
+# Change location
+Location	위치
+Your Location	내 위치
+Preferred location	선호 위치
+Search locations	위치 검색
+We could not find the location you're looking for.	찾으시는 위치가 없어요.
+Your preferred location is used to recommend live events near you.	선호 위치는 주변 라이브 이벤트를 추천하는 데 사용돼요.
+Browse events by location	위치별 이벤트 둘러보기
+Set radius	반경 설정
+Only show events within a certain distance	일정 거리 안의 이벤트만 표시해요
+{0} km	{0} km
+Set location radius	위치 반경 설정
+Confirm	확인
+Couldn't update your location, please try again.	위치를 업데이트하지 못했어요. 다시 시도해 주세요.
+Couldn't clear your location, please try again.	위치를 지우지 못했어요. 다시 시도해 주세요.
+Sure you want to update your preferred location to {0}?	선호 위치를 {0}(으)로 바꿀까요?
+This will update your recommendations for live events.	라이브 이벤트 추천이 업데이트돼요.
+# One concert
+{0}+ save	저장 {0}회 이상
+{0}+ saves	저장 {0}회 이상
+Want to save an event for later? Tap here.	이벤트를 나중에 보려면 여기를 눌러 저장하세요.
+Setlist	셋리스트
+Cancelled	취소됨
+Sold out	매진
+Few left	매진 임박
+On sale soon	곧 판매 시작
+On sale	판매 중
+Presale	선예매
+from {0}	{0}부터
+Buy tickets	티켓 구매
+Find tickets	티켓 찾기
+Tickets available on	티켓 판매처
+Event ended	종료된 이벤트
+Check out more upcoming events for more recommendations	예정된 다른 이벤트도 확인하고 더 많은 추천을 받아 보세요
+Spotify earns commissions from ticket sales on our platform.	Spotify는 플랫폼에서 판매된 티켓에 대해 수수료를 받아요.
+All times are local to the venue timezone.	모든 시간은 공연장 현지 시간이에요.
+Lineup	라인업
+Next concert near {0}:	{0} 근처 다음 콘서트:
+On tour:	투어 중:
+Venue	공연장
+Doors at {0}	입장 {0}
+Show at {0}	공연 시작 {0}
+See more events in {0}	{0}의 이벤트 더 보기
+Browse more concerts	다른 콘서트 둘러보기
+Similar events	비슷한 이벤트
+# All concerts of an artist
+{0} Tour Dates	{0} 투어 일정
+All events	모든 이벤트
+Near {0}	{0} 근처
+Other locations	다른 위치
+The artist has no upcoming events.	예정된 이벤트가 없는 아티스트예요.
+Copy link to Concert	콘서트 링크 복사
+# Menu and messages
+Not interested in this event	이 이벤트에 관심 없음
+Not interested in this artist	이 아티스트에 관심 없음
+Saved to Your Library. We'll remind you about this event.	내 라이브러리에 저장했어요. 이벤트가 다가오면 알려 드릴게요.
+Removed from Your Library.	내 라이브러리에서 삭제했어요.
+You won't see recommendations for this event	이 이벤트를 더 이상 추천하지 않을게요
+You won't see recommendations for this artist	이 아티스트를 더 이상 추천하지 않을게요
+There was an issue saving your preferences	설정을 저장하는 중에 문제가 발생했어요
+Explicit content can't be played on this Family account	이 패밀리 계정에서는 유해 콘텐츠를 재생할 수 없어요
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	전환 효과
+Filters	필터
+Rounder and calmer, with the player in line with the panels.	더 둥글고 차분해요. 플레이어는 패널과 나란히 맞췄어요.

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "id": "gravify",
+  "name": "gravify",
+  "about": "Rounder and calmer, with the player in line with the panels.",
+  "style": {
+    "player": "columns",
+    "play_shape": "grave",
+    "playing_sign": "grave",
+    "open_mark": "line",
+    "menu_button": "logo",
+    "gap": 8,
+    "panel_radius": 16,
+    "card_radius": 10,
+    "control_radius": 8,
+    "cover_radius": 8,
+    "tint": 0.85,
+
+    "progress": "trail",
+    "handle": "eye",
+    "shortcuts": "cover",
+    "open_row": "cover",
+    "backdrop": "playing",
+    "clear": 0.08,
+    "player_clear": 0.6
+  },
+  "schemes": [
+    {
+      "name": "Night",
+      "window": "#060807",
+      "panel": "#111413",
+      "raised": "#1c201e",
+      "hover": "#272c29",
+      "text": "#f7faf8",
+      "subdued": "#a9b2ad",
+      "accent": "#1ed760",
+      "player": "#161a18",
+      "light": 0.6
+    },
+    {
+      "name": "Night, no light",
+      "window": "#000000",
+      "panel": "#0b0d0c",
+      "raised": "#171a18",
+      "hover": "#222624",
+      "text": "#f7faf8",
+      "subdued": "#a9b2ad",
+      "accent": "#1ed760",
+      "player": "#101312",
+      "light": 0
+    },
+    {
+      "name": "Moss",
+      "window": "#07100b",
+      "panel": "#0f1a13",
+      "raised": "#18271d",
+      "hover": "#213428",
+      "text": "#eef7f0",
+      "subdued": "#a3b8a9",
+      "accent": "#1ed760",
+      "player": "#14231a"
+    },
+    {
+      "name": "Slate",
+      "window": "#0a0c10",
+      "panel": "#14171c",
+      "raised": "#1f232a",
+      "hover": "#2a3038",
+      "text": "#f4f6f9",
+      "subdued": "#a8b0bb",
+      "accent": "#1ed760",
+      "player": "#191d23"
+    },
+    {
+      "name": "Fog",
+      "window": "#dfe5e1",
+      "panel": "#f6f8f6",
+      "raised": "#ffffff",
+      "hover": "#e6ebe7",
+      "text": "#121614",
+      "subdued": "#4f5a54",
+      "accent": "#0f7a37",
+      "player": "#ffffff"
+    }
+  ]
+}

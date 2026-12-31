@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "about": "Soft pastels in four flavours, from dark to light.",
+  "credit": "Colors by the Catppuccin organisation.",
+  "source": "https://github.com/catppuccin/catppuccin",
+  "license": "MIT",
+  "style": {
+    "gap": 8,
+    "panel_radius": 12,
+    "card_radius": 8,
+    "control_radius": 6,
+    "cover_radius": 6,
+    "player": "floating",
+    "tint": 0.6
+  },
+  "schemes": [
+    {
+      "name": "Mocha",
+      "window": "#11111b",
+      "panel": "#1e1e2e",
+      "raised": "#313244",
+      "hover": "#45475a",
+      "text": "#cdd6f4",
+      "subdued": "#a6adc8",
+      "accent": "#cba6f7",
+      "player": "#181825",
+      "error": "#f38ba8",
+      "glow": "#89b4fa"
+    },
+    {
+      "name": "Macchiato",
+      "window": "#181926",
+      "panel": "#24273a",
+      "raised": "#363a4f",
+      "hover": "#494d64",
+      "text": "#cad3f5",
+      "subdued": "#a5adcb",
+      "accent": "#c6a0f6",
+      "player": "#1e2030",
+      "error": "#ed8796",
+      "glow": "#8aadf4"
+    },
+    {
+      "name": "Frappé",
+      "window": "#232634",
+      "panel": "#303446",
+      "raised": "#414559",
+      "hover": "#51576d",
+      "text": "#c6d0f5",
+      "subdued": "#a5adce",
+      "accent": "#ca9ee6",
+      "player": "#292c3c",
+      "error": "#e78284",
+      "glow": "#8caaee"
+    },
+    {
+      "name": "Latte",
+      "window": "#dce0e8",
+      "panel": "#eff1f5",
+      "raised": "#ccd0da",
+      "hover": "#bcc0cc",
+      "text": "#4c4f69",
+      "subdued": "#6c6f85",
+      "accent": "#8839ef",
+      "player": "#e6e9ef",
+      "error": "#d20f39",
+      "glow": "#1e66f5"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "dracula",
+  "name": "Dracula",
+  "about": "The dark theme with purple, pink and cyan. Alucard is its light half.",
+  "credit": "Colors by Zeno Rocha and the Dracula contributors.",
+  "source": "https://github.com/dracula/dracula-theme",
+  "license": "MIT",
+  "style": {
+    "tint": 0.6
+  },
+  "schemes": [
+    {
+      "name": "Dracula",
+      "window": "#1d1e27",
+      "panel": "#282a36",
+      "raised": "#373a4a",
+      "hover": "#44475a",
+      "text": "#f8f8f2",
+      "subdued": "#bcc2d3",
+      "accent": "#bd93f9",
+      "error": "#ff5555",
+      "glow": "#ff79c6"
+    },
+    {
+      "name": "Pink",
+      "window": "#1d1e27",
+      "panel": "#282a36",
+      "raised": "#373a4a",
+      "hover": "#44475a",
+      "text": "#f8f8f2",
+      "subdued": "#bcc2d3",
+      "accent": "#ff79c6",
+      "error": "#ff5555",
+      "glow": "#bd93f9"
+    },
+    {
+      "name": "Alucard",
+      "window": "#eae6d5",
+      "panel": "#fffbeb",
+      "raised": "#f5f1e0",
+      "hover": "#cfcfde",
+      "text": "#1f1f1f",
+      "subdued": "#6c664b",
+      "accent": "#644ac9",
+      "error": "#cb3a2a"
+    }
+  ]
+}

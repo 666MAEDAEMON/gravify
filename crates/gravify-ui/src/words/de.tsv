@@ -1,0 +1,1802 @@
+# Common words
+Close	Schließen
+Back	Zurück
+Done	Fertig
+Cancel	Abbrechen
+Save	Speichern
+Save...	Speichert...
+Saving…	Speichert…
+Remove	Entfernen
+Delete	Löschen
+Edit	Bearbeiten
+Add	Hinzufügen
+Undo	Rückgängig
+Redo	Wiederholen
+Copy	Kopieren
+Copied	Kopiert
+Copied!	Kopiert!
+Clear	Löschen
+Continue	Weiter
+Change	Ändern
+Manage	Verwalten
+Create	Erstellen
+Rename	Umbenennen
+Dismiss	Ausblenden
+Refresh	Aktualisieren
+Reload	Neu laden
+Reset	Zurücksetzen
+Share	Teilen
+Report	Melden
+Install	Installieren
+Allow	Erlauben
+Allowed	Erlaubt
+Requested	Angefragt
+Disable	Ausschalten
+On	An
+Off	Aus
+None	Keine
+Yes	Ja
+No	Nein
+OK	OK
+Got it	Alles klar
+Leave playlist	Playlist verlassen
+This is a private playlist. If you leave you will no longer have access to it.	Das ist eine private Playlist. Wenn du sie verlässt, hast du keinen Zugriff mehr darauf.
+If you leave this playlist, you won’t be able to add songs to it.	Wenn du diese Playlist verlässt, kannst du keine Songs mehr hinzufügen.
+If this playlist is made private you won’t have access to it.	Wird diese Playlist auf privat gestellt, hast du keinen Zugriff mehr darauf.
+Not now	Nicht jetzt
+Try again	Erneut versuchen
+Learn more	Mehr erfahren
+Show all	Alle anzeigen
+Show all ({0})	Alle anzeigen ({0})
+See all	Alle ansehen
+Show more	Mehr anzeigen
+Show less	Weniger anzeigen
+See more	Mehr ansehen
+More	Mehr
+More options	Weitere Optionen
+More options for {0}	Weitere Optionen für {0}
+View more options	Weitere Optionen ansehen
+Loading	Lädt
+Loading...	Lädt...
+Unavailable	Nicht verfügbar
+Unknown	Unbekannt
+Auto	Automatisch
+Custom	Eigene
+Default	Standard
+Normal	Normal
+Name	Name
+Color	Farbe
+Size	Größe
+New	Neu
+now	jetzt
+Live	Live
+Beta	Beta
+Something went wrong	Da ist etwas schiefgelaufen
+Something went wrong.	Da ist etwas schiefgelaufen.
+Something went wrong. Please try again.	Da ist etwas schiefgelaufen. Bitte versuche es noch mal.
+Are you sure?	Bist du sicher?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Möchtest du die Hardwarebeschleunigung wirklich ausschalten? Die App wird dafür neu gestartet.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Möchtest du die Hardwarebeschleunigung wirklich einschalten? Die App wird dafür neu gestartet.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Möchtest du die App-Daten wirklich zurücksetzen? Die App startet danach neu und ist wieder wie am ersten Tag. Du wirst abgemeldet und musst dich neu anmelden.
+gravify could not start: {0}	gravify konnte nicht starten: {0}
+gravify could not open its window: {0}	gravify konnte sein Fenster nicht öffnen: {0}
+You can't undo this.	Das kannst du nicht rückgängig machen.
+You're offline	Du bist offline
+You're offline.	Du bist offline.
+Home couldn't be updated. This is how it looked last time.	Die Startseite konnte nicht aktualisiert werden. So sah sie beim letzten Mal aus.
+Not available while you're offline.	Offline nicht verfügbar.
+Check your internet connection and try again	Prüfe deine Internetverbindung und versuche es noch mal
+Check your internet connection and try again.	Prüfe deine Internetverbindung und versuche es noch mal.
+Make sure you're online. Spotify works best with an internet connection.	Prüfe, ob du online bist. Mit Internetverbindung funktioniert Spotify am besten.
+This content is unavailable.	Dieser Inhalt ist nicht verfügbar.
+Explore Premium	Premium entdecken
+Premium	Premium
+# Time
+Today	Heute
+Yesterday	Gestern
+Earlier	Früher
+Monday	Montag
+Tuesday	Dienstag
+Wednesday	Mittwoch
+Thursday	Donnerstag
+Friday	Freitag
+Saturday	Samstag
+Sunday	Sonntag
+{0} min	{0} Min.
+{0} hr	{0} Std.
+{0} sec	{0} Sek.
+{0} w	{0} Wo.
+{0} d	{0} Tg.
+1 hour	1 Stunde
+{0} second	{0} Sekunde
+{0} seconds	{0} Sekunden
+{0} minute	{0} Minute
+{0} minutes	{0} Minuten
+{0} second ago	vor {0} Sekunde
+{0} seconds ago	vor {0} Sekunden
+{0} minute ago	vor {0} Minute
+{0} minutes ago	vor {0} Minuten
+{0} hour ago	vor {0} Stunde
+{0} hours ago	vor {0} Stunden
+{0} day ago	vor {0} Tag
+{0} days ago	vor {0} Tagen
+{0} week ago	vor {0} Woche
+{0} weeks ago	vor {0} Wochen
+{0} month ago	vor {0} Monat
+{0} months ago	vor {0} Monaten
+{0} year ago	vor {0} Jahr
+{0} years ago	vor {0} Jahren
+{0} left	Noch {0}
+in {0} second	in {0} Sekunde
+in {0} seconds	in {0} Sekunden
+in {0} minute	in {0} Minute
+in {0} minutes	in {0} Minuten
+in {0} hour	in {0} Stunde
+in {0} hours	in {0} Stunden
+in {0} day	in {0} Tag
+in {0} days	in {0} Tagen
+in {0} week	in {0} Woche
+in {0} weeks	in {0} Wochen
+Finished	Fertig gehört
+# The history of what was played
+{0} song played	{0} Song gehört
+{0} songs played	{0} Songs gehört
+{0} episode played	{0} Folge gehört
+{0} episodes played	{0} Folgen gehört
+{0} audiobook played	{0} Hörbuch gehört
+{0} audiobooks played	{0} Hörbücher gehört
+{0} item played	{0} Titel gehört
+{0} items played	{0} Titel gehört
+{0} song added	{0} Song hinzugefügt
+{0} songs added	{0} Songs hinzugefügt
+{0} episode added	{0} Folge hinzugefügt
+{0} episodes added	{0} Folgen hinzugefügt
+{0} audiobook added	{0} Hörbuch hinzugefügt
+{0} audiobooks added	{0} Hörbücher hinzugefügt
+{0} item added	{0} Titel hinzugefügt
+{0} items added	{0} Titel hinzugefügt
+{0} share	{0}-mal geteilt
+{0} shares	{0}-mal geteilt
+Album added	Album hinzugefügt
+Audiobook added	Hörbuch hinzugefügt
+Playlist added	Playlist hinzugefügt
+# What there is, and how much of it
+Song	Song
+Songs	Songs
+Album	Album
+Albums	Alben
+Single	Single
+EP	EP
+Compilation	Compilation
+Artist	Künstler*in
+Artists	Künstler*innen
+Playlist	Playlist
+Playlists	Playlists
+Episode	Folge
+Episodes	Folgen
+Podcast	Podcast
+Podcasts	Podcasts
+Podcasts & Shows	Podcasts und Shows
+Podcast & Shows	Podcasts und Shows
+Podcast Episode	Podcast-Folge
+Show	Show
+SHOW	SHOW
+Audiobook	Hörbuch
+Audiobooks	Hörbücher
+Author	Autor*in
+Authors	Autor*innen
+Profile	Profil
+Profiles	Profile
+Folder	Ordner
+Genre	Genre
+Genres & Moods	Genres und Stimmungen
+Music	Musik
+Music video	Musikvideo
+Music Videos	Musikvideos
+Video	Video
+All	Alle
+Chapters	Kapitel
+Song • 	Song • 
+Episode • 	Folge • 
+Chapter • 	Kapitel • 
+{0} song	{0} Song
+{0} songs	{0} Songs
+ • {0} song	 • {0} Song
+ • {0} songs	 • {0} Songs
+{0} episode	{0} Folge
+{0} episodes	{0} Folgen
+{0} release	{0} Veröffentlichung
+{0} releases	{0} Veröffentlichungen
+{0} more release	{0} weitere Version
+{0} more releases	{0} weitere Versionen
+{0} playlist	{0} Playlist
+{0} playlists	{0} Playlists
+{0} save	{0}-mal gespeichert
+{0} saves	{0}-mal gespeichert
+{0} person	{0} Person
+{0} people	{0} Personen
+{0} listener	{0} Hörer*in
+{0} listeners	{0} Hörer*innen
+{0} monthly listener	{0} monatliche*r Hörer*in
+{0} monthly listeners	{0} monatliche Hörer*innen
+{0} Follower	{0} Follower
+{0} Followers	{0} Follower
+{0} Following	{0} Gefolgt
+{0} Public Playlist	{0} öffentliche Playlist
+{0} Public Playlists	{0} öffentliche Playlists
+{0} tour dates	{0} Tourtermine
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Disc {0}
+By {0}	Von {0}
+Made for	Erstellt für
+# Window, navigation, library
+Home	Startseite
+Search	Suchen
+Browse	Stöbern
+Browse all	Alles durchstöbern
+Your Library	Bibliothek
+Open Your Library	Bibliothek öffnen
+Collapse Your Library	Bibliothek einklappen
+Expand Your Library	Bibliothek ausklappen
+Minimize Your Library	Bibliothek verkleinern
+Search in Your Library	In Bibliothek suchen
+Search in {0}	In {0} suchen
+Search in playlist	In Playlist suchen
+What do you want to play?	Was möchtest du hören?
+Clear search field	Suchfeld leeren
+Recents	Zuletzt verwendet
+Recent searches	Letzte Suchanfragen
+Clear recent searches	Letzte Suchanfragen löschen
+This will clear all recent searches.	Damit werden alle letzten Suchanfragen gelöscht.
+View all results for ‘{0}’	Alle Ergebnisse für „{0}“ ansehen
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Navigieren     ↵  Öffnen     Umschalt + ↵  Abspielen
+↑ ↓  Navigate     ↵  Search	↑ ↓  Navigieren     ↵  Suchen
+Couldn’t find ‘{0}’	„{0}“ wurde nicht gefunden
+Couldn't find “{0}”	„{0}“ wurde nicht gefunden
+No results found	Keine Ergebnisse gefunden
+No results found for {0}	Keine Ergebnisse für {0} gefunden
+No results found for "{0}"	Keine Ergebnisse für „{0}“ gefunden
+No results for “{0}”	Keine Ergebnisse für „{0}“
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Prüfe, ob alles richtig geschrieben ist, oder versuche es mit weniger oder anderen Suchbegriffen.
+Go online and search again.	Geh online und suche noch mal.
+Go online to search again.	Geh online, um noch mal zu suchen.
+Go online to see this page.	Geh online, um diese Seite zu sehen.
+Search for something else?	Nach etwas anderem suchen?
+Couldn't find that album	Dieses Album wurde nicht gefunden
+Couldn't find that playlist	Diese Playlist wurde nicht gefunden
+Couldn't find that podcast	Dieser Podcast wurde nicht gefunden
+Couldn't find that page	Diese Seite wurde nicht gefunden
+Skip to content	Zum Inhalt springen
+Resize sidebar	Seitenleiste anpassen
+Go back	Zurück
+Go forward	Vorwärts
+Menu	Menü
+Minimize	Minimieren
+Maximize	Maximieren
+Restore	Wiederherstellen
+What's New	Neuigkeiten
+Settings	Einstellungen
+Filter	Filtern
+Clear filters	Filter löschen
+Sort by	Sortieren nach
+View as	Anzeigen als
+List	Liste
+Grid	Raster
+Compact	Kompakt
+Compact list	Kompakte Liste
+Compact grid	Kompaktes Raster
+Dense	Dicht
+Spacious	Luftig
+Recently added	Zuletzt hinzugefügt
+Recently played	Zuletzt gehört
+Recently Played	Zuletzt gehört
+Custom order	Eigene Reihenfolge
+Title	Titel
+Date added	Hinzugefügt am
+Added by	Hinzugefügt von
+Added by {0}	Hinzugefügt von {0}
+Duration	Dauer
+Plays	Wiedergaben
+Columns	Spalten
+Release date	Veröffentlicht am
+Publish date	Veröffentlicht am
+Show name	Name der Show
+Create playlist	Playlist erstellen
+Create folder	Ordner erstellen
+New playlist	Neue Playlist
+New folder	Neuer Ordner
+New Folder	Neuer Ordner
+Rename Folder	Ordner umbenennen
+My Playlist	Meine Playlist
+My Playlist #{0}	Meine Playlist Nr. {0}
+Create your first playlist	Erstelle deine erste Playlist
+Create a playlist with songs or episodes	Erstelle eine Playlist mit Songs oder Folgen
+Mixed Playlist	Gemixte Playlist
+Mix songs with smooth transitions	Mixe Songs mit fließenden Übergängen
+Blend	Blend
+Organize your playlists	Sortiere deine Playlists
+Jam	Jam
+Listen together from anywhere	Zusammen hören, egal wo ihr seid
+Liked Songs	Lieblingssongs
+Your Episodes	Deine Folgen
+Saved episodes	Gespeicherte Folgen
+Local Files	Lokale Dateien
+Pin show	Show anpinnen
+Unpin show	Show loslösen
+Pin playlist	Playlist anpinnen
+Unpin playlist	Playlist loslösen
+Pin folder	Ordner anpinnen
+Unpin folder	Ordner loslösen
+Pin album	Album anpinnen
+Unpin album	Album loslösen
+Pin artist	Künstler*in anpinnen
+Unpin artist	Künstler*in loslösen
+Pin author	Autor*in anpinnen
+Unpin author	Autor*in loslösen
+Pin audiobook	Hörbuch anpinnen
+Unpin audiobook	Hörbuch loslösen
+Pin event	Event anpinnen
+Unpin event	Event loslösen
+Space	Leertaste
+Ctrl+Right	Strg+Rechts
+Ctrl+Left	Strg+Links
+Ctrl+Up	Strg+Hoch
+Ctrl+Down	Strg+Runter
+Shift+Right	Umschalt+Rechts
+Shift+Left	Umschalt+Links
+in the world	weltweit
+# Playing
+Play	Play
+Pause	Pause
+Previous	Zurück
+Next	Weiter
+Skip	Überspringen
+Skip back 15 seconds	15 Sekunden zurück
+Skip forward 15 seconds	15 Sekunden vor
+Mute	Stummschalten
+Unmute	Ton an
+Volume	Lautstärke
+Change volume	Lautstärke ändern
+Change progress	Position ändern
+Change speed	Tempo ändern
+Sleep timer	Sleeptimer
+End of track	Ende des Titels
+End of song	Ende des Songs
+End of episode	Ende der Folge
+End of chapter	Ende des Kapitels
+Turn off timer	Timer ausschalten
+Enable shuffle	Shuffle aktivieren
+Enable Shuffle	Shuffle aktivieren
+Disable Shuffle	Shuffle deaktivieren
+Enable Smart Shuffle	Smart Shuffle aktivieren
+Disable Smart Shuffle	Smart Shuffle deaktivieren
+Enable Shuffle for {0}	Shuffle für {0} aktivieren
+Disable Shuffle for {0}	Shuffle für {0} deaktivieren
+Enable Smart Shuffle for {0}	Smart Shuffle für {0} aktivieren
+Disable Smart Shuffle for {0}	Smart Shuffle für {0} deaktivieren
+Enable repeat	Wiederholen aktivieren
+Enable repeat one	Titel wiederholen
+Disable repeat	Wiederholen deaktivieren
+Smart Shuffle	Smart Shuffle
+Smart Shuffle recommendation	Empfehlung von Smart Shuffle
+Lyrics	Songtext
+Lyrics preview	Songtext-Vorschau
+Show lyrics	Songtext anzeigen
+Show artwork	Cover anzeigen
+Show artist image	Künstlerbild anzeigen
+Queue	Warteschlange
+Open queue	Warteschlange öffnen
+Clear queue	Warteschlange leeren
+Clear queue?	Warteschlange leeren?
+Next in queue	In der Warteschlange
+Next up	Als Nächstes
+Next from: 	Als Nächstes aus: 
+Your queue is empty	Deine Warteschlange ist leer
+Search for something new	Suche nach etwas Neuem
+Add to your queue	Fülle deine Warteschlange
+Tap "Add to queue" from a track's menu to see it here	Wähle im Menü eines Titels „Zur Warteschlange hinzufügen“, dann erscheint er hier
+Tap 	Tippe im Menü eines Titels auf 
+ from a track's menu to see it here	 und er erscheint hier
+Find something to play	Etwas zum Hören finden
+Nothing playing	Gerade läuft nichts
+Choose a song, an album or a playlist, and it appears here.	Wähle einen Song, ein Album oder eine Playlist aus, dann erscheint alles hier.
+Nothing is playing. Start a song to see its lyrics.	Gerade läuft nichts. Starte einen Song, um seinen Text zu sehen.
+Nothing here yet	Hier ist noch nichts
+Play something, and Spotify will suggest more like it.	Spiele etwas ab, dann schlägt Spotify Ähnliches vor.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify antwortet gerade langsam. Sobald etwas kommt, steht es hier.
+Your session has ended. Log in again to go on.	Deine Sitzung ist beendet. Melde dich wieder an, um weiterzumachen.
+Waiting for the password store of your system. Unlock it if it asks you to.	Warten auf den Passwortspeicher deines Systems. Entsperre ihn, wenn du danach gefragt wirst.
+Now playing	Aktuelle Wiedergabe
+Playing	Läuft
+Playing on {0}	Wiedergabe auf {0}
+Connecting to {0}	Verbinden mit {0}
+Currently playing	Läuft gerade
+Now playing view	Ansicht „Aktuelle Wiedergabe“
+Show Now Playing view	„Aktuelle Wiedergabe“ anzeigen
+Hide Now Playing view	„Aktuelle Wiedergabe“ ausblenden
+Expand Now Playing view	„Aktuelle Wiedergabe“ vergrößern
+Minimize Now Playing view	„Aktuelle Wiedergabe“ verkleinern
+Enter full screen	Vollbild öffnen
+Enter Full screen	Vollbild öffnen
+Exit full screen	Vollbild beenden
+Exit fullscreen	Vollbild beenden
+Expand to fullscreen	Auf Vollbild vergrößern
+Open in cinema mode	Im Kinomodus öffnen
+Open Miniplayer	Miniplayer öffnen
+Close Miniplayer	Miniplayer schließen
+Miniplayer settings	Miniplayer-Einstellungen
+Background color	Hintergrundfarbe
+Audio quality	Audioqualität
+Playing quality	Wiedergabequalität
+Change quality settings	Qualität ändern
+Highest track quality available	Höchste verfügbare Qualität des Titels
+Highest quality this device can play	Höchste Qualität, die dieses Gerät abspielen kann
+Show Canvas	Canvas anzeigen
+Hide Canvas	Canvas ausblenden
+Switch to audio	Zu Audio wechseln
+Switch to video	Zu Video wechseln
+Hide song	Song ausblenden
+Based on {0}	Basiert auf {0}
+About the artist	Künstlerinfos
+About the author	Autoreninfos
+About the episode	Über die Folge
+About the podcast	Über den Podcast
+Related tracks	Ähnliche Titel
+Related music videos	Ähnliche Musikvideos
+Credits	Credits
+On tour	Auf Tour
+Advertisement	Werbung
+Like advertisement	Werbung gefällt mir
+Dislike advertisement	Werbung gefällt mir nicht
+Includes promotional content	Enthält Werbung
+See what you've listened to	Sieh dir an, was du gehört hast
+Your listening history will appear here	Hier erscheint dein Hörverlauf
+Can't play the current song.	Der aktuelle Song kann nicht abgespielt werden.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Keine Audioausgabe gefunden, darum ist nichts zu hören. Starte PipeWire oder PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Keine Audioausgabe gefunden, darum ist nichts zu hören. Schließe Kopfhörer oder Lautsprecher an.
+The player didn't start, so nothing can be played.	Der Player ist nicht gestartet, darum kann nichts abgespielt werden.
+Unable to play	Wiedergabe nicht möglich
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify begrenzt gerade neue Songs. Nächster Versuch in {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify begrenzt gerade neue Songs. Versuche es in {0} noch mal.
+# Devices
+Connect	Verbinden
+Connect to a device	Mit einem Gerät verbinden
+Current device	Aktuelles Gerät
+Select another device	Anderes Gerät auswählen
+This computer	Dieser Computer
+Wired Connection	Kabelverbindung
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Von diesem Gerät abmelden
+No other devices found	Keine anderen Geräte gefunden
+No devices found on this network	Keine Geräte in diesem Netzwerk gefunden
+On other networks	In anderen Netzwerken
+Don’t see your device?	Dein Gerät ist nicht dabei?
+What can I connect to?	Womit kann ich mich verbinden?
+Choose how to connect	Wie möchtest du dich verbinden?
+Check your WiFi	Prüfe dein WLAN
+Connect the devices you’re using to the same WiFi.	Verbinde deine Geräte mit demselben WLAN.
+Play from another device	Spiele etwas auf einem anderen Gerät ab
+It will automatically appear here.	Es erscheint dann automatisch hier.
+Restart your speaker	Starte deinen Lautsprecher neu
+Or follow setup instructions if it’s a new device.	Oder folge der Einrichtungsanleitung, wenn es ein neues Gerät ist.
+Get Spotify Premium to listen	Hol dir Spotify Premium, um zu hören
+Install Spotify to listen	Installiere Spotify, um zu hören
+Can’t play this track	Dieser Titel kann nicht abgespielt werden
+Update this device and the Spotify app	Aktualisiere dieses Gerät und die Spotify-App
+Allow 'Turn On from Spotify' in Power Save Settings	Erlaube „Einschalten über Spotify“ in den Energiespareinstellungen
+This ad will end soon	Diese Werbung ist gleich vorbei
+DJ segment will end soon	Der DJ-Teil ist gleich vorbei
+Waking up...	Wird aufgeweckt...
+Connect to WiFi and wake device	Mit WLAN verbinden und Gerät aufwecken
+Not available for your account	Für dein Konto nicht verfügbar
+No longer works with Spotify	Funktioniert nicht mehr mit Spotify
+Try restarting this device	Starte dieses Gerät mal neu
+Sorry, we can’t connect to this device	Wir können uns leider nicht mit diesem Gerät verbinden
+This device is restricted, please try again later.	Dieses Gerät ist eingeschränkt. Bitte versuche es später noch mal.
+Not available while connected to this device	Nicht verfügbar, solange du mit diesem Gerät verbunden bist
+Continue on this computer	Auf diesem Computer weiterhören
+# Menus
+Add to playlist	Zu Playlist hinzufügen
+Add to other playlist	Zu anderer Playlist hinzufügen
+Add to queue	Zur Warteschlange hinzufügen
+Remove from queue	Aus Warteschlange entfernen
+Add to Liked Songs	Zu Lieblingssongs hinzufügen
+Remove from Liked Songs	Aus Lieblingssongs entfernen
+Remove from your Liked Songs	Aus deinen Lieblingssongs entfernen
+Save to your Liked Songs	In deinen Lieblingssongs speichern
+Add to Your Episodes	Zu „Deine Folgen“ hinzufügen
+Save to Your Episodes	In „Deine Folgen“ speichern
+Remove from Your Episodes	Aus „Deine Folgen“ entfernen
+Add to Your Library	Zur Bibliothek hinzufügen
+Save to Your Library	In Bibliothek speichern
+Remove from Your Library	Aus Bibliothek entfernen
+Save on Spotify	Auf Spotify speichern
+Remove from this playlist	Aus dieser Playlist entfernen
+Remove from profile	Aus Profil entfernen
+Remove from folders	Aus Ordnern entfernen
+Remove suggestion	Vorschlag entfernen
+Move to folder	In Ordner verschieben
+Add to folder	Zu Ordner hinzufügen
+Find a folder	Ordner suchen
+Find a playlist	Playlist suchen
+Follow	Folgen
+Unfollow	Nicht mehr folgen
+Following	Folge ich
+Block	Blockieren
+Unblock	Nicht mehr blockieren
+Unhide	Einblenden
+Hide in this playlist	In dieser Playlist ausblenden
+Hide in this album	In diesem Album ausblenden
+Go to artist	Zu Künstler*in
+Go to album	Zum Album
+Go to song radio	Zum Songradio
+Go to artist radio	Zum Künstlerradio
+View credits	Credits ansehen
+See Episode Description	Beschreibung der Folge ansehen
+Add contribution note	Notiz zum Beitrag hinzufügen
+Mark as finished	Als gehört markieren
+Mark as not started	Als nicht begonnen markieren
+Include in your taste profile	Ins Geschmacksprofil aufnehmen
+Exclude from your taste profile	Aus Geschmacksprofil ausschließen
+Don't play this artist	Künstler*in nicht abspielen
+Allow to play this artist	Künstler*in wieder abspielen
+Rate show	Show bewerten
+Rate this audiobook	Dieses Hörbuch bewerten
+Invite collaborators	Mitwirkende einladen
+Invite collaborators to {0}	Mitwirkende zu {0} einladen
+Show their activity	Aktivität anzeigen
+Hide their activity	Aktivität ausblenden
+Turn on mix	Mix einschalten
+Turn off mix	Mix ausschalten
+Make public	Öffentlich machen
+Make private	Auf privat stellen
+Edit details	Details bearbeiten
+Edit profile	Profil bearbeiten
+Copy link	Link kopieren
+Copy Link	Link kopieren
+Copy link to Song	Songlink kopieren
+Copy link to Episode	Link zur Folge kopieren
+Copy link to Album	Albumlink kopieren
+Copy link to artist	Künstlerlink kopieren
+Copy link to playlist	Playlist-Link kopieren
+Copy link to Podcast	Podcast-Link kopieren
+Copy link to Audiobook	Hörbuch-Link kopieren
+Copy link to author	Autorenlink kopieren
+Copy link to profile	Profillink kopieren
+Copy Spotify URI	Spotify-URI kopieren
+Embed track	Titel einbetten
+Embed album	Album einbetten
+Embed artist	Künstler*in einbetten
+Embed playlist	Playlist einbetten
+Embed episode	Folge einbetten
+Embed show	Show einbetten
+Embed audiobook	Hörbuch einbetten
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Bei 100 % passt sich die Breite des Players automatisch an Handy- und Desktop-Layouts an.
+Start at	Start bei
+Show code	Code anzeigen
+Preview	Vorschau
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Wenn du einen Spotify-Player auf deiner Website einbettest, stimmst du diesen Bedingungen zu: {0} und {1}
+Spotify's Developer Terms	Entwicklerbedingungen von Spotify
+Spotify Platform Rules	Plattformregeln von Spotify
+# Messages
+Added to {0}	Zu {0} hinzugefügt
+Added to Playlist	Zur Playlist hinzugefügt
+Added to Your Library	Zur Bibliothek hinzugefügt
+Added to queue	Zur Warteschlange hinzugefügt
+Removed from Your Episodes	Aus „Deine Folgen“ entfernt
+Removed from Liked Songs	Aus Lieblingssongs entfernt
+Removed from Your Library	Aus Bibliothek entfernt
+You have blocked this account.	Du hast dieses Konto blockiert.
+You have unblocked this account.	Du hast die Blockierung dieses Kontos aufgehoben.
+Added Smart Shuffle recommendations to Queue.	Smart-Shuffle-Empfehlungen zur Warteschlange hinzugefügt.
+Removed Smart Shuffle recommendations.	Smart-Shuffle-Empfehlungen entfernt.
+Hidden in {0}.	In {0} ausgeblendet.
+The selected songs are still loading. Try again in a moment.	Die ausgewählten Songs laden noch. Versuche es gleich noch mal.
+Hidden from {0}	In {0} ausgeblendet
+Removed. We won't recommend this song in this playlist.	Entfernt. Wir empfehlen dir diesen Song in dieser Playlist nicht mehr.
+Ok, we won’t play music from this artist again.	Ok, wir spielen keine Musik von diesem*dieser Künstler*in mehr.
+You asked us not to play this artist.	Du möchtest diese*n Künstler*in nicht hören.
+OK, your sleep timer is set.	Ok, dein Sleeptimer ist gestellt.
+Link copied to clipboard	Link in die Zwischenablage kopiert
+URI copied to clipboard	URI in die Zwischenablage kopiert
+Playlist has been made public.	Die Playlist ist jetzt öffentlich.
+Playlist has been made private.	Die Playlist ist jetzt privat.
+This Mix is set to Custom order.	Dieser Mix hat eine eigene Reihenfolge.
+Playlist has been mixed and reordered for smooth transitions	Die Playlist wurde gemixt und für fließende Übergänge neu sortiert
+Mix turned off for you	Mix wurde für dich ausgeschaltet
+Heads up, transitions won't play on this device.	Übrigens: Auf diesem Gerät gibt es keine Übergänge.
+Video can’t be enabled when playlist is Mixed	Solange die Playlist gemixt ist, gibt es kein Video
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Folgen, Hörbücher und manche Titel auf Spotify lassen sich nicht mixen. Nimm stattdessen etwas anderes.
+We're having trouble playing this transition. Please check your connection and try again.	Dieser Übergang lässt sich gerade nicht abspielen. Prüfe deine Verbindung und versuche es noch mal.
+We're having trouble saving this transition. Please check your connection and try again.	Dieser Übergang lässt sich gerade nicht speichern. Prüfe deine Verbindung und versuche es noch mal.
+{0} was made, but not all songs could be added.	{0} wurde erstellt, aber es konnten nicht alle Songs hinzugefügt werden.
+Couldn't duplicate this mix. Please try again.	Dieser Mix konnte nicht dupliziert werden. Bitte versuche es noch mal.
+# Jam
+Start a Jam	Jam starten
+Guest	Gast
+Host	Host
+Join	Beitreten
+Join Jam	Jam beitreten
+Invite	Einladen
+End	Beenden
+{0}’s Jam	Jam von {0}
+Join {0}’s Jam	Dem Jam von {0} beitreten
+In this Jam	In diesem Jam
+Listen with friends anywhere	Mit Freunden hören, egal wo
+Listen and add songs together in real time, from anywhere.	Hört zusammen und fügt gemeinsam Songs hinzu, live und egal wo ihr seid.
+Invite others to your Jam, and listen together from anywhere.	Lade andere zu deinem Jam ein und hört zusammen, egal wo ihr seid.
+Remove {0} from this Jam	{0} aus diesem Jam entfernen
+Remove all guests	Alle Gäste entfernen
+Are you sure you want to remove {0} from the Jam?	Möchtest du {0} wirklich aus dem Jam entfernen?
+People in the Jam can see your username and profile picture.	Alle im Jam können deinen Nutzernamen und dein Profilbild sehen.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Alle im Jam sehen deinen Nutzernamen, dein Profilbild und Songvorschläge aus deinem Geschmacksprofil.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Im Jam kannst du bestimmte Titel abspielen, zur Warteschlange hinzufügen und Songs umsortieren.
+You're now sharing control of {0}'s Jam	Du steuerst den Jam von {0} jetzt mit
+End Jam	Jam beenden
+Leave Jam	Jam verlassen
+You'll no longer be listening together.	Ihr hört dann nicht mehr zusammen.
+You'll no longer be listening together, and your Queue will be cleared.	Ihr hört dann nicht mehr zusammen und deine Warteschlange wird geleert.
+You're no longer listening together, and the Queue has been cleared.	Ihr hört nicht mehr zusammen und die Warteschlange wurde geleert.
+Are you sure you want to end the Jam for everyone?	Möchtest du den Jam wirklich für alle beenden?
+Are you sure you want to leave the Jam?	Möchtest du den Jam wirklich verlassen?
+The host has ended the Jam	Der Host hat den Jam beendet
+This Jam is full	Dieser Jam ist voll
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	In diesem Jam sind gerade so viele Leute wie möglich. Versuche es später noch mal oder starte deinen eigenen Jam.
+Wait a moment and try again.	Warte kurz und versuche es noch mal.
+Play from {0}’s speaker	Über den Lautsprecher von {0} abspielen
+Take over this speaker	Diesen Lautsprecher übernehmen
+Choose if you're joining remotely	Wähle das, wenn du von woanders mithörst
+Choose if you're joining in person	Wähle das, wenn du vor Ort mithörst
+Auto-invite people nearby to a Jam	Leute in der Nähe automatisch zum Jam einladen
+Let others change what's playing	Andere dürfen ändern, was läuft
+Let others change the volume	Andere dürfen die Lautstärke ändern
+You can start a Jam anytime by using the right-click menu.	Über das Rechtsklick-Menü kannst du jederzeit einen Jam starten.
+Only the host can do this. You can right click on a track to add it to the queue.	Das kann nur der Host. Mit einem Rechtsklick auf einen Titel kannst du ihn zur Warteschlange hinzufügen.
+You’ve left the Jam.	Du hast den Jam verlassen.
+{0} ended the Jam	{0} hat den Jam beendet
+Someone joined the Jam	Jemand ist dem Jam beigetreten
+{0} joined your Jam	{0} ist deinem Jam beigetreten
+{0} others joined your Jam	{0} weitere sind deinem Jam beigetreten
+Someone left the Jam	Jemand hat den Jam verlassen
+{0} left the Jam	{0} hat den Jam verlassen
+{0} + {1} left the Jam	{0} und {1} haben den Jam verlassen
+{0} + {1} others left your Jam	{0} und {1} weitere haben deinen Jam verlassen
+Everyone can now control what's playing and add to the Queue.	Alle können jetzt steuern, was läuft, und zur Warteschlange hinzufügen.
+Only you can control what's playing now. Guests can still add to the Queue.	Nur du kannst jetzt steuern, was läuft. Gäste können weiter zur Warteschlange hinzufügen.
+You can now control what's playing and add to the Queue.	Du kannst jetzt steuern, was läuft, und zur Warteschlange hinzufügen.
+Only the host can control what's playing now. You can still add to the Queue.	Nur der Host kann jetzt steuern, was läuft. Du kannst weiter zur Warteschlange hinzufügen.
+Everyone on this speaker can now change its volume.	Alle an diesem Lautsprecher können jetzt die Lautstärke ändern.
+Only you can change the speaker volume for this session.	In diesem Jam kannst nur du die Lautstärke des Lautsprechers ändern.
+Only the host can change the speaker volume.	Nur der Host kann die Lautstärke des Lautsprechers ändern.
+# Questions and forms
+Delete from Your Library?	Aus Bibliothek löschen?
+This will delete {0} from Your Library.	{0} wird damit aus deiner Bibliothek gelöscht.
+Do you really want to delete this folder and all playlists inside?	Möchtest du diesen Ordner und alle Playlists darin wirklich löschen?
+Remove from Your Library?	Aus Bibliothek entfernen?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen diese Playlist aus deiner Bibliothek. Du kannst sie auf Spotify aber weiterhin suchen.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen dieses Album aus deiner Bibliothek. Du kannst es auf Spotify aber weiterhin suchen.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen diese*n Künstler*in aus deiner Bibliothek. Auf Spotify kannst du aber weiterhin danach suchen.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen diese Show aus deiner Bibliothek. Du kannst sie auf Spotify aber weiterhin suchen.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen diese*n Autor*in aus deiner Bibliothek. Auf Spotify kannst du aber weiterhin danach suchen.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen dieses Hörbuch aus deiner Bibliothek. Du kannst es auf Spotify aber weiterhin suchen.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Wir entfernen das aus deiner Bibliothek. Du kannst es auf Spotify aber weiterhin suchen.
+Clear cache	Cache leeren
+Clear cache?	Cache leeren?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Songs und Bilder, die gravify auf diesem Gerät gespeichert hat, werden entfernt. Wenn du sie brauchst, werden sie neu geladen.
+Block {0}?	{0} blockieren?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} kann dann dein Profil und deine Höraktivität nicht mehr sehen und dir nicht mehr folgen.
+This contains explicit content	Das hat explizite Inhalte
+To play it, go to Settings and allow explicit content.	Erlaube explizite Inhalte in den Einstellungen, um es abzuspielen.
+This episode is for subscribers only	Diese Folge gibt es nur im Abo
+Go to Settings	Zu den Einstellungen
+Go to settings	Zu den Einstellungen
+Make '{0}' private?	„{0}“ auf privat stellen?
+Only you and people you invite will be able to view your playlist.	Nur du und Leute, die du einlädst, können deine Playlist dann sehen.
+Folder name is required	Der Ordner braucht einen Namen
+Folder name can't be longer than 100 characters.	Der Ordnername darf höchstens 100 Zeichen lang sein.
+HTML isn't supported in playlist description.	In der Playlist-Beschreibung geht kein HTML.
+Playlist name is required.	Die Playlist braucht einen Namen.
+Playlist name can't be longer than 100 characters.	Der Playlist-Name darf höchstens 100 Zeichen lang sein.
+Description can't be longer than 300 characters.	Die Beschreibung darf höchstens 300 Zeichen lang sein.
+Line breaks aren't supported in the description.	In der Beschreibung gehen keine Zeilenumbrüche.
+Image too large. Please select an image below 10MB.	Das Bild ist zu groß. Bitte wähle eins unter 10 MB.
+Image too small. Images must be at least 300x300.	Das Bild ist zu klein. Es muss mindestens 300 x 300 Pixel haben.
+Image too big. Size must be less than 10000 by 10000 pixels.	Das Bild ist zu groß. Es muss kleiner als 10.000 x 10.000 Pixel sein.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Diese Datei wird nicht unterstützt. Bitte wähle eine JPG- oder PNG-Datei.
+Failed to upload image. Please try again.	Das Bild konnte nicht hochgeladen werden. Bitte versuche es noch mal.
+Press save to keep changes you've made.	Klicke auf „Speichern“, um deine Änderungen zu behalten.
+No internet connection found. Changes to description and image will not be saved.	Keine Internetverbindung gefunden. Änderungen an Beschreibung und Bild werden nicht gespeichert.
+Add a name	Name hinzufügen
+Add an optional description	Beschreibung hinzufügen (optional)
+Description	Beschreibung
+Choose photo	Foto auswählen
+Change photo	Foto ändern
+Remove photo	Foto entfernen
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Wenn du fortfährst, gibst du Spotify Zugriff auf das Bild, das du hochlädst. Bitte lade nur Bilder hoch, an denen du die Rechte hast.
+Profile details	Profildetails
+Add a display name	Anzeigenamen hinzufügen
+Display name is required.	Du brauchst einen Anzeigenamen.
+Failed to save profile changes. Please try again.	Deine Profiländerungen konnten nicht gespeichert werden. Bitte versuche es noch mal.
+Discard changes?	Änderungen verwerfen?
+Discard	Verwerfen
+Keep editing	Weiter bearbeiten
+Keyboard Shortcuts	Tastenkürzel
+Sources	Quellen
+Report error	Fehler melden
+# Mixing
+Mix	Mix
+Turn on mixing	Mix einschalten
+Turn off mixing	Mix ausschalten
+Turn on Mix	Mix einschalten
+Duplicate Mix	Mix duplizieren
+Shuffle anyway	Trotzdem Shuffle
+Turn off shuffle	Shuffle ausschalten
+Mixing this playlist will change the track order and turn off video	Wenn du diese Playlist mixt, ändert sich die Reihenfolge der Titel und Videos werden ausgeschaltet
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Solange Mix an ist, hat diese Playlist eine eigene Reihenfolge und spielt keine Videos ab
+Mixing this playlist will turn off video	Wenn du diese Playlist mixt, werden Videos ausgeschaltet
+This playlist won’t play videos while Mix is on	Solange Mix an ist, spielt diese Playlist keine Videos ab
+Mixing will change your current sort order	Mixen ändert deine aktuelle Sortierung
+If you continue and mix this playlist, your sort order will be changed to custom order.	Wenn du fortfährst und diese Playlist mixt, wechselt die Sortierung zu „Eigene Reihenfolge“.
+Disconnect from {0} if you would like to edit this transition.	Trenne die Verbindung zu {0}, wenn du diesen Übergang bearbeiten möchtest.
+You can't edit the transitions in this playlist	Du kannst die Übergänge in dieser Playlist nicht bearbeiten
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Dupliziere diesen Mix oder tippe bei deinen eigenen Playlists auf „Mix“, um selbst Übergänge auszuprobieren
+Editing transitions is coming to desktop soon	Übergänge kannst du bald auch am Desktop bearbeiten
+To make changes, you can use the Spotify mobile app.	Änderungen kannst du in der mobilen Spotify-App machen.
+Only the playlist creator can edit transitions	Nur wer die Playlist erstellt hat, kann Übergänge bearbeiten
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Tippe in der mobilen App bei deiner eigenen Playlist auf „Mix“, um selbst Übergänge auszuprobieren.
+Mixed playlists sound better in order	Gemixte Playlists klingen der Reihe nach besser
+Some transitions may not play while in Shuffle.	Bei Shuffle fallen manche Übergänge vielleicht weg.
+If you turn Mix off now, you'll lose your changes.	Wenn du Mix jetzt ausschaltest, gehen deine Änderungen verloren.
+If you go back now, you'll lose your changes.	Wenn du jetzt zurückgehst, gehen deine Änderungen verloren.
+Select a transition to edit.	Wähle einen Übergang zum Bearbeiten aus.
+Edit transition	Übergang bearbeiten
+Play transition	Übergang abspielen
+No transition	Kein Übergang
+Wave	Welle
+Melt	Schmelzen
+Fade	Fade
+Rise	Anstieg
+Slam	Harter Cut
+Dissolve	Auflösen
+Surge	Woge
+Afterglow	Nachglühen
+Bass Swap Filter Out	Bass-Swap, Filter Out
+Bass Swap Echo	Bass-Swap mit Echo
+Bass And Mid Swap	Bass- und Mitten-Swap
+Filter Fade Out	Filter-Fade-out
+Filter Fade In	Filter-Fade-in
+Filter Fade In Out	Filter-Fade-in und -out
+Reverb Cut	Reverb und Cut
+Riser Cut	Riser und Cut
+Reverb Riser Cut	Reverb, Riser und Cut
+Echo Cut	Echo und Cut
+Bass Swap At End	Bass-Swap am Ende
+Bass Swap Low Pass Filter Out	Bass-Swap, Tiefpass Out
+Low Pass Filter Fade In Out	Tiefpass-Fade-in und -out
+Previous transition	Vorheriger Übergang
+Next transition	Nächster Übergang
+Outgoing	Ausgehend
+Incoming	Eingehend
+Outgoing track position	Position im ausgehenden Titel
+Incoming track position	Position im eingehenden Titel
+Beatmatching	Beatmatching
+Beatmatch unavailable	Beatmatching nicht verfügbar
+Length	Länge
+{0} bar	{0} Takt
+{0} bars	{0} Takte
+Ingredients	Zutaten
+EQ	EQ
+Effects	Effekte
+Looping	Loops
+Customise	Anpassen
+Vol out	Vol. Out
+Vol in	Vol. In
+Filter out	Filter Out
+Filter in	Filter In
+EQ out	EQ Out
+EQ in	EQ In
+Center cut	Cut in der Mitte
+Slow in fast out	Langsam rein, schnell raus
+Fast in slow out	Schnell rein, langsam raus
+Fade in fade out	Fade-in, Fade-out
+Smooth crossfade	Weicher Crossfade
+Overlap	Überlappung
+Switcheroo	Wechsel
+Fade in cut out	Fade-in, Cut Out
+Cut in fade out	Cut In, Fade-out
+Fade in fast out	Fade-in, schnell raus
+3-band fade	3-Band-Fade
+Bass fade in	Bass-Fade-in
+Bass crossfade	Bass-Crossfade
+Center bass swap	Bass-Swap in der Mitte
+Bass and mid swap	Bass- und Mitten-Swap
+Mid swap	Mitten-Swap
+Hi swap	Höhen-Swap
+End bass swap	Bass-Swap am Ende
+Start bass swap	Bass-Swap am Anfang
+Quick bass cut	Kurzer Bass-Cut
+Long bass cut	Langer Bass-Cut
+Start fade out	Fade-out am Anfang
+Bass fade out	Bass-Fade-out
+Echo	Echo
+Reverb	Reverb
+Riser	Riser
+Reverb Riser	Reverb und Riser
+High pass filter in	Hochpass In
+High pass filter out	Hochpass Out
+High pass filter in high pass filter out	Hochpass In, Hochpass Out
+Echo At End	Echo am Ende
+Low pass filter in	Tiefpass In
+Low pass filter out	Tiefpass Out
+Low pass filter in low pass filter out	Tiefpass In, Tiefpass Out
+High pass filter in low pass filter out	Hochpass In, Tiefpass Out
+Low pass filter in high pass filter out	Tiefpass In, Hochpass Out
+High-pass filter half out	Hochpass, halb raus
+Noise out end	Rauschen am Ende
+Reverb out center	Reverb Out in der Mitte
+Reverb cut end	Reverb und Cut am Ende
+Reverb out end	Reverb Out am Ende
+Echo ½ cut end	Echo ½ und Cut am Ende
+Echo ½ out end	Echo ½ Out am Ende
+Echo ¾ cut end	Echo ¾ und Cut am Ende
+Echo ¾ out end	Echo ¾ Out am Ende
+Delay ½ cut end	Delay ½ und Cut am Ende
+Delay ¾ cut end	Delay ¾ und Cut am Ende
+Echo 1 cut end	Echo 1 und Cut am Ende
+Echo 1 out end	Echo 1 Out am Ende
+1 beat loop	1-Beat-Loop
+2 beat loop	2-Beat-Loop
+4 beat loop	4-Beat-Loop
+8 beat loop	8-Beat-Loop
+16 beat loop	16-Beat-Loop
+Loop halving	Halbierender Loop
+Sine	Sinus
+Triangle	Dreieck
+Ramp up	Ansteigend
+Ramp down	Abfallend
+Square	Rechteck
+BPM	BPM
+Waveform	Wellenform
+Key	Tonart
+Camelot key	Camelot-Tonart
+Standard key notation	Übliche Tonartnamen
+# Pages
+Popular	Beliebt
+Popular releases	Beliebte Veröffentlichungen
+Singles and EPs	Singles und EPs
+Compilations	Compilations
+Discography	Diskografie
+See discography	Diskografie ansehen
+Latest Release	Neueste Veröffentlichung
+Latest releases	Neueste Veröffentlichungen
+Latest episodes	Neueste Folgen
+Filter in latest episodes	Neueste Folgen filtern
+Artist pick	Künstlertipp
+Artist Playlists	Künstler-Playlists
+Artist badges	Künstlerabzeichen
+Artist details	Künstlerdetails
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Diese*r Künstler*in hat genug aktive Fans für eine Prüfung und erfüllt die Kriterien von Spotify für echte Profile. {0}
+Monthly Listeners	Monatliche Hörer*innen
+Verified Artist	Verifiziert
+Verified by Spotify	Von Spotify verifiziert
+On Tour	Auf Tour
+Merch	Merch
+Posted By {0}	Gepostet von {0}
+You Liked	Das gefällt dir
+Liked Songs by {0}	Lieblingssongs von {0}
+Liked releases	Gespeicherte Veröffentlichungen
+Liked releases by {0}	Gespeicherte Veröffentlichungen von {0}
+Fans also like	Fans hören auch
+Featuring {0}	Mit {0}
+Appears on	Erscheint auf
+Discovered on	Entdeckt auf
+Watch more from {0}	Mehr Videos von {0}
+More by {0}	Mehr von {0}
+Upcoming Album	Kommendes Album
+Upcoming Single	Kommende Single
+Upcoming EP	Kommende EP
+Release countdown	Countdown zur Veröffentlichung
+Releases on {0}	Erscheint am {0}
+Go to audiobook	Zum Hörbuch
+Pre-save	Vormerken
+Pre-saved	Vorgemerkt
+Tracklist preview	Vorschau der Titelliste
+Listen now	Jetzt hören
+View all upcoming concerts ({0})	Alle kommenden Konzerte ansehen ({0})
+Concerts near {0}	Konzerte in der Nähe von {0}
+Other concerts	Weitere Konzerte
+Change location	Ort ändern
+Share concert list	Konzertliste teilen
+No upcoming events.	Keine kommenden Events.
+No upcoming events near this location.	Keine kommenden Events in der Nähe dieses Orts.
+Browse all events	Alle Events durchstöbern
+Find more concerts near you	Weitere Konzerte in deiner Nähe finden
+Find nearby concerts	Konzerte in der Nähe finden
+View event	Event ansehen
+We couldn't find the concert you're looking for.	Das gesuchte Konzert haben wir nicht gefunden.
+Narrated By {0}	Gelesen von {0}
+About	Info
+Save episodes to this playlist by tapping the plus icon.	Tippe auf das Plus, um Folgen in dieser Playlist zu speichern.
+Find podcasts	Podcasts finden
+Listen to local files	Lokale Dateien hören
+Add a source or turn off local files in Settings.	Füge in den Einstellungen eine Quelle hinzu oder schalte lokale Dateien aus.
+Episode Description	Beschreibung der Folge
+Transcript	Transkript
+Transcript provided by the creator.	Das Transkript stammt von den Podcaster*innen.
+This transcript was generated automatically. Its accuracy may vary.	Dieses Transkript wurde automatisch erstellt. Es kann Fehler enthalten.
+See all episodes	Alle Folgen ansehen
+You're all caught up	Du bist auf dem neuesten Stand
+There are no more new releases from artists you follow.	Von Künstler*innen, denen du folgst, gibt es sonst nichts Neues.
+There are no more new releases from creators you follow.	Von Creators, denen du folgst, gibt es sonst nichts Neues.
+New episode	Neue Folge
+Songs you like will appear here	Hier erscheinen deine Lieblingssongs
+Save songs by tapping the heart icon.	Tippe auf das Herz, um Songs zu speichern.
+Find songs	Songs finden
+Couldn't load the lyrics for this song. Try again later.	Der Text zu diesem Song konnte nicht geladen werden. Versuche es später noch mal.
+Looks like we don't have the lyrics for this song.	Für diesen Song haben wir wohl keinen Text.
+These lyrics aren't synced to the song yet.	Dieser Text läuft noch nicht synchron zum Song.
+Lyrics provided by {0}	Songtext bereitgestellt von {0}
+Sync	Sync
+Explore {0}	{0} entdecken
+Your Updates	Deine Updates
+Public Playlist	Öffentliche Playlist
+Private Playlist	Private Playlist
+Public Playlists	Öffentliche Playlists
+It's pretty quiet here	Ganz schön ruhig hier
+Name & details	Name und Details
+Find more	Mehr finden
+Let's find something for your playlist	Finden wir etwas für deine Playlist
+Search for songs or episodes	Songs oder Folgen suchen
+Recommended	Empfohlen
+Based on your listening	Basiert auf dem, was du hörst
+Based on what's in this playlist	Passend zum Inhalt dieser Playlist
+Followers	Follower
+(Follows you)	(Folgt dir)
+No recent activity.	Keine Aktivität in letzter Zeit.
+Only visible to you	Nur für dich sichtbar
+Top artists this month	Top-Künstler*innen diesen Monat
+Top tracks this month	Top-Titel diesen Monat
+Newest to Oldest	Neueste zuerst
+Oldest to Newest	Älteste zuerst
+All Episodes	Alle Folgen
+In Progress	Angefangen
+In progress	Angefangen
+Unplayed	Nicht gehört
+Played	Gehört
+No ratings	Keine Bewertungen
+Sample	Hörprobe
+Trailer	Trailer
+You haven't followed any podcasts yet.	Du folgst noch keinen Podcasts.
+Follow your favorites to stay up to date.	Folge deinen Favoriten, um nichts zu verpassen.
+No episodes available	Keine Folgen verfügbar
+Try adjusting your filters or follow more podcasts.	Ändere deine Filter oder folge mehr Podcasts.
+Browse podcasts	Podcasts durchstöbern
+Collapse {0}	{0} einklappen
+Expand {0}	{0} ausklappen
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Suchst du das Neueste von Creators, denen du folgst? Schau auf der Startseite unter Musik oder Podcasts nach
+The latest releases from artists, podcasts, and shows you follow.	Das Neueste von Künstler*innen, Podcasts und Shows, denen du folgst.
+We don't have any updates for you yet	Noch gibt es keine Updates für dich
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Sobald es etwas Neues gibt, steht es hier. Folge Künstler*innen und Podcasts, die du magst, dann erfährst du auch von ihnen.
+Nothing new in music	Nichts Neues bei Musik
+Follow your favorite artists and we'll keep you updated on them.	Folge Künstler*innen, die du magst, dann halten wir dich auf dem Laufenden.
+Nothing new in podcasts	Nichts Neues bei Podcasts
+Follow your favorite podcasts and we'll keep you updated on them.	Folge Podcasts, die du magst, dann halten wir dich auf dem Laufenden.
+Let friends and followers on Spotify see what you're listening to.	Zeige Freunden und Followern auf Spotify, was du gerade hörst.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Schalte in den Einstellungen „Höraktivität“ ein. Du kannst sie jederzeit wieder ausschalten.
+Watch this space for news on your followers, playlists, events and more.	Hier erfährst du Neues zu deinen Followern, Playlists, Events und mehr.
+# Signing in
+Log in to gravify	Bei gravify anmelden
+Use your Spotify account to continue.	Mach mit deinem Spotify-Konto weiter.
+Continue to Spotify	Weiter zu Spotify
+Check your code	Prüfe deinen Code
+Opening your browser…	Dein Browser wird geöffnet…
+Open browser again	Browser noch mal öffnen
+Make sure this code matches the one in your browser before you approve.	Prüfe vor dem Bestätigen, ob dieser Code mit dem in deinem Browser übereinstimmt.
+This code expired. Try again to get a new one.	Dieser Code ist abgelaufen. Versuche es noch mal, dann bekommst du einen neuen.
+You declined the login in your browser.	Du hast die Anmeldung im Browser abgelehnt.
+We couldn’t log you in. Please try again.	Wir konnten dich nicht anmelden. Bitte versuche es noch mal.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Der Schlüsselbund ist nicht verfügbar. Darum konnte gravify deine Sitzung nicht sicher speichern. Entsperre deinen Schlüsselbund und versuche es noch mal.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Es ist kein Schlüsselbund (Secret Service) verfügbar. Darum konnte gravify deine Sitzung nicht sicher speichern. Starte oder entsperre einen Schlüsselbunddienst und versuche es noch mal.
+# Extensions
+Extensions	Erweiterungen
+New extension	Neue Erweiterung
+No extensions installed	Keine Erweiterungen installiert
+Install an extension from a folder or create your own.	Installiere eine Erweiterung aus einem Ordner oder erstelle deine eigene.
+Open folder	Ordner öffnen
+Read your playback and queue	Wiedergabe und Warteschlange lesen
+Control playback, volume and queue	Wiedergabe, Lautstärke und Warteschlange steuern
+Add menu items and read items you select	Menüeinträge hinzufügen und lesen, was du auswählst
+Show notifications	Benachrichtigungen anzeigen
+Add commands, buttons and shortcuts	Befehle, Buttons und Tastenkürzel hinzufügen
+Display pages and receive your input	Seiten anzeigen und deine Eingaben empfangen
+Change interface colors	Farben der Oberfläche ändern
+Store data on this computer	Daten auf diesem Computer speichern
+No permissions requested.	Keine Berechtigungen angefragt.
+Only allow extensions you trust.	Erlaube nur Erweiterungen, denen du vertraust.
+Allow this extension?	Diese Erweiterung erlauben?
+Folder, manifest.json or main script	Ordner, manifest.json oder Hauptskript
+Paste a local path	Lokalen Pfad einfügen
+gravify runs the files in this folder and reloads changes.	gravify führt die Dateien in diesem Ordner aus und lädt Änderungen neu.
+Install an extension	Erweiterung installieren
+Remove extension?	Erweiterung entfernen?
+This stops the extension and keeps its source files.	Die Erweiterung wird beendet, ihre Quelldateien bleiben erhalten.
+This extension is disabled or unavailable.	Diese Erweiterung ist ausgeschaltet oder nicht verfügbar.
+The extension service stopped.	Der Erweiterungsdienst wurde beendet.
+Granted permissions · {0}	Erteilte Berechtigungen · {0}
+Send and receive data over HTTPS with {0}	Daten über HTTPS mit {0} austauschen
+The extension folder, manifest or script is invalid.	Ordner, Manifest oder Skript der Erweiterung ist ungültig.
+Couldn't save the extension settings.	Die Einstellungen der Erweiterung konnten nicht gespeichert werden.
+Some playback commands were ignored because the extension sent too many.	Die Erweiterung hat zu viele Wiedergabebefehle geschickt. Einige wurden ignoriert.
+Remove an extension before installing another.	Entferne erst eine Erweiterung, bevor du eine neue installierst.
+An extension with this ID is already installed.	Eine Erweiterung mit dieser ID ist schon installiert.
+Couldn't watch the extension folder.	Der Ordner der Erweiterung konnte nicht überwacht werden.
+Couldn't open the folder.	Der Ordner konnte nicht geöffnet werden.
+The extension isn't responding.	Die Erweiterung reagiert nicht.
+Stopped because the extension took too long.	Beendet, weil die Erweiterung zu lange gebraucht hat.
+Stopped because the extension sent too many messages.	Beendet, weil die Erweiterung zu viele Nachrichten geschickt hat.
+Stopped because the extension used too much memory.	Beendet, weil die Erweiterung zu viel Speicher gebraucht hat.
+New permissions required.	Neue Berechtigungen nötig.
+Stopped because the script couldn't load.	Beendet, weil das Skript nicht geladen werden konnte.
+Stopped because the extension crashed.	Beendet, weil die Erweiterung abgestürzt ist.
+An extension action failed.	Eine Aktion der Erweiterung ist fehlgeschlagen.
+Couldn't reach the extension service. Try again.	Der Erweiterungsdienst ist nicht erreichbar. Versuche es noch mal.
+# About, updates, native windows
+About gravify	Über gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Für ein Modul enthält die Lizenz eine Ausnahme, siehe Drittanbieterlizenzen.
+Version {0}	Version {0}
+Copy version	Version kopieren
+Press {0} {1} or {2} to toggle this modal.	Mit {0} {1} oder {2} öffnest und schließt du dieses Fenster.
+gravify is not affiliated with or endorsed by Spotify.	gravify gehört nicht zu Spotify und wird nicht von Spotify unterstützt.
+An update is ready.	Ein Update ist bereit.
+A newer version is available.	Es gibt eine neuere Version.
+Restart to install update	Zum Aktualisieren neu starten
+Update gravify now	gravify jetzt aktualisieren
+Third-party licenses	Drittanbieterlizenzen
+Support on Patreon	Auf Patreon unterstützen
+This file can't be used as an icon. Choose a PNG or ICO file.	Diese Datei kann kein Symbol sein. Wähle eine PNG- oder ICO-Datei.
+Choose a folder	Ordner auswählen
+Choose an icon	Symbol auswählen
+Choose a picture	Bild auswählen
+Icons and PNG files	Symbole und PNG-Dateien
+Image files	Bilddateien
+All files	Alle Dateien
+Hardware Acceleration	Hardwarebeschleunigung
+&Minimize to Tray	In den &Infobereich minimieren
+&Show gravify	gravify an&zeigen
+&Open Miniplayer	&Miniplayer öffnen
+Disable &Hardware Acceleration and Restart	&Hardwarebeschleunigung ausschalten und neu starten
+Enable &Hardware Acceleration and Restart	&Hardwarebeschleunigung einschalten und neu starten
+&Reload	&Neu laden
+Reset &App Data and Restart	&App-Daten zurücksetzen und neu starten
+&Troubleshooting	&Fehlerbehebung
+E&xit	&Beenden
+# The menu of the window
+File	Datei
+View	Ansicht
+Playback	Wiedergabe
+Help	Hilfe
+New Playlist	Neue Playlist
+New Playlist Folder	Neuer Playlist-Ordner
+Private Session	Private Session
+Private session	Private Session
+Offline Mode	Offline-Modus
+Log Out	Abmelden
+Log out	Abmelden
+Exit	Beenden
+Cut	Ausschneiden
+Paste	Einfügen
+Select All	Alles auswählen
+Select all	Alles auswählen
+Preferences...	Einstellungen...
+Preferences	Einstellungen
+Zoom In	Vergrößern
+Zoom Out	Verkleinern
+Reset Zoom	Zoom zurücksetzen
+Seek Forward	Vorspulen
+Seek Backward	Zurückspulen
+Volume Up	Lauter
+Volume Down	Leiser
+Shuffle	Shuffle
+Repeat	Wiederholen
+Spotify Help	Spotify-Hilfe
+Spotify Community	Spotify-Community
+Your Account	Dein Konto
+Third-party Software	Software von Drittanbietern
+Troubleshooting	Fehlerbehebung
+Report Issue...	Problem melden...
+Disable Hardware Acceleration and Restart	Hardwarebeschleunigung ausschalten und neu starten
+Enable Hardware Acceleration and Restart	Hardwarebeschleunigung einschalten und neu starten
+Reset App Data and Restart	App-Daten zurücksetzen und neu starten
+Account	Konto
+Support	Support
+# Keyboard shortcuts
+Basic	Allgemein
+Navigation	Navigation
+Layout	Layout
+Create new playlist	Neue Playlist erstellen
+Create new folder	Neuen Ordner erstellen
+Open context menu	Kontextmenü öffnen
+Open Quick Search	Schnellsuche öffnen
+Play / Pause	Play / Pause
+Like	Gefällt mir
+Skip to next	Weiter zum nächsten Titel
+Skip to previous	Zurück zum vorherigen Titel
+Seek backward	Zurückspulen
+Seek forward	Vorspulen
+Raise volume	Lauter
+Lower volume	Leiser
+Decrease playback speed	Langsamer abspielen
+Increase playback speed	Schneller abspielen
+Back in history	Im Verlauf zurück
+Forward in history	Im Verlauf vorwärts
+Liked songs	Lieblingssongs
+Made for you	Speziell für dich
+New releases	Neuerscheinungen
+Charts	Charts
+Your playlists	Deine Playlists
+Your podcasts	Deine Podcasts
+Your artists	Deine Künstler*innen
+Your albums	Deine Alben
+Your audiobooks	Deine Hörbücher
+Your authors	Deine Autor*innen
+Events	Events
+Toggle left sidebar	Linke Seitenleiste ein/aus
+Decrease left sidebar width	Linke Seitenleiste schmaler machen
+Increase left sidebar width	Linke Seitenleiste breiter machen
+Toggle right sidebar	Rechte Seitenleiste ein/aus
+Decrease right sidebar width	Rechte Seitenleiste schmaler machen
+Increase right sidebar width	Rechte Seitenleiste breiter machen
+Toggle subtitles	Untertitel ein/aus
+# Settings: sections and rows in the order of the page
+Search settings	Einstellungen durchsuchen
+Restart App	App neu starten
+Login methods	Anmeldemethoden
+Manage how you log in to Spotify.	Lege fest, wie du dich bei Spotify anmeldest.
+Display preferences	Anzeige
+App language	App-Sprache
+Zoom level	Zoomstufe
+Adjust the size of text and elements.	Größe von Text und Elementen anpassen.
+You can also zoom in or out by pressing {0} or {1}.	Zoomen kannst du auch mit {0} oder {1}.
+Reduce motion	Bewegung reduzieren
+Pages, menus and covers change without moving, and clips do not play.	Seiten, Menüs und Cover wechseln ohne Bewegung und Clips laufen nicht.
+Compact library	Kompakte Bibliothek
+Use a compact library layout.	Bibliothek in einem kompakten Layout anzeigen.
+Show the now playing view when you click play.	Beim Klick auf „Play“ die Ansicht „Aktuelle Wiedergabe“ öffnen.
+Notification on song change	Benachrichtigung bei neuem Song
+Show a desktop notification when the track changes.	Bei jedem neuen Titel eine Desktop-Benachrichtigung anzeigen.
+Enable notifications in your system settings to receive desktop notifications when track changes	Schalte Benachrichtigungen in den Systemeinstellungen ein, um bei jedem neuen Titel eine zu bekommen
+Notifications settings	Benachrichtigungseinstellungen
+Media overlay	Medien-Overlay
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Beim Drücken der Medientasten auf dem Desktop anzeigen, was läuft.
+See what your friends are playing	Sieh, was deine Freunde hören
+Enable keyboard shortcuts in context menus	Tastenkürzel in Kontextmenüs anzeigen
+Audio output	Audioausgabe
+Device	Gerät
+System default	Systemstandard
+Enable exclusive mode	Exklusiven Modus einschalten
+Give gravify exclusive access to your audio device for bit-perfect playback.	Nur gravify nutzt dann dein Audiogerät, für bitgenaue Wiedergabe.
+While on, some content may not play and other apps won’t be able to play audio.	Solange das an ist, laufen manche Inhalte vielleicht nicht und andere Apps haben keinen Ton.
+Set gravify to maximum volume	gravify auf maximale Lautstärke stellen
+Keeps the gravify volume at maximum to control the volume on an external device.	Lässt gravify immer auf voller Lautstärke, damit du an einem externen Gerät regeln kannst.
+Streaming quality	Streamingqualität
+Quality changes on next track	Die Qualität ändert sich beim nächsten Titel
+Automatic	Automatisch
+Low	Niedrig
+High	Hoch
+Very high	Sehr hoch
+Auto-adjust quality	Qualität automatisch anpassen
+Recommended setting: On	Empfohlen: An
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Bei langsamem Internet passen wir die Audioqualität an. Ohne diese Einstellung kann die Wiedergabe stocken.
+Volume controls	Lautstärkeregelung
+Volume normalisation	Lautstärke normalisieren
+Set the same volume level across everything you play.	Alles, was du hörst, gleich laut abspielen.
+Volume level	Lautstärkepegel
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Wähle einen Pegel, der zu deiner Umgebung passt. „Laut“ kann die Audioqualität verringern.
+Quiet	Leise
+Loud	Laut
+Equalizer	Equalizer
+Presets	Presets
+Save preset	Preset speichern
+Delete preset	Preset löschen
+Enter preset name	Name des Presets eingeben
+A preset with this name already exists	Ein Preset mit diesem Namen gibt es schon
+Flat	Neutral
+Acoustic	Akustik
+Bass booster	Mehr Bass
+Bass reducer	Weniger Bass
+Classical	Klassik
+Dance	Dance
+Deep	Deep
+Electronic	Elektronisch
+HipHop	HipHop
+Jazz	Jazz
+Latin	Latin
+Loudness	Loudness
+Lounge	Lounge
+Piano	Klavier
+Pop	Pop
+RnB	RnB
+Rock	Rock
+Small speakers	Kleine Lautsprecher
+Spoken word	Gesprochenes
+Treble booster	Mehr Höhen
+Treble reducer	Weniger Höhen
+Vocal booster	Mehr Stimme
+Library preferences	Bibliothek
+Local audio files	Lokale Audiodateien
+Show local audio files in library.	Lokale Audiodateien in der Bibliothek anzeigen.
+Show songs from	Songs anzeigen aus
+Add a source	Quelle hinzufügen
+Import	Importieren
+Import library	Bibliothek importieren
+Import music from other apps	Musik aus anderen Apps importieren
+Content preferences	Inhalte
+Allow explicit content	Explizite Inhalte erlauben
+Explicit content (labeled with the {0} tag) is playable.	Explizite Inhalte (mit {0} markiert) können abgespielt werden.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Ist das aus, werden explizite Musik und Podcasts übersprungen und explizite Hörbücher (falls verfügbar) ausgeblendet.
+It may take some time for your experience to update.	Es kann etwas dauern, bis du die Änderung siehst.
+Video and Canvas	Video und Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Kurze Clips in Endlosschleife, während ein Titel läuft.
+Other videos	Andere Videos
+Clips that play on Home when you point at a card or watch the feed.	Clips auf der Startseite, wenn du auf eine Karte zeigst oder den Feed ansiehst.
+Profile visibility	Sichtbarkeit des Profils
+Recently played artists	Zuletzt gehörte Künstler*innen
+Let others see artists you’ve recently listened to on your profile.	Andere sehen in deinem Profil, welche Künstler*innen du zuletzt gehört hast.
+Followers and following	Follower und Gefolgte
+Let others see who follows you and who you follow on your profile.	Andere sehen in deinem Profil, wer dir folgt und wem du folgst.
+Default playlist visibility	Sichtbarkeit neuer Playlists
+New playlists you create will be visible on your profile by default.	Neue Playlists erscheinen automatisch in deinem Profil.
+This only applies to playlists you create after changing this setting.	Das gilt nur für Playlists, die du nach dieser Änderung erstellst.
+Let others see the playlists you’ve added to your profile.	Andere sehen die Playlists, die du zu deinem Profil hinzugefügt hast.
+Account privacy	Datenschutz im Konto
+ on the Account Privacy page on the web.	 auf der Seite „Datenschutz im Konto“ im Web.
+Listening visibility	Sichtbarkeit beim Hören
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Verbirgt deine Höraktivität vorübergehend überall und endet nach 6 Stunden.
+Listening activity	Höraktivität
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Andere auf Spotify sehen, welche Musik du hörst und wie gut euer Geschmack zusammenpasst, und können nach einem Jam fragen.
+Who can view your activity	Wer deine Aktivität sehen kann
+All followers	Alle Follower
+People you choose	Ausgewählte Personen
+People you choose ({0})	Ausgewählte Personen ({0})
+Anyone who follows you can see your activity	Alle, die dir folgen, können deine Aktivität sehen
+Use the mobile app to change who can see your activity and compare tastes	Wer deine Aktivität sehen und euren Geschmack vergleichen kann, änderst du in der mobilen App
+Connected apps	Verbundene Apps
+Manage third-party apps with access to your listening data.	Verwalte Apps von Drittanbietern, die auf deine Hördaten zugreifen.
+Listening controls	Wiedergabe
+Autoplay	Autoplay
+Similar content will play when what you're listening to ends.	Wenn zu Ende ist, was du hörst, läuft Ähnliches weiter.
+Mono audio	Mono-Audio
+Left and right speakers play the same audio.	Linker und rechter Lautsprecher spielen dasselbe.
+Pick your preferred Shuffle style.	Wähle, wie Shuffle für dich mischen soll.
+Fewer repeats	Weniger Wiederholungen
+Standard	Standard
+Include Smart Shuffle in play modes	Smart Shuffle bei den Wiedergabemodi anzeigen
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Ohne diese Einstellung verschwindet Smart Shuffle. Andere Modi wie „Der Reihe nach abspielen“ oder „Shuffle“ bleiben dir.
+Track transitions	Titelübergänge
+Gapless playback	Lückenlose Wiedergabe
+Removes any gaps or pauses that may occur in between tracks.	Entfernt Lücken und Pausen zwischen Titeln.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Nahtlose Übergänge zwischen Songs in bestimmten Playlists erlauben.
+Crossfade	Crossfade
+Adjust the length of fading and overlap in between tracks.	Stelle ein, wie lange sich Titel beim Übergang überlappen.
+Crossfade duration	Dauer des Crossfades
+Startup and window behaviour	Start und Fenster
+Open gravify automatically after you log into the computer	gravify nach dem Anmelden am Computer automatisch öffnen
+Minimized	Minimiert
+Close button should minimize the gravify window	Schließen-Button minimiert das Fenster von gravify
+Open spotify: links with gravify	spotify:-Links mit gravify öffnen
+Links on web pages and in other apps open here.	Links auf Websites und in anderen Apps öffnen sich hier.
+Compatibility	Kompatibilität
+Hardware acceleration	Hardwarebeschleunigung
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Nutzt den Grafikprozessor deines Computers für flüssigere Bilder. Schalte das aus, wenn es Probleme mit der Anzeige gibt.
+Changes will be applied after restarting the app	Änderungen gelten nach einem Neustart der App
+Storage	Speicher
+Cache:	Cache:
+Temporary files that gravify stores for a faster experience on slow networks.	Temporäre Dateien, die gravify speichert, damit in langsamen Netzwerken alles schneller geht.
+Cache location	Speicherort des Caches
+Cache size	Größe des Caches
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	So viel dürfen Songs belegen, Bilder bis zu 256 MB zusätzlich. Was am längsten nicht gebraucht wurde, fliegt zuerst raus.
+Proxy settings	Proxy-Einstellungen
+Proxy type	Proxy-Typ
+Host Port Username Password	Host Port Benutzername Passwort
+Host name	Hostname
+Port	Port
+Username	Benutzername
+Password	Passwort
+Auto-detect settings	Einstellungen automatisch erkennen
+No proxy	Kein Proxy
+App icon	App-Symbol
+gravify, Spotify or your own file	gravify, Spotify oder deine eigene Datei
+Your own file	Eigene Datei
+The Spotify logo is a trademark of Spotify AB.	Das Spotify-Logo ist eine Marke von Spotify AB.
+Choose a PNG or ICO file	Wähle eine PNG- oder ICO-Datei
+Check for updates automatically	Automatisch nach Updates suchen
+Support gravify	gravify unterstützen
+Turn off Private session to change how you share your listening activity.	Schalte die Private Session aus, um zu ändern, wie du deine Höraktivität teilst.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Schalte die Private Session aus und die Höraktivität ein, um auszuwählen, wer deine Aktivität sehen kann.
+Turn off Private session to choose who can view your activity.	Schalte die Private Session aus, um auszuwählen, wer deine Aktivität sehen kann.
+Turn off Private session to show recently played artists on your profile.	Schalte die Private Session aus, um zuletzt gehörte Künstler*innen in deinem Profil zu zeigen.
+Turn on Listening activity to choose who can view your activity.	Schalte die Höraktivität ein, um auszuwählen, wer deine Aktivität sehen kann.
+Your plan manager has turned off explicit content.	Die Person, die dein Abo verwaltet, hat explizite Inhalte ausgeschaltet.
+Your plan manager controls this setting.	Das legt die Person fest, die dein Abo verwaltet.
+Turn on Volume normalization to change your volume level.	Schalte „Lautstärke normalisieren“ ein, um den Lautstärkepegel zu ändern.
+Automatic streaming quality always adjusts.	Automatische Streamingqualität passt sich immer an.
+Turn on Crossfade to change the duration.	Schalte Crossfade ein, um die Dauer zu ändern.
+This setting is unavailable on the current device.	Auf dem aktuellen Gerät geht diese Einstellung nicht.
+Nothing to remove	Nichts zu entfernen
+# Translating lyrics
+Lyrics translation	Songtext-Übersetzung
+Translate lyrics	Songtext übersetzen
+Downloading	Wird heruntergeladen
+Translating…	Wird übersetzt…
+Translating to {0}	Übersetzung: {0}
+Do not translate	Nicht übersetzen
+Hire Me on SoundBetter	Auf SoundBetter buchen
+WhatsApp Channel	WhatsApp-Kanal
+Copy line	Zeile kopieren
+Copy verse	Strophe kopieren
+Instrumental	Instrumental
+API key	API-Schlüssel
+Lyrics are too long to translate.	Der Songtext ist zu lang zum Übersetzen.
+Couldn’t read or save the translation files.	Die Übersetzungsdateien konnten nicht gelesen oder gespeichert werden.
+Couldn’t reach the translation service.	Der Übersetzungsdienst ist nicht erreichbar.
+Translation cancelled.	Übersetzung abgebrochen.
+Check the language, service address and API key in Settings.	Prüfe Sprache, Dienstadresse und API-Schlüssel in den Einstellungen.
+Online translation is disabled in replay.	In der Aufzeichnung ist die Online-Übersetzung ausgeschaltet.
+Translation stopped unexpectedly.	Die Übersetzung wurde unerwartet beendet.
+Translation limit reached. Try again later.	Übersetzungslimit erreicht. Versuche es später noch mal.
+The translation service refused this request.	Der Übersetzungsdienst hat diese Anfrage abgelehnt.
+The downloaded translation model failed verification.	Das heruntergeladene Übersetzungsmodell hat die Prüfung nicht bestanden.
+No offline model for these languages. Choose another service in Settings.	Für diese Sprachen gibt es kein Offline-Modell. Wähle in den Einstellungen einen anderen Dienst.
+A line could not be translated.	Eine Zeile konnte nicht übersetzt werden.
+This line exceeds the MyMemory limit.	Diese Zeile ist zu lang für MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory ist nicht verfügbar oder das Übersetzungslimit ist erreicht.
+Translate to	Übersetzen in
+Downloaded models	Heruntergeladene Modelle
+No models downloaded	Keine Modelle heruntergeladen
+Couldn’t identify the song language.	Die Sprache des Songs wurde nicht erkannt.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Übersetzungen von Spotify kommen zuerst. Wähle Sprachcode und Dienst für Songs ohne Übersetzung.
+Language code, for example en, tr or ja	Sprachcode, zum Beispiel en, tr oder ja
+On this device · Mozilla	Auf diesem Gerät · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Modelle werden bei Bedarf heruntergeladen. Songtexte bleiben auf diesem Gerät. Manche Sprachen gehen den Umweg über Englisch.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory bekommt den Text jeder einzelnen Zeile und das Sprachenpaar. Übersetzungen können dort gespeichert und öffentlich weiterverwendet werden. Es gibt ein Tageslimit.
+DeepL receives the lyric lines, languages and your API key.	DeepL bekommt die Zeilen, die Sprachen und deinen API-Schlüssel.
+The server you choose receives the lyric lines, languages and any key you enter.	Der gewählte Server bekommt die Zeilen, die Sprachen und den Schlüssel, falls du einen eingibst.
+LibreTranslate server URL	Adresse des LibreTranslate-Servers
+Leave fields blank to keep the saved credentials. Switching services removes them.	Lass Felder leer, um die gespeicherten Zugangsdaten zu behalten. Beim Wechsel des Dienstes werden sie gelöscht.
+# Themes
+Themes	Themes
+Colors, shapes and backgrounds, with a picture of each	Farben, Formen und Hintergründe, jeweils mit Bild
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Bleib mit der Maus auf einem Theme, um das ganze Fenster darin zu sehen. Mit „Vorschau“ siehst du es auch auf anderen Seiten. Klicke, um es zu behalten. Die Punkte sind seine Farben.
+Preview of {0}	Vorschau von {0}
+Keep	Behalten
+End preview	Vorschau beenden
+Your themes	Deine Themes
+After well-known looks	Nach bekannten Vorbildern
+Make your own	Eigenes erstellen
+Export	Exportieren
+Delete it for good	Endgültig löschen
+Accent from the playing cover	Akzentfarbe aus dem aktuellen Cover
+This file can't be used. {0}	Diese Datei kann nicht verwendet werden. {0}
+There is no room for another theme of your own. Delete one first.	Für ein weiteres eigenes Theme ist kein Platz. Lösche erst eins.
+Saved as {0}. A picture of your own is not part of the file.	Als {0} gespeichert. Dein eigenes Bild ist nicht in der Datei.
+{0} color scheme taken over.	{0} Farbschema übernommen.
+{0} color schemes taken over.	{0} Farbschemas übernommen.
+Left out because colors are missing: {0}.	Nicht übernommen, weil Farben fehlen: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Was das Theme in seiner user.css macht, lässt sich nicht übernehmen: Schriften, Größen, verschobene oder versteckte Teile, Animationen und Bilder. Das meiste davon kannst du im Editor einstellen.
+The file is too large for a theme.	Die Datei ist zu groß für ein Theme.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Stylesheets gehen hier nicht. Wähle die color.ini, die dazugehört.
+No colors were found in this file.	In dieser Datei wurden keine Farben gefunden.
+Colors from a Spicetify theme.	Farben aus einem Spicetify-Theme.
+It was made for a newer version of gravify.	Es ist für eine neuere Version von gravify gemacht.
+It has no colors.	Es hat keine Farben.
+Edit theme	Theme bearbeiten
+My {0}	Mein {0}
+Every change is seen in the whole window at once. You can look at other pages and come back.	Jede Änderung siehst du sofort im ganzen Fenster. Du kannst dir andere Seiten ansehen und wiederkommen.
+Colors	Farben
+Accent	Akzent
+Background	Hintergrund
+Panels	Panels
+Text	Text
+Color code	Farbcode
+Hue	Farbton
+Strength	Sättigung
+Brightness	Helligkeit
+Text and signs that would be hard to see are adjusted by gravify.	Texte und Symbole, die schwer zu erkennen wären, passt gravify an.
+Six digits from 0 to f.	Sechs Zeichen von 0 bis f.
+Behind the panels	Hinter den Panels
+Picture	Bild
+Choose	Auswählen
+See-through panels	Durchsichtige Panels
+Blur	Unschärfe
+Cover color on pages	Coverfarbe auf Seiten
+Shape	Form
+Space between panels	Abstand der Panels
+Corners of panels	Ecken der Panels
+Corners of cards	Ecken der Karten
+Corners of covers	Ecken der Cover
+Player	Player
+Library	Bibliothek
+Rows	Zeilen
+Font	Schrift
+Play button	Play-Button
+Circle	Kreis
+Grave	Grave
+What plays	Wiedergabesymbol
+Bars	Balken
+Open page	Offene Seite
+Lighter	Heller
+With a line	Mit Linie
+Menu button	Menü-Button
+Dots	Punkte
+With the logo	Mit Logo
+Change smoothly	Fließend wechseln
+Line and light	Linie und Licht
+Progress line	Fortschrittslinie
+Even	Gleichmäßig
+As loud as the song	So laut wie der Song
+Handle	Griff
+Ball	Kugel
+Eye	Auge
+Color of the open page	Farbe der offenen Seite
+Shortcuts	Schnellzugriff
+Color of the cover	Farbe des Covers
+Plain	Schlicht
+Floating	Schwebend
+Outlined	Umrandet
+Full width	Volle Breite
+Rounded	Abgerundet
+Under the panels	Unter den Panels
+Panel	Panel
+No panel	Ohne Panel
+Open	Öffnen
+To the edge	Bis zum Rand
+Roomy	Luftig
+System	System
+Monospace	Monospace
+Serif	Serif
+Gradient	Verlauf
+Playing cover	Aktuelles Cover
+Light of the song	Licht des Songs
+Own picture	Eigenes Bild
+One raised sheet on a tinted window, after the Fluent design of Windows.	Eine erhöhte Fläche auf einem getönten Fenster, nach dem Fluent-Design von Windows.
+Soft pastels in four flavours, from dark to light.	Sanfte Pastelltöne in vier Varianten, von dunkel bis hell.
+Large round panels close together, for a long evening.	Große runde Panels dicht beieinander, für einen langen Abend.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Das dunkle Theme mit Lila, Pink und Cyan. Alucard ist seine helle Seite.
+The library on the colored window, the page as a sheet on it.	Die Bibliothek auf dem farbigen Fenster, die Seite als Blatt darauf.
+A warm fire in the dark: the glow comes from below the panels.	Ein warmes Feuer im Dunkeln: Das Leuchten kommt von unten.
+Retro, warm and easy on the eyes.	Retro, warm und angenehm für die Augen.
+The playing cover, blurred, behind clear panels.	Das aktuelle Cover, unscharf hinter klaren Panels.
+Arctic and quiet: blue greys with a frosty accent.	Arktisch und still: Blaugrau mit einem frostigen Akzent.
+The look of the official client.	Das Aussehen der offiziellen App.
+Ink on paper, with thin lines and a serif font.	Tinte auf Papier, mit dünnen Linien und Serifenschrift.
+All natural pine, faux fur and a bit of soho.	Kiefernholz, Kunstfell und ein bisschen Soho.
+Flat and quiet, one strong color on a deep ground.	Flach und still, eine kräftige Farbe auf tiefem Grund.
+A night sky behind clear panels.	Ein Nachthimmel hinter klaren Panels.
+A terminal: monospace, square, thin lines and no decoration.	Ein Terminal: Monospace, eckig, dünne Linien und kein Schmuck.
+The lights of Tokyo at night, and one scheme for the day.	Die Lichter von Tokio bei Nacht und ein Schema für den Tag.
+Large round fields in tinted greys, with roomy lists.	Große runde Flächen in getöntem Grau, mit luftigen Listen.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Regeln zum Überspringen, Tastenkürzel, Restzeit der Warteschlange und mehr
+Come with gravify	Bei gravify dabei
+Written by others or you	Von anderen oder dir
+Small programs in JavaScript. gravify asks before one may do anything.	Kleine Programme in JavaScript. gravify fragt nach, bevor eins etwas darf.
+Skip songs	Songs überspringen
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Überspringt Liveaufnahmen, Remixe, einzelne Songs oder ganze Künstler*innen, nach deinen Regeln.
+A button in the player that stops the music after some minutes or at the end of the song.	Ein Button im Player, der die Musik nach ein paar Minuten oder am Ende des Songs stoppt.
+Jump to playing song	Zum laufenden Song springen
+A button in the player that opens the list that is playing, at the song that is playing.	Ein Button im Player, der die laufende Liste genau beim laufenden Song öffnet.
+Go to the playing song	Zum laufenden Song
+Find an extension	Erweiterung suchen
+No extension that comes with gravify is about this.	Dazu gibt es keine Erweiterung, die bei gravify dabei ist.
+While music plays	Während Musik läuft
+Lists and songs	Listen und Songs
+Pages and keys	Seiten und Tasten
+Loop a part	Teil wiederholen
+A button in the player that plays a part of the song again and again, from one place to another.	Ein Button im Player, der einen Teil des Songs immer wieder abspielt, von einer Stelle bis zu einer anderen.
+A part can be repeated when a song plays on this device	Ein Teil lässt sich wiederholen, wenn ein Song auf diesem Gerät läuft
+Repeat a part: start here	Teil wiederholen: hier anfangen
+Repeat a part: end here	Teil wiederholen: hier aufhören
+Play the whole song again	Wieder den ganzen Song spielen
+Repeat from {0}	Ab {0} wiederholen
+Repeat up to {0}	Bis {0} wiederholen
+Marks in songs	Marken in Songs
+Named places on the progress line, kept for every song. A click on one goes there.	Stellen mit Namen auf der Fortschrittslinie, für jeden Song gespeichert. Ein Klick springt hin.
+Marks in this song	Marken in diesem Song
+Mark {0}	Marke bei {0} setzen
+Name, for example: solo	Name, zum Beispiel: Solo
+Save the queue	Warteschlange speichern
+A button at the top of the queue that makes a private playlist of it.	Ein Button über der Warteschlange, der daraus eine private Playlist macht.
+Save as playlist	Als Playlist speichern
+Queue of {0}	Warteschlange vom {0}
+Fair shuffle	Fairer Shuffle
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Ein Würfel neben dem Shuffle-Button, der die offene Liste zufällig abspielt. Jeder Song hat dieselbe Chance.
+Play {0} in a fair random order	{0} fair und zufällig abspielen
+Song details	Songdetails
+Release date, label, ISRC, tempo and key of a song, from its menu.	Veröffentlichungsdatum, Label, ISRC, Tempo und Tonart eines Songs, über sein Menü.
+Released	Veröffentlicht
+Label	Label
+Popularity	Beliebtheit
+{0} of 100	{0} von 100
+Tempo	Tempo
+Not known	Nicht bekannt
+More ways to sort	Mehr Sortierungen
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Sortiert eine Playlist und Lieblingssongs nach Wiedergaben, Tempo oder Tonart, im Menü bei den anderen Sortierungen.
+100 songs at most	höchstens 100 Songs
+Copy lyrics	Songtext kopieren
+All lyrics of the song that plays, from its menu or with a right click on a line.	Der ganze Text des laufenden Songs, über sein Menü oder mit einem Rechtsklick auf eine Zeile.
+Copy all lyrics	Ganzen Songtext kopieren
+Listening numbers	Hörstatistik
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Was du auf diesem PC hörst, nur hier gezählt: Stunden, Songs und Künstler*innen, auf einer eigenen Seite.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Songs auf diesem PC seit {0}. Das bleibt hier und wird nirgendwohin geschickt.
+Songs on this PC. This stays here and is sent nowhere.	Songs auf diesem PC. Das bleibt hier und wird nirgendwohin geschickt.
+Nothing is counted while this is off.	Solange das aus ist, wird nichts gezählt.
+A song counts after 30 seconds.	Ein Song zählt nach 30 Sekunden.
+Turn on	Einschalten
+Last 7 days	Letzte 7 Tage
+Altogether	Insgesamt
+{0} play	{0} Wiedergabe
+{0} plays	{0} Wiedergaben
+The last {0} day	Seit {0} Tag
+The last {0} days	Die letzten {0} Tage
+Forget these numbers	Diese Zahlen vergessen
+Yes, forget all of it	Ja, alles vergessen
+Your own keys	Eigene Tasten
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Tasten deiner Wahl für Play, Überspringen, Lautstärke, „Gefällt mir“ und mehr. Sie funktionieren, solange gravify im Vordergrund ist.
+Click on one and press the key for it. Backspace takes it away.	Klicke auf eine Aktion und drücke die Taste dafür. Mit der Rücktaste entfernst du sie wieder.
+{0} does something else already.	{0} hat schon eine andere Funktion.
+Press a key	Taste drücken
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Musik von Spotify läuft auf diesem PC nur mit Premium. Du kannst stattdessen ein anderes deiner Geräte auswählen.
+Music from Spotify plays on this PC only with Premium.	Musik von Spotify läuft auf diesem PC nur mit Premium.
+Show devices	Geräte anzeigen
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Musik von Spotify läuft auf diesem PC nur mit Premium. Dateien auf diesem PC laufen auch ohne. Wähle unten ein Gerät, dann steuert gravify es, soweit Spotify das erlaubt.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify spielt das auf {0} ab. Danach geht die Musik weiter.
+It comes from Spotify. The music goes on afterwards.	Das kommt von Spotify. Danach geht die Musik weiter.
+Queue time	Warteschlangendauer
+Shows at the top of the queue for how long the songs in it still play.	Zeigt über der Warteschlange, wie lange ihre Songs noch laufen.
+{0} of music in the queue	{0} Musik in der Warteschlange
+Volume percentage	Lautstärke in Prozent
+The volume as a number beside its slider.	Die Lautstärke als Zahl neben dem Regler.
+Full release date	Ganzes Veröffentlichungsdatum
+The day an album came out instead of only the year.	Der Tag, an dem ein Album erschienen ist, statt nur das Jahr.
+Copy song info	Songinfos kopieren
+Copies title and artists from the menu of a song, also of many songs at once.	Kopiert Titel und Künstler*innen über das Menü eines Songs, auch von vielen Songs auf einmal.
+Copy title and artist	Titel und Künstler*in kopieren
+Remove duplicates	Doppelte entfernen
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Findet Songs, die in einer Playlist oder in Lieblingssongs mehrmals vorkommen, über das Menü der Liste.
+Looking for duplicates	Suche nach doppelten Songs
+The whole list is read for this.	Dafür wird die ganze Liste gelesen.
+No duplicates	Nichts doppelt
+Every song is in this list once.	Jeder Song ist nur einmal in dieser Liste.
+{0} more	{0} weitere
+Remove {0} duplicate?	{0} doppelten Song entfernen?
+Remove {0} duplicates?	{0} doppelte Songs entfernen?
+One of each stays in the list: {0}.	Jeweils einer bleibt in der Liste: {0}.
+Hide podcasts on Home	Podcasts auf der Startseite ausblenden
+Only music on Home: no shows, episodes or audiobooks.	Nur Musik auf der Startseite: keine Shows, Folgen oder Hörbücher.
+Vim keys	Vim-Tasten
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J und K scrollen, D und U um eine halbe Seite, G und Umschalt+G an den Anfang und ans Ende, H und L gehen zurück und vor.
+Live recordings	Liveaufnahmen
+Remixes	Remixe
+Sped up or slowed	Sped up oder slowed
+Karaoke and instrumentals	Karaoke und Instrumentals
+Explicit songs	Explizite Songs
+Shorter than one minute	Kürzer als eine Minute
+Songs with these words in the title or the artist, separated by commas	Songs mit diesen Wörtern im Titel oder bei Künstler*innen, durch Kommas getrennt
+For example: choir, acoustic	Zum Beispiel: Chor, akustisch
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Einzelne Songs und Künstler*innen fügst du über ihr Menü hinzu. Ein Song, den du selbst auswählst, läuft immer.
+Stop skipping {0}	{0} nicht mehr überspringen
+Always skip {0}	{0} immer überspringen
+Turn off	Ausschalten
+# Lyrics
+Classic lyrics	Klassische Songtexte
+Show lyrics the way the official client does	Songtexte so anzeigen wie in der offiziellen App
+Progress line shows how loud the song is	Fortschrittslinie zeigt, wie laut der Song ist
+Loud parts are thicker, in themes that have it, such as gravify	Laute Stellen sind dicker, in Themes, die das können, zum Beispiel gravify
+Large Grave in the player	Großer Grave im Player
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Er nickt neben dem Song zur Musik, in Themes, in denen er vorkommt, zum Beispiel gravify. Der kleine in Listen bleibt.
+Word by word	Wort für Wort
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Songtexte mit Zeiten für jedes Wort bei LRCLIB abfragen. LRCLIB bekommt Titel, Künstler*in, Album und Länge deiner Songs.
+Lyrics in Latin letters	Songtexte in lateinischer Schrift
+Shown below the line, where Spotify has them	Steht unter der Zeile, wenn Spotify sie hat
+# Updates
+Version	Version
+Check for updates	Nach Updates suchen
+Checking for updates	Suche nach Updates
+Not checked yet	Noch nicht gesucht
+Up to date, checked just now	Aktuell, gerade geprüft
+Up to date, checked {0} minute ago	Aktuell, vor {0} Minute geprüft
+Up to date, checked {0} minutes ago	Aktuell, vor {0} Minuten geprüft
+Up to date, checked {0} hour ago	Aktuell, vor {0} Stunde geprüft
+Up to date, checked {0} hours ago	Aktuell, vor {0} Stunden geprüft
+Last checked {0} day ago	Zuletzt vor {0} Tag geprüft
+Last checked {0} days ago	Zuletzt vor {0} Tagen geprüft
+Check now	Jetzt prüfen
+Get the update	Update laden
+Restart to update	Neu starten und aktualisieren
+Update channel	Update-Kanal
+Stable	Stabil
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly bekommt jede Änderung zuerst und kann mehr Fehler haben.
+Update automatically	Automatisch aktualisieren
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify sagt dir, wenn es eine neuere Version gibt. Diese Kopie kann sich nicht selbst ersetzen, also lädst du die neue herunter und tauschst sie aus.
+This copy doesn't look for updates. Get newer versions where you got this one.	Diese Kopie sucht nicht nach Updates. Neuere Versionen bekommst du dort, wo du diese herhast.
+Checks at every start and once per hour.	Sucht bei jedem Start und einmal pro Stunde.
+Downloading {0}	{0} wird heruntergeladen
+Downloading gravify {0}	gravify {0} wird heruntergeladen
+Opening gravify {0}	gravify {0} wird geöffnet
+{0} is ready	{0} ist bereit
+{0} is available. This copy does not replace itself.	{0} ist verfügbar. Diese Kopie ersetzt sich nicht selbst.
+GitHub could not be reached	GitHub ist nicht erreichbar
+GitHub has had too many questions from this network. The next check is in an hour.	Aus diesem Netzwerk kamen zu viele Anfragen an GitHub. In einer Stunde wird wieder gesucht.
+GitHub gave no useful answer	GitHub hat keine brauchbare Antwort gegeben
+The download was damaged and has been deleted	Der Download war beschädigt und wurde gelöscht
+There is not enough space for the update	Für das Update ist nicht genug Platz
+The update could not be written	Das Update konnte nicht gespeichert werden
+The newer version did not start, so this one is back	Die neuere Version ist nicht gestartet, darum ist diese wieder da
+# The window about an artist
+Other	Andere
+Listening activity is hidden.	Die Höraktivität ist verborgen.
+# The sheet with the places of a song, and what was saved
+Saved in	Gespeichert in
+Recently updated	Zuletzt aktualisiert
+Alphabetical	Alphabetisch
+Creator	Ersteller*in
+By you	Von dir
+By Spotify	Von Spotify
+No playlists in this folder	Keine Playlists in diesem Ordner
+No results found for “{0}”	Keine Ergebnisse für „{0}“ gefunden
+Try searching again using a different spelling or keyword.	Suche noch mal mit anderer Schreibweise oder einem anderen Begriff.
+{0} folder	{0} Ordner
+{0} folders	{0} Ordner
+Added to {0}.	Zu {0} hinzugefügt.
+Removed from {0}.	Aus {0} entfernt.
+Added to Your Library.	Zur Bibliothek hinzugefügt.
+Changes saved.	Änderungen gespeichert.
+Copied to clipboard	In die Zwischenablage kopiert
+Lyrics copied to clipboard	Songtext in die Zwischenablage kopiert
+Skipped {0}	{0} übersprungen
+Many songs in a row matched your skip rules, so this one plays	Viele Songs nacheinander passten zu deinen Regeln zum Überspringen, darum läuft jetzt dieser
+Key & tempo	Tonart und Tempo
+Key & tempo: {0}	Tonart und Tempo: {0}
+Key & tempo · {0}	Tonart und Tempo · {0}
+Key & tempo (this computer only)	Tonart und Tempo (nur auf diesem Computer)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Ändere Tonart und Tempo (50 bis 200 %) in der Playerleiste oder im großen Player.
+{0} major	{0}-Dur
+{0} minor	{0}-Moll
+As recorded	Wie aufgenommen
+Recorded in {0}	Aufgenommen in {0}
+Key not known for this song	Tonart dieses Songs nicht bekannt
+Listening to the song	Song wird angehört
+Listening to the song for its key and tempo	Song wird angehört, um Tonart und Tempo zu finden
+Works on this computer only. Switch playback here to adjust.	Geht nur auf diesem Computer. Hole die Wiedergabe hierher, um etwas einzustellen.
+{0} st	{0} HT
+Semitone down	Halbton tiefer
+Semitone up	Halbton höher
+Fine tune down by 5 cents, with Shift by 1	5 Cent tiefer, mit Umschalt 1 Cent
+Fine tune up by 5 cents, with Shift by 1	5 Cent höher, mit Umschalt 1 Cent
+Fine tune back to 0	Feinstimmung zurück auf 0
+Tap	Tippen
+Tap {0}	Tippen {0}
+Slower	Langsamer
+Faster	Schneller
+{0} BPM	{0} BPM
+Type the tempo	Tempo eingeben
+Drag horizontally or click to type	Ziehe seitwärts oder klicke, um etwas einzugeben
+Vinyl (pitch follows tempo)	Vinyl (Tonhöhe folgt dem Tempo)
+This song	Dieser Song
+All songs	Alle Songs
+# Watch feed and viewer
+Nothing to show here yet	Hier gibt es noch nichts zu sehen
+Copy Song Link	Songlink kopieren
+Using your keyboard	Mit der Tastatur
+Go to previous	Zum vorherigen
+Go to next	Zum nächsten
+Esc	Esc
+# Live events
+Live Events	Live-Events
+Live events	Live-Events
+{0} event	{0} Event
+{0} events	{0} Events
+{0} and more	{0} und mehr
+{0} at {1}	{0} um {1}
+Select dates	Datum auswählen
+This weekend	Dieses Wochenende
+Next weekend	Nächstes Wochenende
+What dates are you looking for?	Welche Tage passen dir?
+Su	So
+Mo	Mo
+Tu	Di
+We	Mi
+Th	Do
+Fr	Fr
+Sa	Sa
+Genres	Genres
+Your top genres	Deine Top-Genres
+All genres	Alle Genres
+Show events	Events anzeigen
+Show {0} events	{0} Events anzeigen
+Recommended for you	Für dich empfohlen
+Popular concerts	Beliebte Konzerte
+Discover concerts near you	Entdecke Konzerte in deiner Nähe
+Venues we think you'll like	Locations, die dir gefallen könnten
+Recently viewed	Zuletzt angesehen
+We couldn't find concerts in your location.	An deinem Ort haben wir keine Konzerte gefunden.
+We couldn't find concerts in {0}.	In {0} haben wir keine Konzerte gefunden.
+Load more	Mehr laden
+{0} concerts near {1}	{0} Konzerte in der Nähe von {1}
+# Change location
+Location	Ort
+Your Location	Dein Ort
+Preferred location	Bevorzugter Ort
+Search locations	Orte suchen
+We could not find the location you're looking for.	Den gesuchten Ort haben wir nicht gefunden.
+Your preferred location is used to recommend live events near you.	Mit deinem bevorzugten Ort empfehlen wir dir Live-Events in deiner Nähe.
+Browse events by location	Events nach Ort durchstöbern
+Set radius	Umkreis festlegen
+Only show events within a certain distance	Nur Events bis zu einer bestimmten Entfernung anzeigen
+{0} km	{0} km
+Set location radius	Umkreis um den Ort festlegen
+Confirm	Bestätigen
+Couldn't update your location, please try again.	Dein Ort konnte nicht geändert werden. Bitte versuche es noch mal.
+Couldn't clear your location, please try again.	Dein Ort konnte nicht gelöscht werden. Bitte versuche es noch mal.
+Sure you want to update your preferred location to {0}?	Möchtest du deinen bevorzugten Ort wirklich in {0} ändern?
+This will update your recommendations for live events.	Damit ändern sich auch deine Empfehlungen für Live-Events.
+# One concert
+{0}+ save	{0}+ Mal gespeichert
+{0}+ saves	{0}+ Mal gespeichert
+Want to save an event for later? Tap here.	Möchtest du ein Event für später speichern? Tippe hier.
+Setlist	Setlist
+Cancelled	Abgesagt
+Sold out	Ausverkauft
+Few left	Nur noch wenige
+On sale soon	Bald im Verkauf
+On sale	Im Verkauf
+Presale	Vorverkauf
+from {0}	ab {0}
+Buy tickets	Tickets kaufen
+Find tickets	Tickets finden
+Tickets available on	Tickets gibt es bei
+Event ended	Event vorbei
+Check out more upcoming events for more recommendations	Weitere Empfehlungen findest du bei den kommenden Events
+Spotify earns commissions from ticket sales on our platform.	Spotify erhält Provisionen für Tickets, die über unsere Plattform verkauft werden.
+All times are local to the venue timezone.	Alle Uhrzeiten gelten für die Zeitzone der Location.
+Lineup	Line-up
+Next concert near {0}:	Nächstes Konzert in der Nähe von {0}:
+On tour:	Auf Tour:
+Venue	Location
+Doors at {0}	Einlass um {0}
+Show at {0}	Beginn um {0}
+See more events in {0}	Weitere Events in {0} ansehen
+Browse more concerts	Mehr Konzerte durchstöbern
+Similar events	Ähnliche Events
+# All concerts of an artist
+{0} Tour Dates	Tourtermine von {0}
+All events	Alle Events
+Near {0}	Nahe {0}
+Other locations	Andere Orte
+The artist has no upcoming events.	Es gibt keine kommenden Events.
+Copy link to Concert	Konzertlink kopieren
+# Menu and messages
+Not interested in this event	Kein Interesse an diesem Event
+Not interested in this artist	Kein Interesse an diesem*dieser Künstler*in
+Saved to Your Library. We'll remind you about this event.	In Bibliothek gespeichert. Wir erinnern dich an dieses Event.
+Removed from Your Library.	Aus Bibliothek entfernt.
+You won't see recommendations for this event	Du bekommst keine Empfehlungen mehr zu diesem Event
+You won't see recommendations for this artist	Du bekommst keine Empfehlungen mehr zu diesem*dieser Künstler*in
+There was an issue saving your preferences	Deine Vorlieben konnten nicht gespeichert werden
+Explicit content can't be played on this Family account	In diesem Family-Konto können keine expliziten Inhalte abgespielt werden
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Strg
+Shift	Umschalt
+Alt	Alt
+Transition	Übergang
+Filters	Filter
+Rounder and calmer, with the player in line with the panels.	Runder und ruhiger, mit dem Player auf einer Linie mit den Panels.

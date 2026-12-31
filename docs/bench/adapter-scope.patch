@@ -1,0 +1,16 @@
+--- a/src/dx12/instance.rs
++++ b/src/dx12/instance.rs
+@@ -172,4 +172,13 @@
+         adapters
+             .into_iter()
++            .filter(|raw| {
++                let vendor = unsafe { raw.GetDesc2() }.unwrap().VendorId;
++                match std::env::var("GLASS_DX12_ONLY").as_deref() {
++                    Ok("nvidia") => vendor == 0x10de,
++                    Ok("amd") => vendor == 0x1002,
++                    Ok("hardware") => vendor != 0x1414,
++                    _ => true,
++                }
++            })
+             .filter_map(|raw| {
+                 super::Adapter::expose(

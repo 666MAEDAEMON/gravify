@@ -1,0 +1,1802 @@
+# Common words
+Close	Zavřít
+Back	Zpět
+Done	Hotovo
+Cancel	Zrušit
+Save	Uložit
+Save...	Ukládání...
+Saving…	Ukládání…
+Remove	Odebrat
+Delete	Smazat
+Edit	Upravit
+Add	Přidat
+Undo	Vrátit
+Redo	Znovu
+Copy	Kopírovat
+Copied	Zkopírováno
+Copied!	Zkopírováno!
+Clear	Vymazat
+Continue	Pokračovat
+Change	Změnit
+Manage	Spravovat
+Create	Vytvořit
+Rename	Přejmenovat
+Dismiss	Skrýt
+Refresh	Obnovit
+Reload	Načíst znovu
+Reset	Resetovat
+Share	Sdílet
+Report	Nahlásit
+Install	Nainstalovat
+Allow	Povolit
+Allowed	Povoleno
+Requested	Vyžádáno
+Disable	Vypnout
+On	Zapnuto
+Off	Vypnuto
+None	Žádné
+Yes	Ano
+No	Ne
+OK	OK
+Got it	Rozumím
+Leave playlist	Opustit playlist
+This is a private playlist. If you leave you will no longer have access to it.	Tohle je soukromý playlist. Když ho opustíš, ztratíš k němu přístup.
+If you leave this playlist, you won’t be able to add songs to it.	Když tento playlist opustíš, nebudeš do něj moct přidávat skladby.
+If this playlist is made private you won’t have access to it.	Pokud se z tohoto playlistu stane soukromý, ztratíš k němu přístup.
+Not now	Teď ne
+Try again	Zkusit znovu
+Learn more	Další informace
+Show all	Zobrazit vše
+Show all ({0})	Zobrazit vše ({0})
+See all	Zobrazit vše
+Show more	Zobrazit víc
+Show less	Zobrazit míň
+See more	Zobrazit víc
+More	Další
+More options	Další možnosti
+More options for {0}	Další možnosti: {0}
+View more options	Zobrazit další možnosti
+Loading	Načítání
+Loading...	Načítání...
+Unavailable	Nedostupné
+Unknown	Neznámé
+Auto	Auto
+Custom	Vlastní
+Default	Výchozí
+Normal	Normální
+Name	Název
+Color	Barva
+Size	Velikost
+New	Nové
+now	teď
+Live	Živě
+Beta	Beta
+Something went wrong	Něco se nepovedlo
+Something went wrong.	Něco se nepovedlo.
+Something went wrong. Please try again.	Něco se nepovedlo. Zkus to znovu.
+Are you sure?	Opravdu?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Opravdu vypnout hardwarovou akceleraci? Aplikace se restartuje.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Opravdu zapnout hardwarovou akceleraci? Aplikace se restartuje.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Opravdu resetovat data aplikace? Aplikace se vrátí do původního stavu a restartuje se. Odhlásí tě a bude potřeba se znovu přihlásit.
+gravify could not start: {0}	gravify se nepodařilo spustit: {0}
+gravify could not open its window: {0}	gravify nemůže otevřít okno: {0}
+You can't undo this.	Tohle nejde vrátit zpět.
+You're offline	Jsi offline
+You're offline.	Jsi offline.
+Home couldn't be updated. This is how it looked last time.	Domovskou stránku se nepodařilo aktualizovat. Takhle vypadala naposledy.
+Not available while you're offline.	Offline to není dostupné.
+Check your internet connection and try again	Zkontroluj připojení k internetu a zkus to znovu
+Check your internet connection and try again.	Zkontroluj připojení k internetu a zkus to znovu.
+Make sure you're online. Spotify works best with an internet connection.	Zkontroluj, jestli jsi online. Spotify funguje nejlépe s připojením k internetu.
+This content is unavailable.	Tento obsah není dostupný.
+Explore Premium	Objevit Premium
+Premium	Premium
+# Time
+Today	Dnes
+Yesterday	Včera
+Earlier	Dříve
+Monday	Pondělí
+Tuesday	Úterý
+Wednesday	Středa
+Thursday	Čtvrtek
+Friday	Pátek
+Saturday	Sobota
+Sunday	Neděle
+{0} min	{0} min
+{0} hr	{0} h
+{0} sec	{0} s
+{0} w	{0} týd.
+{0} d	{0} d
+1 hour	1 hodina
+{0} second	{0} sekundu
+{0} seconds	{0} sekundu|{0} sekundy|{0} sekund
+{0} minute	{0} minutu
+{0} minutes	{0} minutu|{0} minuty|{0} minut
+{0} second ago	před {0} sekundou
+{0} seconds ago	před {0} sekundou|před {0} sekundami|před {0} sekundami
+{0} minute ago	před {0} minutou
+{0} minutes ago	před {0} minutou|před {0} minutami|před {0} minutami
+{0} hour ago	před {0} hodinou
+{0} hours ago	před {0} hodinou|před {0} hodinami|před {0} hodinami
+{0} day ago	před {0} dnem
+{0} days ago	před {0} dnem|před {0} dny|před {0} dny
+{0} week ago	před {0} týdnem
+{0} weeks ago	před {0} týdnem|před {0} týdny|před {0} týdny
+{0} month ago	před {0} měsícem
+{0} months ago	před {0} měsícem|před {0} měsíci|před {0} měsíci
+{0} year ago	před {0} rokem
+{0} years ago	před {0} rokem|před {0} lety|před {0} lety
+{0} left	Zbývá {0}
+in {0} second	za {0} sekundu
+in {0} seconds	za {0} sekundu|za {0} sekundy|za {0} sekund
+in {0} minute	za {0} minutu
+in {0} minutes	za {0} minutu|za {0} minuty|za {0} minut
+in {0} hour	za {0} hodinu
+in {0} hours	za {0} hodinu|za {0} hodiny|za {0} hodin
+in {0} day	za {0} den
+in {0} days	za {0} den|za {0} dny|za {0} dní
+in {0} week	za {0} týden
+in {0} weeks	za {0} týden|za {0} týdny|za {0} týdnů
+Finished	Přehráno
+# The history of what was played
+{0} song played	Přehrána {0} skladba
+{0} songs played	Přehrána {0} skladba|Přehrány {0} skladby|Přehráno {0} skladeb
+{0} episode played	Přehrána {0} epizoda
+{0} episodes played	Přehrána {0} epizoda|Přehrány {0} epizody|Přehráno {0} epizod
+{0} audiobook played	Přehrána {0} audiokniha
+{0} audiobooks played	Přehrána {0} audiokniha|Přehrány {0} audioknihy|Přehráno {0} audioknih
+{0} item played	Přehráno: {0}
+{0} items played	Přehráno: {0}
+{0} song added	Přidána {0} skladba
+{0} songs added	Přidána {0} skladba|Přidány {0} skladby|Přidáno {0} skladeb
+{0} episode added	Přidána {0} epizoda
+{0} episodes added	Přidána {0} epizoda|Přidány {0} epizody|Přidáno {0} epizod
+{0} audiobook added	Přidána {0} audiokniha
+{0} audiobooks added	Přidána {0} audiokniha|Přidány {0} audioknihy|Přidáno {0} audioknih
+{0} item added	Přidáno: {0}
+{0} items added	Přidáno: {0}
+{0} share	{0} sdílení
+{0} shares	{0} sdílení
+Album added	Přidáno album
+Audiobook added	Přidána audiokniha
+Playlist added	Přidán playlist
+# What there is, and how much of it
+Song	Skladba
+Songs	Skladby
+Album	Album
+Albums	Alba
+Single	Singl
+EP	EP
+Compilation	Kompilace
+Artist	Interpret
+Artists	Interpreti
+Playlist	Playlist
+Playlists	Playlisty
+Episode	Epizoda
+Episodes	Epizody
+Podcast	Podcast
+Podcasts	Podcasty
+Podcasts & Shows	Podcasty a pořady
+Podcast & Shows	Podcasty a pořady
+Podcast Episode	Epizoda podcastu
+Show	Pořad
+SHOW	POŘAD
+Audiobook	Audiokniha
+Audiobooks	Audioknihy
+Author	Autor
+Authors	Autoři
+Profile	Profil
+Profiles	Profily
+Folder	Složka
+Genre	Žánr
+Genres & Moods	Žánry a nálady
+Music	Hudba
+Music video	Videoklip
+Music Videos	Videoklipy
+Video	Video
+All	Vše
+Chapters	Kapitoly
+Song • 	Skladba • 
+Episode • 	Epizoda • 
+Chapter • 	Kapitola • 
+{0} song	{0} skladba
+{0} songs	{0} skladba|{0} skladby|{0} skladeb
+ • {0} song	 • {0} skladba
+ • {0} songs	 • {0} skladba| • {0} skladby| • {0} skladeb
+{0} episode	{0} epizoda
+{0} episodes	{0} epizoda|{0} epizody|{0} epizod
+{0} release	{0} vydání
+{0} releases	{0} vydání|{0} vydání|{0} vydání
+{0} more release	Ještě {0} vydání
+{0} more releases	Ještě {0} vydání|Ještě {0} vydání|Ještě {0} vydání
+{0} playlist	{0} playlist
+{0} playlists	{0} playlist|{0} playlisty|{0} playlistů
+{0} save	{0} uložení
+{0} saves	{0} uložení|{0} uložení|{0} uložení
+{0} person	{0} osoba
+{0} people	{0} osoba|{0} osoby|{0} osob
+{0} listener	{0} posluchač
+{0} listeners	{0} posluchač|{0} posluchači|{0} posluchačů
+{0} monthly listener	{0} posluchač měsíčně
+{0} monthly listeners	{0} posluchač měsíčně|{0} posluchači měsíčně|{0} posluchačů měsíčně
+{0} Follower	{0} sledující
+{0} Followers	{0} sledující|{0} sledující|{0} sledujících
+{0} Following	{0} ve sledovaných
+{0} Public Playlist	{0} veřejný playlist
+{0} Public Playlists	{0} veřejný playlist|{0} veřejné playlisty|{0} veřejných playlistů
+{0} tour dates	Koncerty na turné: {0}
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Disk {0}
+By {0}	Autor: {0}
+Made for	Pro:
+# Window, navigation, library
+Home	Domů
+Search	Hledat
+Browse	Procházet
+Browse all	Procházet vše
+Your Library	Tvoje knihovna
+Open Your Library	Otevřít knihovnu
+Collapse Your Library	Sbalit knihovnu
+Expand Your Library	Rozbalit knihovnu
+Minimize Your Library	Zmenšit knihovnu
+Search in Your Library	Hledat v knihovně
+Search in {0}	Hledat v: {0}
+Search in playlist	Hledat v playlistu
+What do you want to play?	Co si chceš pustit?
+Clear search field	Vymazat hledaný text
+Recents	Nedávné
+Recent searches	Nedávná hledání
+Clear recent searches	Vymazat nedávná hledání
+This will clear all recent searches.	Vymažou se všechna nedávná hledání.
+View all results for ‘{0}’	Zobrazit všechny výsledky pro „{0}“
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Vybrat     ↵  Otevřít     Shift + ↵  Přehrát
+↑ ↓  Navigate     ↵  Search	↑ ↓  Vybrat     ↵  Hledat
+Couldn’t find ‘{0}’	„{0}“ se nepodařilo najít
+Couldn't find “{0}”	„{0}“ se nepodařilo najít
+No results found	Nic jsme nenašli
+No results found for {0}	Pro „{0}“ jsme nic nenašli
+No results found for "{0}"	Pro „{0}“ jsme nic nenašli
+No results for “{0}”	Žádné výsledky pro „{0}“
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Zkontroluj, jestli jsou slova napsaná správně, nebo zkus míň slov či jiná slova.
+Go online and search again.	Připoj se k internetu a hledej znovu.
+Go online to search again.	Pro nové hledání se připoj k internetu.
+Go online to see this page.	Pro zobrazení této stránky se připoj k internetu.
+Search for something else?	Zkusíme hledat něco jiného?
+Couldn't find that album	Tohle album se nepodařilo najít
+Couldn't find that playlist	Tenhle playlist se nepodařilo najít
+Couldn't find that podcast	Tenhle podcast se nepodařilo najít
+Couldn't find that page	Tuhle stránku se nepodařilo najít
+Skip to content	Přejít na obsah
+Resize sidebar	Šířka postranního panelu
+Go back	Zpět
+Go forward	Vpřed
+Menu	Nabídka
+Minimize	Minimalizovat
+Maximize	Maximalizovat
+Restore	Obnovit
+What's New	Novinky
+Settings	Nastavení
+Filter	Filtr
+Clear filters	Zrušit filtry
+Sort by	Seřadit podle
+View as	Zobrazení
+List	Seznam
+Grid	Mřížka
+Compact	Kompaktní
+Compact list	Kompaktní seznam
+Compact grid	Kompaktní mřížka
+Dense	Hustá
+Spacious	Vzdušná
+Recently added	Nedávno přidané
+Recently played	Nedávno přehrané
+Recently Played	Nedávno přehrané
+Custom order	Vlastní pořadí
+Title	Název
+Date added	Datum přidání
+Added by	Kdo přidal
+Added by {0}	Kdo přidal: {0}
+Duration	Délka
+Plays	Přehrání
+Columns	Sloupce
+Release date	Datum vydání
+Publish date	Datum zveřejnění
+Show name	Název pořadu
+Create playlist	Vytvořit playlist
+Create folder	Vytvořit složku
+New playlist	Nový playlist
+New folder	Nová složka
+New Folder	Nová složka
+Rename Folder	Přejmenovat složku
+My Playlist	Můj playlist
+My Playlist #{0}	Můj playlist č. {0}
+Create your first playlist	Vytvoř svůj první playlist
+Create a playlist with songs or episodes	Vytvoř playlist ze skladeb nebo epizod
+Mixed Playlist	Playlist s mixem
+Mix songs with smooth transitions	Mixuj skladby s plynulými přechody
+Blend	Blend
+Organize your playlists	Uspořádej si playlisty
+Jam	Jam
+Listen together from anywhere	Poslouchejte spolu odkudkoli
+Liked Songs	Oblíbené skladby
+Your Episodes	Tvoje epizody
+Saved episodes	Uložené epizody
+Local Files	Místní soubory
+Pin show	Připnout pořad
+Unpin show	Odepnout pořad
+Pin playlist	Připnout playlist
+Unpin playlist	Odepnout playlist
+Pin folder	Připnout složku
+Unpin folder	Odepnout složku
+Pin album	Připnout album
+Unpin album	Odepnout album
+Pin artist	Připnout interpreta
+Unpin artist	Odepnout interpreta
+Pin author	Připnout autora
+Unpin author	Odepnout autora
+Pin audiobook	Připnout audioknihu
+Unpin audiobook	Odepnout audioknihu
+Pin event	Připnout koncert
+Unpin event	Odepnout koncert
+Space	Mezerník
+Ctrl+Right	Ctrl+Vpravo
+Ctrl+Left	Ctrl+Vlevo
+Ctrl+Up	Ctrl+Nahoru
+Ctrl+Down	Ctrl+Dolů
+Shift+Right	Shift+Vpravo
+Shift+Left	Shift+Vlevo
+in the world	na světě
+# Playing
+Play	Přehrát
+Pause	Pozastavit
+Previous	Předchozí
+Next	Další
+Skip	Přeskočit
+Skip back 15 seconds	O 15 sekund zpět
+Skip forward 15 seconds	O 15 sekund vpřed
+Mute	Ztlumit
+Unmute	Zapnout zvuk
+Volume	Hlasitost
+Change volume	Změnit hlasitost
+Change progress	Posunout přehrávání
+Change speed	Změnit rychlost
+Sleep timer	Časovač vypnutí
+End of track	Konec skladby
+End of song	Konec skladby
+End of episode	Konec epizody
+End of chapter	Konec kapitoly
+Turn off timer	Vypnout časovač
+Enable shuffle	Zapnout náhodné přehrávání
+Enable Shuffle	Zapnout náhodné přehrávání
+Disable Shuffle	Vypnout náhodné přehrávání
+Enable Smart Shuffle	Zapnout chytré náhodné přehrávání
+Disable Smart Shuffle	Vypnout chytré náhodné přehrávání
+Enable Shuffle for {0}	Zapnout náhodné přehrávání: {0}
+Disable Shuffle for {0}	Vypnout náhodné přehrávání: {0}
+Enable Smart Shuffle for {0}	Zapnout chytré náhodné přehrávání: {0}
+Disable Smart Shuffle for {0}	Vypnout chytré náhodné přehrávání: {0}
+Enable repeat	Zapnout opakování
+Enable repeat one	Opakovat jednu skladbu
+Disable repeat	Vypnout opakování
+Smart Shuffle	Chytré náhodné přehrávání
+Smart Shuffle recommendation	Tip chytrého náhodného přehrávání
+Lyrics	Text skladby
+Lyrics preview	Ukázka textu
+Show lyrics	Zobrazit text
+Show artwork	Zobrazit obal
+Show artist image	Zobrazit fotku interpreta
+Queue	Fronta
+Open queue	Otevřít frontu
+Clear queue	Vymazat frontu
+Clear queue?	Vymazat frontu?
+Next in queue	Další ve frontě
+Next up	Další v pořadí
+Next from: 	Další z: 
+Your queue is empty	Fronta je prázdná
+Search for something new	Najdi si něco nového
+Add to your queue	Přidej si něco do fronty
+Tap "Add to queue" from a track's menu to see it here	Zvol „Přidat do fronty“ v nabídce skladby a objeví se tady
+Tap 	Klikni na 
+ from a track's menu to see it here	 v nabídce skladby a objeví se tady
+Find something to play	Najít něco k poslechu
+Nothing playing	Nic nehraje
+Choose a song, an album or a playlist, and it appears here.	Vyber skladbu, album nebo playlist a objeví se tady.
+Nothing is playing. Start a song to see its lyrics.	Nic nehraje. Pusť si skladbu a uvidíš její text.
+Nothing here yet	Zatím tu nic není
+Play something, and Spotify will suggest more like it.	Něco si pusť a Spotify navrhne podobné věci.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify dlouho neodpovídá. Jakmile odpoví, všechno se tu objeví.
+Your session has ended. Log in again to go on.	Relace vypršela. Pro pokračování se znovu přihlas.
+Waiting for the password store of your system. Unlock it if it asks you to.	Čekáme na systémové úložiště hesel. Pokud tě vyzve, odemkni ho.
+Now playing	Právě hraje
+Playing	Hraje
+Playing on {0}	Hraje na: {0}
+Connecting to {0}	Připojování: {0}
+Currently playing	Právě hraje
+Now playing view	Panel Právě hraje
+Show Now Playing view	Zobrazit panel Právě hraje
+Hide Now Playing view	Skrýt panel Právě hraje
+Expand Now Playing view	Rozbalit panel Právě hraje
+Minimize Now Playing view	Sbalit panel Právě hraje
+Enter full screen	Na celou obrazovku
+Enter Full screen	Na celou obrazovku
+Exit full screen	Ukončit celou obrazovku
+Exit fullscreen	Ukončit celou obrazovku
+Expand to fullscreen	Rozbalit na celou obrazovku
+Open in cinema mode	Otevřít v režimu kina
+Open Miniplayer	Otevřít minipřehrávač
+Close Miniplayer	Zavřít minipřehrávač
+Miniplayer settings	Nastavení minipřehrávače
+Background color	Barva pozadí
+Audio quality	Kvalita zvuku
+Playing quality	Kvalita přehrávání
+Change quality settings	Změnit nastavení kvality
+Highest track quality available	Nejvyšší dostupná kvalita skladby
+Highest quality this device can play	Nejvyšší kvalita, jakou toto zařízení zvládne
+Show Canvas	Zobrazit Canvas
+Hide Canvas	Skrýt Canvas
+Switch to audio	Přepnout na zvuk
+Switch to video	Přepnout na video
+Hide song	Skrýt skladbu
+Based on {0}	Na základě: {0}
+About the artist	O interpretovi
+About the author	O autorovi
+About the episode	O epizodě
+About the podcast	O podcastu
+Related tracks	Podobné skladby
+Related music videos	Podobné videoklipy
+Credits	Tvůrci
+On tour	Na turné
+Advertisement	Reklama
+Like advertisement	Tahle reklama se mi líbí
+Dislike advertisement	Tahle reklama se mi nelíbí
+Includes promotional content	Obsahuje reklamní sdělení
+See what you've listened to	Podívej se, co posloucháš
+Your listening history will appear here	Tady se objeví historie poslechu
+Can't play the current song.	Tuto skladbu nejde přehrát.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Nenašli jsme žádný zvukový výstup, takže nic není slyšet. Spusť PipeWire nebo PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Nenašli jsme žádný zvukový výstup, takže nic není slyšet. Připoj sluchátka nebo reproduktory.
+The player didn't start, so nothing can be played.	Přehrávač se nespustil, takže nejde nic přehrát.
+Unable to play	Nejde přehrát
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify teď omezuje nové skladby. Další pokus za {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify teď omezuje nové skladby. Zkus to znovu za {0}.
+# Devices
+Connect	Připojit
+Connect to a device	Připojit k zařízení
+Current device	Aktuální zařízení
+Select another device	Vyber jiné zařízení
+This computer	Tento počítač
+Wired Connection	Kabelové připojení
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Odhlásit se z tohoto zařízení
+No other devices found	Žádná další zařízení jsme nenašli
+No devices found on this network	V této síti jsme nenašli žádná zařízení
+On other networks	V jiných sítích
+Don’t see your device?	Nevidíš svoje zařízení?
+What can I connect to?	K čemu se můžu připojit?
+Choose how to connect	Vyber způsob připojení
+Check your WiFi	Zkontroluj Wi-Fi
+Connect the devices you’re using to the same WiFi.	Připoj všechna zařízení ke stejné síti Wi-Fi.
+Play from another device	Pusť hudbu na jiném zařízení
+It will automatically appear here.	Automaticky se tu objeví.
+Restart your speaker	Restartuj reproduktor
+Or follow setup instructions if it’s a new device.	Pokud je zařízení nové, postupuj podle návodu k nastavení.
+Get Spotify Premium to listen	Pro poslech si pořiď Spotify Premium
+Install Spotify to listen	Pro poslech si nainstaluj Spotify
+Can’t play this track	Tuto skladbu nejde přehrát
+Update this device and the Spotify app	Aktualizuj toto zařízení i aplikaci Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	V nastavení úspory energie povol „Zapnutí ze Spotify“
+This ad will end soon	Reklama za chvíli skončí
+DJ segment will end soon	DJ za chvíli skončí
+Waking up...	Probouzení...
+Connect to WiFi and wake device	Připoj se k Wi-Fi a probuď zařízení
+Not available for your account	Pro tvůj účet nedostupné
+No longer works with Spotify	Se Spotify už nefunguje
+Try restarting this device	Zkus toto zařízení restartovat
+Sorry, we can’t connect to this device	K tomuto zařízení se nemůžeme připojit
+This device is restricted, please try again later.	Přístup k zařízení je omezený, zkus to později.
+Not available while connected to this device	Při připojení k tomuto zařízení nedostupné
+Continue on this computer	Pokračovat na tomto počítači
+# Menus
+Add to playlist	Přidat do playlistu
+Add to other playlist	Přidat do jiného playlistu
+Add to queue	Přidat do fronty
+Remove from queue	Odebrat z fronty
+Add to Liked Songs	Přidat do oblíbených skladeb
+Remove from Liked Songs	Odebrat z oblíbených skladeb
+Remove from your Liked Songs	Odebrat z oblíbených skladeb
+Save to your Liked Songs	Uložit do oblíbených skladeb
+Add to Your Episodes	Přidat do tvých epizod
+Save to Your Episodes	Uložit do tvých epizod
+Remove from Your Episodes	Odebrat z tvých epizod
+Add to Your Library	Přidat do knihovny
+Save to Your Library	Uložit do knihovny
+Remove from Your Library	Odebrat z knihovny
+Save on Spotify	Uložit na Spotify
+Remove from this playlist	Odebrat z tohoto playlistu
+Remove from profile	Odebrat z profilu
+Remove from folders	Odebrat ze složek
+Remove suggestion	Odebrat návrh
+Move to folder	Přesunout do složky
+Add to folder	Přidat do složky
+Find a folder	Najít složku
+Find a playlist	Najít playlist
+Follow	Sledovat
+Unfollow	Nesledovat
+Following	Sleduješ
+Block	Blokovat
+Unblock	Odblokovat
+Unhide	Znovu zobrazit
+Hide in this playlist	Skrýt v tomto playlistu
+Hide in this album	Skrýt v tomto albu
+Go to artist	Přejít na interpreta
+Go to album	Přejít na album
+Go to song radio	Přejít na rádio skladby
+Go to artist radio	Přejít na rádio interpreta
+View credits	Zobrazit tvůrce
+See Episode Description	Zobrazit popis epizody
+Add contribution note	Přidat poznámku
+Mark as finished	Označit jako dokončené
+Mark as not started	Označit jako nezačaté
+Include in your taste profile	Zahrnout do profilu vkusu
+Exclude from your taste profile	Nezahrnovat do profilu vkusu
+Don't play this artist	Nepouštět tohoto interpreta
+Allow to play this artist	Zase pouštět tohoto interpreta
+Rate show	Ohodnotit pořad
+Rate this audiobook	Ohodnotit audioknihu
+Invite collaborators	Pozvat spolutvůrce
+Invite collaborators to {0}	Pozvat spolutvůrce: {0}
+Show their activity	Zobrazit aktivitu
+Hide their activity	Skrýt aktivitu
+Turn on mix	Zapnout mix
+Turn off mix	Vypnout mix
+Make public	Zveřejnit
+Make private	Nastavit jako soukromý
+Edit details	Upravit podrobnosti
+Edit profile	Upravit profil
+Copy link	Kopírovat odkaz
+Copy Link	Kopírovat odkaz
+Copy link to Song	Kopírovat odkaz na skladbu
+Copy link to Episode	Kopírovat odkaz na epizodu
+Copy link to Album	Kopírovat odkaz na album
+Copy link to artist	Kopírovat odkaz na interpreta
+Copy link to playlist	Kopírovat odkaz na playlist
+Copy link to Podcast	Kopírovat odkaz na podcast
+Copy link to Audiobook	Kopírovat odkaz na audioknihu
+Copy link to author	Kopírovat odkaz na autora
+Copy link to profile	Kopírovat odkaz na profil
+Copy Spotify URI	Kopírovat Spotify URI
+Embed track	Vložit skladbu na web
+Embed album	Vložit album na web
+Embed artist	Vložit interpreta na web
+Embed playlist	Vložit playlist na web
+Embed episode	Vložit epizodu na web
+Embed show	Vložit pořad na web
+Embed audiobook	Vložit audioknihu na web
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Při šířce 100 % se přehrávač sám přizpůsobí obrazovce telefonu i počítače.
+Start at	Začít od
+Show code	Zobrazit kód
+Preview	Náhled
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Vložením přehrávače Spotify na svůj web přijímáš {0} a {1}
+Spotify's Developer Terms	Podmínky Spotify pro vývojáře
+Spotify Platform Rules	Pravidla platformy Spotify
+# Messages
+Added to {0}	Přidáno do „{0}“
+Added to Playlist	Přidáno do playlistu
+Added to Your Library	Přidáno do knihovny
+Added to queue	Přidáno do fronty
+Removed from Your Episodes	Odebráno z tvých epizod
+Removed from Liked Songs	Odebráno z oblíbených skladeb
+Removed from Your Library	Odebráno z knihovny
+You have blocked this account.	Účet je zablokovaný.
+You have unblocked this account.	Účet je odblokovaný.
+Added Smart Shuffle recommendations to Queue.	Tipy chytrého náhodného přehrávání jsou ve frontě.
+Removed Smart Shuffle recommendations.	Tipy chytrého náhodného přehrávání jsou odebrané.
+Hidden in {0}.	Skryto v „{0}“.
+The selected songs are still loading. Try again in a moment.	Vybrané skladby se ještě načítají. Zkus to za chvilku.
+Hidden from {0}	Skryto v „{0}“
+Removed. We won't recommend this song in this playlist.	Odebráno. Tuto skladbu už v tomto playlistu nedoporučíme.
+Ok, we won’t play music from this artist again.	OK, tohoto interpreta už nebudeme pouštět.
+You asked us not to play this artist.	Na tvoje přání tohoto interpreta nepouštíme.
+OK, your sleep timer is set.	OK, časovač vypnutí je nastavený.
+Link copied to clipboard	Odkaz je ve schránce
+URI copied to clipboard	URI je ve schránce
+Playlist has been made public.	Playlist je teď veřejný.
+Playlist has been made private.	Playlist je teď soukromý.
+This Mix is set to Custom order.	Tento mix má vlastní pořadí.
+Playlist has been mixed and reordered for smooth transitions	Playlist je zmixovaný a seřazený tak, aby přechody byly plynulé
+Mix turned off for you	Mix je pro tebe vypnutý
+Heads up, transitions won't play on this device.	Pozor, na tomto zařízení se přechody nepřehrají.
+Video can’t be enabled when playlist is Mixed	V playlistu s mixem nejde zapnout video
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Epizody, audioknihy a některé skladby na Spotify nejde mixovat. Zkus je nahradit něčím jiným.
+We're having trouble playing this transition. Please check your connection and try again.	Tento přechod se nedaří přehrát. Zkontroluj připojení a zkus to znovu.
+We're having trouble saving this transition. Please check your connection and try again.	Tento přechod se nedaří uložit. Zkontroluj připojení a zkus to znovu.
+{0} was made, but not all songs could be added.	Playlist „{0}“ je hotový, ale některé skladby se nepodařilo přidat.
+Couldn't duplicate this mix. Please try again.	Mix se nepodařilo zkopírovat. Zkus to znovu.
+# Jam
+Start a Jam	Spustit Jam
+Guest	Host
+Host	Hostitel
+Join	Připojit se
+Join Jam	Připojit se k Jamu
+Invite	Pozvat
+End	Ukončit
+{0}’s Jam	Jam: {0}
+Join {0}’s Jam	Připojit se k Jamu: {0}
+In this Jam	V tomto Jamu
+Listen with friends anywhere	Poslouchej s přáteli odkudkoli
+Listen and add songs together in real time, from anywhere.	Poslouchejte a přidávejte skladby společně v reálném čase, odkudkoli.
+Invite others to your Jam, and listen together from anywhere.	Pozvi ostatní do svého Jamu a poslouchejte spolu odkudkoli.
+Remove {0} from this Jam	Odebrat z Jamu: {0}
+Remove all guests	Odebrat všechny hosty
+Are you sure you want to remove {0} from the Jam?	Opravdu odebrat uživatele {0} z Jamu?
+People in the Jam can see your username and profile picture.	Lidé v Jamu uvidí tvoje uživatelské jméno a profilovou fotku.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Lidé v Jamu uvidí tvoje uživatelské jméno, profilovou fotku a skladby navržené podle tvého profilu vkusu.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	V Jamu můžeš pouštět konkrétní skladby, přidávat je do fronty a měnit jejich pořadí.
+You're now sharing control of {0}'s Jam	Tento Jam teď ovládáš taky: {0}
+End Jam	Ukončit Jam
+Leave Jam	Opustit Jam
+You'll no longer be listening together.	Už nebudete poslouchat společně.
+You'll no longer be listening together, and your Queue will be cleared.	Už nebudete poslouchat společně a tvoje fronta se vymaže.
+You're no longer listening together, and the Queue has been cleared.	Už neposloucháte společně a fronta je vymazaná.
+Are you sure you want to end the Jam for everyone?	Opravdu ukončit Jam pro všechny?
+Are you sure you want to leave the Jam?	Opravdu opustit Jam?
+The host has ended the Jam	Hostitel ukončil Jam
+This Jam is full	Tento Jam je plný
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	V tomto Jamu je teď nejvyšší možný počet posluchačů. Zkus se připojit později nebo spusť vlastní Jam.
+Wait a moment and try again.	Chvilku počkej a zkus to znovu.
+Play from {0}’s speaker	Přehrávat z reproduktoru: {0}
+Take over this speaker	Převzít tento reproduktor
+Choose if you're joining remotely	Zvol, pokud se připojuješ na dálku
+Choose if you're joining in person	Zvol, pokud jsi na místě
+Auto-invite people nearby to a Jam	Automaticky zvát do Jamu lidi v okolí
+Let others change what's playing	Povolit ostatním měnit hudbu
+Let others change the volume	Povolit ostatním měnit hlasitost
+You can start a Jam anytime by using the right-click menu.	Jam můžeš spustit kdykoli z nabídky pod pravým tlačítkem myši.
+Only the host can do this. You can right click on a track to add it to the queue.	Tohle může jen hostitel. Skladbu můžeš přidat do fronty kliknutím pravým tlačítkem.
+You’ve left the Jam.	Už nejsi v Jamu.
+{0} ended the Jam	{0} ukončuje Jam
+Someone joined the Jam	Do Jamu někdo přišel
+{0} joined your Jam	{0} se připojuje k tvému Jamu
+{0} others joined your Jam	K tvému Jamu se připojil {0} další člověk|K tvému Jamu se připojili {0} další lidé|K tvému Jamu se připojilo {0} dalších lidí
+Someone left the Jam	Někdo odešel z Jamu
+{0} left the Jam	{0} odchází z Jamu
+{0} + {1} left the Jam	{0} a {1} odcházejí z Jamu
+{0} + {1} others left your Jam	Z tvého Jamu odcházejí: {0} a {1} další člověk|Z tvého Jamu odcházejí: {0} a {1} další lidé|Z tvého Jamu odcházejí: {0} a {1} dalších lidí
+Everyone can now control what's playing and add to the Queue.	Teď můžou všichni ovládat hudbu a přidávat skladby do fronty.
+Only you can control what's playing now. Guests can still add to the Queue.	Hudbu teď ovládáš jen ty. Hosté můžou dál přidávat skladby do fronty.
+You can now control what's playing and add to the Queue.	Teď můžeš ovládat hudbu a přidávat skladby do fronty.
+Only the host can control what's playing now. You can still add to the Queue.	Hudbu teď ovládá jen hostitel. Skladby můžeš do fronty přidávat dál.
+Everyone on this speaker can now change its volume.	Hlasitost tohoto reproduktoru teď můžou měnit všichni, kdo ho používají.
+Only you can change the speaker volume for this session.	V této relaci můžeš hlasitost reproduktoru měnit jen ty.
+Only the host can change the speaker volume.	Hlasitost reproduktoru může měnit jen hostitel.
+# Questions and forms
+Delete from Your Library?	Smazat z knihovny?
+This will delete {0} from Your Library.	Smažeme „{0}“ z tvé knihovny.
+Do you really want to delete this folder and all playlists inside?	Opravdu smazat tuto složku a všechny playlisty v ní?
+Remove from Your Library?	Odebrat z knihovny?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Playlist odebereme z tvé knihovny, ale na Spotify ho dál najdeš.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Album odebereme z tvé knihovny, ale na Spotify ho dál najdeš.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Interpreta odebereme z tvé knihovny, ale na Spotify ho dál najdeš.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Pořad odebereme z tvé knihovny, ale na Spotify ho dál najdeš.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Autora odebereme z tvé knihovny, ale na Spotify ho dál najdeš.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Audioknihu odebereme z tvé knihovny, ale na Spotify ji dál najdeš.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Odebereme to z tvé knihovny, ale na Spotify to dál najdeš.
+Clear cache	Vymazat mezipaměť
+Clear cache?	Vymazat mezipaměť?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Skladby a obrázky, které gravify uchovává na tomto zařízení, se smažou. Až budou potřeba, načtou se znovu.
+Block {0}?	Zablokovat uživatele {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} už neuvidí tvůj profil ani to, co posloucháš, a nebude tě moct sledovat.
+This contains explicit content	Tohle je explicitní obsah
+To play it, go to Settings and allow explicit content.	Pokud to chceš přehrát, povol v nastavení explicitní obsah.
+This episode is for subscribers only	Tato epizoda je jen pro předplatitele
+Go to Settings	Přejít do nastavení
+Go to settings	Přejít do nastavení
+Make '{0}' private?	Nastavit „{0}“ jako soukromý?
+Only you and people you invite will be able to view your playlist.	Playlist uvidíš jen ty a lidé, které pozveš.
+Folder name is required	Zadej název složky
+Folder name can't be longer than 100 characters.	Název složky může mít nejvýš 100 znaků.
+HTML isn't supported in playlist description.	V popisu playlistu nejde použít HTML.
+Playlist name is required.	Zadej název playlistu.
+Playlist name can't be longer than 100 characters.	Název playlistu může mít nejvýš 100 znaků.
+Description can't be longer than 300 characters.	Popis může mít nejvýš 300 znaků.
+Line breaks aren't supported in the description.	V popisu nejde použít zalomení řádku.
+Image too large. Please select an image below 10MB.	Obrázek je moc velký. Vyber obrázek menší než 10 MB.
+Image too small. Images must be at least 300x300.	Obrázek je moc malý. Musí mít aspoň 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Obrázek je moc velký. Musí být menší než 10000 x 10000 pixelů.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Tento soubor není podporovaný. Vyber JPG nebo PNG.
+Failed to upload image. Please try again.	Obrázek se nepodařilo nahrát. Zkus to znovu.
+Press save to keep changes you've made.	Změny uchováš tlačítkem Uložit.
+No internet connection found. Changes to description and image will not be saved.	Chybí připojení k internetu. Změny popisu a obrázku se neuloží.
+Add a name	Přidej název
+Add an optional description	Přidej popis, jestli chceš
+Description	Popis
+Choose photo	Vybrat fotku
+Change photo	Změnit fotku
+Remove photo	Odebrat fotku
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Pokračováním dáváš Spotify přístup k vybranému obrázku. Ujisti se, že máš právo ho nahrát.
+Profile details	Podrobnosti profilu
+Add a display name	Přidej zobrazované jméno
+Display name is required.	Zadej zobrazované jméno.
+Failed to save profile changes. Please try again.	Změny profilu se nepodařilo uložit. Zkus to znovu.
+Discard changes?	Zahodit změny?
+Discard	Zahodit
+Keep editing	Dál upravovat
+Keyboard Shortcuts	Klávesové zkratky
+Sources	Zdroje
+Report error	Nahlásit chybu
+# Mixing
+Mix	Mix
+Turn on mixing	Zapnout mixování
+Turn off mixing	Vypnout mixování
+Turn on Mix	Zapnout mix
+Duplicate Mix	Zkopírovat mix
+Shuffle anyway	Přesto náhodně
+Turn off shuffle	Vypnout náhodné přehrávání
+Mixing this playlist will change the track order and turn off video	Mixování změní pořadí skladeb v tomto playlistu a vypne video
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Playlist přejde na vlastní pořadí skladeb a videa se při zapnutém mixu nepřehrají
+Mixing this playlist will turn off video	Mixování v tomto playlistu vypne video
+This playlist won’t play videos while Mix is on	Při zapnutém mixu se v tomto playlistu nepřehrají videa
+Mixing will change your current sort order	Mixování změní současné řazení
+If you continue and mix this playlist, your sort order will be changed to custom order.	Když tento playlist zmixuješ, jeho řazení se změní na vlastní pořadí.
+Disconnect from {0} if you would like to edit this transition.	Pokud chceš tento přechod upravit, odpoj zařízení: {0}.
+You can't edit the transitions in this playlist	V tomto playlistu přechody upravovat nemůžeš
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Zkopíruj si tento mix nebo klikni na Mix ve svém playlistu a vyzkoušej si přechody
+Editing transitions is coming to desktop soon	Úpravy přechodů na počítači už brzy
+To make changes, you can use the Spotify mobile app.	Změny můžeš udělat v mobilní aplikaci Spotify.
+Only the playlist creator can edit transitions	Přechody může upravovat jen tvůrce playlistu
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Přechody si vyzkoušíš v mobilní aplikaci: klikni na Mix ve svém playlistu.
+Mixed playlists sound better in order	Playlisty s mixem znějí líp popořadě
+Some transitions may not play while in Shuffle.	Při náhodném přehrávání se některé přechody nemusí přehrát.
+If you turn Mix off now, you'll lose your changes.	Když teď mix vypneš, přijdeš o změny.
+If you go back now, you'll lose your changes.	Když se teď vrátíš, přijdeš o změny.
+Select a transition to edit.	Vyber přechod, který chceš upravit.
+Edit transition	Upravit přechod
+Play transition	Přehrát přechod
+No transition	Bez přechodu
+Wave	Vlna
+Melt	Tání
+Fade	Slábnutí
+Rise	Stoupání
+Slam	Náraz
+Dissolve	Rozplynutí
+Surge	Příval
+Afterglow	Červánky
+Bass Swap Filter Out	Výměna basů, konec přes filtr
+Bass Swap Echo	Výměna basů a echo
+Bass And Mid Swap	Výměna basů a středů
+Filter Fade Out	Doznění s filtrem
+Filter Fade In	Náběh s filtrem
+Filter Fade In Out	Náběh a doznění s filtrem
+Reverb Cut	Dozvuk a střih
+Riser Cut	Riser a střih
+Reverb Riser Cut	Dozvuk, riser a střih
+Echo Cut	Echo a střih
+Bass Swap At End	Výměna basů na konci
+Bass Swap Low Pass Filter Out	Výměna basů, konec přes dolní propust
+Low Pass Filter Fade In Out	Náběh a doznění s dolní propustí
+Previous transition	Předchozí přechod
+Next transition	Další přechod
+Outgoing	Končící
+Incoming	Nastupující
+Outgoing track position	Pozice končící skladby
+Incoming track position	Pozice nastupující skladby
+Beatmatching	Sladění tempa
+Beatmatch unavailable	Tempo nejde sladit
+Length	Délka
+{0} bar	{0} takt
+{0} bars	{0} takt|{0} takty|{0} taktů
+Ingredients	Ingredience
+EQ	EQ
+Effects	Efekty
+Looping	Smyčka
+Customise	Přizpůsobit
+Vol out	Hlasitost, konec
+Vol in	Hlasitost, začátek
+Filter out	Filtr, konec
+Filter in	Filtr, začátek
+EQ out	EQ, konec
+EQ in	EQ, začátek
+Center cut	Střih uprostřed
+Slow in fast out	Pomalu dovnitř, rychle ven
+Fast in slow out	Rychle dovnitř, pomalu ven
+Fade in fade out	Náběh a doznění
+Smooth crossfade	Plynulé prolnutí
+Overlap	Překrytí
+Switcheroo	Prohození
+Fade in cut out	Náběh, pak střih
+Cut in fade out	Střih, pak doznění
+Fade in fast out	Náběh, rychlý konec
+3-band fade	Třípásmové prolnutí
+Bass fade in	Náběh basů
+Bass crossfade	Prolnutí basů
+Center bass swap	Výměna basů uprostřed
+Bass and mid swap	Výměna basů a středů
+Mid swap	Výměna středů
+Hi swap	Výměna výšek
+End bass swap	Výměna basů na konci
+Start bass swap	Výměna basů na začátku
+Quick bass cut	Krátké vypnutí basů
+Long bass cut	Dlouhé vypnutí basů
+Start fade out	Doznění od začátku
+Bass fade out	Doznění basů
+Echo	Echo
+Reverb	Dozvuk
+Riser	Riser
+Reverb Riser	Dozvuk a riser
+High pass filter in	Horní propust na začátku
+High pass filter out	Horní propust na konci
+High pass filter in high pass filter out	Horní propust na začátku i na konci
+Echo At End	Echo na konci
+Low pass filter in	Dolní propust na začátku
+Low pass filter out	Dolní propust na konci
+Low pass filter in low pass filter out	Dolní propust na začátku i na konci
+High pass filter in low pass filter out	Horní propust na začátku, dolní na konci
+Low pass filter in high pass filter out	Dolní propust na začátku, horní na konci
+High-pass filter half out	Horní propust, na konci napůl
+Noise out end	Šum na konci
+Reverb out center	Dozvuk uprostřed
+Reverb cut end	Dozvuk a střih na konci
+Reverb out end	Dozvuk na konci
+Echo ½ cut end	Echo ½ a střih na konci
+Echo ½ out end	Echo ½ na konci
+Echo ¾ cut end	Echo ¾ a střih na konci
+Echo ¾ out end	Echo ¾ na konci
+Delay ½ cut end	Delay ½ a střih na konci
+Delay ¾ cut end	Delay ¾ a střih na konci
+Echo 1 cut end	Echo 1 a střih na konci
+Echo 1 out end	Echo 1 na konci
+1 beat loop	Smyčka: 1 doba
+2 beat loop	Smyčka: 2 doby
+4 beat loop	Smyčka: 4 doby
+8 beat loop	Smyčka: 8 dob
+16 beat loop	Smyčka: 16 dob
+Loop halving	Zkracující se smyčka
+Sine	Sinus
+Triangle	Trojúhelník
+Ramp up	Vzestupně
+Ramp down	Sestupně
+Square	Obdélník
+BPM	BPM
+Waveform	Tvar vlny
+Key	Tónina
+Camelot key	Tónina Camelot
+Standard key notation	Běžný zápis tóniny
+# Pages
+Popular	Populární
+Popular releases	Populární vydání
+Singles and EPs	Singly a EP
+Compilations	Kompilace
+Discography	Diskografie
+See discography	Zobrazit diskografii
+Latest Release	Nejnovější vydání
+Latest releases	Nejnovější vydání
+Latest episodes	Nejnovější epizody
+Filter in latest episodes	Filtrovat nejnovější epizody
+Artist pick	Výběr interpreta
+Artist Playlists	Playlisty interpreta
+Artist badges	Odznaky interpreta
+Artist details	O interpretovi
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Tento interpret má dost aktivních fanoušků, aby mohl projít ověřením, a splňuje kritéria Spotify pro pravost profilu. {0}
+Monthly Listeners	Posluchači měsíčně
+Verified Artist	Ověřený interpret
+Verified by Spotify	Ověřeno Spotify
+On Tour	Na turné
+Merch	Merch
+Posted By {0}	Zveřejňuje: {0}
+You Liked	Tvoje oblíbené
+Liked Songs by {0}	Oblíbené skladby: {0}
+Liked releases	Oblíbená vydání
+Liked releases by {0}	Oblíbená vydání: {0}
+Fans also like	Fanoušci poslouchají i
+Featuring {0}	Hostuje: {0}
+Appears on	Účinkuje na
+Discovered on	Na playlistech
+Watch more from {0}	Další videa: {0}
+More by {0}	Další tvorba: {0}
+Upcoming Album	Chystané album
+Upcoming Single	Chystaný singl
+Upcoming EP	Chystané EP
+Release countdown	Do vydání zbývá
+Releases on {0}	Datum vydání: {0}
+Go to audiobook	Přejít na audioknihu
+Pre-save	Uložit předem
+Pre-saved	Uloženo předem
+Tracklist preview	Náhled seznamu skladeb
+Listen now	Poslouchat
+View all upcoming concerts ({0})	Zobrazit všechny chystané koncerty ({0})
+Concerts near {0}	Koncerty v okolí: {0}
+Other concerts	Další koncerty
+Change location	Změnit místo
+Share concert list	Sdílet seznam koncertů
+No upcoming events.	Žádné chystané koncerty.
+No upcoming events near this location.	V okolí tohoto místa se nechystají žádné koncerty.
+Browse all events	Procházet všechny koncerty
+Find more concerts near you	Najít další koncerty v okolí
+Find nearby concerts	Najít koncerty v okolí
+View event	Zobrazit koncert
+We couldn't find the concert you're looking for.	Tento koncert se nepodařilo najít.
+Narrated By {0}	Čte: {0}
+About	Informace
+Save episodes to this playlist by tapping the plus icon.	Epizody do tohoto playlistu uložíš kliknutím na plus.
+Find podcasts	Najít podcasty
+Listen to local files	Poslouchej místní soubory
+Add a source or turn off local files in Settings.	V nastavení přidej zdroj nebo místní soubory vypni.
+Episode Description	Popis epizody
+Transcript	Přepis
+Transcript provided by the creator.	Přepis dodal tvůrce.
+This transcript was generated automatically. Its accuracy may vary.	Přepis vznikl automaticky a nemusí být přesný.
+See all episodes	Zobrazit všechny epizody
+You're all caught up	Nic ti neuniklo
+There are no more new releases from artists you follow.	Od interpretů, které sleduješ, už nic nového není.
+There are no more new releases from creators you follow.	Od tvůrců, které sleduješ, už nic nového není.
+New episode	Nová epizoda
+Songs you like will appear here	Tady se objeví skladby, které se ti líbí
+Save songs by tapping the heart icon.	Skladby ukládej kliknutím na srdíčko.
+Find songs	Najít skladby
+Couldn't load the lyrics for this song. Try again later.	Text této skladby se nepodařilo načíst. Zkus to později.
+Looks like we don't have the lyrics for this song.	Text této skladby zřejmě nemáme.
+These lyrics aren't synced to the song yet.	Text ještě není sladěný se skladbou.
+Lyrics provided by {0}	Text dodává: {0}
+Sync	Sladit
+Explore {0}	Objevuj: {0}
+Your Updates	Tvoje novinky
+Public Playlist	Veřejný playlist
+Private Playlist	Soukromý playlist
+Public Playlists	Veřejné playlisty
+It's pretty quiet here	Je tu docela ticho
+Name & details	Název a podrobnosti
+Find more	Najít další
+Let's find something for your playlist	Najdeme něco do tvého playlistu
+Search for songs or episodes	Hledej skladby nebo epizody
+Recommended	Doporučené
+Based on your listening	Na základě toho, co posloucháš
+Based on what's in this playlist	Na základě obsahu tohoto playlistu
+Followers	Sledující
+(Follows you)	(Sleduje tě)
+No recent activity.	Žádná nedávná aktivita.
+Only visible to you	Vidíš to jen ty
+Top artists this month	Nejoblíbenější interpreti měsíce
+Top tracks this month	Nejoblíbenější skladby měsíce
+Newest to Oldest	Od nejnovějších
+Oldest to Newest	Od nejstarších
+All Episodes	Všechny epizody
+In Progress	Rozposlouchané
+In progress	Rozposlouchané
+Unplayed	Nepřehrané
+Played	Přehrané
+No ratings	Bez hodnocení
+Sample	Ukázka
+Trailer	Trailer
+You haven't followed any podcasts yet.	Zatím nesleduješ žádné podcasty.
+Follow your favorites to stay up to date.	Sleduj své oblíbené a nic ti neunikne.
+No episodes available	Žádné epizody
+Try adjusting your filters or follow more podcasts.	Zkus upravit filtry nebo sledovat víc podcastů.
+Browse podcasts	Procházet podcasty
+Collapse {0}	Sbalit: {0}
+Expand {0}	Rozbalit: {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Hledáš novinky od tvůrců, které sleduješ? Podívej se na domovské stránce do sekcí Hudba a Podcasty
+The latest releases from artists, podcasts, and shows you follow.	Nejnovější vydání od interpretů, podcastů a pořadů, které sleduješ.
+We don't have any updates for you yet	Zatím pro tebe nemáme žádné novinky
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Až se něco objeví, dáme ti tady vědět. Sleduj oblíbené interprety a podcasty a nic ti neunikne.
+Nothing new in music	V hudbě nic nového
+Follow your favorite artists and we'll keep you updated on them.	Sleduj oblíbené interprety a my ti dáme vědět o novinkách.
+Nothing new in podcasts	V podcastech nic nového
+Follow your favorite podcasts and we'll keep you updated on them.	Sleduj oblíbené podcasty a my ti dáme vědět o novinkách.
+Let friends and followers on Spotify see what you're listening to.	Ukaž přátelům a sledujícím na Spotify, co posloucháš.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	V nastavení otevři sekci „Viditelnost poslechu“ a zapni aktivitu poslechu. Vypnout ji můžeš kdykoli.
+Watch this space for news on your followers, playlists, events and more.	Tady najdeš novinky o sledujících, playlistech, koncertech a dalších věcech.
+# Signing in
+Log in to gravify	Přihlas se do gravify
+Use your Spotify account to continue.	Pokračuj se svým účtem Spotify.
+Continue to Spotify	Pokračovat na Spotify
+Check your code	Zkontroluj kód
+Opening your browser…	Otevírání prohlížeče…
+Open browser again	Znovu otevřít prohlížeč
+Make sure this code matches the one in your browser before you approve.	Než přihlášení potvrdíš, zkontroluj, že je v prohlížeči stejný kód.
+This code expired. Try again to get a new one.	Platnost kódu vypršela. Zkus to znovu a dostaneš nový.
+You declined the login in your browser.	Přihlášení bylo v prohlížeči odmítnuto.
+We couldn’t log you in. Please try again.	Přihlášení se nepovedlo. Zkus to znovu.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Klíčenka není dostupná, takže gravify nemůže bezpečně uložit relaci. Odemkni klíčenku a zkus to znovu.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Systémová klíčenka (Secret Service) není dostupná, takže gravify nemůže bezpečně uložit relaci. Spusť ji nebo odemkni a zkus to znovu.
+# Extensions
+Extensions	Rozšíření
+New extension	Nové rozšíření
+No extensions installed	Žádná nainstalovaná rozšíření
+Install an extension from a folder or create your own.	Nainstaluj rozšíření ze složky nebo vytvoř vlastní.
+Open folder	Otevřít složku
+Read your playback and queue	Čtení přehrávání a fronty
+Control playback, volume and queue	Ovládání přehrávání, hlasitosti a fronty
+Add menu items and read items you select	Přidávání položek nabídky a čtení vybraných položek
+Show notifications	Zobrazování oznámení
+Add commands, buttons and shortcuts	Přidávání příkazů, tlačítek a zkratek
+Display pages and receive your input	Zobrazování stránek a příjem toho, co zadáš
+Change interface colors	Změna barev rozhraní
+Store data on this computer	Ukládání dat na tomto počítači
+No permissions requested.	Nevyžaduje žádná oprávnění.
+Only allow extensions you trust.	Povoluj jen rozšíření, kterým věříš.
+Allow this extension?	Povolit toto rozšíření?
+Folder, manifest.json or main script	Složka, manifest.json nebo hlavní skript
+Paste a local path	Vlož cestu na tomto počítači
+gravify runs the files in this folder and reloads changes.	gravify spouští soubory v této složce a načítá změny.
+Install an extension	Nainstalovat rozšíření
+Remove extension?	Odebrat rozšíření?
+This stops the extension and keeps its source files.	Rozšíření se zastaví, jeho zdrojové soubory zůstanou.
+This extension is disabled or unavailable.	Toto rozšíření je vypnuté nebo nedostupné.
+The extension service stopped.	Služba rozšíření se zastavila.
+Granted permissions · {0}	Udělená oprávnění · {0}
+Send and receive data over HTTPS with {0}	Výměna dat přes HTTPS s {0}
+The extension folder, manifest or script is invalid.	Složka, manifest nebo skript rozšíření obsahuje chybu.
+Couldn't save the extension settings.	Nastavení rozšíření se nepodařilo uložit.
+Some playback commands were ignored because the extension sent too many.	Rozšíření poslalo moc příkazů pro přehrávání, některé jsme proto vynechali.
+Remove an extension before installing another.	Než nainstaluješ další rozšíření, nějaké odeber.
+An extension with this ID is already installed.	Rozšíření s tímto ID už je nainstalované.
+Couldn't watch the extension folder.	Změny ve složce rozšíření se nepodařilo sledovat.
+Couldn't open the folder.	Složku se nepodařilo otevřít.
+The extension isn't responding.	Rozšíření neodpovídá.
+Stopped because the extension took too long.	Zastaveno, rozšíření pracovalo moc dlouho.
+Stopped because the extension sent too many messages.	Zastaveno, rozšíření poslalo moc zpráv.
+Stopped because the extension used too much memory.	Zastaveno, rozšíření spotřebovalo moc paměti.
+New permissions required.	Jsou potřeba nová oprávnění.
+Stopped because the script couldn't load.	Zastaveno, skript se nepodařilo načíst.
+Stopped because the extension crashed.	Zastaveno, rozšíření spadlo.
+An extension action failed.	Akce rozšíření se nepovedla.
+Couldn't reach the extension service. Try again.	Služba rozšíření není dostupná. Zkus to znovu.
+# About, updates, native windows
+About gravify	O gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Licence má výjimku pro jeden modul, viz licence třetích stran.
+Version {0}	Verze {0}
+Copy version	Kopírovat verzi
+Press {0} {1} or {2} to toggle this modal.	Toto okno otevřeš a zavřeš stisknutím {0} {1} nebo {2}.
+gravify is not affiliated with or endorsed by Spotify.	Aplikace gravify není spojená se Spotify ani jím schválená.
+An update is ready.	Aktualizace je připravená.
+A newer version is available.	Je k dispozici novější verze.
+Restart to install update	Restartovat a aktualizovat
+Update gravify now	Aktualizovat gravify
+Third-party licenses	Licence třetích stran
+Support on Patreon	Podpořit na Patreonu
+This file can't be used as an icon. Choose a PNG or ICO file.	Tento soubor nejde použít jako ikonu. Vyber PNG nebo ICO.
+Choose a folder	Vyber složku
+Choose an icon	Vyber ikonu
+Choose a picture	Vyber obrázek
+Icons and PNG files	Ikony a soubory PNG
+Image files	Obrázky
+All files	Všechny soubory
+Hardware Acceleration	Hardwarová akcelerace
+&Minimize to Tray	&Minimalizovat do oznamovací oblasti
+&Show gravify	&Zobrazit gravify
+&Open Miniplayer	&Otevřít minipřehrávač
+Disable &Hardware Acceleration and Restart	Vypnout &hardwarovou akceleraci a restartovat
+Enable &Hardware Acceleration and Restart	Zapnout &hardwarovou akceleraci a restartovat
+&Reload	&Načíst znovu
+Reset &App Data and Restart	Resetovat &data aplikace a restartovat
+&Troubleshooting	Řešení &problémů
+E&xit	&Ukončit
+# The menu of the window
+File	Soubor
+View	Zobrazení
+Playback	Přehrávání
+Help	Nápověda
+New Playlist	Nový playlist
+New Playlist Folder	Nová složka playlistů
+Private Session	Soukromá relace
+Private session	Soukromá relace
+Offline Mode	Režim offline
+Log Out	Odhlásit se
+Log out	Odhlásit se
+Exit	Ukončit
+Cut	Vyjmout
+Paste	Vložit
+Select All	Vybrat vše
+Select all	Vybrat vše
+Preferences...	Nastavení...
+Preferences	Nastavení
+Zoom In	Přiblížit
+Zoom Out	Oddálit
+Reset Zoom	Obnovit zvětšení
+Seek Forward	Posunout vpřed
+Seek Backward	Posunout zpět
+Volume Up	Zesílit
+Volume Down	Zeslabit
+Shuffle	Náhodně
+Repeat	Opakovat
+Spotify Help	Nápověda Spotify
+Spotify Community	Komunita Spotify
+Your Account	Tvůj účet
+Third-party Software	Software třetích stran
+Troubleshooting	Řešení problémů
+Report Issue...	Nahlásit problém...
+Disable Hardware Acceleration and Restart	Vypnout hardwarovou akceleraci a restartovat
+Enable Hardware Acceleration and Restart	Zapnout hardwarovou akceleraci a restartovat
+Reset App Data and Restart	Resetovat data aplikace a restartovat
+Account	Účet
+Support	Podpora
+# Keyboard shortcuts
+Basic	Základní
+Navigation	Navigace
+Layout	Rozložení
+Create new playlist	Vytvořit nový playlist
+Create new folder	Vytvořit novou složku
+Open context menu	Otevřít kontextovou nabídku
+Open Quick Search	Otevřít rychlé hledání
+Play / Pause	Přehrát / Pozastavit
+Like	Do oblíbených
+Skip to next	Další skladba
+Skip to previous	Předchozí skladba
+Seek backward	Posunout zpět
+Seek forward	Posunout vpřed
+Raise volume	Zesílit
+Lower volume	Zeslabit
+Decrease playback speed	Zpomalit přehrávání
+Increase playback speed	Zrychlit přehrávání
+Back in history	Zpět v historii
+Forward in history	Vpřed v historii
+Liked songs	Oblíbené skladby
+Made for you	Pro tebe
+New releases	Novinky
+Charts	Žebříčky
+Your playlists	Tvoje playlisty
+Your podcasts	Tvoje podcasty
+Your artists	Tvoji interpreti
+Your albums	Tvoje alba
+Your audiobooks	Tvoje audioknihy
+Your authors	Tvoji autoři
+Events	Koncerty
+Toggle left sidebar	Zobrazit nebo skrýt levý panel
+Decrease left sidebar width	Zúžit levý panel
+Increase left sidebar width	Rozšířit levý panel
+Toggle right sidebar	Zobrazit nebo skrýt pravý panel
+Decrease right sidebar width	Zúžit pravý panel
+Increase right sidebar width	Rozšířit pravý panel
+Toggle subtitles	Zapnout nebo vypnout titulky
+# Settings: sections and rows in the order of the page
+Search settings	Hledat v nastavení
+Restart App	Restartovat
+Login methods	Způsoby přihlášení
+Manage how you log in to Spotify.	Spravuj, jak se přihlašuješ do Spotify.
+Display preferences	Zobrazení
+App language	Jazyk aplikace
+Zoom level	Zvětšení
+Adjust the size of text and elements.	Uprav velikost textu a prvků.
+You can also zoom in or out by pressing {0} or {1}.	Přiblížit a oddálit můžeš také stisknutím {0} nebo {1}.
+Reduce motion	Omezit pohyb
+Pages, menus and covers change without moving, and clips do not play.	Stránky, nabídky a obaly se mění bez animace a klipy se nepřehrávají.
+Compact library	Kompaktní knihovna
+Use a compact library layout.	Použít kompaktní rozložení knihovny.
+Show the now playing view when you click play.	Po spuštění přehrávání zobrazit panel Právě hraje.
+Notification on song change	Oznámení při změně skladby
+Show a desktop notification when the track changes.	Při změně skladby zobrazit oznámení na ploše.
+Enable notifications in your system settings to receive desktop notifications when track changes	Pokud chceš dostávat oznámení při změně skladby, povol je v nastavení systému
+Notifications settings	Nastavení oznámení
+Media overlay	Překryv médií
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Při použití multimediálních kláves zobrazit na ploše, co hraje.
+See what your friends are playing	Podívej se, co poslouchají přátelé
+Enable keyboard shortcuts in context menus	Povolit klávesové zkratky v kontextových nabídkách
+Audio output	Zvukový výstup
+Device	Zařízení
+System default	Výchozí v systému
+Enable exclusive mode	Zapnout výhradní režim
+Give gravify exclusive access to your audio device for bit-perfect playback.	Zvukové zařízení bude používat jen gravify a zvuk do něj půjde beze změn.
+While on, some content may not play and other apps won’t be able to play audio.	Když je zapnutý, některý obsah se nemusí přehrát a ostatní aplikace nebudou mít zvuk.
+Set gravify to maximum volume	Nastavit gravify na maximální hlasitost
+Keeps the gravify volume at maximum to control the volume on an external device.	Hlasitost gravify zůstane na maximu a ovládat ji můžeš na externím zařízení.
+Streaming quality	Kvalita streamování
+Quality changes on next track	Kvalita se změní od další skladby
+Automatic	Automatická
+Low	Nízká
+High	Vysoká
+Very high	Velmi vysoká
+Auto-adjust quality	Přizpůsobovat kvalitu
+Recommended setting: On	Doporučené nastavení: zapnuto
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Při pomalém internetu upravíme kvalitu zvuku. Když to vypneš, přehrávání se může přerušovat.
+Volume controls	Ovládání hlasitosti
+Volume normalisation	Normalizace hlasitosti
+Set the same volume level across everything you play.	Všechno, co posloucháš, bude stejně hlasité.
+Volume level	Úroveň hlasitosti
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Vyber úroveň hlasitosti podle prostředí. „Hlasitá“ může zhoršit kvalitu zvuku.
+Quiet	Tichá
+Loud	Hlasitá
+Equalizer	Ekvalizér
+Presets	Předvolby
+Save preset	Uložit předvolbu
+Delete preset	Smazat předvolbu
+Enter preset name	Zadej název předvolby
+A preset with this name already exists	Předvolba s tímto názvem už existuje
+Flat	Bez úprav
+Acoustic	Akustická
+Bass booster	Víc basů
+Bass reducer	Míň basů
+Classical	Klasická
+Dance	Taneční
+Deep	Hluboká
+Electronic	Elektronická
+HipHop	Hip hop
+Jazz	Jazz
+Latin	Latino
+Loudness	Loudness
+Lounge	Lounge
+Piano	Klavír
+Pop	Pop
+RnB	R&B
+Rock	Rock
+Small speakers	Malé reproduktory
+Spoken word	Mluvené slovo
+Treble booster	Víc výšek
+Treble reducer	Míň výšek
+Vocal booster	Víc vokálů
+Library preferences	Knihovna
+Local audio files	Místní zvukové soubory
+Show local audio files in library.	Zobrazit v knihovně místní zvukové soubory.
+Show songs from	Zobrazit skladby z
+Add a source	Přidat zdroj
+Import	Importovat
+Import library	Importovat knihovnu
+Import music from other apps	Přenes si hudbu z jiných aplikací
+Content preferences	Obsah
+Allow explicit content	Povolit explicitní obsah
+Explicit content (labeled with the {0} tag) is playable.	Explicitní obsah (označený štítkem {0}) se může přehrávat.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Když je to vypnuté, explicitní hudba a podcasty se přeskakují a explicitní audioknihy (kde jsou dostupné) se skryjí.
+It may take some time for your experience to update.	Změny se můžou projevit až za chvíli.
+Video and Canvas	Video a Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Krátká videa ve smyčce při přehrávání skladeb.
+Other videos	Ostatní videa
+Clips that play on Home when you point at a card or watch the feed.	Klipy na domovské stránce, když ukážeš na kartu nebo sleduješ kanál.
+Profile visibility	Viditelnost profilu
+Recently played artists	Nedávno přehraní interpreti
+Let others see artists you’ve recently listened to on your profile.	Ostatní uvidí na tvém profilu, které interprety v poslední době posloucháš.
+Followers and following	Sledující a sledovaní
+Let others see who follows you and who you follow on your profile.	Ostatní uvidí na tvém profilu, kdo tě sleduje a koho sleduješ ty.
+Default playlist visibility	Výchozí viditelnost playlistů
+New playlists you create will be visible on your profile by default.	Nové playlisty budou hned vidět na tvém profilu.
+This only applies to playlists you create after changing this setting.	Platí jen pro playlisty vytvořené po změně tohoto nastavení.
+Let others see the playlists you’ve added to your profile.	Ostatní uvidí playlisty přidané na tvůj profil.
+Account privacy	Soukromí účtu
+ on the Account Privacy page on the web.	 na webové stránce Soukromí účtu.
+Listening visibility	Viditelnost poslechu
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Dočasně všude skryje tvoji aktivitu poslechu. Skončí po 6 hodinách.
+Listening activity	Aktivita poslechu
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Lidé na Spotify uvidí, co posloucháš a jak moc se váš vkus shoduje, a můžou tě pozvat do Jamu.
+Who can view your activity	Kdo vidí tvoji aktivitu
+All followers	Všichni sledující
+People you choose	Vybraní lidé
+People you choose ({0})	Vybraní lidé ({0})
+Anyone who follows you can see your activity	Tvoji aktivitu vidí každý, kdo tě sleduje
+Use the mobile app to change who can see your activity and compare tastes	V mobilní aplikaci můžeš změnit, kdo vidí tvoji aktivitu a může porovnávat vkus
+Connected apps	Propojené aplikace
+Manage third-party apps with access to your listening data.	Spravuj aplikace třetích stran, které mají přístup k údajům o tvém poslechu.
+Listening controls	Přehrávání
+Autoplay	Automatické přehrávání
+Similar content will play when what you're listening to ends.	Až skončí to, co posloucháš, pustíme něco podobného.
+Mono audio	Monofonní zvuk
+Left and right speakers play the same audio.	Levý a pravý reproduktor přehrávají stejný zvuk.
+Pick your preferred Shuffle style.	Vyber si styl náhodného přehrávání.
+Fewer repeats	Méně opakování
+Standard	Standardní
+Include Smart Shuffle in play modes	Chytré náhodné přehrávání mezi režimy
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Když to vypneš, možnost chytrého náhodného přehrávání zmizí. Ostatní režimy, třeba „Popořadě“ nebo „Náhodně“, zůstanou.
+Track transitions	Přechody mezi skladbami
+Gapless playback	Přehrávání bez mezer
+Removes any gaps or pauses that may occur in between tracks.	Odstraní mezery a pauzy, které můžou být mezi skladbami.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Povolit plynulé přechody mezi skladbami v některých playlistech.
+Crossfade	Prolínání
+Adjust the length of fading and overlap in between tracks.	Nastav, jak dlouho se mají skladby prolínat.
+Crossfade duration	Délka prolínání
+Startup and window behaviour	Spuštění a okno
+Open gravify automatically after you log into the computer	Otevřít gravify po přihlášení k počítači
+Minimized	Minimalizované
+Close button should minimize the gravify window	Zavírací tlačítko okno gravify jen minimalizuje
+Open spotify: links with gravify	Otevírat odkazy spotify: v gravify
+Links on web pages and in other apps open here.	Odkazy z webu a z jiných aplikací se otevřou tady.
+Compatibility	Kompatibilita
+Hardware acceleration	Hardwarová akcelerace
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Grafický procesor počítače zajistí plynulejší obraz. Pokud se obraz zobrazuje špatně, zkus to vypnout.
+Changes will be applied after restarting the app	Změny se projeví po restartování aplikace
+Storage	Úložiště
+Cache:	Mezipaměť:
+Temporary files that gravify stores for a faster experience on slow networks.	Dočasné soubory, díky kterým je gravify na pomalých sítích rychlejší.
+Cache location	Složka mezipaměti
+Cache size	Velikost mezipaměti
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Tolik místa můžou zabrat skladby, obrázky až 256 MB navíc. Nejdřív zmizí to, co se nejdéle nepoužilo.
+Proxy settings	Nastavení proxy
+Proxy type	Typ proxy
+Host Port Username Password	Hostitel Port Uživatelské jméno Heslo
+Host name	Název hostitele
+Port	Port
+Username	Uživatelské jméno
+Password	Heslo
+Auto-detect settings	Zjistit automaticky
+No proxy	Bez proxy
+App icon	Ikona aplikace
+gravify, Spotify or your own file	gravify, Spotify nebo vlastní soubor
+Your own file	Vlastní soubor
+The Spotify logo is a trademark of Spotify AB.	Logo Spotify je ochranná známka společnosti Spotify AB.
+Choose a PNG or ICO file	Vyber soubor PNG nebo ICO
+Check for updates automatically	Automaticky kontrolovat aktualizace
+Support gravify	Podpořit gravify
+Turn off Private session to change how you share your listening activity.	Pokud chceš změnit sdílení aktivity poslechu, vypni soukromou relaci.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Pokud chceš vybrat, kdo vidí tvoji aktivitu, vypni soukromou relaci a zapni aktivitu poslechu.
+Turn off Private session to choose who can view your activity.	Pokud chceš vybrat, kdo vidí tvoji aktivitu, vypni soukromou relaci.
+Turn off Private session to show recently played artists on your profile.	Pokud chceš na profilu ukazovat nedávno přehrané interprety, vypni soukromou relaci.
+Turn on Listening activity to choose who can view your activity.	Pokud chceš vybrat, kdo vidí tvoji aktivitu, zapni aktivitu poslechu.
+Your plan manager has turned off explicit content.	Správce předplatného vypnul explicitní obsah.
+Your plan manager controls this setting.	Toto nastavení řídí správce předplatného.
+Turn on Volume normalization to change your volume level.	Pokud chceš změnit úroveň hlasitosti, zapni normalizaci hlasitosti.
+Automatic streaming quality always adjusts.	Automatická kvalita streamování se přizpůsobuje vždy.
+Turn on Crossfade to change the duration.	Pokud chceš změnit délku, zapni prolínání.
+This setting is unavailable on the current device.	Toto nastavení není na aktuálním zařízení dostupné.
+Nothing to remove	Není co odebrat
+# Translating lyrics
+Lyrics translation	Překlad textu
+Translate lyrics	Přeložit text
+Downloading	Stahování
+Translating…	Překládání…
+Translating to {0}	Jazyk překladu: {0}
+Do not translate	Nepřekládat
+Hire Me on SoundBetter	Najmi si mě na SoundBetter
+WhatsApp Channel	Kanál na WhatsAppu
+Copy line	Kopírovat řádek
+Copy verse	Kopírovat sloku
+Instrumental	Instrumentální
+API key	Klíč API
+Lyrics are too long to translate.	Text je na překlad moc dlouhý.
+Couldn’t read or save the translation files.	Soubory překladu se nepodařilo načíst nebo uložit.
+Couldn’t reach the translation service.	Překladová služba není dostupná.
+Translation cancelled.	Překlad zrušen.
+Check the language, service address and API key in Settings.	Zkontroluj v nastavení jazyk, adresu služby a klíč API.
+Online translation is disabled in replay.	Při přehrávání záznamu je online překlad vypnutý.
+Translation stopped unexpectedly.	Překlad se nečekaně zastavil.
+Translation limit reached. Try again later.	Limit překladů je vyčerpaný. Zkus to později.
+The translation service refused this request.	Překladová služba tento požadavek odmítla.
+The downloaded translation model failed verification.	Stažený překladový model neprošel ověřením.
+No offline model for these languages. Choose another service in Settings.	Pro tyto jazyky není offline model. Vyber v nastavení jinou službu.
+A line could not be translated.	Jeden řádek se nepodařilo přeložit.
+This line exceeds the MyMemory limit.	Tento řádek je pro MyMemory moc dlouhý.
+MyMemory is unavailable or its translation limit was reached.	Služba MyMemory není dostupná nebo je její limit překladů vyčerpaný.
+Translate to	Překládat do
+Downloaded models	Stažené modely
+No models downloaded	Žádné stažené modely
+Couldn’t identify the song language.	Jazyk skladby se nepodařilo rozpoznat.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Nejdřív se použijí překlady ze Spotify. Pro skladby bez překladu vyber kód jazyka a službu.
+Language code, for example en, tr or ja	Kód jazyka, například en, tr nebo ja
+On this device · Mozilla	Na tomto zařízení · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Modely se stahují podle potřeby. Texty zůstávají na tomto zařízení. Některé jazyky se překládají přes angličtinu.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory dostane text každého jedinečného řádku a dvojici jazyků. Překlady může ukládat a veřejně znovu používat. Platí denní limity.
+DeepL receives the lyric lines, languages and your API key.	DeepL dostane řádky textu, jazyky a tvůj klíč API.
+The server you choose receives the lyric lines, languages and any key you enter.	Zvolený server dostane řádky textu, jazyky a klíč, pokud ho zadáš.
+LibreTranslate server URL	Adresa serveru LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Prázdná pole ponechají uložené údaje. Změna služby je odstraní.
+# Themes
+Themes	Motivy
+Colors, shapes and backgrounds, with a picture of each	Barvy, tvary a pozadí, každý motiv s náhledem
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Najeď na motiv a uvidíš v něm celé okno. Náhled ho přenese i na další stránky. Kliknutím si ho necháš. Tečky jsou jeho barvy.
+Preview of {0}	Náhled: {0}
+Keep	Ponechat
+End preview	Ukončit náhled
+Your themes	Tvoje motivy
+After well-known looks	Podle známých motivů
+Make your own	Vytvořit vlastní
+Export	Exportovat
+Delete it for good	Smazat natrvalo
+Accent from the playing cover	Zvýraznění podle obalu
+This file can't be used. {0}	Tento soubor nejde použít. {0}
+There is no room for another theme of your own. Delete one first.	Na další vlastní motiv už není místo. Nejdřív některý smaž.
+Saved as {0}. A picture of your own is not part of the file.	Uloženo jako {0}. Vlastní obrázek v souboru není.
+{0} color scheme taken over.	Převzato {0} barevné schéma.
+{0} color schemes taken over.	Převzato {0} barevné schéma.|Převzata {0} barevná schémata.|Převzato {0} barevných schémat.
+Left out because colors are missing: {0}.	Vynecháno, protože chybí barvy: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Co motiv dělá v souboru user.css, převzít nejde: písma, velikosti, přesunuté nebo skryté části, animace a obrázky. Většinu z toho nastavíš v editoru.
+The file is too large for a theme.	Soubor je na motiv moc velký.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Soubory stylů tu nejde použít. Vyber color.ini ze stejného motivu.
+No colors were found in this file.	V tomto souboru nejsou žádné barvy.
+Colors from a Spicetify theme.	Barvy z motivu pro Spicetify.
+It was made for a newer version of gravify.	Je určený pro novější verzi gravify.
+It has no colors.	Nemá žádné barvy.
+Edit theme	Upravit motiv
+My {0}	{0} (vlastní)
+Every change is seen in the whole window at once. You can look at other pages and come back.	Každou změnu hned vidíš v celém okně. Můžeš si projít jiné stránky a vrátit se.
+Colors	Barvy
+Accent	Zvýraznění
+Background	Pozadí
+Panels	Panely
+Text	Text
+Color code	Kód barvy
+Hue	Odstín
+Strength	Sytost
+Brightness	Jas
+Text and signs that would be hard to see are adjusted by gravify.	Text a znaky, které by byly špatně vidět, gravify upraví.
+Six digits from 0 to f.	Šest znaků od 0 do f.
+Behind the panels	Za panely
+Picture	Obrázek
+Choose	Vybrat
+See-through panels	Průhlednost panelů
+Blur	Rozostření
+Cover color on pages	Barva obalu na stránkách
+Shape	Tvar
+Space between panels	Mezera mezi panely
+Corners of panels	Rohy panelů
+Corners of cards	Rohy karet
+Corners of covers	Rohy obalů
+Player	Přehrávač
+Library	Knihovna
+Rows	Hustota řádků
+Font	Písmo
+Play button	Tlačítko přehrávání
+Circle	Kruh
+Grave	Grave
+What plays	Znak u skladby
+Bars	Sloupečky
+Open page	Otevřená stránka
+Lighter	Světlejší
+With a line	S linkou
+Menu button	Tlačítko nabídky
+Dots	Tečky
+With the logo	S logem
+Change smoothly	Plynulé změny
+Line and light	Linka a světlo
+Progress line	Průběh skladby
+Even	Rovnoměrný
+As loud as the song	Podle hlasitosti skladby
+Handle	Úchyt
+Ball	Kulička
+Eye	Oko
+Color of the open page	Pozadí otevřené stránky
+Shortcuts	Rychlé volby
+Color of the cover	Barva obalu
+Plain	Jednoduché
+Floating	Plovoucí
+Outlined	S obrysem
+Full width	Na celou šířku
+Rounded	Zaoblený
+Under the panels	Pod panely
+Panel	Panel
+No panel	Bez panelu
+Open	Otevřít
+To the edge	Až ke kraji
+Roomy	Vzdušná
+System	Systémové
+Monospace	Neproporcionální
+Serif	Patkové
+Gradient	Přechod barev
+Playing cover	Obal skladby
+Light of the song	Světlo skladby
+Own picture	Vlastní obrázek
+One raised sheet on a tinted window, after the Fluent design of Windows.	Jeden vystouplý list na zabarveném okně, ve stylu Fluent z Windows.
+Soft pastels in four flavours, from dark to light.	Jemné pastely ve čtyřech variantách, od tmavé po světlou.
+Large round panels close together, for a long evening.	Velké kulaté panely blízko u sebe, na dlouhý večer.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Tmavý motiv s fialovou, růžovou a azurovou. Alucard je jeho světlá polovina.
+The library on the colored window, the page as a sheet on it.	Knihovna na barevném okně a stránka jako list na něm.
+A warm fire in the dark: the glow comes from below the panels.	Teplý oheň ve tmě: záře vychází zpod panelů.
+Retro, warm and easy on the eyes.	Retro, teplý a příjemný pro oči.
+The playing cover, blurred, behind clear panels.	Rozostřený obal skladby za průhlednými panely.
+Arctic and quiet: blue greys with a frosty accent.	Arktický a tichý: modrošedé tóny s mrazivým zvýrazněním.
+The look of the official client.	Vzhled oficiální aplikace.
+Ink on paper, with thin lines and a serif font.	Inkoust na papíře, tenké linky a patkové písmo.
+All natural pine, faux fur and a bit of soho.	Přírodní borovice, umělá kožešina a trocha Soho.
+Flat and quiet, one strong color on a deep ground.	Plochý a tichý, jedna výrazná barva na hlubokém podkladu.
+A night sky behind clear panels.	Noční obloha za průhlednými panely.
+A terminal: monospace, square, thin lines and no decoration.	Terminál: neproporcionální písmo, pravé úhly, tenké linky a žádné ozdoby.
+The lights of Tokyo at night, and one scheme for the day.	Světla nočního Tokia a jedno schéma na den.
+Large round fields in tinted greys, with roomy lists.	Velké kulaté plochy v zabarvených šedých a vzdušné seznamy.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Pravidla přeskakování, klávesové zkratky, zbývající čas fronty a další
+Come with gravify	Součást gravify
+Written by others or you	Od ostatních nebo od tebe
+Small programs in JavaScript. gravify asks before one may do anything.	Malé programy v JavaScriptu. Než některý něco udělá, gravify se tě zeptá.
+Skip songs	Přeskakování skladeb
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Podle tvých pravidel přeskočí živé nahrávky, remixy, jednotlivé skladby nebo celé interprety.
+A button in the player that stops the music after some minutes or at the end of the song.	Tlačítko v přehrávači, které hudbu zastaví po několika minutách nebo na konci skladby.
+Jump to playing song	Skok na hrající skladbu
+A button in the player that opens the list that is playing, at the song that is playing.	Tlačítko v přehrávači, které otevře hrající seznam u skladby, která právě hraje.
+Go to the playing song	Přejít na hrající skladbu
+Find an extension	Najít rozšíření
+No extension that comes with gravify is about this.	Žádné rozšíření z gravify se tímhle nezabývá.
+While music plays	Když hraje hudba
+Lists and songs	Seznamy a skladby
+Pages and keys	Stránky a klávesy
+Loop a part	Smyčka úseku
+A button in the player that plays a part of the song again and again, from one place to another.	Tlačítko v přehrávači, které dokola přehrává úsek skladby od jednoho místa k druhému.
+A part can be repeated when a song plays on this device	Úsek jde opakovat, když skladba hraje na tomto zařízení
+Repeat a part: start here	Opakovat úsek: začátek tady
+Repeat a part: end here	Opakovat úsek: konec tady
+Play the whole song again	Hrát zase celou skladbu
+Repeat from {0}	Opakovat od {0}
+Repeat up to {0}	Opakovat do {0}
+Marks in songs	Značky ve skladbách
+Named places on the progress line, kept for every song. A click on one goes there.	Pojmenovaná místa v průběhu skladby, uložená pro každou skladbu. Kliknutím na značku se tam přesuneš.
+Marks in this song	Značky v této skladbě
+Mark {0}	Značka: {0}
+Name, for example: solo	Název, například: sólo
+Save the queue	Uložení fronty
+A button at the top of the queue that makes a private playlist of it.	Tlačítko nad frontou, které z ní udělá soukromý playlist.
+Save as playlist	Uložit jako playlist
+Queue of {0}	Fronta z {0}
+Fair shuffle	Férově náhodně
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Kostka vedle tlačítka náhodného přehrávání. Přehraje otevřený seznam v náhodném pořadí, kde má každá skladba stejnou šanci.
+Play {0} in a fair random order	Přehrát ve férovém náhodném pořadí: {0}
+Song details	Podrobnosti o skladbě
+Release date, label, ISRC, tempo and key of a song, from its menu.	Datum vydání, vydavatelství, ISRC, tempo a tónina skladby v její nabídce.
+Released	Vydáno
+Label	Vydavatelství
+Popularity	Oblíbenost
+{0} of 100	{0} ze 100
+Tempo	Tempo
+Not known	Neznámé
+More ways to sort	Další způsoby řazení
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Seřadí playlist i oblíbené skladby podle přehrání, tempa nebo tóniny. Najdeš to v běžné nabídce řazení.
+100 songs at most	nejvýš 100 skladeb
+Copy lyrics	Kopírování textu
+All lyrics of the song that plays, from its menu or with a right click on a line.	Celý text hrající skladby: z její nabídky nebo pravým tlačítkem na řádku.
+Copy all lyrics	Kopírovat celý text
+Listening numbers	Statistiky poslechu
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Co posloucháš na tomto počítači, spočítané jen tady: hodiny, skladby a interpreti na vlastní stránce.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Skladby na tomto počítači, začátek počítání: {0}. Údaje zůstávají tady a nikam se neposílají.
+Songs on this PC. This stays here and is sent nowhere.	Skladby na tomto počítači. Údaje zůstávají tady a nikam se neposílají.
+Nothing is counted while this is off.	Když je to vypnuté, nic se nepočítá.
+A song counts after 30 seconds.	Skladba se započítá po 30 sekundách.
+Turn on	Zapnout
+Last 7 days	Posledních 7 dní
+Altogether	Celkem
+{0} play	{0} přehrání
+{0} plays	{0} přehrání|{0} přehrání|{0} přehrání
+The last {0} day	Poslední {0} den
+The last {0} days	Poslední {0} den|Poslední {0} dny|Posledních {0} dní
+Forget these numbers	Smazat tyto statistiky
+Yes, forget all of it	Ano, smazat všechno
+Your own keys	Vlastní klávesy
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Vyber si klávesy pro přehrávání, přeskakování, hlasitost, oblíbené a další. Fungují, když je okno gravify vpředu.
+Click on one and press the key for it. Backspace takes it away.	Klikni na položku a stiskni pro ni klávesu. Backspace ji odebere.
+{0} does something else already.	{0} už dělá něco jiného.
+Press a key	Stiskni klávesu
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Hudba ze Spotify na tomto počítači hraje jen s Premium. Můžeš místo něj vybrat jiné své zařízení.
+Music from Spotify plays on this PC only with Premium.	Hudba ze Spotify na tomto počítači hraje jen s Premium.
+Show devices	Zobrazit zařízení
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Hudba ze Spotify na tomto počítači hraje jen s Premium. Soubory z tohoto počítače hrají i bez něj. Vyber zařízení níže a gravify ho bude ovládat, pokud to Spotify dovolí.
+Spotify plays it on {0}. The music goes on afterwards.	Tohle je od Spotify a hraje na: {0}. Hudba bude pokračovat potom.
+It comes from Spotify. The music goes on afterwards.	Tohle je od Spotify. Hudba bude pokračovat potom.
+Queue time	Čas fronty
+Shows at the top of the queue for how long the songs in it still play.	Nad frontou ukazuje, jak dlouho budou její skladby ještě hrát.
+{0} of music in the queue	Hudba ve frontě: {0}
+Volume percentage	Hlasitost v procentech
+The volume as a number beside its slider.	Hlasitost jako číslo vedle posuvníku.
+Full release date	Celé datum vydání
+The day an album came out instead of only the year.	Den, kdy album vyšlo, a ne jen rok.
+Copy song info	Kopírování údajů o skladbě
+Copies title and artists from the menu of a song, also of many songs at once.	Zkopíruje název a interprety z nabídky skladby, i pro víc skladeb najednou.
+Copy title and artist	Kopírovat název a interpreta
+Remove duplicates	Odebrat duplicity
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Najde skladby, které jsou v playlistu nebo v oblíbených skladbách víckrát. Je to v nabídce seznamu.
+Looking for duplicates	Hledání duplicit
+The whole list is read for this.	Kvůli tomu načítáme celý seznam.
+No duplicates	Žádné duplicity
+Every song is in this list once.	Každá skladba je v seznamu jen jednou.
+{0} more	ještě {0}
+Remove {0} duplicate?	Odebrat {0} duplicitu?
+Remove {0} duplicates?	Odebrat {0} duplicitu?|Odebrat {0} duplicity?|Odebrat {0} duplicit?
+One of each stays in the list: {0}.	Od každé zůstane v seznamu jedna: {0}.
+Hide podcasts on Home	Skrýt podcasty na domovské stránce
+Only music on Home: no shows, episodes or audiobooks.	Na domovské stránce jen hudba: žádné pořady, epizody ani audioknihy.
+Vim keys	Klávesy Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J a K posouvají, D a U o půl stránky, G a Shift+G na začátek a konec, H a L zpět a vpřed.
+Live recordings	Živé nahrávky
+Remixes	Remixy
+Sped up or slowed	Zrychlené nebo zpomalené
+Karaoke and instrumentals	Karaoke a instrumentální verze
+Explicit songs	Explicitní skladby
+Shorter than one minute	Kratší než minuta
+Songs with these words in the title or the artist, separated by commas	Skladby s těmito slovy v názvu nebo jménu interpreta, oddělené čárkami
+For example: choir, acoustic	Například: sbor, akusticky
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Jednotlivé skladby a interprety přidáš z jejich nabídky. Skladba, kterou si vybereš, hraje vždycky.
+Stop skipping {0}	Už nepřeskakovat: {0}
+Always skip {0}	Vždy přeskočit: {0}
+Turn off	Vypnout
+# Lyrics
+Classic lyrics	Klasický vzhled textu
+Show lyrics the way the official client does	Zobrazit text jako v oficiální aplikaci
+Progress line shows how loud the song is	Hlasitost skladby v jejím průběhu
+Loud parts are thicker, in themes that have it, such as gravify	Hlasitá místa jsou silnější. V motivech, které to mají, třeba gravify
+Large Grave in the player	Velký Grave v přehrávači
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Vedle skladby kývá hlavou do hudby. V motivech, které ho mají, třeba gravify. Malý Grave v seznamech zůstane.
+Word by word	Slovo po slovu
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Ptát se LRCLIB na texty s časem každého slova. Služba dostane název, interpreta, album a délku tvých skladeb.
+Lyrics in Latin letters	Text v latince
+Shown below the line, where Spotify has them	Pod řádkem, pokud ho Spotify má
+# Updates
+Version	Verze
+Check for updates	Zkontrolovat aktualizace
+Checking for updates	Kontrola aktualizací
+Not checked yet	Zatím nezkontrolováno
+Up to date, checked just now	Aktuální, zkontrolováno právě teď
+Up to date, checked {0} minute ago	Aktuální, zkontrolováno před {0} minutou
+Up to date, checked {0} minutes ago	Aktuální, zkontrolováno před {0} minutou|Aktuální, zkontrolováno před {0} minutami|Aktuální, zkontrolováno před {0} minutami
+Up to date, checked {0} hour ago	Aktuální, zkontrolováno před {0} hodinou
+Up to date, checked {0} hours ago	Aktuální, zkontrolováno před {0} hodinou|Aktuální, zkontrolováno před {0} hodinami|Aktuální, zkontrolováno před {0} hodinami
+Last checked {0} day ago	Naposledy zkontrolováno před {0} dnem
+Last checked {0} days ago	Naposledy zkontrolováno před {0} dnem|Naposledy zkontrolováno před {0} dny|Naposledy zkontrolováno před {0} dny
+Check now	Zkontrolovat
+Get the update	Stáhnout aktualizaci
+Restart to update	Restartovat a aktualizovat
+Update channel	Kanál aktualizací
+Stable	Stabilní
+Nightly	Noční
+Nightly gets every change first and can have more faults.	Noční kanál dostává každou změnu jako první a může mít víc chyb.
+Update automatically	Aktualizovat automaticky
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	Až bude novější verze, gravify ti dá vědět. Tato kopie se nemůže nahradit sama, takže novou stáhneš a dáš na její místo ručně.
+This copy doesn't look for updates. Get newer versions where you got this one.	Tato kopie aktualizace nehledá. Novější verze najdeš tam, odkud je tato.
+Checks at every start and once per hour.	Kontroluje při každém spuštění a jednou za hodinu.
+Downloading {0}	Stahování {0}
+Downloading gravify {0}	Stahování gravify {0}
+Opening gravify {0}	Otevírání gravify {0}
+{0} is ready	Verze {0} je připravená
+{0} is available. This copy does not replace itself.	Je tu verze {0}. Tato kopie se sama nenahradí.
+GitHub could not be reached	GitHub není dostupný
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub dostal z této sítě moc dotazů. Další kontrola bude za hodinu.
+GitHub gave no useful answer	GitHub nedal použitelnou odpověď
+The download was damaged and has been deleted	Stažený soubor byl poškozený a je smazaný
+There is not enough space for the update	Na aktualizaci není dost místa
+The update could not be written	Aktualizaci se nepodařilo zapsat
+The newer version did not start, so this one is back	Novější verze se nespustila, takže je zpátky tato
+# The window about an artist
+Other	Ostatní
+Listening activity is hidden.	Aktivita poslechu je skrytá.
+# The sheet with the places of a song, and what was saved
+Saved in	Uloženo v
+Recently updated	Nedávno upravené
+Alphabetical	Podle abecedy
+Creator	Tvůrce
+By you	Od tebe
+By Spotify	Od Spotify
+No playlists in this folder	V této složce nejsou žádné playlisty
+No results found for “{0}”	Pro „{0}“ jsme nic nenašli
+Try searching again using a different spelling or keyword.	Zkus slovo napsat jinak nebo hledat jiné.
+{0} folder	{0} složka
+{0} folders	{0} složka|{0} složky|{0} složek
+Added to {0}.	Přidáno do „{0}“.
+Removed from {0}.	Odebráno z „{0}“.
+Added to Your Library.	Přidáno do knihovny.
+Changes saved.	Změny jsou uložené.
+Copied to clipboard	Zkopírováno do schránky
+Lyrics copied to clipboard	Text je ve schránce
+Skipped {0}	Přeskočeno: {0}
+Many songs in a row matched your skip rules, so this one plays	Moc skladeb za sebou odpovídalo tvým pravidlům přeskakování, takže hraje tahle
+Key & tempo	Tónina a tempo
+Key & tempo: {0}	Tónina a tempo: {0}
+Key & tempo · {0}	Tónina a tempo · {0}
+Key & tempo (this computer only)	Tónina a tempo (jen na tomto počítači)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Měň tóninu a tempo přehrávání (50–200 %) na liště přehrávače nebo ve velkém přehrávači.
+{0} major	{0} dur
+{0} minor	{0} moll
+As recorded	Jako v nahrávce
+Recorded in {0}	V nahrávce: {0}
+Key not known for this song	Tónina této skladby není známá
+Listening to the song	Poslouchám skladbu
+Listening to the song for its key and tempo	Poslouchám skladbu, abych zjistil tóninu a tempo
+Works on this computer only. Switch playback here to adjust.	Funguje jen na tomto počítači. Pokud ji chceš změnit, přepni přehrávání sem.
+{0} st	{0} pt
+Semitone down	O půltón níž
+Semitone up	O půltón výš
+Fine tune down by 5 cents, with Shift by 1	Doladit dolů o 5 centů, se Shiftem o 1
+Fine tune up by 5 cents, with Shift by 1	Doladit nahoru o 5 centů, se Shiftem o 1
+Fine tune back to 0	Vynulovat doladění
+Tap	Ťukej
+Tap {0}	Ťukej {0}
+Slower	Pomaleji
+Faster	Rychleji
+{0} BPM	{0} BPM
+Type the tempo	Zadej tempo
+Drag horizontally or click to type	Táhni do stran nebo klikni a zadej hodnotu
+Vinyl (pitch follows tempo)	Vinyl (výška tónu se mění s tempem)
+This song	Tato skladba
+All songs	Všechny skladby
+# Watch feed and viewer
+Nothing to show here yet	Zatím tu nic není
+Copy Song Link	Kopírovat odkaz na skladbu
+Using your keyboard	Ovládání klávesnicí
+Go to previous	Předchozí
+Go to next	Další
+Esc	Esc
+# Live events
+Live Events	Koncerty
+Live events	Koncerty
+{0} event	{0} koncert
+{0} events	{0} koncert|{0} koncerty|{0} koncertů
+{0} and more	{0} a další
+{0} at {1}	{0}, {1}
+Select dates	Vybrat data
+This weekend	Tento víkend
+Next weekend	Příští víkend
+What dates are you looking for?	Jaká data tě zajímají?
+Su	Ne
+Mo	Po
+Tu	Út
+We	St
+Th	Čt
+Fr	Pá
+Sa	So
+Genres	Žánry
+Your top genres	Tvoje oblíbené žánry
+All genres	Všechny žánry
+Show events	Zobrazit koncerty
+Show {0} events	Zobrazit {0} koncert|Zobrazit {0} koncerty|Zobrazit {0} koncertů
+Recommended for you	Doporučené pro tebe
+Popular concerts	Populární koncerty
+Discover concerts near you	Objev koncerty v okolí
+Venues we think you'll like	Místa, která by se ti mohla líbit
+Recently viewed	Nedávno zobrazené
+We couldn't find concerts in your location.	Ve tvém okolí jsme žádné koncerty nenašli.
+We couldn't find concerts in {0}.	Žádné koncerty jsme nenašli: {0}.
+Load more	Načíst další
+{0} concerts near {1}	{0} koncert v okolí: {1}|{0} koncerty v okolí: {1}|{0} koncertů v okolí: {1}
+# Change location
+Location	Místo
+Your Location	Tvoje poloha
+Preferred location	Vybrané místo
+Search locations	Hledat místa
+We could not find the location you're looking for.	Toto místo se nepodařilo najít.
+Your preferred location is used to recommend live events near you.	Podle vybraného místa ti doporučujeme koncerty v okolí.
+Browse events by location	Koncerty podle místa
+Set radius	Nastavit okruh
+Only show events within a certain distance	Zobrazit jen koncerty do určité vzdálenosti
+{0} km	{0} km
+Set location radius	Nastavit okruh hledání
+Confirm	Potvrdit
+Couldn't update your location, please try again.	Místo se nepodařilo změnit, zkus to znovu.
+Couldn't clear your location, please try again.	Místo se nepodařilo vymazat, zkus to znovu.
+Sure you want to update your preferred location to {0}?	Opravdu změnit vybrané místo na „{0}“?
+This will update your recommendations for live events.	Změní se tím doporučené koncerty.
+# One concert
+{0}+ save	Uložení: {0}+
+{0}+ saves	Uložení: {0}+
+Want to save an event for later? Tap here.	Chceš si koncert uložit na později? Klikni sem.
+Setlist	Setlist
+Cancelled	Zrušeno
+Sold out	Vyprodáno
+Few left	Poslední vstupenky
+On sale soon	Brzy v prodeji
+On sale	V prodeji
+Presale	Předprodej
+from {0}	od {0}
+Buy tickets	Koupit vstupenky
+Find tickets	Najít vstupenky
+Tickets available on	Vstupenky prodává
+Event ended	Koncert skončil
+Check out more upcoming events for more recommendations	Podívej se na další chystané koncerty, třeba tě něco zaujme
+Spotify earns commissions from ticket sales on our platform.	Spotify dostává provizi z prodeje vstupenek na naší platformě.
+All times are local to the venue timezone.	Všechny časy jsou v místním čase koncertu.
+Lineup	Účinkující
+Next concert near {0}:	Další koncert v okolí ({0}):
+On tour:	Na turné:
+Venue	Místo konání
+Doors at {0}	Vstup od {0}
+Show at {0}	Začátek v {0}
+See more events in {0}	Další koncerty: {0}
+Browse more concerts	Procházet další koncerty
+Similar events	Podobné koncerty
+# All concerts of an artist
+{0} Tour Dates	{0}: koncerty na turné
+All events	Všechny koncerty
+Near {0}	V okolí: {0}
+Other locations	Jiná místa
+The artist has no upcoming events.	Interpret nemá žádné chystané koncerty.
+Copy link to Concert	Kopírovat odkaz na koncert
+# Menu and messages
+Not interested in this event	Tento koncert mě nezajímá
+Not interested in this artist	Tento interpret mě nezajímá
+Saved to Your Library. We'll remind you about this event.	Uloženo do knihovny. Koncert ti připomeneme.
+Removed from Your Library.	Odebráno z knihovny.
+You won't see recommendations for this event	Tento koncert ti už nebudeme doporučovat
+You won't see recommendations for this artist	Tohoto interpreta ti už nebudeme doporučovat
+There was an issue saving your preferences	Tvoji volbu se nepodařilo uložit
+Explicit content can't be played on this Family account	Na tomto rodinném účtu nejde přehrávat explicitní obsah
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Přechod
+Filters	Filtry
+Rounder and calmer, with the player in line with the panels.	Kulatější a klidnější, s přehrávačem v jedné linii s panely.

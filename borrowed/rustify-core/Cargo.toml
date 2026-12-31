@@ -1,0 +1,13 @@
+[package]
+name = "rustify-core"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+
+[dependencies]
+gravify-audio.workspace = true
+rustify-audio = { path = "../rustify-audio" }
+serde_json.workspace = true
+reqwest.workspace = true
+tokio.workspace = true
+flate2 = { version = "1", features = ["zlib-rs"] }

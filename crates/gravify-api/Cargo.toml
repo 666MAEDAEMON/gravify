@@ -1,0 +1,47 @@
+[package]
+name = "gravify-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+gravify-model.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+tokio = { workspace = true, features = ["net", "time", "io-util"] }
+async-trait = "0.1"
+base64 = "0.22"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+flate2 = { version = "1", features = ["zlib-rs"] }
+hex = "0.4"
+percent-encoding = "2"
+ring = "0.17"
+thiserror = "2"
+time = { version = "0.3", features = ["formatting", "parsing"] }
+url = "2"
+zeroize = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Threading",
+] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+zbus = "5"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3.7"
+
+[dev-dependencies]
+bytes = "1"
+h2 = "0.4"
+http = "1"
+tempfile = "3"
+tokio = { workspace = true, features = ["test-util"] }

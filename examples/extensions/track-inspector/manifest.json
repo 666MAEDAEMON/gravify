@@ -1,0 +1,15 @@
+{
+  "id": "example.track-inspector",
+  "name": "Track Inspector Page",
+  "version": "1.0.0",
+  "main": "main.js",
+  "minApiVersion": 1,
+  "description": "Adds a track context menu action and a declarative page to inspect and note tracks.",
+  "author": "gravify Examples",
+  "permissions": [
+    "playback.read",
+    "ui.menus",
+    "ui.pages",
+    "ui.toasts"
+  ]
+}

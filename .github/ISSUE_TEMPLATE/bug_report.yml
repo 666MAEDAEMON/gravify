@@ -1,0 +1,69 @@
+name: Something is wrong
+description: gravify crashed, does not start, or does something else than it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never attach `session.json`, nor `session.json.new` or `session.json.prev`.** They hold your sign-in. Issues can be read by everybody, so cut names and playlists out of pictures if you do not want to show them.
+
+  - type: input
+    id: version
+    attributes:
+      label: Version of gravify
+      description: It is in the settings, under gravify. If gravify does not start, the name of the file that you downloaded.
+      placeholder: 0.9.0, or 0.9.0-nightly.202612301845
+    validations:
+      required: true
+
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows, installed
+        - Windows, portable
+        - Linux, AppImage
+        - Linux, install.sh
+        - macOS
+        - Built from source
+    validations:
+      required: true
+
+  - type: input
+    id: details
+    attributes:
+      label: Version of the system, and the graphics card
+      description: If something looks wrong, add the scaling of the screen. On Linux also the desktop, and X11 or Wayland.
+      placeholder: Windows 11 25H2, GeForce RTX 3090, 125 %
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      placeholder: |
+        1. Opened a playlist
+        2. Clicked ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash
+    attributes:
+      label: After a crash, the end of crash.txt
+      description: |
+        The last entry is enough. The file is here:
+        - Windows: `%LOCALAPPDATA%\gravify\crash.txt`
+        - Windows, portable: `data\cache\crash.txt` beside `gravify.exe`
+        - Linux: `~/.cache/gravify/crash.txt`
+        - macOS: `~/Library/Caches/gravify/crash.txt`
+
+        On Windows `session.json` is in the same folder. Do not attach that one.
+      render: text

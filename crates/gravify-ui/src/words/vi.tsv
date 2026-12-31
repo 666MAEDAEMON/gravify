@@ -1,0 +1,1802 @@
+# Common words
+Close	Đóng
+Back	Quay lại
+Done	Xong
+Cancel	Hủy
+Save	Lưu
+Save...	Đang lưu...
+Saving…	Đang lưu…
+Remove	Xóa
+Delete	Xóa
+Edit	Chỉnh sửa
+Add	Thêm
+Undo	Hoàn tác
+Redo	Làm lại
+Copy	Sao chép
+Copied	Đã sao chép
+Copied!	Đã sao chép!
+Clear	Xóa hết
+Continue	Tiếp tục
+Change	Thay đổi
+Manage	Quản lý
+Create	Tạo
+Rename	Đổi tên
+Dismiss	Đóng
+Refresh	Làm mới
+Reload	Tải lại
+Reset	Đặt lại
+Share	Chia sẻ
+Report	Báo cáo
+Install	Cài đặt
+Allow	Cho phép
+Allowed	Đã cho phép
+Requested	Đã yêu cầu
+Disable	Tắt
+On	Bật
+Off	Tắt
+None	Không có
+Yes	Có
+No	Không
+OK	OK
+Got it	Đã hiểu
+Leave playlist	Rời danh sách phát
+This is a private playlist. If you leave you will no longer have access to it.	Đây là danh sách phát riêng tư. Nếu rời đi, bạn sẽ không còn quyền truy cập nữa.
+If you leave this playlist, you won’t be able to add songs to it.	Nếu rời danh sách phát này, bạn sẽ không thể thêm bài hát vào đó.
+If this playlist is made private you won’t have access to it.	Nếu danh sách phát này chuyển sang riêng tư, bạn sẽ không có quyền truy cập.
+Not now	Để sau
+Try again	Thử lại
+Learn more	Tìm hiểu thêm
+Show all	Hiện tất cả
+Show all ({0})	Hiện tất cả ({0})
+See all	Xem tất cả
+Show more	Hiện thêm
+Show less	Ẩn bớt
+See more	Xem thêm
+More	Khác
+More options	Lựa chọn khác
+More options for {0}	Lựa chọn khác cho {0}
+View more options	Xem thêm lựa chọn
+Loading	Đang tải
+Loading...	Đang tải...
+Unavailable	Không có sẵn
+Unknown	Không rõ
+Auto	Tự động
+Custom	Tùy chỉnh
+Default	Mặc định
+Normal	Bình thường
+Name	Tên
+Color	Màu
+Size	Kích thước
+New	Mới
+now	vừa xong
+Live	Trực tiếp
+Beta	Beta
+Something went wrong	Đã xảy ra lỗi
+Something went wrong.	Đã xảy ra lỗi.
+Something went wrong. Please try again.	Đã xảy ra lỗi. Vui lòng thử lại.
+Are you sure?	Bạn có chắc không?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Bạn có chắc muốn tắt tính năng tăng tốc phần cứng không? Ứng dụng sẽ khởi động lại.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Bạn có chắc muốn bật tính năng tăng tốc phần cứng không? Ứng dụng sẽ khởi động lại.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Bạn có chắc muốn đặt lại dữ liệu ứng dụng không? Ứng dụng sẽ trở về trạng thái ban đầu và khởi động lại. Bạn sẽ bị đăng xuất và cần đăng nhập lại.
+gravify could not start: {0}	Không thể khởi động gravify: {0}
+gravify could not open its window: {0}	gravify không thể mở cửa sổ: {0}
+You can't undo this.	Bạn không thể hoàn tác thao tác này.
+You're offline	Bạn đang ngoại tuyến
+You're offline.	Bạn đang ngoại tuyến.
+Home couldn't be updated. This is how it looked last time.	Không thể cập nhật Trang chủ. Đây là nội dung của lần trước.
+Not available while you're offline.	Không dùng được khi bạn ngoại tuyến.
+Check your internet connection and try again	Hãy kiểm tra kết nối Internet rồi thử lại
+Check your internet connection and try again.	Hãy kiểm tra kết nối Internet rồi thử lại.
+Make sure you're online. Spotify works best with an internet connection.	Hãy chắc chắn là bạn đang trực tuyến. Spotify hoạt động tốt nhất khi có kết nối Internet.
+This content is unavailable.	Nội dung này không có sẵn.
+Explore Premium	Khám phá Premium
+Premium	Premium
+# Time
+Today	Hôm nay
+Yesterday	Hôm qua
+Earlier	Trước đó
+Monday	Thứ Hai
+Tuesday	Thứ Ba
+Wednesday	Thứ Tư
+Thursday	Thứ Năm
+Friday	Thứ Sáu
+Saturday	Thứ Bảy
+Sunday	Chủ Nhật
+{0} min	{0} phút
+{0} hr	{0} giờ
+{0} sec	{0} giây
+{0} w	{0} tuần
+{0} d	{0} ngày
+1 hour	1 giờ
+{0} second	{0} giây
+{0} seconds	{0} giây
+{0} minute	{0} phút
+{0} minutes	{0} phút
+{0} second ago	{0} giây trước
+{0} seconds ago	{0} giây trước
+{0} minute ago	{0} phút trước
+{0} minutes ago	{0} phút trước
+{0} hour ago	{0} giờ trước
+{0} hours ago	{0} giờ trước
+{0} day ago	{0} ngày trước
+{0} days ago	{0} ngày trước
+{0} week ago	{0} tuần trước
+{0} weeks ago	{0} tuần trước
+{0} month ago	{0} tháng trước
+{0} months ago	{0} tháng trước
+{0} year ago	{0} năm trước
+{0} years ago	{0} năm trước
+{0} left	Còn {0}
+in {0} second	sau {0} giây
+in {0} seconds	sau {0} giây
+in {0} minute	sau {0} phút
+in {0} minutes	sau {0} phút
+in {0} hour	sau {0} giờ
+in {0} hours	sau {0} giờ
+in {0} day	sau {0} ngày
+in {0} days	sau {0} ngày
+in {0} week	sau {0} tuần
+in {0} weeks	sau {0} tuần
+Finished	Đã nghe hết
+# The history of what was played
+{0} song played	Đã phát {0} bài hát
+{0} songs played	Đã phát {0} bài hát
+{0} episode played	Đã phát {0} tập
+{0} episodes played	Đã phát {0} tập
+{0} audiobook played	Đã phát {0} sách nói
+{0} audiobooks played	Đã phát {0} sách nói
+{0} item played	Đã phát {0} mục
+{0} items played	Đã phát {0} mục
+{0} song added	Đã thêm {0} bài hát
+{0} songs added	Đã thêm {0} bài hát
+{0} episode added	Đã thêm {0} tập
+{0} episodes added	Đã thêm {0} tập
+{0} audiobook added	Đã thêm {0} sách nói
+{0} audiobooks added	Đã thêm {0} sách nói
+{0} item added	Đã thêm {0} mục
+{0} items added	Đã thêm {0} mục
+{0} share	{0} lượt chia sẻ
+{0} shares	{0} lượt chia sẻ
+Album added	Đã thêm album
+Audiobook added	Đã thêm sách nói
+Playlist added	Đã thêm danh sách phát
+# What there is, and how much of it
+Song	Bài hát
+Songs	Bài hát
+Album	Album
+Albums	Album
+Single	Đĩa đơn
+EP	EP
+Compilation	Tuyển tập
+Artist	Nghệ sĩ
+Artists	Nghệ sĩ
+Playlist	Danh sách phát
+Playlists	Danh sách phát
+Episode	Tập
+Episodes	Tập
+Podcast	Podcast
+Podcasts	Podcast
+Podcasts & Shows	Podcast và chương trình
+Podcast & Shows	Podcast và chương trình
+Podcast Episode	Tập podcast
+Show	Chương trình
+SHOW	CHƯƠNG TRÌNH
+Audiobook	Sách nói
+Audiobooks	Sách nói
+Author	Tác giả
+Authors	Tác giả
+Profile	Hồ sơ
+Profiles	Hồ sơ
+Folder	Thư mục
+Genre	Thể loại
+Genres & Moods	Thể loại và tâm trạng
+Music	Âm nhạc
+Music video	Video âm nhạc
+Music Videos	Video âm nhạc
+Video	Video
+All	Tất cả
+Chapters	Chương
+Song • 	Bài hát • 
+Episode • 	Tập • 
+Chapter • 	Chương • 
+{0} song	{0} bài hát
+{0} songs	{0} bài hát
+ • {0} song	 • {0} bài hát
+ • {0} songs	 • {0} bài hát
+{0} episode	{0} tập
+{0} episodes	{0} tập
+{0} release	{0} bản phát hành
+{0} releases	{0} bản phát hành
+{0} more release	{0} bản phát hành khác
+{0} more releases	{0} bản phát hành khác
+{0} playlist	{0} danh sách phát
+{0} playlists	{0} danh sách phát
+{0} save	{0} lượt lưu
+{0} saves	{0} lượt lưu
+{0} person	{0} người
+{0} people	{0} người
+{0} listener	{0} người nghe
+{0} listeners	{0} người nghe
+{0} monthly listener	{0} người nghe hằng tháng
+{0} monthly listeners	{0} người nghe hằng tháng
+{0} Follower	{0} người theo dõi
+{0} Followers	{0} người theo dõi
+{0} Following	{0} Đang theo dõi
+{0} Public Playlist	{0} danh sách phát công khai
+{0} Public Playlists	{0} danh sách phát công khai
+{0} tour dates	{0} ngày diễn
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Đĩa {0}
+By {0}	Của {0}
+Made for	Dành cho
+# Window, navigation, library
+Home	Trang chủ
+Search	Tìm kiếm
+Browse	Duyệt tìm
+Browse all	Duyệt tìm tất cả
+Your Library	Thư viện
+Open Your Library	Mở Thư viện
+Collapse Your Library	Thu gọn Thư viện
+Expand Your Library	Mở rộng Thư viện
+Minimize Your Library	Thu nhỏ Thư viện
+Search in Your Library	Tìm trong Thư viện
+Search in {0}	Tìm trong {0}
+Search in playlist	Tìm trong danh sách phát
+What do you want to play?	Bạn muốn phát nội dung gì?
+Clear search field	Xóa nội dung tìm kiếm
+Recents	Gần đây
+Recent searches	Tìm kiếm gần đây
+Clear recent searches	Xóa tìm kiếm gần đây
+This will clear all recent searches.	Toàn bộ nội dung tìm kiếm gần đây sẽ bị xóa.
+View all results for ‘{0}’	Xem tất cả kết quả cho “{0}”
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Di chuyển     ↵  Mở     Shift + ↵  Phát
+↑ ↓  Navigate     ↵  Search	↑ ↓  Di chuyển     ↵  Tìm kiếm
+Couldn’t find ‘{0}’	Không tìm thấy “{0}”
+Couldn't find “{0}”	Không tìm thấy “{0}”
+No results found	Không tìm thấy kết quả nào
+No results found for {0}	Không tìm thấy kết quả nào cho {0}
+No results found for "{0}"	Không tìm thấy kết quả nào cho “{0}”
+No results for “{0}”	Không có kết quả nào cho “{0}”
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Hãy kiểm tra lại chính tả, hoặc dùng ít từ khóa hơn hay từ khóa khác.
+Go online and search again.	Hãy kết nối mạng rồi tìm lại.
+Go online to search again.	Kết nối mạng để tìm lại.
+Go online to see this page.	Kết nối mạng để xem trang này.
+Search for something else?	Tìm nội dung khác?
+Couldn't find that album	Không tìm thấy album đó
+Couldn't find that playlist	Không tìm thấy danh sách phát đó
+Couldn't find that podcast	Không tìm thấy podcast đó
+Couldn't find that page	Không tìm thấy trang đó
+Skip to content	Chuyển đến nội dung
+Resize sidebar	Đổi kích thước thanh bên
+Go back	Quay lại
+Go forward	Tiến tới
+Menu	Menu
+Minimize	Thu nhỏ
+Maximize	Phóng to
+Restore	Khôi phục
+What's New	Có gì mới
+Settings	Cài đặt
+Filter	Bộ lọc
+Clear filters	Xóa bộ lọc
+Sort by	Sắp xếp theo
+View as	Xem dưới dạng
+List	Danh sách
+Grid	Lưới
+Compact	Thu gọn
+Compact list	Danh sách thu gọn
+Compact grid	Lưới thu gọn
+Dense	Dày
+Spacious	Thoáng
+Recently added	Mới thêm gần đây
+Recently played	Mới phát gần đây
+Recently Played	Mới phát gần đây
+Custom order	Thứ tự tùy chỉnh
+Title	Tiêu đề
+Date added	Ngày thêm
+Added by	Người thêm
+Added by {0}	Do {0} thêm
+Duration	Thời lượng
+Plays	Lượt phát
+Columns	Cột
+Release date	Ngày phát hành
+Publish date	Ngày đăng
+Show name	Tên chương trình
+Create playlist	Tạo danh sách phát
+Create folder	Tạo thư mục
+New playlist	Danh sách phát mới
+New folder	Thư mục mới
+New Folder	Thư mục mới
+Rename Folder	Đổi tên thư mục
+My Playlist	Danh sách phát của tôi
+My Playlist #{0}	Danh sách phát của tôi #{0}
+Create your first playlist	Tạo danh sách phát đầu tiên của bạn
+Create a playlist with songs or episodes	Tạo danh sách phát gồm bài hát hoặc tập podcast
+Mixed Playlist	Danh sách phát mix
+Mix songs with smooth transitions	Mix các bài hát với đoạn chuyển mượt mà
+Blend	Blend
+Organize your playlists	Sắp xếp danh sách phát của bạn
+Jam	Jam
+Listen together from anywhere	Cùng nghe từ bất cứ đâu
+Liked Songs	Bài hát ưa thích
+Your Episodes	Tập của bạn
+Saved episodes	Tập đã lưu
+Local Files	Tệp trên máy
+Pin show	Ghim chương trình
+Unpin show	Bỏ ghim chương trình
+Pin playlist	Ghim danh sách phát
+Unpin playlist	Bỏ ghim danh sách phát
+Pin folder	Ghim thư mục
+Unpin folder	Bỏ ghim thư mục
+Pin album	Ghim album
+Unpin album	Bỏ ghim album
+Pin artist	Ghim nghệ sĩ
+Unpin artist	Bỏ ghim nghệ sĩ
+Pin author	Ghim tác giả
+Unpin author	Bỏ ghim tác giả
+Pin audiobook	Ghim sách nói
+Unpin audiobook	Bỏ ghim sách nói
+Pin event	Ghim sự kiện
+Unpin event	Bỏ ghim sự kiện
+Space	Phím cách
+Ctrl+Right	Ctrl+→
+Ctrl+Left	Ctrl+←
+Ctrl+Up	Ctrl+↑
+Ctrl+Down	Ctrl+↓
+Shift+Right	Shift+→
+Shift+Left	Shift+←
+in the world	trên thế giới
+# Playing
+Play	Phát
+Pause	Tạm dừng
+Previous	Trước
+Next	Tiếp
+Skip	Bỏ qua
+Skip back 15 seconds	Lùi 15 giây
+Skip forward 15 seconds	Tiến 15 giây
+Mute	Tắt tiếng
+Unmute	Bật tiếng
+Volume	Âm lượng
+Change volume	Thay đổi âm lượng
+Change progress	Thay đổi vị trí phát
+Change speed	Thay đổi tốc độ
+Sleep timer	Hẹn giờ ngủ
+End of track	Khi hết bản nhạc
+End of song	Khi hết bài hát
+End of episode	Khi hết tập
+End of chapter	Khi hết chương
+Turn off timer	Tắt hẹn giờ
+Enable shuffle	Bật trộn bài
+Enable Shuffle	Bật trộn bài
+Disable Shuffle	Tắt trộn bài
+Enable Smart Shuffle	Bật trộn bài thông minh
+Disable Smart Shuffle	Tắt trộn bài thông minh
+Enable Shuffle for {0}	Bật trộn bài cho {0}
+Disable Shuffle for {0}	Tắt trộn bài cho {0}
+Enable Smart Shuffle for {0}	Bật trộn bài thông minh cho {0}
+Disable Smart Shuffle for {0}	Tắt trộn bài thông minh cho {0}
+Enable repeat	Bật lặp lại
+Enable repeat one	Bật lặp lại một bài
+Disable repeat	Tắt lặp lại
+Smart Shuffle	Trộn bài thông minh
+Smart Shuffle recommendation	Đề xuất của Trộn bài thông minh
+Lyrics	Lời bài hát
+Lyrics preview	Xem trước lời bài hát
+Show lyrics	Hiện lời bài hát
+Show artwork	Hiện ảnh bìa
+Show artist image	Hiện ảnh nghệ sĩ
+Queue	Danh sách chờ
+Open queue	Mở danh sách chờ
+Clear queue	Xóa danh sách chờ
+Clear queue?	Xóa danh sách chờ?
+Next in queue	Tiếp theo trong danh sách chờ
+Next up	Tiếp theo
+Next from: 	Tiếp theo từ: 
+Your queue is empty	Danh sách chờ đang trống
+Search for something new	Tìm nội dung mới
+Add to your queue	Thêm vào danh sách chờ
+Tap "Add to queue" from a track's menu to see it here	Nhấn “Thêm vào danh sách chờ” trong menu của bản nhạc để thấy bản nhạc ở đây
+Tap 	Nhấn 
+ from a track's menu to see it here	 trong menu của bản nhạc để thấy bản nhạc ở đây
+Find something to play	Tìm nội dung để phát
+Nothing playing	Không có gì đang phát
+Choose a song, an album or a playlist, and it appears here.	Chọn một bài hát, album hoặc danh sách phát để xem ở đây.
+Nothing is playing. Start a song to see its lyrics.	Không có gì đang phát. Hãy phát một bài hát để xem lời.
+Nothing here yet	Chưa có gì ở đây
+Play something, and Spotify will suggest more like it.	Hãy phát một nội dung, Spotify sẽ đề xuất thêm những nội dung tương tự.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify phản hồi chậm. Nội dung sẽ hiện ngay khi có phản hồi.
+Your session has ended. Log in again to go on.	Phiên của bạn đã kết thúc. Hãy đăng nhập lại để tiếp tục.
+Waiting for the password store of your system. Unlock it if it asks you to.	Đang chờ kho mật khẩu của hệ thống. Hãy mở khóa nếu được yêu cầu.
+Now playing	Đang phát
+Playing	Đang phát
+Playing on {0}	Đang phát trên {0}
+Connecting to {0}	Đang kết nối với {0}
+Currently playing	Hiện đang phát
+Now playing view	Chế độ xem Đang phát
+Show Now Playing view	Hiện chế độ xem Đang phát
+Hide Now Playing view	Ẩn chế độ xem Đang phát
+Expand Now Playing view	Mở rộng chế độ xem Đang phát
+Minimize Now Playing view	Thu nhỏ chế độ xem Đang phát
+Enter full screen	Vào toàn màn hình
+Enter Full screen	Vào toàn màn hình
+Exit full screen	Thoát toàn màn hình
+Exit fullscreen	Thoát toàn màn hình
+Expand to fullscreen	Mở rộng ra toàn màn hình
+Open in cinema mode	Mở ở chế độ rạp phim
+Open Miniplayer	Mở trình phát thu nhỏ
+Close Miniplayer	Đóng trình phát thu nhỏ
+Miniplayer settings	Cài đặt trình phát thu nhỏ
+Background color	Màu nền
+Audio quality	Chất lượng âm thanh
+Playing quality	Chất lượng đang phát
+Change quality settings	Thay đổi cài đặt chất lượng
+Highest track quality available	Chất lượng cao nhất của bản nhạc này
+Highest quality this device can play	Chất lượng cao nhất mà thiết bị này phát được
+Show Canvas	Hiện Canvas
+Hide Canvas	Ẩn Canvas
+Switch to audio	Chuyển sang âm thanh
+Switch to video	Chuyển sang video
+Hide song	Ẩn bài hát
+Based on {0}	Dựa trên {0}
+About the artist	Giới thiệu về nghệ sĩ
+About the author	Giới thiệu về tác giả
+About the episode	Giới thiệu về tập
+About the podcast	Giới thiệu về podcast
+Related tracks	Bản nhạc liên quan
+Related music videos	Video âm nhạc liên quan
+Credits	Người thực hiện
+On tour	Đang lưu diễn
+Advertisement	Quảng cáo
+Like advertisement	Thích quảng cáo
+Dislike advertisement	Không thích quảng cáo
+Includes promotional content	Có nội dung quảng bá
+See what you've listened to	Xem những gì bạn đã nghe
+Your listening history will appear here	Lịch sử nghe của bạn sẽ xuất hiện ở đây
+Can't play the current song.	Không thể phát bài hát hiện tại.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Không tìm thấy đầu ra âm thanh nên không có tiếng. Hãy khởi động PipeWire hoặc PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Không tìm thấy đầu ra âm thanh nên không có tiếng. Hãy kết nối tai nghe hoặc loa.
+The player didn't start, so nothing can be played.	Trình phát không khởi động nên không thể phát nội dung nào.
+Unable to play	Không thể phát
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify hiện đang giới hạn việc phát bài hát mới. Sẽ thử lại sau {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify hiện đang giới hạn việc phát bài hát mới. Hãy thử lại sau {0}.
+# Devices
+Connect	Kết nối
+Connect to a device	Kết nối với thiết bị
+Current device	Thiết bị hiện tại
+Select another device	Chọn thiết bị khác
+This computer	Máy tính này
+Wired Connection	Kết nối có dây
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Đăng xuất khỏi thiết bị này
+No other devices found	Không tìm thấy thiết bị nào khác
+No devices found on this network	Không tìm thấy thiết bị nào trên mạng này
+On other networks	Trên mạng khác
+Don’t see your device?	Không thấy thiết bị của bạn?
+What can I connect to?	Tôi có thể kết nối với thiết bị nào?
+Choose how to connect	Chọn cách kết nối
+Check your WiFi	Kiểm tra Wi-Fi
+Connect the devices you’re using to the same WiFi.	Kết nối các thiết bị bạn đang dùng với cùng một mạng Wi-Fi.
+Play from another device	Phát từ thiết bị khác
+It will automatically appear here.	Thiết bị sẽ tự động xuất hiện ở đây.
+Restart your speaker	Khởi động lại loa
+Or follow setup instructions if it’s a new device.	Hoặc làm theo hướng dẫn thiết lập nếu đó là thiết bị mới.
+Get Spotify Premium to listen	Đăng ký Spotify Premium để nghe
+Install Spotify to listen	Cài đặt Spotify để nghe
+Can’t play this track	Không thể phát bản nhạc này
+Update this device and the Spotify app	Hãy cập nhật thiết bị này và ứng dụng Spotify
+Allow 'Turn On from Spotify' in Power Save Settings	Cho phép “Bật từ Spotify” trong cài đặt tiết kiệm điện
+This ad will end soon	Quảng cáo này sắp kết thúc
+DJ segment will end soon	Phần của DJ sắp kết thúc
+Waking up...	Đang đánh thức...
+Connect to WiFi and wake device	Kết nối Wi-Fi và đánh thức thiết bị
+Not available for your account	Không dùng được với tài khoản của bạn
+No longer works with Spotify	Không còn hỗ trợ Spotify
+Try restarting this device	Hãy thử khởi động lại thiết bị này
+Sorry, we can’t connect to this device	Rất tiếc, không thể kết nối với thiết bị này
+This device is restricted, please try again later.	Thiết bị này bị hạn chế, vui lòng thử lại sau.
+Not available while connected to this device	Không dùng được khi đang kết nối với thiết bị này
+Continue on this computer	Tiếp tục trên máy tính này
+# Menus
+Add to playlist	Thêm vào danh sách phát
+Add to other playlist	Thêm vào danh sách phát khác
+Add to queue	Thêm vào danh sách chờ
+Remove from queue	Xóa khỏi danh sách chờ
+Add to Liked Songs	Thêm vào Bài hát ưa thích
+Remove from Liked Songs	Xóa khỏi Bài hát ưa thích
+Remove from your Liked Songs	Xóa khỏi Bài hát ưa thích
+Save to your Liked Songs	Lưu vào Bài hát ưa thích
+Add to Your Episodes	Thêm vào Tập của bạn
+Save to Your Episodes	Lưu vào Tập của bạn
+Remove from Your Episodes	Xóa khỏi Tập của bạn
+Add to Your Library	Thêm vào Thư viện
+Save to Your Library	Lưu vào Thư viện
+Remove from Your Library	Xóa khỏi Thư viện
+Save on Spotify	Lưu trên Spotify
+Remove from this playlist	Xóa khỏi danh sách phát này
+Remove from profile	Xóa khỏi hồ sơ
+Remove from folders	Đưa ra khỏi thư mục
+Remove suggestion	Xóa đề xuất
+Move to folder	Chuyển đến thư mục
+Add to folder	Thêm vào thư mục
+Find a folder	Tìm thư mục
+Find a playlist	Tìm danh sách phát
+Follow	Theo dõi
+Unfollow	Bỏ theo dõi
+Following	Đang theo dõi
+Block	Chặn
+Unblock	Bỏ chặn
+Unhide	Bỏ ẩn
+Hide in this playlist	Ẩn trong danh sách phát này
+Hide in this album	Ẩn trong album này
+Go to artist	Chuyển đến nghệ sĩ
+Go to album	Chuyển đến album
+Go to song radio	Chuyển đến radio theo bài hát
+Go to artist radio	Chuyển đến radio theo nghệ sĩ
+View credits	Xem người thực hiện
+See Episode Description	Xem mô tả tập
+Add contribution note	Thêm ghi chú đóng góp
+Mark as finished	Đánh dấu là đã nghe hết
+Mark as not started	Đánh dấu là chưa nghe
+Include in your taste profile	Đưa vào hồ sơ gu nhạc
+Exclude from your taste profile	Loại khỏi hồ sơ gu nhạc
+Don't play this artist	Không phát nghệ sĩ này
+Allow to play this artist	Cho phép phát nghệ sĩ này
+Rate show	Đánh giá chương trình
+Rate this audiobook	Đánh giá sách nói này
+Invite collaborators	Mời cộng tác viên
+Invite collaborators to {0}	Mời cộng tác viên vào {0}
+Show their activity	Hiện hoạt động của họ
+Hide their activity	Ẩn hoạt động của họ
+Turn on mix	Bật mix
+Turn off mix	Tắt mix
+Make public	Đặt thành công khai
+Make private	Đặt thành riêng tư
+Edit details	Chỉnh sửa chi tiết
+Edit profile	Chỉnh sửa hồ sơ
+Copy link	Sao chép liên kết
+Copy Link	Sao chép liên kết
+Copy link to Song	Sao chép liên kết bài hát
+Copy link to Episode	Sao chép liên kết tập
+Copy link to Album	Sao chép liên kết album
+Copy link to artist	Sao chép liên kết nghệ sĩ
+Copy link to playlist	Sao chép liên kết danh sách phát
+Copy link to Podcast	Sao chép liên kết podcast
+Copy link to Audiobook	Sao chép liên kết sách nói
+Copy link to author	Sao chép liên kết tác giả
+Copy link to profile	Sao chép liên kết hồ sơ
+Copy Spotify URI	Sao chép URI Spotify
+Embed track	Nhúng bản nhạc
+Embed album	Nhúng album
+Embed artist	Nhúng nghệ sĩ
+Embed playlist	Nhúng danh sách phát
+Embed episode	Nhúng tập
+Embed show	Nhúng chương trình
+Embed audiobook	Nhúng sách nói
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Khi đặt là 100%, chiều rộng trình phát sẽ tự động điều chỉnh cho vừa bố cục trên di động và máy tính.
+Start at	Bắt đầu từ
+Show code	Hiện mã
+Preview	Xem trước
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Khi nhúng trình phát Spotify vào trang web của mình, bạn đồng ý với {0} và {1}
+Spotify's Developer Terms	Điều khoản dành cho nhà phát triển của Spotify
+Spotify Platform Rules	Quy tắc nền tảng của Spotify
+# Messages
+Added to {0}	Đã thêm vào {0}
+Added to Playlist	Đã thêm vào danh sách phát
+Added to Your Library	Đã thêm vào Thư viện
+Added to queue	Đã thêm vào danh sách chờ
+Removed from Your Episodes	Đã xóa khỏi Tập của bạn
+Removed from Liked Songs	Đã xóa khỏi Bài hát ưa thích
+Removed from Your Library	Đã xóa khỏi Thư viện
+You have blocked this account.	Bạn đã chặn tài khoản này.
+You have unblocked this account.	Bạn đã bỏ chặn tài khoản này.
+Added Smart Shuffle recommendations to Queue.	Đã thêm đề xuất của Trộn bài thông minh vào danh sách chờ.
+Removed Smart Shuffle recommendations.	Đã xóa đề xuất của Trộn bài thông minh.
+Hidden in {0}.	Đã ẩn trong {0}.
+The selected songs are still loading. Try again in a moment.	Các bài hát đã chọn vẫn đang tải. Hãy thử lại sau giây lát.
+Hidden from {0}	Đã ẩn khỏi {0}
+Removed. We won't recommend this song in this playlist.	Đã xóa. Chúng tôi sẽ không đề xuất bài hát này trong danh sách phát này nữa.
+Ok, we won’t play music from this artist again.	OK, chúng tôi sẽ không phát nhạc của nghệ sĩ này nữa.
+You asked us not to play this artist.	Bạn đã yêu cầu không phát nghệ sĩ này.
+OK, your sleep timer is set.	OK, đã đặt hẹn giờ ngủ.
+Link copied to clipboard	Đã sao chép liên kết vào bộ nhớ tạm
+URI copied to clipboard	Đã sao chép URI vào bộ nhớ tạm
+Playlist has been made public.	Đã đặt danh sách phát thành công khai.
+Playlist has been made private.	Đã đặt danh sách phát thành riêng tư.
+This Mix is set to Custom order.	Mix này dùng thứ tự tùy chỉnh.
+Playlist has been mixed and reordered for smooth transitions	Danh sách phát đã được mix và sắp xếp lại để chuyển bài mượt mà
+Mix turned off for you	Đã tắt Mix cho bạn
+Heads up, transitions won't play on this device.	Lưu ý: đoạn chuyển sẽ không phát trên thiết bị này.
+Video can’t be enabled when playlist is Mixed	Không thể bật video khi danh sách phát đang được mix
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Không thể mix các tập, sách nói và một số bản nhạc trên Spotify. Hãy thử thay bằng nội dung khác.
+We're having trouble playing this transition. Please check your connection and try again.	Không thể phát đoạn chuyển này. Hãy kiểm tra kết nối rồi thử lại.
+We're having trouble saving this transition. Please check your connection and try again.	Không thể lưu đoạn chuyển này. Hãy kiểm tra kết nối rồi thử lại.
+{0} was made, but not all songs could be added.	Đã tạo {0}, nhưng không thêm được tất cả bài hát.
+Couldn't duplicate this mix. Please try again.	Không thể nhân bản Mix này. Vui lòng thử lại.
+# Jam
+Start a Jam	Bắt đầu Jam
+Guest	Khách
+Host	Chủ phiên
+Join	Tham gia
+Join Jam	Tham gia Jam
+Invite	Mời
+End	Kết thúc
+{0}’s Jam	Jam của {0}
+Join {0}’s Jam	Tham gia Jam của {0}
+In this Jam	Trong Jam này
+Listen with friends anywhere	Nghe cùng bạn bè ở bất cứ đâu
+Listen and add songs together in real time, from anywhere.	Cùng nghe và thêm bài hát theo thời gian thực, từ bất cứ đâu.
+Invite others to your Jam, and listen together from anywhere.	Mời người khác vào Jam của bạn và cùng nghe từ bất cứ đâu.
+Remove {0} from this Jam	Xóa {0} khỏi Jam này
+Remove all guests	Xóa tất cả khách
+Are you sure you want to remove {0} from the Jam?	Bạn có chắc muốn xóa {0} khỏi Jam không?
+People in the Jam can see your username and profile picture.	Những người trong Jam có thể thấy tên người dùng và ảnh hồ sơ của bạn.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	Những người trong Jam sẽ thấy tên người dùng, ảnh hồ sơ của bạn và các bài hát được đề xuất dựa trên hồ sơ gu nhạc của bạn.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	Khi ở trong Jam, bạn có thể phát bản nhạc cụ thể, thêm vào danh sách chờ và sắp xếp lại bài hát.
+You're now sharing control of {0}'s Jam	Giờ bạn cùng điều khiển Jam của {0}
+End Jam	Kết thúc Jam
+Leave Jam	Rời Jam
+You'll no longer be listening together.	Các bạn sẽ không còn nghe cùng nhau nữa.
+You'll no longer be listening together, and your Queue will be cleared.	Các bạn sẽ không còn nghe cùng nhau nữa và danh sách chờ của bạn sẽ bị xóa.
+You're no longer listening together, and the Queue has been cleared.	Các bạn không còn nghe cùng nhau nữa và danh sách chờ đã bị xóa.
+Are you sure you want to end the Jam for everyone?	Bạn có chắc muốn kết thúc Jam cho mọi người không?
+Are you sure you want to leave the Jam?	Bạn có chắc muốn rời Jam không?
+The host has ended the Jam	Chủ phiên đã kết thúc Jam
+This Jam is full	Jam này đã đầy
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Jam này hiện đã đủ số người nghe tối đa. Hãy thử tham gia sau, hoặc bắt đầu Jam của riêng bạn.
+Wait a moment and try again.	Hãy chờ một chút rồi thử lại.
+Play from {0}’s speaker	Phát từ loa của {0}
+Take over this speaker	Giành quyền dùng loa này
+Choose if you're joining remotely	Chọn nếu bạn tham gia từ xa
+Choose if you're joining in person	Chọn nếu bạn tham gia trực tiếp
+Auto-invite people nearby to a Jam	Tự động mời người ở gần vào Jam
+Let others change what's playing	Cho phép người khác thay đổi nội dung đang phát
+Let others change the volume	Cho phép người khác thay đổi âm lượng
+You can start a Jam anytime by using the right-click menu.	Bạn có thể bắt đầu Jam bất cứ lúc nào từ menu chuột phải.
+Only the host can do this. You can right click on a track to add it to the queue.	Chỉ chủ phiên mới làm được việc này. Bạn có thể nhấp chuột phải vào bản nhạc để thêm vào danh sách chờ.
+You’ve left the Jam.	Bạn đã rời Jam.
+{0} ended the Jam	{0} đã kết thúc Jam
+Someone joined the Jam	Có người đã tham gia Jam
+{0} joined your Jam	{0} đã tham gia Jam của bạn
+{0} others joined your Jam	{0} người khác đã tham gia Jam của bạn
+Someone left the Jam	Có người đã rời Jam
+{0} left the Jam	{0} đã rời Jam
+{0} + {1} left the Jam	{0} + {1} đã rời Jam
+{0} + {1} others left your Jam	{0} + {1} người khác đã rời Jam của bạn
+Everyone can now control what's playing and add to the Queue.	Giờ mọi người đều có thể điều khiển nội dung phát và thêm vào danh sách chờ.
+Only you can control what's playing now. Guests can still add to the Queue.	Giờ chỉ bạn mới điều khiển được nội dung phát. Khách vẫn có thể thêm vào danh sách chờ.
+You can now control what's playing and add to the Queue.	Giờ bạn có thể điều khiển nội dung phát và thêm vào danh sách chờ.
+Only the host can control what's playing now. You can still add to the Queue.	Giờ chỉ chủ phiên mới điều khiển được nội dung phát. Bạn vẫn có thể thêm vào danh sách chờ.
+Everyone on this speaker can now change its volume.	Giờ mọi người dùng loa này đều có thể thay đổi âm lượng của loa.
+Only you can change the speaker volume for this session.	Chỉ bạn mới thay đổi được âm lượng loa trong phiên này.
+Only the host can change the speaker volume.	Chỉ chủ phiên mới thay đổi được âm lượng loa.
+# Questions and forms
+Delete from Your Library?	Xóa khỏi Thư viện?
+This will delete {0} from Your Library.	{0} sẽ bị xóa khỏi Thư viện.
+Do you really want to delete this folder and all playlists inside?	Bạn có thật sự muốn xóa thư mục này và mọi danh sách phát bên trong không?
+Remove from Your Library?	Xóa khỏi Thư viện?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Danh sách phát này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Album này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Nghệ sĩ này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Chương trình này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Tác giả này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Sách nói này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Nội dung này sẽ bị xóa khỏi Thư viện, nhưng bạn vẫn có thể tìm thấy trên Spotify.
+Clear cache	Xóa bộ nhớ đệm
+Clear cache?	Xóa bộ nhớ đệm?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Các bài hát và hình ảnh mà gravify lưu trên thiết bị này sẽ bị xóa. Chúng sẽ được tải lại khi bạn cần.
+Block {0}?	Chặn {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} sẽ không thể xem hồ sơ của bạn, theo dõi bạn hay xem hoạt động nghe của bạn nữa.
+This contains explicit content	Nội dung này có yếu tố phản cảm
+To play it, go to Settings and allow explicit content.	Để phát, hãy vào Cài đặt và cho phép nội dung phản cảm.
+This episode is for subscribers only	Tập này chỉ dành cho người đăng ký
+Go to Settings	Chuyển đến Cài đặt
+Go to settings	Chuyển đến cài đặt
+Make '{0}' private?	Đặt “{0}” thành riêng tư?
+Only you and people you invite will be able to view your playlist.	Chỉ bạn và những người bạn mời mới xem được danh sách phát của bạn.
+Folder name is required	Cần nhập tên thư mục
+Folder name can't be longer than 100 characters.	Tên thư mục không được dài quá 100 ký tự.
+HTML isn't supported in playlist description.	Phần mô tả danh sách phát không hỗ trợ HTML.
+Playlist name is required.	Cần nhập tên danh sách phát.
+Playlist name can't be longer than 100 characters.	Tên danh sách phát không được dài quá 100 ký tự.
+Description can't be longer than 300 characters.	Phần mô tả không được dài quá 300 ký tự.
+Line breaks aren't supported in the description.	Phần mô tả không hỗ trợ xuống dòng.
+Image too large. Please select an image below 10MB.	Ảnh quá lớn. Hãy chọn ảnh dưới 10MB.
+Image too small. Images must be at least 300x300.	Ảnh quá nhỏ. Ảnh phải có kích thước tối thiểu 300x300.
+Image too big. Size must be less than 10000 by 10000 pixels.	Ảnh quá lớn. Kích thước phải nhỏ hơn 10000 x 10000 pixel.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Tệp bạn chọn không được hỗ trợ. Hãy chọn tệp JPG hoặc PNG.
+Failed to upload image. Please try again.	Không tải ảnh lên được. Vui lòng thử lại.
+Press save to keep changes you've made.	Nhấn Lưu để giữ các thay đổi của bạn.
+No internet connection found. Changes to description and image will not be saved.	Không có kết nối Internet. Thay đổi về mô tả và hình ảnh sẽ không được lưu.
+Add a name	Thêm tên
+Add an optional description	Thêm mô tả (không bắt buộc)
+Description	Mô tả
+Choose photo	Chọn ảnh
+Change photo	Đổi ảnh
+Remove photo	Xóa ảnh
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Khi tiếp tục, bạn đồng ý cho Spotify truy cập hình ảnh bạn chọn tải lên. Hãy chắc chắn rằng bạn có quyền tải hình ảnh đó lên.
+Profile details	Chi tiết hồ sơ
+Add a display name	Thêm tên hiển thị
+Display name is required.	Cần nhập tên hiển thị.
+Failed to save profile changes. Please try again.	Không lưu được thay đổi hồ sơ. Vui lòng thử lại.
+Discard changes?	Hủy bỏ thay đổi?
+Discard	Hủy bỏ
+Keep editing	Tiếp tục chỉnh sửa
+Keyboard Shortcuts	Phím tắt
+Sources	Nguồn
+Report error	Báo lỗi
+# Mixing
+Mix	Mix
+Turn on mixing	Bật mix
+Turn off mixing	Tắt mix
+Turn on Mix	Bật Mix
+Duplicate Mix	Nhân bản Mix
+Shuffle anyway	Vẫn trộn bài
+Turn off shuffle	Tắt trộn bài
+Mixing this playlist will change the track order and turn off video	Mix danh sách phát này sẽ thay đổi thứ tự bản nhạc và tắt video
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Danh sách phát này sẽ chuyển sang thứ tự tùy chỉnh và video sẽ không phát khi Mix đang bật
+Mixing this playlist will turn off video	Mix danh sách phát này sẽ tắt video
+This playlist won’t play videos while Mix is on	Danh sách phát này sẽ không phát video khi Mix đang bật
+Mixing will change your current sort order	Mix sẽ thay đổi thứ tự sắp xếp hiện tại của bạn
+If you continue and mix this playlist, your sort order will be changed to custom order.	Nếu bạn tiếp tục và mix danh sách phát này, thứ tự sắp xếp sẽ chuyển sang thứ tự tùy chỉnh.
+Disconnect from {0} if you would like to edit this transition.	Hãy ngắt kết nối với {0} nếu bạn muốn chỉnh sửa đoạn chuyển này.
+You can't edit the transitions in this playlist	Bạn không thể chỉnh sửa đoạn chuyển trong danh sách phát này
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Hãy nhân bản Mix này hoặc nhấn Mix trên danh sách phát của bạn để tự thử các đoạn chuyển
+Editing transitions is coming to desktop soon	Tính năng chỉnh sửa đoạn chuyển sắp có trên máy tính
+To make changes, you can use the Spotify mobile app.	Để thay đổi, bạn có thể dùng ứng dụng Spotify trên di động.
+Only the playlist creator can edit transitions	Chỉ người tạo danh sách phát mới chỉnh sửa được đoạn chuyển
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Hãy dùng ứng dụng di động và nhấn Mix trên danh sách phát của bạn để tự thử các đoạn chuyển.
+Mixed playlists sound better in order	Danh sách phát mix nghe hay hơn khi phát theo thứ tự
+Some transitions may not play while in Shuffle.	Một số đoạn chuyển có thể không phát khi đang trộn bài.
+If you turn Mix off now, you'll lose your changes.	Nếu tắt Mix bây giờ, bạn sẽ mất các thay đổi.
+If you go back now, you'll lose your changes.	Nếu quay lại bây giờ, bạn sẽ mất các thay đổi.
+Select a transition to edit.	Chọn đoạn chuyển để chỉnh sửa.
+Edit transition	Chỉnh sửa đoạn chuyển
+Play transition	Phát đoạn chuyển
+No transition	Không có đoạn chuyển
+Wave	Sóng
+Melt	Tan chảy
+Fade	Mờ dần
+Rise	Dâng lên
+Slam	Dập mạnh
+Dissolve	Hòa tan
+Surge	Trào dâng
+Afterglow	Dư âm
+Bass Swap Filter Out	Hoán đổi bass, lọc ra
+Bass Swap Echo	Hoán đổi bass, echo
+Bass And Mid Swap	Hoán đổi bass và mid
+Filter Fade Out	Lọc nhỏ dần
+Filter Fade In	Lọc to dần
+Filter Fade In Out	Lọc to dần rồi nhỏ dần
+Reverb Cut	Cắt bằng reverb
+Riser Cut	Cắt bằng riser
+Reverb Riser Cut	Cắt bằng reverb riser
+Echo Cut	Cắt bằng echo
+Bass Swap At End	Hoán đổi bass ở cuối
+Bass Swap Low Pass Filter Out	Hoán đổi bass, lọc thông thấp ra
+Low Pass Filter Fade In Out	Lọc thông thấp to dần rồi nhỏ dần
+Previous transition	Đoạn chuyển trước
+Next transition	Đoạn chuyển tiếp theo
+Outgoing	Bài ra
+Incoming	Bài vào
+Outgoing track position	Vị trí bản nhạc ra
+Incoming track position	Vị trí bản nhạc vào
+Beatmatching	Khớp nhịp
+Beatmatch unavailable	Không thể khớp nhịp
+Length	Độ dài
+{0} bar	{0} ô nhịp
+{0} bars	{0} ô nhịp
+Ingredients	Thành phần
+EQ	EQ
+Effects	Hiệu ứng
+Looping	Vòng lặp
+Customise	Tùy chỉnh
+Vol out	Âm lượng ra
+Vol in	Âm lượng vào
+Filter out	Bộ lọc ra
+Filter in	Bộ lọc vào
+EQ out	EQ ra
+EQ in	EQ vào
+Center cut	Cắt ở giữa
+Slow in fast out	Vào chậm, ra nhanh
+Fast in slow out	Vào nhanh, ra chậm
+Fade in fade out	To dần, nhỏ dần
+Smooth crossfade	Chuyển chéo mượt
+Overlap	Chồng lên nhau
+Switcheroo	Tráo đổi
+Fade in cut out	To dần, cắt ngang
+Cut in fade out	Cắt vào, nhỏ dần
+Fade in fast out	To dần, ra nhanh
+3-band fade	Chuyển dần 3 dải tần
+Bass fade in	Bass to dần
+Bass crossfade	Chuyển chéo bass
+Center bass swap	Hoán đổi bass ở giữa
+Bass and mid swap	Hoán đổi bass và mid
+Mid swap	Hoán đổi mid
+Hi swap	Hoán đổi treble
+End bass swap	Hoán đổi bass ở cuối
+Start bass swap	Hoán đổi bass ở đầu
+Quick bass cut	Cắt bass nhanh
+Long bass cut	Cắt bass dài
+Start fade out	Nhỏ dần từ đầu
+Bass fade out	Bass nhỏ dần
+Echo	Echo
+Reverb	Reverb
+Riser	Riser
+Reverb Riser	Reverb riser
+High pass filter in	Lọc thông cao vào
+High pass filter out	Lọc thông cao ra
+High pass filter in high pass filter out	Lọc thông cao vào, lọc thông cao ra
+Echo At End	Echo ở cuối
+Low pass filter in	Lọc thông thấp vào
+Low pass filter out	Lọc thông thấp ra
+Low pass filter in low pass filter out	Lọc thông thấp vào, lọc thông thấp ra
+High pass filter in low pass filter out	Lọc thông cao vào, lọc thông thấp ra
+Low pass filter in high pass filter out	Lọc thông thấp vào, lọc thông cao ra
+High-pass filter half out	Lọc thông cao ra một nửa
+Noise out end	Tiếng ồn ra ở cuối
+Reverb out center	Reverb ra ở giữa
+Reverb cut end	Reverb cắt ở cuối
+Reverb out end	Reverb ra ở cuối
+Echo ½ cut end	Echo ½ cắt ở cuối
+Echo ½ out end	Echo ½ ra ở cuối
+Echo ¾ cut end	Echo ¾ cắt ở cuối
+Echo ¾ out end	Echo ¾ ra ở cuối
+Delay ½ cut end	Delay ½ cắt ở cuối
+Delay ¾ cut end	Delay ¾ cắt ở cuối
+Echo 1 cut end	Echo 1 cắt ở cuối
+Echo 1 out end	Echo 1 ra ở cuối
+1 beat loop	Lặp 1 phách
+2 beat loop	Lặp 2 phách
+4 beat loop	Lặp 4 phách
+8 beat loop	Lặp 8 phách
+16 beat loop	Lặp 16 phách
+Loop halving	Vòng lặp ngắn dần
+Sine	Hình sin
+Triangle	Tam giác
+Ramp up	Dốc lên
+Ramp down	Dốc xuống
+Square	Vuông
+BPM	BPM
+Waveform	Dạng sóng
+Key	Tông
+Camelot key	Tông Camelot
+Standard key notation	Ký hiệu tông tiêu chuẩn
+# Pages
+Popular	Phổ biến
+Popular releases	Bản phát hành phổ biến
+Singles and EPs	Đĩa đơn và EP
+Compilations	Tuyển tập
+Discography	Danh sách đĩa nhạc
+See discography	Xem danh sách đĩa nhạc
+Latest Release	Bản phát hành mới nhất
+Latest releases	Bản phát hành mới nhất
+Latest episodes	Tập mới nhất
+Filter in latest episodes	Lọc trong các tập mới nhất
+Artist pick	Nghệ sĩ chọn
+Artist Playlists	Danh sách phát của nghệ sĩ
+Artist badges	Huy hiệu nghệ sĩ
+Artist details	Chi tiết về nghệ sĩ
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Nghệ sĩ này đã có lượng người hâm mộ tích cực đủ để được xét duyệt và đáp ứng các tiêu chí của Spotify về tính xác thực của hồ sơ. {0}
+Monthly Listeners	Người nghe hằng tháng
+Verified Artist	Nghệ sĩ được xác minh
+Verified by Spotify	Được Spotify xác minh
+On Tour	Đang lưu diễn
+Merch	Hàng lưu niệm
+Posted By {0}	Người đăng: {0}
+You Liked	Bạn đã thích
+Liked Songs by {0}	Bài hát của {0} bạn đã thích
+Liked releases	Bản phát hành đã thích
+Liked releases by {0}	Bản phát hành của {0} bạn đã thích
+Fans also like	Người hâm mộ cũng thích
+Featuring {0}	Có {0}
+Appears on	Xuất hiện trong
+Discovered on	Được khám phá trong
+Watch more from {0}	Xem thêm video từ {0}
+More by {0}	Nội dung khác của {0}
+Upcoming Album	Album sắp ra mắt
+Upcoming Single	Đĩa đơn sắp ra mắt
+Upcoming EP	EP sắp ra mắt
+Release countdown	Đếm ngược đến ngày phát hành
+Releases on {0}	Phát hành {0}
+Go to audiobook	Chuyển đến sách nói
+Pre-save	Lưu trước
+Pre-saved	Đã lưu trước
+Tracklist preview	Xem trước danh sách bài
+Listen now	Nghe ngay
+View all upcoming concerts ({0})	Xem mọi buổi hòa nhạc sắp tới ({0})
+Concerts near {0}	Buổi hòa nhạc gần {0}
+Other concerts	Buổi hòa nhạc khác
+Change location	Đổi vị trí
+Share concert list	Chia sẻ danh sách buổi hòa nhạc
+No upcoming events.	Không có sự kiện nào sắp tới.
+No upcoming events near this location.	Không có sự kiện nào sắp tới gần vị trí này.
+Browse all events	Duyệt tìm tất cả sự kiện
+Find more concerts near you	Tìm thêm buổi hòa nhạc gần bạn
+Find nearby concerts	Tìm buổi hòa nhạc ở gần
+View event	Xem sự kiện
+We couldn't find the concert you're looking for.	Không tìm thấy buổi hòa nhạc bạn đang tìm.
+Narrated By {0}	Người đọc: {0}
+About	Giới thiệu
+Save episodes to this playlist by tapping the plus icon.	Lưu tập vào danh sách phát này bằng cách nhấn biểu tượng dấu cộng.
+Find podcasts	Tìm podcast
+Listen to local files	Nghe tệp trên máy
+Add a source or turn off local files in Settings.	Hãy thêm nguồn hoặc tắt tệp trên máy trong Cài đặt.
+Episode Description	Mô tả tập
+Transcript	Bản chép lời
+Transcript provided by the creator.	Bản chép lời do nhà sáng tạo cung cấp.
+This transcript was generated automatically. Its accuracy may vary.	Bản chép lời này được tạo tự động. Độ chính xác có thể khác nhau.
+See all episodes	Xem tất cả các tập
+You're all caught up	Bạn đã xem hết rồi
+There are no more new releases from artists you follow.	Không còn bản phát hành mới nào từ các nghệ sĩ bạn theo dõi.
+There are no more new releases from creators you follow.	Không còn bản phát hành mới nào từ các nhà sáng tạo bạn theo dõi.
+New episode	Tập mới
+Songs you like will appear here	Bài hát bạn thích sẽ xuất hiện ở đây
+Save songs by tapping the heart icon.	Lưu bài hát bằng cách nhấn biểu tượng trái tim.
+Find songs	Tìm bài hát
+Couldn't load the lyrics for this song. Try again later.	Không tải được lời bài hát này. Hãy thử lại sau.
+Looks like we don't have the lyrics for this song.	Có vẻ như chúng tôi chưa có lời bài hát này.
+These lyrics aren't synced to the song yet.	Lời này chưa được đồng bộ với bài hát.
+Lyrics provided by {0}	Lời bài hát do {0} cung cấp
+Sync	Đồng bộ
+Explore {0}	Khám phá {0}
+Your Updates	Tin mới của bạn
+Public Playlist	Danh sách phát công khai
+Private Playlist	Danh sách phát riêng tư
+Public Playlists	Danh sách phát công khai
+It's pretty quiet here	Ở đây hơi yên ắng
+Name & details	Tên và chi tiết
+Find more	Tìm thêm
+Let's find something for your playlist	Hãy tìm nội dung cho danh sách phát của bạn
+Search for songs or episodes	Tìm bài hát hoặc tập podcast
+Recommended	Đề xuất
+Based on your listening	Dựa trên những gì bạn nghe
+Based on what's in this playlist	Dựa trên nội dung trong danh sách phát này
+Followers	Người theo dõi
+(Follows you)	(Đang theo dõi bạn)
+No recent activity.	Không có hoạt động gần đây.
+Only visible to you	Chỉ bạn nhìn thấy
+Top artists this month	Nghệ sĩ hàng đầu tháng này
+Top tracks this month	Bản nhạc hàng đầu tháng này
+Newest to Oldest	Mới nhất đến cũ nhất
+Oldest to Newest	Cũ nhất đến mới nhất
+All Episodes	Tất cả các tập
+In Progress	Đang nghe dở
+In progress	Đang nghe dở
+Unplayed	Chưa phát
+Played	Đã phát
+No ratings	Chưa có đánh giá
+Sample	Nghe thử
+Trailer	Trailer
+You haven't followed any podcasts yet.	Bạn chưa theo dõi podcast nào.
+Follow your favorites to stay up to date.	Hãy theo dõi những podcast bạn thích để luôn cập nhật.
+No episodes available	Không có tập nào
+Try adjusting your filters or follow more podcasts.	Hãy thử điều chỉnh bộ lọc hoặc theo dõi thêm podcast.
+Browse podcasts	Duyệt tìm podcast
+Collapse {0}	Thu gọn {0}
+Expand {0}	Mở rộng {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Bạn muốn xem nội dung mới nhất từ các nhà sáng tạo mình theo dõi? Hãy xem bảng tin Âm nhạc hoặc Podcast trên Trang chủ
+The latest releases from artists, podcasts, and shows you follow.	Bản phát hành mới nhất từ các nghệ sĩ, podcast và chương trình bạn theo dõi.
+We don't have any updates for you yet	Chưa có tin mới nào cho bạn
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Khi có tin, chúng tôi sẽ đăng ở đây. Hãy theo dõi cả nghệ sĩ và podcast bạn yêu thích để luôn cập nhật.
+Nothing new in music	Chưa có gì mới về âm nhạc
+Follow your favorite artists and we'll keep you updated on them.	Hãy theo dõi nghệ sĩ bạn yêu thích để nhận tin mới về họ.
+Nothing new in podcasts	Chưa có gì mới về podcast
+Follow your favorite podcasts and we'll keep you updated on them.	Hãy theo dõi podcast bạn yêu thích để nhận tin mới về podcast đó.
+Let friends and followers on Spotify see what you're listening to.	Cho bạn bè và người theo dõi trên Spotify thấy bạn đang nghe gì.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Vào Cài đặt > Chế độ hiển thị khi nghe, rồi bật Hoạt động nghe. Bạn có thể tắt bất cứ lúc nào.
+Watch this space for news on your followers, playlists, events and more.	Tin về người theo dõi, danh sách phát, sự kiện và nhiều nội dung khác sẽ xuất hiện ở đây.
+# Signing in
+Log in to gravify	Đăng nhập vào gravify
+Use your Spotify account to continue.	Dùng tài khoản Spotify của bạn để tiếp tục.
+Continue to Spotify	Tiếp tục đến Spotify
+Check your code	Kiểm tra mã của bạn
+Opening your browser…	Đang mở trình duyệt…
+Open browser again	Mở lại trình duyệt
+Make sure this code matches the one in your browser before you approve.	Hãy chắc chắn mã này khớp với mã trong trình duyệt trước khi bạn chấp thuận.
+This code expired. Try again to get a new one.	Mã này đã hết hạn. Hãy thử lại để nhận mã mới.
+You declined the login in your browser.	Bạn đã từ chối đăng nhập trong trình duyệt.
+We couldn’t log you in. Please try again.	Không thể đăng nhập. Vui lòng thử lại.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Không dùng được Keychain nên gravify không thể lưu phiên của bạn một cách an toàn. Hãy mở khóa Keychain rồi thử lại.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Không có kho khóa hệ thống (Secret Service) nên gravify không thể lưu phiên của bạn một cách an toàn. Hãy khởi động hoặc mở khóa dịch vụ kho khóa rồi thử lại.
+# Extensions
+Extensions	Tiện ích
+New extension	Tiện ích mới
+No extensions installed	Chưa cài tiện ích nào
+Install an extension from a folder or create your own.	Cài tiện ích từ một thư mục hoặc tự tạo tiện ích.
+Open folder	Mở thư mục
+Read your playback and queue	Đọc trạng thái phát và danh sách chờ của bạn
+Control playback, volume and queue	Điều khiển việc phát, âm lượng và danh sách chờ
+Add menu items and read items you select	Thêm mục menu và đọc các mục bạn chọn
+Show notifications	Hiện thông báo
+Add commands, buttons and shortcuts	Thêm lệnh, nút và phím tắt
+Display pages and receive your input	Hiển thị trang và nhận nội dung bạn nhập
+Change interface colors	Thay đổi màu giao diện
+Store data on this computer	Lưu dữ liệu trên máy tính này
+No permissions requested.	Không yêu cầu quyền nào.
+Only allow extensions you trust.	Chỉ cho phép những tiện ích bạn tin tưởng.
+Allow this extension?	Cho phép tiện ích này?
+Folder, manifest.json or main script	Thư mục, manifest.json hoặc tập lệnh chính
+Paste a local path	Dán đường dẫn trên máy
+gravify runs the files in this folder and reloads changes.	gravify chạy các tệp trong thư mục này và tải lại khi có thay đổi.
+Install an extension	Cài tiện ích
+Remove extension?	Xóa tiện ích?
+This stops the extension and keeps its source files.	Tiện ích sẽ dừng nhưng các tệp nguồn vẫn được giữ lại.
+This extension is disabled or unavailable.	Tiện ích này đã bị tắt hoặc không dùng được.
+The extension service stopped.	Dịch vụ tiện ích đã dừng.
+Granted permissions · {0}	Quyền đã cấp · {0}
+Send and receive data over HTTPS with {0}	Gửi và nhận dữ liệu qua HTTPS với {0}
+The extension folder, manifest or script is invalid.	Thư mục, tệp kê khai hoặc tập lệnh của tiện ích không hợp lệ.
+Couldn't save the extension settings.	Không thể lưu cài đặt tiện ích.
+Some playback commands were ignored because the extension sent too many.	Một số lệnh phát đã bị bỏ qua vì tiện ích gửi quá nhiều.
+Remove an extension before installing another.	Hãy xóa một tiện ích trước khi cài tiện ích khác.
+An extension with this ID is already installed.	Đã có tiện ích dùng ID này.
+Couldn't watch the extension folder.	Không thể theo dõi thư mục tiện ích.
+Couldn't open the folder.	Không thể mở thư mục.
+The extension isn't responding.	Tiện ích không phản hồi.
+Stopped because the extension took too long.	Đã dừng vì tiện ích chạy quá lâu.
+Stopped because the extension sent too many messages.	Đã dừng vì tiện ích gửi quá nhiều thông điệp.
+Stopped because the extension used too much memory.	Đã dừng vì tiện ích dùng quá nhiều bộ nhớ.
+New permissions required.	Cần cấp quyền mới.
+Stopped because the script couldn't load.	Đã dừng vì không tải được tập lệnh.
+Stopped because the extension crashed.	Đã dừng vì tiện ích gặp sự cố.
+An extension action failed.	Một thao tác của tiện ích không thành công.
+Couldn't reach the extension service. Try again.	Không thể kết nối với dịch vụ tiện ích. Hãy thử lại.
+# About, updates, native windows
+About gravify	Giới thiệu về gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Giấy phép có ngoại lệ cho một mô-đun, hãy xem giấy phép của bên thứ ba.
+Version {0}	Phiên bản {0}
+Copy version	Sao chép phiên bản
+Press {0} {1} or {2} to toggle this modal.	Nhấn {0} {1} hoặc {2} để mở hoặc đóng cửa sổ này.
+gravify is not affiliated with or endorsed by Spotify.	gravify không liên kết với Spotify và không được Spotify bảo trợ.
+An update is ready.	Đã có bản cập nhật sẵn sàng.
+A newer version is available.	Đã có phiên bản mới hơn.
+Restart to install update	Khởi động lại để cài bản cập nhật
+Update gravify now	Cập nhật gravify ngay
+Third-party licenses	Giấy phép của bên thứ ba
+Support on Patreon	Ủng hộ trên Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Không thể dùng tệp này làm biểu tượng. Hãy chọn tệp PNG hoặc ICO.
+Choose a folder	Chọn thư mục
+Choose an icon	Chọn biểu tượng
+Choose a picture	Chọn hình ảnh
+Icons and PNG files	Biểu tượng và tệp PNG
+Image files	Tệp hình ảnh
+All files	Tất cả tệp
+Hardware Acceleration	Tăng tốc phần cứng
+&Minimize to Tray	&Thu nhỏ xuống khay
+&Show gravify	&Hiện gravify
+&Open Miniplayer	&Mở trình phát thu nhỏ
+Disable &Hardware Acceleration and Restart	Tắt tăng tốc &phần cứng và khởi động lại
+Enable &Hardware Acceleration and Restart	Bật tăng tốc &phần cứng và khởi động lại
+&Reload	Tải &lại
+Reset &App Data and Restart	Đặt lại &dữ liệu ứng dụng và khởi động lại
+&Troubleshooting	Khắc phục &sự cố
+E&xit	Th&oát
+# The menu of the window
+File	Tệp
+View	Xem
+Playback	Phát
+Help	Trợ giúp
+New Playlist	Danh sách phát mới
+New Playlist Folder	Thư mục danh sách phát mới
+Private Session	Phiên riêng tư
+Private session	Phiên riêng tư
+Offline Mode	Chế độ ngoại tuyến
+Log Out	Đăng xuất
+Log out	Đăng xuất
+Exit	Thoát
+Cut	Cắt
+Paste	Dán
+Select All	Chọn tất cả
+Select all	Chọn tất cả
+Preferences...	Tùy chọn...
+Preferences	Tùy chọn
+Zoom In	Phóng to
+Zoom Out	Thu nhỏ
+Reset Zoom	Đặt lại thu phóng
+Seek Forward	Tua tới
+Seek Backward	Tua lui
+Volume Up	Tăng âm lượng
+Volume Down	Giảm âm lượng
+Shuffle	Trộn bài
+Repeat	Lặp lại
+Spotify Help	Trợ giúp của Spotify
+Spotify Community	Cộng đồng Spotify
+Your Account	Tài khoản của bạn
+Third-party Software	Phần mềm của bên thứ ba
+Troubleshooting	Khắc phục sự cố
+Report Issue...	Báo cáo sự cố...
+Disable Hardware Acceleration and Restart	Tắt tăng tốc phần cứng và khởi động lại
+Enable Hardware Acceleration and Restart	Bật tăng tốc phần cứng và khởi động lại
+Reset App Data and Restart	Đặt lại dữ liệu ứng dụng và khởi động lại
+Account	Tài khoản
+Support	Hỗ trợ
+# Keyboard shortcuts
+Basic	Cơ bản
+Navigation	Điều hướng
+Layout	Bố cục
+Create new playlist	Tạo danh sách phát mới
+Create new folder	Tạo thư mục mới
+Open context menu	Mở menu ngữ cảnh
+Open Quick Search	Mở Tìm kiếm nhanh
+Play / Pause	Phát / Tạm dừng
+Like	Thích
+Skip to next	Chuyển đến bài tiếp theo
+Skip to previous	Chuyển về bài trước
+Seek backward	Tua lui
+Seek forward	Tua tới
+Raise volume	Tăng âm lượng
+Lower volume	Giảm âm lượng
+Decrease playback speed	Giảm tốc độ phát
+Increase playback speed	Tăng tốc độ phát
+Back in history	Về trang trước
+Forward in history	Đến trang sau
+Liked songs	Bài hát ưa thích
+Made for you	Dành cho bạn
+New releases	Mới phát hành
+Charts	Bảng xếp hạng
+Your playlists	Danh sách phát của bạn
+Your podcasts	Podcast của bạn
+Your artists	Nghệ sĩ của bạn
+Your albums	Album của bạn
+Your audiobooks	Sách nói của bạn
+Your authors	Tác giả của bạn
+Events	Sự kiện
+Toggle left sidebar	Hiện / ẩn thanh bên trái
+Decrease left sidebar width	Thu hẹp thanh bên trái
+Increase left sidebar width	Mở rộng thanh bên trái
+Toggle right sidebar	Hiện / ẩn thanh bên phải
+Decrease right sidebar width	Thu hẹp thanh bên phải
+Increase right sidebar width	Mở rộng thanh bên phải
+Toggle subtitles	Hiện / ẩn phụ đề
+# Settings: sections and rows in the order of the page
+Search settings	Tìm trong cài đặt
+Restart App	Khởi động lại ứng dụng
+Login methods	Phương thức đăng nhập
+Manage how you log in to Spotify.	Quản lý cách bạn đăng nhập vào Spotify.
+Display preferences	Tùy chọn hiển thị
+App language	Ngôn ngữ ứng dụng
+Zoom level	Mức thu phóng
+Adjust the size of text and elements.	Điều chỉnh kích thước chữ và các thành phần.
+You can also zoom in or out by pressing {0} or {1}.	Bạn cũng có thể phóng to hoặc thu nhỏ bằng cách nhấn {0} hoặc {1}.
+Reduce motion	Giảm chuyển động
+Pages, menus and covers change without moving, and clips do not play.	Trang, menu và ảnh bìa thay đổi mà không có chuyển động, và các đoạn clip không phát.
+Compact library	Thư viện thu gọn
+Use a compact library layout.	Dùng bố cục thư viện thu gọn.
+Show the now playing view when you click play.	Hiện chế độ xem Đang phát khi bạn nhấn phát.
+Notification on song change	Thông báo khi đổi bài hát
+Show a desktop notification when the track changes.	Hiện thông báo trên màn hình khi đổi bản nhạc.
+Enable notifications in your system settings to receive desktop notifications when track changes	Bật thông báo trong cài đặt hệ thống để nhận thông báo trên màn hình khi đổi bản nhạc
+Notifications settings	Cài đặt thông báo
+Media overlay	Lớp phủ đa phương tiện
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Hiện nội dung đang phát trong lớp phủ trên màn hình khi bạn dùng các phím đa phương tiện.
+See what your friends are playing	Xem bạn bè đang phát gì
+Enable keyboard shortcuts in context menus	Bật phím tắt trong menu ngữ cảnh
+Audio output	Đầu ra âm thanh
+Device	Thiết bị
+System default	Mặc định của hệ thống
+Enable exclusive mode	Bật chế độ độc quyền
+Give gravify exclusive access to your audio device for bit-perfect playback.	Cho gravify độc quyền dùng thiết bị âm thanh để phát chính xác đến từng bit.
+While on, some content may not play and other apps won’t be able to play audio.	Khi bật, một số nội dung có thể không phát và các ứng dụng khác sẽ không phát được âm thanh.
+Set gravify to maximum volume	Đặt gravify ở âm lượng tối đa
+Keeps the gravify volume at maximum to control the volume on an external device.	Giữ âm lượng của gravify ở mức tối đa để bạn chỉnh âm lượng trên thiết bị ngoài.
+Streaming quality	Chất lượng phát trực tuyến
+Quality changes on next track	Chất lượng thay đổi từ bản nhạc tiếp theo
+Automatic	Tự động
+Low	Thấp
+High	Cao
+Very high	Rất cao
+Auto-adjust quality	Tự động điều chỉnh chất lượng
+Recommended setting: On	Cài đặt nên dùng: Bật
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Chúng tôi điều chỉnh chất lượng âm thanh khi mạng Internet chậm. Nếu tắt, việc nghe có thể bị gián đoạn.
+Volume controls	Điều khiển âm lượng
+Volume normalisation	Chuẩn hóa âm lượng
+Set the same volume level across everything you play.	Đặt cùng một mức âm lượng cho mọi nội dung bạn phát.
+Volume level	Mức âm lượng
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Chọn mức âm lượng hợp với không gian của bạn. Mức “To” có thể làm giảm chất lượng âm thanh.
+Quiet	Nhỏ
+Loud	To
+Equalizer	Bộ chỉnh âm
+Presets	Thiết lập sẵn
+Save preset	Lưu thiết lập
+Delete preset	Xóa thiết lập
+Enter preset name	Nhập tên thiết lập
+A preset with this name already exists	Đã có thiết lập với tên này
+Flat	Phẳng
+Acoustic	Acoustic
+Bass booster	Tăng bass
+Bass reducer	Giảm bass
+Classical	Cổ điển
+Dance	Dance
+Deep	Deep
+Electronic	Điện tử
+HipHop	Hip-hop
+Jazz	Jazz
+Latin	Latin
+Loudness	Âm lượng lớn
+Lounge	Lounge
+Piano	Piano
+Pop	Pop
+RnB	R&B
+Rock	Rock
+Small speakers	Loa nhỏ
+Spoken word	Lời nói
+Treble booster	Tăng treble
+Treble reducer	Giảm treble
+Vocal booster	Tăng giọng hát
+Library preferences	Tùy chọn thư viện
+Local audio files	Tệp âm thanh trên máy
+Show local audio files in library.	Hiện tệp âm thanh trên máy trong thư viện.
+Show songs from	Hiện bài hát từ
+Add a source	Thêm nguồn
+Import	Nhập
+Import library	Nhập thư viện
+Import music from other apps	Nhập nhạc từ ứng dụng khác
+Content preferences	Tùy chọn nội dung
+Allow explicit content	Cho phép nội dung phản cảm
+Explicit content (labeled with the {0} tag) is playable.	Có thể phát nội dung phản cảm (có nhãn {0}).
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Khi tắt, nhạc và podcast phản cảm sẽ bị bỏ qua, còn sách nói phản cảm (nếu có) sẽ bị ẩn.
+It may take some time for your experience to update.	Có thể mất một lúc để thay đổi có hiệu lực.
+Video and Canvas	Video và Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Hình ảnh ngắn lặp lại khi phát bản nhạc.
+Other videos	Video khác
+Clips that play on Home when you point at a card or watch the feed.	Các đoạn clip phát trên Trang chủ khi bạn trỏ vào một thẻ hoặc xem bảng tin.
+Profile visibility	Chế độ hiển thị hồ sơ
+Recently played artists	Nghệ sĩ mới phát gần đây
+Let others see artists you’ve recently listened to on your profile.	Cho người khác thấy trên hồ sơ của bạn những nghệ sĩ bạn nghe gần đây.
+Followers and following	Người theo dõi và đang theo dõi
+Let others see who follows you and who you follow on your profile.	Cho người khác thấy trên hồ sơ của bạn ai theo dõi bạn và bạn theo dõi ai.
+Default playlist visibility	Chế độ hiển thị mặc định của danh sách phát
+New playlists you create will be visible on your profile by default.	Danh sách phát mới bạn tạo sẽ mặc định hiển thị trên hồ sơ của bạn.
+This only applies to playlists you create after changing this setting.	Chỉ áp dụng cho danh sách phát bạn tạo sau khi thay đổi cài đặt này.
+Let others see the playlists you’ve added to your profile.	Cho người khác thấy những danh sách phát bạn đã thêm vào hồ sơ.
+Account privacy	Quyền riêng tư của tài khoản
+ on the Account Privacy page on the web.	 trên trang Quyền riêng tư của tài khoản trên web.
+Listening visibility	Chế độ hiển thị khi nghe
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Tạm thời ẩn hoạt động nghe của bạn ở mọi nơi và kết thúc sau 6 giờ.
+Listening activity	Hoạt động nghe
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Mọi người trên Spotify có thể thấy nhạc bạn đang phát, số liệu so sánh gu nhạc và mời bạn vào Jam.
+Who can view your activity	Ai xem được hoạt động của bạn
+All followers	Tất cả người theo dõi
+People you choose	Những người bạn chọn
+People you choose ({0})	Những người bạn chọn ({0})
+Anyone who follows you can see your activity	Bất kỳ ai theo dõi bạn đều thấy được hoạt động của bạn
+Use the mobile app to change who can see your activity and compare tastes	Dùng ứng dụng di động để thay đổi ai được xem hoạt động của bạn và so sánh gu nhạc
+Connected apps	Ứng dụng đã kết nối
+Manage third-party apps with access to your listening data.	Quản lý các ứng dụng bên thứ ba có quyền truy cập dữ liệu nghe của bạn.
+Listening controls	Tùy chọn nghe
+Autoplay	Tự động phát
+Similar content will play when what you're listening to ends.	Nội dung tương tự sẽ phát khi nội dung bạn đang nghe kết thúc.
+Mono audio	Âm thanh đơn âm
+Left and right speakers play the same audio.	Loa trái và loa phải phát cùng một âm thanh.
+Pick your preferred Shuffle style.	Chọn kiểu trộn bài bạn thích.
+Fewer repeats	Ít lặp lại hơn
+Standard	Tiêu chuẩn
+Include Smart Shuffle in play modes	Thêm Trộn bài thông minh vào các chế độ phát
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Khi tắt, lựa chọn Trộn bài thông minh sẽ không còn nữa. Bạn vẫn có thể dùng các chế độ phát khác, như “Phát theo thứ tự” hoặc “Trộn bài”.
+Track transitions	Chuyển tiếp giữa các bản nhạc
+Gapless playback	Phát liền mạch
+Removes any gaps or pauses that may occur in between tracks.	Loại bỏ khoảng trống hoặc khoảng dừng giữa các bản nhạc.
+Automix	Tự động mix
+Allow seamless transitions between songs on certain playlists.	Cho phép chuyển mượt mà giữa các bài hát trong một số danh sách phát.
+Crossfade	Chuyển chéo
+Adjust the length of fading and overlap in between tracks.	Điều chỉnh thời gian chuyển dần và chồng lên nhau giữa các bản nhạc.
+Crossfade duration	Thời lượng chuyển chéo
+Startup and window behaviour	Khởi động và cửa sổ
+Open gravify automatically after you log into the computer	Tự động mở gravify sau khi bạn đăng nhập vào máy tính
+Minimized	Thu nhỏ
+Close button should minimize the gravify window	Nút đóng sẽ thu nhỏ cửa sổ gravify
+Open spotify: links with gravify	Mở liên kết spotify: bằng gravify
+Links on web pages and in other apps open here.	Liên kết trên trang web và trong ứng dụng khác sẽ mở ở đây.
+Compatibility	Khả năng tương thích
+Hardware acceleration	Tăng tốc phần cứng
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Dùng bộ xử lý đồ họa của máy tính để hình ảnh mượt hơn. Nếu gặp sự cố hiển thị, hãy thử tắt cài đặt này.
+Changes will be applied after restarting the app	Thay đổi sẽ được áp dụng sau khi khởi động lại ứng dụng
+Storage	Bộ nhớ
+Cache:	Bộ nhớ đệm:
+Temporary files that gravify stores for a faster experience on slow networks.	Tệp tạm mà gravify lưu để chạy nhanh hơn khi mạng chậm.
+Cache location	Vị trí bộ nhớ đệm
+Cache size	Dung lượng bộ nhớ đệm
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Bài hát được dùng tối đa chừng này, hình ảnh thêm tối đa 256 MB. Nội dung lâu không dùng nhất sẽ bị xóa trước.
+Proxy settings	Cài đặt proxy
+Proxy type	Loại proxy
+Host Port Username Password	Máy chủ Cổng Tên người dùng Mật khẩu
+Host name	Tên máy chủ
+Port	Cổng
+Username	Tên người dùng
+Password	Mật khẩu
+Auto-detect settings	Tự động phát hiện cài đặt
+No proxy	Không dùng proxy
+App icon	Biểu tượng ứng dụng
+gravify, Spotify or your own file	gravify, Spotify hoặc tệp của bạn
+Your own file	Tệp của bạn
+The Spotify logo is a trademark of Spotify AB.	Logo Spotify là nhãn hiệu của Spotify AB.
+Choose a PNG or ICO file	Chọn tệp PNG hoặc ICO
+Check for updates automatically	Tự động kiểm tra bản cập nhật
+Support gravify	Ủng hộ gravify
+Turn off Private session to change how you share your listening activity.	Tắt Phiên riêng tư để thay đổi cách bạn chia sẻ hoạt động nghe.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Tắt Phiên riêng tư và bật Hoạt động nghe để chọn ai được xem hoạt động của bạn.
+Turn off Private session to choose who can view your activity.	Tắt Phiên riêng tư để chọn ai được xem hoạt động của bạn.
+Turn off Private session to show recently played artists on your profile.	Tắt Phiên riêng tư để hiện nghệ sĩ mới phát gần đây trên hồ sơ của bạn.
+Turn on Listening activity to choose who can view your activity.	Bật Hoạt động nghe để chọn ai được xem hoạt động của bạn.
+Your plan manager has turned off explicit content.	Người quản lý gói của bạn đã tắt nội dung phản cảm.
+Your plan manager controls this setting.	Người quản lý gói của bạn kiểm soát cài đặt này.
+Turn on Volume normalization to change your volume level.	Bật Chuẩn hóa âm lượng để thay đổi mức âm lượng.
+Automatic streaming quality always adjusts.	Chất lượng phát tự động luôn được điều chỉnh.
+Turn on Crossfade to change the duration.	Bật Chuyển chéo để thay đổi thời lượng.
+This setting is unavailable on the current device.	Cài đặt này không dùng được trên thiết bị hiện tại.
+Nothing to remove	Không có gì để xóa
+# Translating lyrics
+Lyrics translation	Dịch lời bài hát
+Translate lyrics	Dịch lời bài hát
+Downloading	Đang tải xuống
+Translating…	Đang dịch…
+Translating to {0}	Đang dịch sang {0}
+Do not translate	Không dịch
+Hire Me on SoundBetter	Thuê tôi trên SoundBetter
+WhatsApp Channel	Kênh WhatsApp
+Copy line	Sao chép dòng
+Copy verse	Sao chép đoạn
+Instrumental	Nhạc không lời
+API key	Khóa API
+Lyrics are too long to translate.	Lời bài hát quá dài nên không dịch được.
+Couldn’t read or save the translation files.	Không thể đọc hoặc lưu các tệp dịch.
+Couldn’t reach the translation service.	Không thể kết nối với dịch vụ dịch thuật.
+Translation cancelled.	Đã hủy dịch.
+Check the language, service address and API key in Settings.	Hãy kiểm tra ngôn ngữ, địa chỉ dịch vụ và khóa API trong Cài đặt.
+Online translation is disabled in replay.	Không thể dịch trực tuyến khi phát lại.
+Translation stopped unexpectedly.	Quá trình dịch đã dừng đột ngột.
+Translation limit reached. Try again later.	Đã đạt giới hạn dịch. Hãy thử lại sau.
+The translation service refused this request.	Dịch vụ dịch thuật đã từ chối yêu cầu này.
+The downloaded translation model failed verification.	Mô hình dịch đã tải xuống không qua được bước xác minh.
+No offline model for these languages. Choose another service in Settings.	Không có mô hình ngoại tuyến cho các ngôn ngữ này. Hãy chọn dịch vụ khác trong Cài đặt.
+A line could not be translated.	Có một dòng không dịch được.
+This line exceeds the MyMemory limit.	Dòng này vượt quá giới hạn của MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory không dùng được hoặc đã đạt giới hạn dịch.
+Translate to	Dịch sang
+Downloaded models	Mô hình đã tải xuống
+No models downloaded	Chưa tải mô hình nào
+Couldn’t identify the song language.	Không nhận ra được ngôn ngữ của bài hát.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Bản dịch của Spotify được dùng trước. Hãy chọn mã ngôn ngữ và dịch vụ cho những bài hát chưa có bản dịch.
+Language code, for example en, tr or ja	Mã ngôn ngữ, ví dụ en, tr hoặc ja
+On this device · Mozilla	Trên thiết bị này · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Mô hình được tải xuống khi cần. Lời bài hát chỉ ở trên thiết bị này. Một số ngôn ngữ được dịch qua tiếng Anh.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory nhận nội dung từng dòng không trùng lặp và cặp ngôn ngữ. Dịch vụ này có thể lưu và dùng lại bản dịch công khai. Có giới hạn hằng ngày.
+DeepL receives the lyric lines, languages and your API key.	DeepL nhận các dòng lời, ngôn ngữ và khóa API của bạn.
+The server you choose receives the lyric lines, languages and any key you enter.	Máy chủ bạn chọn nhận các dòng lời, ngôn ngữ và khóa bạn nhập.
+LibreTranslate server URL	URL máy chủ LibreTranslate
+Leave fields blank to keep the saved credentials. Switching services removes them.	Để trống để giữ thông tin đăng nhập đã lưu. Chuyển dịch vụ sẽ xóa thông tin đó.
+# Themes
+Themes	Chủ đề
+Colors, shapes and backgrounds, with a picture of each	Màu sắc, hình dạng và nền, kèm hình ảnh của từng chủ đề
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Trỏ chuột vào một chủ đề để xem cả cửa sổ với chủ đề đó. Xem trước cho phép bạn mang chủ đề sang các trang khác. Nhấn để dùng. Các chấm là màu của chủ đề.
+Preview of {0}	Xem trước {0}
+Keep	Dùng
+End preview	Kết thúc xem trước
+Your themes	Chủ đề của bạn
+After well-known looks	Theo những phong cách nổi tiếng
+Make your own	Tự tạo chủ đề
+Export	Xuất
+Delete it for good	Xóa vĩnh viễn
+Accent from the playing cover	Màu nhấn lấy từ ảnh bìa đang phát
+This file can't be used. {0}	Không thể dùng tệp này. {0}
+There is no room for another theme of your own. Delete one first.	Không còn chỗ cho chủ đề khác của bạn. Hãy xóa bớt một chủ đề trước.
+Saved as {0}. A picture of your own is not part of the file.	Đã lưu thành {0}. Hình ảnh của riêng bạn không nằm trong tệp.
+{0} color scheme taken over.	Đã nhập {0} bảng màu.
+{0} color schemes taken over.	Đã nhập {0} bảng màu.
+Left out because colors are missing: {0}.	Không nhập vì thiếu màu: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Không thể nhập những gì chủ đề làm trong user.css: phông chữ, kích thước, phần bị dời hoặc ẩn, hoạt ảnh và hình ảnh. Trình chỉnh sửa có cài đặt cho phần lớn những thứ đó.
+The file is too large for a theme.	Tệp quá lớn để làm chủ đề.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Không dùng được style sheet ở đây. Hãy chọn tệp color.ini đi kèm.
+No colors were found in this file.	Không tìm thấy màu nào trong tệp này.
+Colors from a Spicetify theme.	Màu từ một chủ đề Spicetify.
+It was made for a newer version of gravify.	Chủ đề này dành cho phiên bản gravify mới hơn.
+It has no colors.	Chủ đề này không có màu nào.
+Edit theme	Chỉnh sửa chủ đề
+My {0}	{0} của tôi
+Every change is seen in the whole window at once. You can look at other pages and come back.	Mọi thay đổi đều hiện ngay trên cả cửa sổ. Bạn có thể xem các trang khác rồi quay lại.
+Colors	Màu sắc
+Accent	Màu nhấn
+Background	Nền
+Panels	Bảng
+Text	Chữ
+Color code	Mã màu
+Hue	Sắc độ
+Strength	Độ đậm
+Brightness	Độ sáng
+Text and signs that would be hard to see are adjusted by gravify.	gravify sẽ điều chỉnh chữ và ký hiệu khó nhìn.
+Six digits from 0 to f.	Sáu ký tự từ 0 đến f.
+Behind the panels	Phía sau các bảng
+Picture	Hình ảnh
+Choose	Chọn
+See-through panels	Bảng trong suốt
+Blur	Làm mờ
+Cover color on pages	Màu ảnh bìa trên trang
+Shape	Hình dạng
+Space between panels	Khoảng cách giữa các bảng
+Corners of panels	Góc của bảng
+Corners of cards	Góc của thẻ
+Corners of covers	Góc của ảnh bìa
+Player	Trình phát
+Library	Thư viện
+Rows	Hàng
+Font	Phông chữ
+Play button	Nút phát
+Circle	Hình tròn
+Grave	Grave
+What plays	Mục đang phát
+Bars	Thanh
+Open page	Trang đang mở
+Lighter	Sáng hơn
+With a line	Có đường kẻ
+Menu button	Nút menu
+Dots	Dấu chấm
+With the logo	Có logo
+Change smoothly	Chuyển đổi mượt mà
+Line and light	Đường và ánh sáng
+Progress line	Thanh tiến trình
+Even	Đều
+As loud as the song	Theo độ to của bài hát
+Handle	Núm kéo
+Ball	Quả bóng
+Eye	Con mắt
+Color of the open page	Màu của trang đang mở
+Shortcuts	Lối tắt
+Color of the cover	Màu của ảnh bìa
+Plain	Đơn giản
+Floating	Nổi
+Outlined	Viền ngoài
+Full width	Toàn chiều rộng
+Rounded	Bo tròn
+Under the panels	Dưới các bảng
+Panel	Bảng
+No panel	Không có bảng
+Open	Mở
+To the edge	Sát mép
+Roomy	Rộng rãi
+System	Hệ thống
+Monospace	Đơn cách
+Serif	Có chân
+Gradient	Chuyển màu
+Playing cover	Ảnh bìa đang phát
+Light of the song	Ánh sáng của bài hát
+Own picture	Hình ảnh riêng
+One raised sheet on a tinted window, after the Fluent design of Windows.	Một tấm nổi trên cửa sổ nhuốm màu, theo thiết kế Fluent của Windows.
+Soft pastels in four flavours, from dark to light.	Màu phấn dịu nhẹ với bốn phiên bản, từ tối đến sáng.
+Large round panels close together, for a long evening.	Các bảng lớn bo tròn nằm sát nhau, cho một buổi tối dài.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Chủ đề tối với màu tím, hồng và lục lam. Alucard là phiên bản sáng.
+The library on the colored window, the page as a sheet on it.	Thư viện nằm trên cửa sổ có màu, còn trang như một tờ giấy đặt lên trên.
+A warm fire in the dark: the glow comes from below the panels.	Ngọn lửa ấm trong đêm: ánh sáng hắt lên từ dưới các bảng.
+Retro, warm and easy on the eyes.	Hoài cổ, ấm áp và dễ chịu cho mắt.
+The playing cover, blurred, behind clear panels.	Ảnh bìa đang phát được làm mờ phía sau các bảng trong suốt.
+Arctic and quiet: blue greys with a frosty accent.	Tĩnh lặng như Bắc Cực: xám xanh với màu nhấn băng giá.
+The look of the official client.	Giao diện của ứng dụng chính thức.
+Ink on paper, with thin lines and a serif font.	Mực trên giấy, với nét mảnh và phông chữ có chân.
+All natural pine, faux fur and a bit of soho.	Gỗ thông tự nhiên, lông giả và một chút Soho.
+Flat and quiet, one strong color on a deep ground.	Phẳng và yên tĩnh, một màu mạnh trên nền sẫm.
+A night sky behind clear panels.	Bầu trời đêm phía sau các bảng trong suốt.
+A terminal: monospace, square, thin lines and no decoration.	Kiểu terminal: chữ đơn cách, vuông vức, nét mảnh, không trang trí.
+The lights of Tokyo at night, and one scheme for the day.	Ánh đèn Tokyo về đêm, và một bảng màu cho ban ngày.
+Large round fields in tinted greys, with roomy lists.	Các mảng lớn bo tròn màu xám pha sắc, với danh sách rộng rãi.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Quy tắc bỏ qua, phím tắt, thời gian còn lại của danh sách chờ và nhiều nội dung khác
+Come with gravify	Có sẵn trong gravify
+Written by others or you	Do người khác hoặc bạn viết
+Small programs in JavaScript. gravify asks before one may do anything.	Những chương trình nhỏ bằng JavaScript. gravify luôn hỏi bạn trước khi cho phép chúng làm bất cứ điều gì.
+Skip songs	Bỏ qua bài hát
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Bỏ qua bản thu trực tiếp, bản remix, từng bài hát hoặc cả nghệ sĩ, theo quy tắc bạn chọn.
+A button in the player that stops the music after some minutes or at the end of the song.	Nút trong trình phát để dừng nhạc sau vài phút hoặc khi hết bài hát.
+Jump to playing song	Chuyển đến bài đang phát
+A button in the player that opens the list that is playing, at the song that is playing.	Nút trong trình phát để mở danh sách đang phát, ngay tại bài hát đang phát.
+Go to the playing song	Đến bài hát đang phát
+Find an extension	Tìm tiện ích
+No extension that comes with gravify is about this.	Không có tiện ích nào có sẵn trong gravify về nội dung này.
+While music plays	Khi đang phát nhạc
+Lists and songs	Danh sách và bài hát
+Pages and keys	Trang và phím
+Loop a part	Lặp một đoạn
+A button in the player that plays a part of the song again and again, from one place to another.	Nút trong trình phát để phát đi phát lại một đoạn của bài hát, từ điểm này đến điểm khác.
+A part can be repeated when a song plays on this device	Chỉ có thể lặp một đoạn khi bài hát phát trên thiết bị này
+Repeat a part: start here	Lặp một đoạn: bắt đầu ở đây
+Repeat a part: end here	Lặp một đoạn: kết thúc ở đây
+Play the whole song again	Phát lại cả bài hát
+Repeat from {0}	Lặp từ {0}
+Repeat up to {0}	Lặp đến {0}
+Marks in songs	Dấu trong bài hát
+Named places on the progress line, kept for every song. A click on one goes there.	Những vị trí có tên trên thanh tiến trình, được lưu cho từng bài hát. Nhấn vào để đến vị trí đó.
+Marks in this song	Dấu trong bài hát này
+Mark {0}	Đánh dấu {0}
+Name, for example: solo	Tên, ví dụ: solo
+Save the queue	Lưu danh sách chờ
+A button at the top of the queue that makes a private playlist of it.	Nút ở đầu danh sách chờ để lưu danh sách đó thành danh sách phát riêng tư.
+Save as playlist	Lưu thành danh sách phát
+Queue of {0}	Danh sách chờ ngày {0}
+Fair shuffle	Trộn bài công bằng
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	Viên xúc xắc cạnh nút trộn bài, phát danh sách đang mở theo thứ tự ngẫu nhiên, trong đó mọi bài hát có cơ hội như nhau.
+Play {0} in a fair random order	Phát {0} theo thứ tự ngẫu nhiên công bằng
+Song details	Chi tiết bài hát
+Release date, label, ISRC, tempo and key of a song, from its menu.	Ngày phát hành, hãng đĩa, ISRC, nhịp độ và tông của bài hát, từ menu của bài.
+Released	Phát hành
+Label	Hãng đĩa
+Popularity	Độ phổ biến
+{0} of 100	{0} trên 100
+Tempo	Nhịp độ
+Not known	Không rõ
+More ways to sort	Thêm cách sắp xếp
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Sắp xếp danh sách phát và Bài hát ưa thích theo lượt phát, nhịp độ hoặc tông, trong menu sắp xếp.
+100 songs at most	Tối đa 100 bài hát
+Copy lyrics	Sao chép lời bài hát
+All lyrics of the song that plays, from its menu or with a right click on a line.	Toàn bộ lời của bài hát đang phát, từ menu của bài hoặc bằng cách nhấp chuột phải vào một dòng.
+Copy all lyrics	Sao chép toàn bộ lời
+Listening numbers	Thống kê nghe nhạc
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Những gì bạn phát trên PC này, chỉ được đếm tại đây: số giờ, bài hát và nghệ sĩ, trên một trang riêng.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Bài hát trên PC này từ {0}. Dữ liệu chỉ ở đây và không được gửi đi đâu.
+Songs on this PC. This stays here and is sent nowhere.	Bài hát trên PC này. Dữ liệu chỉ ở đây và không được gửi đi đâu.
+Nothing is counted while this is off.	Khi tắt, sẽ không có gì được đếm.
+A song counts after 30 seconds.	Bài hát được tính sau 30 giây.
+Turn on	Bật
+Last 7 days	7 ngày qua
+Altogether	Tổng cộng
+{0} play	{0} lượt phát
+{0} plays	{0} lượt phát
+The last {0} day	{0} ngày qua
+The last {0} days	{0} ngày qua
+Forget these numbers	Xóa các số liệu này
+Yes, forget all of it	Có, xóa hết
+Your own keys	Phím của riêng bạn
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Các phím bạn chọn để phát, bỏ qua, chỉnh âm lượng, thích và nhiều thao tác khác. Chúng hoạt động khi gravify ở phía trước.
+Click on one and press the key for it. Backspace takes it away.	Nhấn vào một mục rồi bấm phím muốn dùng. Backspace để xóa phím.
+{0} does something else already.	{0} đã được dùng cho việc khác.
+Press a key	Hãy bấm một phím
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Cần có Premium để phát nhạc của Spotify trên PC này. Bạn cũng có thể chọn một thiết bị khác của mình.
+Music from Spotify plays on this PC only with Premium.	Cần có Premium để phát nhạc của Spotify trên PC này.
+Show devices	Hiện thiết bị
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Cần có Premium để phát nhạc của Spotify trên PC này. Các tệp trên PC này vẫn phát được mà không cần Premium. Hãy chọn một thiết bị bên dưới và gravify sẽ điều khiển thiết bị đó trong phạm vi Spotify cho phép.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify đang phát quảng cáo trên {0}. Nhạc sẽ tiếp tục sau đó.
+It comes from Spotify. The music goes on afterwards.	Quảng cáo này là của Spotify. Nhạc sẽ tiếp tục sau đó.
+Queue time	Thời lượng danh sách chờ
+Shows at the top of the queue for how long the songs in it still play.	Hiện ở đầu danh sách chờ thời gian phát còn lại của các bài hát trong đó.
+{0} of music in the queue	{0} nhạc trong danh sách chờ
+Volume percentage	Phần trăm âm lượng
+The volume as a number beside its slider.	Âm lượng bằng số bên cạnh thanh trượt.
+Full release date	Ngày phát hành đầy đủ
+The day an album came out instead of only the year.	Ngày album ra mắt thay vì chỉ có năm.
+Copy song info	Sao chép thông tin bài hát
+Copies title and artists from the menu of a song, also of many songs at once.	Sao chép tên bài và nghệ sĩ từ menu của bài hát, cả với nhiều bài cùng lúc.
+Copy title and artist	Sao chép tên bài và nghệ sĩ
+Remove duplicates	Xóa bài trùng lặp
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Tìm những bài hát xuất hiện nhiều lần trong danh sách phát hoặc Bài hát ưa thích, từ menu của danh sách.
+Looking for duplicates	Đang tìm bài trùng lặp
+The whole list is read for this.	Cần đọc toàn bộ danh sách để làm việc này.
+No duplicates	Không có bài trùng lặp
+Every song is in this list once.	Mỗi bài hát chỉ có một lần trong danh sách này.
+{0} more	{0} bài khác
+Remove {0} duplicate?	Xóa {0} bài trùng lặp?
+Remove {0} duplicates?	Xóa {0} bài trùng lặp?
+One of each stays in the list: {0}.	Mỗi bài vẫn còn một bản trong danh sách: {0}.
+Hide podcasts on Home	Ẩn podcast trên Trang chủ
+Only music on Home: no shows, episodes or audiobooks.	Trang chủ chỉ có âm nhạc: không có chương trình, tập hay sách nói.
+Vim keys	Phím Vim
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J và K để cuộn, D và U để cuộn nửa trang, G và Shift+G để đến hai đầu, H và L để quay lại và tiến tới.
+Live recordings	Bản thu trực tiếp
+Remixes	Bản remix
+Sped up or slowed	Tăng tốc hoặc làm chậm
+Karaoke and instrumentals	Karaoke và nhạc không lời
+Explicit songs	Bài hát phản cảm
+Shorter than one minute	Ngắn hơn một phút
+Songs with these words in the title or the artist, separated by commas	Bài hát có những từ này trong tên bài hoặc tên nghệ sĩ, phân tách bằng dấu phẩy
+For example: choir, acoustic	Ví dụ: hợp xướng, acoustic
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Từng bài hát và nghệ sĩ được thêm từ menu của họ. Bài hát bạn tự chọn luôn được phát.
+Stop skipping {0}	Ngừng bỏ qua {0}
+Always skip {0}	Luôn bỏ qua {0}
+Turn off	Tắt
+# Lyrics
+Classic lyrics	Lời bài hát kiểu cổ điển
+Show lyrics the way the official client does	Hiện lời bài hát như trong ứng dụng chính thức
+Progress line shows how loud the song is	Thanh tiến trình cho thấy độ to của bài hát
+Loud parts are thicker, in themes that have it, such as gravify	Những đoạn to có nét dày hơn, trong các chủ đề có hỗ trợ, như gravify
+Large Grave in the player	Grave cỡ lớn trong trình phát
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Cậu ấy gật gù theo nhạc bên cạnh bài hát, trong các chủ đề có cậu ấy, như gravify. Grave nhỏ trong danh sách vẫn giữ nguyên.
+Word by word	Từng từ một
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Lấy lời bài hát có thời gian của từng từ qua LRCLIB. LRCLIB nhận tên bài, nghệ sĩ, album và thời lượng các bài hát của bạn.
+Lyrics in Latin letters	Lời bài hát bằng chữ Latin
+Shown below the line, where Spotify has them	Hiện bên dưới dòng lời, nếu Spotify có
+# Updates
+Version	Phiên bản
+Check for updates	Kiểm tra bản cập nhật
+Checking for updates	Đang kiểm tra bản cập nhật
+Not checked yet	Chưa kiểm tra
+Up to date, checked just now	Đã là bản mới nhất, vừa kiểm tra xong
+Up to date, checked {0} minute ago	Đã là bản mới nhất, kiểm tra {0} phút trước
+Up to date, checked {0} minutes ago	Đã là bản mới nhất, kiểm tra {0} phút trước
+Up to date, checked {0} hour ago	Đã là bản mới nhất, kiểm tra {0} giờ trước
+Up to date, checked {0} hours ago	Đã là bản mới nhất, kiểm tra {0} giờ trước
+Last checked {0} day ago	Lần kiểm tra gần nhất: {0} ngày trước
+Last checked {0} days ago	Lần kiểm tra gần nhất: {0} ngày trước
+Check now	Kiểm tra ngay
+Get the update	Tải bản cập nhật
+Restart to update	Khởi động lại để cập nhật
+Update channel	Kênh cập nhật
+Stable	Ổn định
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly nhận mọi thay đổi trước tiên và có thể có nhiều lỗi hơn.
+Update automatically	Tự động cập nhật
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify báo cho bạn khi có phiên bản mới hơn. Bản này không thể tự thay thế, nên bạn cần tải bản mới về và thay vào.
+This copy doesn't look for updates. Get newer versions where you got this one.	Bản này không kiểm tra bản cập nhật. Hãy lấy phiên bản mới ở nơi bạn đã lấy bản này.
+Checks at every start and once per hour.	Kiểm tra mỗi lần khởi động và mỗi giờ một lần.
+Downloading {0}	Đang tải xuống {0}
+Downloading gravify {0}	Đang tải xuống gravify {0}
+Opening gravify {0}	Đang mở gravify {0}
+{0} is ready	{0} đã sẵn sàng
+{0} is available. This copy does not replace itself.	Đã có {0}. Bản này không tự thay thế.
+GitHub could not be reached	Không thể kết nối với GitHub
+GitHub has had too many questions from this network. The next check is in an hour.	Mạng này đã gửi quá nhiều yêu cầu đến GitHub. Lần kiểm tra tiếp theo là sau một giờ.
+GitHub gave no useful answer	GitHub không đưa ra câu trả lời dùng được
+The download was damaged and has been deleted	Tệp tải xuống bị hỏng và đã được xóa
+There is not enough space for the update	Không đủ dung lượng cho bản cập nhật
+The update could not be written	Không thể ghi bản cập nhật
+The newer version did not start, so this one is back	Phiên bản mới hơn không khởi động được nên đã quay về bản này
+# The window about an artist
+Other	Khác
+Listening activity is hidden.	Hoạt động nghe đang bị ẩn.
+# The sheet with the places of a song, and what was saved
+Saved in	Đã lưu trong
+Recently updated	Mới cập nhật gần đây
+Alphabetical	Theo bảng chữ cái
+Creator	Người tạo
+By you	Của bạn
+By Spotify	Của Spotify
+No playlists in this folder	Không có danh sách phát nào trong thư mục này
+No results found for “{0}”	Không tìm thấy kết quả nào cho “{0}”
+Try searching again using a different spelling or keyword.	Hãy thử tìm lại với cách viết hoặc từ khóa khác.
+{0} folder	{0} thư mục
+{0} folders	{0} thư mục
+Added to {0}.	Đã thêm vào {0}.
+Removed from {0}.	Đã xóa khỏi {0}.
+Added to Your Library.	Đã thêm vào Thư viện.
+Changes saved.	Đã lưu thay đổi.
+Copied to clipboard	Đã sao chép vào bộ nhớ tạm
+Lyrics copied to clipboard	Đã sao chép lời bài hát vào bộ nhớ tạm
+Skipped {0}	Đã bỏ qua {0}
+Many songs in a row matched your skip rules, so this one plays	Nhiều bài liên tiếp khớp với quy tắc bỏ qua của bạn nên bài này được phát
+Key & tempo	Tông và nhịp độ
+Key & tempo: {0}	Tông và nhịp độ: {0}
+Key & tempo · {0}	Tông và nhịp độ · {0}
+Key & tempo (this computer only)	Tông và nhịp độ (chỉ máy tính này)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Thay đổi tông và nhịp độ phát (50–200%) từ thanh phát hoặc trình phát lớn.
+{0} major	{0} trưởng
+{0} minor	{0} thứ
+As recorded	Như bản thu
+Recorded in {0}	Tông gốc: {0}
+Key not known for this song	Không rõ tông của bài hát này
+Listening to the song	Đang nghe bài hát
+Listening to the song for its key and tempo	Đang nghe bài hát để tìm tông và nhịp độ
+Works on this computer only. Switch playback here to adjust.	Chỉ hoạt động trên máy tính này. Hãy chuyển việc phát về đây để điều chỉnh.
+{0} st	{0} nửa cung
+Semitone down	Giảm nửa cung
+Semitone up	Tăng nửa cung
+Fine tune down by 5 cents, with Shift by 1	Tinh chỉnh giảm 5 cent, giữ Shift là 1 cent
+Fine tune up by 5 cents, with Shift by 1	Tinh chỉnh tăng 5 cent, giữ Shift là 1 cent
+Fine tune back to 0	Đưa tinh chỉnh về 0
+Tap	Gõ nhịp
+Tap {0}	Gõ nhịp {0}
+Slower	Chậm hơn
+Faster	Nhanh hơn
+{0} BPM	{0} BPM
+Type the tempo	Nhập nhịp độ
+Drag horizontally or click to type	Kéo ngang hoặc nhấn để nhập
+Vinyl (pitch follows tempo)	Đĩa than (cao độ theo nhịp độ)
+This song	Bài hát này
+All songs	Tất cả bài hát
+# Watch feed and viewer
+Nothing to show here yet	Chưa có gì để hiện ở đây
+Copy Song Link	Sao chép liên kết bài hát
+Using your keyboard	Dùng bàn phím
+Go to previous	Đến mục trước
+Go to next	Đến mục tiếp theo
+Esc	Esc
+# Live events
+Live Events	Sự kiện trực tiếp
+Live events	Sự kiện trực tiếp
+{0} event	{0} sự kiện
+{0} events	{0} sự kiện
+{0} and more	{0} và nghệ sĩ khác
+{0} at {1}	{0} lúc {1}
+Select dates	Chọn ngày
+This weekend	Cuối tuần này
+Next weekend	Cuối tuần sau
+What dates are you looking for?	Bạn đang tìm những ngày nào?
+Su	CN
+Mo	T2
+Tu	T3
+We	T4
+Th	T5
+Fr	T6
+Sa	T7
+Genres	Thể loại
+Your top genres	Thể loại hàng đầu của bạn
+All genres	Tất cả thể loại
+Show events	Hiện sự kiện
+Show {0} events	Hiện {0} sự kiện
+Recommended for you	Đề xuất cho bạn
+Popular concerts	Buổi hòa nhạc nổi bật
+Discover concerts near you	Khám phá buổi hòa nhạc gần bạn
+Venues we think you'll like	Địa điểm có thể bạn sẽ thích
+Recently viewed	Đã xem gần đây
+We couldn't find concerts in your location.	Không tìm thấy buổi hòa nhạc nào ở vị trí của bạn.
+We couldn't find concerts in {0}.	Không tìm thấy buổi hòa nhạc nào ở {0}.
+Load more	Tải thêm
+{0} concerts near {1}	{0} buổi hòa nhạc gần {1}
+# Change location
+Location	Vị trí
+Your Location	Vị trí của bạn
+Preferred location	Vị trí ưu tiên
+Search locations	Tìm vị trí
+We could not find the location you're looking for.	Không tìm thấy vị trí bạn đang tìm.
+Your preferred location is used to recommend live events near you.	Vị trí ưu tiên của bạn được dùng để đề xuất sự kiện trực tiếp gần bạn.
+Browse events by location	Duyệt tìm sự kiện theo vị trí
+Set radius	Đặt bán kính
+Only show events within a certain distance	Chỉ hiện sự kiện trong một khoảng cách nhất định
+{0} km	{0} km
+Set location radius	Đặt bán kính vị trí
+Confirm	Xác nhận
+Couldn't update your location, please try again.	Không thể cập nhật vị trí của bạn, vui lòng thử lại.
+Couldn't clear your location, please try again.	Không thể xóa vị trí của bạn, vui lòng thử lại.
+Sure you want to update your preferred location to {0}?	Bạn có chắc muốn đổi vị trí ưu tiên thành {0} không?
+This will update your recommendations for live events.	Đề xuất sự kiện trực tiếp dành cho bạn sẽ được cập nhật.
+# One concert
+{0}+ save	{0}+ lượt lưu
+{0}+ saves	{0}+ lượt lưu
+Want to save an event for later? Tap here.	Muốn lưu sự kiện để xem sau? Nhấn vào đây.
+Setlist	Danh sách tiết mục
+Cancelled	Đã hủy
+Sold out	Hết vé
+Few left	Sắp hết vé
+On sale soon	Sắp mở bán
+On sale	Đang mở bán
+Presale	Bán trước
+from {0}	từ {0}
+Buy tickets	Mua vé
+Find tickets	Tìm vé
+Tickets available on	Vé có bán trên
+Event ended	Sự kiện đã kết thúc
+Check out more upcoming events for more recommendations	Xem thêm các sự kiện sắp tới để có thêm đề xuất
+Spotify earns commissions from ticket sales on our platform.	Spotify nhận hoa hồng từ việc bán vé trên nền tảng của chúng tôi.
+All times are local to the venue timezone.	Mọi thời gian đều theo múi giờ của địa điểm tổ chức.
+Lineup	Dàn nghệ sĩ
+Next concert near {0}:	Buổi hòa nhạc tiếp theo gần {0}:
+On tour:	Đang lưu diễn:
+Venue	Địa điểm
+Doors at {0}	Mở cửa lúc {0}
+Show at {0}	Diễn lúc {0}
+See more events in {0}	Xem thêm sự kiện ở {0}
+Browse more concerts	Duyệt tìm thêm buổi hòa nhạc
+Similar events	Sự kiện tương tự
+# All concerts of an artist
+{0} Tour Dates	Lịch lưu diễn của {0}
+All events	Tất cả sự kiện
+Near {0}	Gần {0}
+Other locations	Vị trí khác
+The artist has no upcoming events.	Nghệ sĩ này không có sự kiện nào sắp tới.
+Copy link to Concert	Sao chép liên kết buổi hòa nhạc
+# Menu and messages
+Not interested in this event	Không quan tâm đến sự kiện này
+Not interested in this artist	Không quan tâm đến nghệ sĩ này
+Saved to Your Library. We'll remind you about this event.	Đã lưu vào Thư viện. Chúng tôi sẽ nhắc bạn về sự kiện này.
+Removed from Your Library.	Đã xóa khỏi Thư viện.
+You won't see recommendations for this event	Bạn sẽ không thấy đề xuất về sự kiện này nữa
+You won't see recommendations for this artist	Bạn sẽ không thấy đề xuất về nghệ sĩ này nữa
+There was an issue saving your preferences	Đã xảy ra lỗi khi lưu tùy chọn của bạn
+Explicit content can't be played on this Family account	Không thể phát nội dung phản cảm trên tài khoản Family này
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Transition	Đoạn chuyển
+Filters	Bộ lọc
+Rounder and calmer, with the player in line with the panels.	Tròn hơn và dịu hơn, với trình phát thẳng hàng với các bảng.

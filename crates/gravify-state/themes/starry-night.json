@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "starry-night",
+  "name": "Starry Night",
+  "about": "A night sky behind clear panels.",
+  "credit": "Colors and idea by b1ggles and the authors of spicetify-themes.",
+  "source": "https://github.com/spicetify/spicetify-themes",
+  "license": "MIT",
+  "style": {
+    "backdrop": "gradient",
+    "clear": 0.3,
+    "gap": 10,
+    "panel_radius": 16,
+    "card_radius": 10,
+    "control_radius": 6,
+    "cover_radius": 8,
+    "player": "floating",
+    "tint": 0.4
+  },
+  "schemes": [
+    {
+      "name": "Night",
+      "window": "#05070d",
+      "panel": "#0c1420",
+      "raised": "#152238",
+      "hover": "#22344f",
+      "text": "#ffffff",
+      "subdued": "#adb5bd",
+      "accent": "#fff3c4",
+      "glow": "#142b44",
+      "error": "#e22134"
+    },
+    {
+      "name": "Forest",
+      "window": "#010602",
+      "panel": "#07130b",
+      "raised": "#12281a",
+      "hover": "#1d3b27",
+      "text": "#ffffff",
+      "subdued": "#adb5bd",
+      "accent": "#c4c6ff",
+      "glow": "#14442b",
+      "error": "#e22134"
+    },
+    {
+      "name": "Galaxy",
+      "window": "#0b0412",
+      "panel": "#170a22",
+      "raised": "#2b1440",
+      "hover": "#411f5e",
+      "text": "#ffe4f2",
+      "subdued": "#cdb6d6",
+      "accent": "#fff3c4",
+      "glow": "#9f45b0",
+      "error": "#e22134"
+    },
+    {
+      "name": "Sunrise",
+      "window": "#120504",
+      "panel": "#1f0c0a",
+      "raised": "#361814",
+      "hover": "#4b241c",
+      "text": "#ffffff",
+      "subdued": "#e0c0b4",
+      "accent": "#fff3c4",
+      "glow": "#f83d41",
+      "error": "#ff8a80"
+    }
+  ]
+}

@@ -1,0 +1,1802 @@
+# Common words
+Close	Lukk
+Back	Tilbake
+Done	Ferdig
+Cancel	Avbryt
+Save	Lagre
+Save...	Lagrer...
+Saving…	Lagrer…
+Remove	Fjern
+Delete	Slett
+Edit	Rediger
+Add	Legg til
+Undo	Angre
+Redo	Gjør om
+Copy	Kopier
+Copied	Kopiert
+Copied!	Kopiert!
+Clear	Tøm
+Continue	Fortsett
+Change	Endre
+Manage	Administrer
+Create	Opprett
+Rename	Gi nytt navn
+Dismiss	Skjul
+Refresh	Oppdater
+Reload	Last inn på nytt
+Reset	Tilbakestill
+Share	Del
+Report	Rapporter
+Install	Installer
+Allow	Tillat
+Allowed	Tillatt
+Requested	Etterspurt
+Disable	Slå av
+On	På
+Off	Av
+None	Ingen
+Yes	Ja
+No	Nei
+OK	OK
+Got it	Skjønner
+Leave playlist	Forlat spillelisten
+This is a private playlist. If you leave you will no longer have access to it.	Dette er en privat spilleliste. Hvis du forlater den, har du ikke lenger tilgang til den.
+If you leave this playlist, you won’t be able to add songs to it.	Hvis du forlater denne spillelisten, kan du ikke legge til sanger i den.
+If this playlist is made private you won’t have access to it.	Hvis denne spillelisten blir privat, har du ikke lenger tilgang til den.
+Not now	Ikke nå
+Try again	Prøv igjen
+Learn more	Finn ut mer
+Show all	Vis alle
+Show all ({0})	Vis alle ({0})
+See all	Se alle
+Show more	Vis flere
+Show less	Vis færre
+See more	Se mer
+More	Mer
+More options	Flere valg
+More options for {0}	Flere valg for {0}
+View more options	Vis flere valg
+Loading	Laster inn
+Loading...	Laster inn...
+Unavailable	Ikke tilgjengelig
+Unknown	Ukjent
+Auto	Automatisk
+Custom	Egendefinert
+Default	Standard
+Normal	Normal
+Name	Navn
+Color	Farge
+Size	Størrelse
+New	Ny
+now	nå
+Live	Direkte
+Beta	Beta
+Something went wrong	Noe gikk galt
+Something went wrong.	Noe gikk galt.
+Something went wrong. Please try again.	Noe gikk galt. Prøv igjen.
+Are you sure?	Er du sikker?
+Are you sure you want to disable hardware acceleration? This will restart the app.	Vil du slå av maskinvareakselerasjon? Appen starter på nytt.
+Are you sure you want to enable hardware acceleration? This will restart the app.	Vil du slå på maskinvareakselerasjon? Appen starter på nytt.
+Are you sure you want to reset app data? This will reset the app to its original state and restart it. You will be logged out and need to log in again.	Vil du tilbakestille appdataene? Appen blir som ny og starter på nytt. Du blir logget ut og må logge inn igjen.
+gravify could not start: {0}	gravify kunne ikke starte: {0}
+gravify could not open its window: {0}	gravify kunne ikke åpne vinduet: {0}
+You can't undo this.	Du kan ikke angre dette.
+You're offline	Du er frakoblet
+You're offline.	Du er frakoblet.
+Home couldn't be updated. This is how it looked last time.	Hjem kunne ikke oppdateres. Slik så det ut sist.
+Not available while you're offline.	Ikke tilgjengelig når du er frakoblet.
+Check your internet connection and try again	Sjekk internettforbindelsen og prøv igjen
+Check your internet connection and try again.	Sjekk internettforbindelsen og prøv igjen.
+Make sure you're online. Spotify works best with an internet connection.	Sørg for at du er på nett. Spotify fungerer best med internett.
+This content is unavailable.	Dette innholdet er ikke tilgjengelig.
+Explore Premium	Utforsk Premium
+Premium	Premium
+# Time
+Today	I dag
+Yesterday	I går
+Earlier	Tidligere
+Monday	Mandag
+Tuesday	Tirsdag
+Wednesday	Onsdag
+Thursday	Torsdag
+Friday	Fredag
+Saturday	Lørdag
+Sunday	Søndag
+{0} min	{0} min
+{0} hr	{0} t
+{0} sec	{0} sek
+{0} w	{0} u
+{0} d	{0} d
+1 hour	1 time
+{0} second	{0} sekund
+{0} seconds	{0} sekunder
+{0} minute	{0} minutt
+{0} minutes	{0} minutter
+{0} second ago	for {0} sekund siden
+{0} seconds ago	for {0} sekunder siden
+{0} minute ago	for {0} minutt siden
+{0} minutes ago	for {0} minutter siden
+{0} hour ago	for {0} time siden
+{0} hours ago	for {0} timer siden
+{0} day ago	for {0} dag siden
+{0} days ago	for {0} dager siden
+{0} week ago	for {0} uke siden
+{0} weeks ago	for {0} uker siden
+{0} month ago	for {0} måned siden
+{0} months ago	for {0} måneder siden
+{0} year ago	for {0} år siden
+{0} years ago	for {0} år siden
+{0} left	{0} igjen
+in {0} second	om {0} sekund
+in {0} seconds	om {0} sekunder
+in {0} minute	om {0} minutt
+in {0} minutes	om {0} minutter
+in {0} hour	om {0} time
+in {0} hours	om {0} timer
+in {0} day	om {0} dag
+in {0} days	om {0} dager
+in {0} week	om {0} uke
+in {0} weeks	om {0} uker
+Finished	Fullført
+# The history of what was played
+{0} song played	{0} sang spilt
+{0} songs played	{0} sanger spilt
+{0} episode played	{0} episode spilt
+{0} episodes played	{0} episoder spilt
+{0} audiobook played	{0} lydbok spilt
+{0} audiobooks played	{0} lydbøker spilt
+{0} item played	{0} element spilt
+{0} items played	{0} elementer spilt
+{0} song added	{0} sang lagt til
+{0} songs added	{0} sanger lagt til
+{0} episode added	{0} episode lagt til
+{0} episodes added	{0} episoder lagt til
+{0} audiobook added	{0} lydbok lagt til
+{0} audiobooks added	{0} lydbøker lagt til
+{0} item added	{0} element lagt til
+{0} items added	{0} elementer lagt til
+{0} share	{0} deling
+{0} shares	{0} delinger
+Album added	Album lagt til
+Audiobook added	Lydbok lagt til
+Playlist added	Spilleliste lagt til
+# What there is, and how much of it
+Song	Sang
+Songs	Sanger
+Album	Album
+Albums	Album
+Single	Singel
+EP	EP
+Compilation	Samling
+Artist	Artist
+Artists	Artister
+Playlist	Spilleliste
+Playlists	Spillelister
+Episode	Episode
+Episodes	Episoder
+Podcast	Podkast
+Podcasts	Podkaster
+Podcasts & Shows	Podkaster og programmer
+Podcast & Shows	Podkaster og programmer
+Podcast Episode	Podkastepisode
+Show	Program
+SHOW	PROGRAM
+Audiobook	Lydbok
+Audiobooks	Lydbøker
+Author	Forfatter
+Authors	Forfattere
+Profile	Profil
+Profiles	Profiler
+Folder	Mappe
+Genre	Sjanger
+Genres & Moods	Sjangre og stemninger
+Music	Musikk
+Music video	Musikkvideo
+Music Videos	Musikkvideoer
+Video	Video
+All	Alle
+Chapters	Kapitler
+Song • 	Sang • 
+Episode • 	Episode • 
+Chapter • 	Kapittel • 
+{0} song	{0} sang
+{0} songs	{0} sanger
+ • {0} song	 • {0} sang
+ • {0} songs	 • {0} sanger
+{0} episode	{0} episode
+{0} episodes	{0} episoder
+{0} release	{0} utgivelse
+{0} releases	{0} utgivelser
+{0} more release	{0} utgivelse til
+{0} more releases	{0} utgivelser til
+{0} playlist	{0} spilleliste
+{0} playlists	{0} spillelister
+{0} save	{0} lagring
+{0} saves	{0} lagringer
+{0} person	{0} person
+{0} people	{0} personer
+{0} listener	{0} lytter
+{0} listeners	{0} lyttere
+{0} monthly listener	{0} månedlig lytter
+{0} monthly listeners	{0} månedlige lyttere
+{0} Follower	{0} følger
+{0} Followers	{0} følgere
+{0} Following	{0} følger
+{0} Public Playlist	{0} offentlig spilleliste
+{0} Public Playlists	{0} offentlige spillelister
+{0} tour dates	{0} turnédatoer
+{0} MB	{0} MB
+{0} dB	{0} dB
+{0}x	{0}x
+Disc {0}	Plate {0}
+By {0}	Av {0}
+Made for	Laget for
+# Window, navigation, library
+Home	Hjem
+Search	Søk
+Browse	Utforsk
+Browse all	Utforsk alt
+Your Library	Biblioteket ditt
+Open Your Library	Åpne Biblioteket ditt
+Collapse Your Library	Skjul Biblioteket ditt
+Expand Your Library	Utvid Biblioteket ditt
+Minimize Your Library	Minimer Biblioteket ditt
+Search in Your Library	Søk i Biblioteket ditt
+Search in {0}	Søk i {0}
+Search in playlist	Søk i spillelisten
+What do you want to play?	Hva vil du spille?
+Clear search field	Tøm søkefeltet
+Recents	Nylige
+Recent searches	Nylige søk
+Clear recent searches	Fjern nylige søk
+This will clear all recent searches.	Dette fjerner alle nylige søk.
+View all results for ‘{0}’	Vis alle resultater for «{0}»
+↑ ↓  Navigate     ↵  Open     Shift + ↵  Play	↑ ↓  Naviger     ↵  Åpne     Skift + ↵  Spill
+↑ ↓  Navigate     ↵  Search	↑ ↓  Naviger     ↵  Søk
+Couldn’t find ‘{0}’	Fant ikke «{0}»
+Couldn't find “{0}”	Fant ikke «{0}»
+No results found	Fant ingen resultater
+No results found for {0}	Fant ingen resultater for {0}
+No results found for "{0}"	Fant ingen resultater for «{0}»
+No results for “{0}”	Ingen resultater for «{0}»
+Please make sure your words are spelled correctly, or use fewer or different keywords.	Sjekk at alt er stavet riktig, eller prøv færre eller andre søkeord.
+Go online and search again.	Koble deg til nettet og søk igjen.
+Go online to search again.	Koble deg til nettet for å søke igjen.
+Go online to see this page.	Koble deg til nettet for å se denne siden.
+Search for something else?	Vil du søke etter noe annet?
+Couldn't find that album	Fant ikke albumet
+Couldn't find that playlist	Fant ikke spillelisten
+Couldn't find that podcast	Fant ikke podkasten
+Couldn't find that page	Fant ikke siden
+Skip to content	Hopp til innholdet
+Resize sidebar	Endre bredden på sidefeltet
+Go back	Gå tilbake
+Go forward	Gå fremover
+Menu	Meny
+Minimize	Minimer
+Maximize	Maksimer
+Restore	Gjenopprett
+What's New	Nyheter
+Settings	Innstillinger
+Filter	Filtrer
+Clear filters	Fjern filtre
+Sort by	Sorter etter
+View as	Vis som
+List	Liste
+Grid	Rutenett
+Compact	Kompakt
+Compact list	Kompakt liste
+Compact grid	Kompakt rutenett
+Dense	Tett
+Spacious	Luftig
+Recently added	Nylig lagt til
+Recently played	Nylig spilt
+Recently Played	Nylig spilt
+Custom order	Egen rekkefølge
+Title	Tittel
+Date added	Lagt til
+Added by	Lagt til av
+Added by {0}	Lagt til av {0}
+Duration	Varighet
+Plays	Avspillinger
+Columns	Kolonner
+Release date	Utgivelsesdato
+Publish date	Publiseringsdato
+Show name	Navn på program
+Create playlist	Lag spilleliste
+Create folder	Lag mappe
+New playlist	Ny spilleliste
+New folder	Ny mappe
+New Folder	Ny mappe
+Rename Folder	Gi mappen nytt navn
+My Playlist	Min spilleliste
+My Playlist #{0}	Min spilleliste #{0}
+Create your first playlist	Lag din første spilleliste
+Create a playlist with songs or episodes	Lag en spilleliste med sanger eller episoder
+Mixed Playlist	Mikset spilleliste
+Mix songs with smooth transitions	Miks sanger med myke overganger
+Blend	Blend
+Organize your playlists	Organiser spillelistene dine
+Jam	Jam
+Listen together from anywhere	Lytt sammen uansett hvor dere er
+Liked Songs	Likte sanger
+Your Episodes	Episodene dine
+Saved episodes	Lagrede episoder
+Local Files	Lokale filer
+Pin show	Fest programmet
+Unpin show	Løsne programmet
+Pin playlist	Fest spillelisten
+Unpin playlist	Løsne spillelisten
+Pin folder	Fest mappen
+Unpin folder	Løsne mappen
+Pin album	Fest albumet
+Unpin album	Løsne albumet
+Pin artist	Fest artisten
+Unpin artist	Løsne artisten
+Pin author	Fest forfatteren
+Unpin author	Løsne forfatteren
+Pin audiobook	Fest lydboken
+Unpin audiobook	Løsne lydboken
+Pin event	Fest arrangementet
+Unpin event	Løsne arrangementet
+Space	Mellomrom
+Ctrl+Right	Ctrl+Høyre
+Ctrl+Left	Ctrl+Venstre
+Ctrl+Up	Ctrl+Opp
+Ctrl+Down	Ctrl+Ned
+Shift+Right	Skift+Høyre
+Shift+Left	Skift+Venstre
+in the world	i verden
+# Playing
+Play	Spill av
+Pause	Pause
+Previous	Forrige
+Next	Neste
+Skip	Hopp over
+Skip back 15 seconds	15 sekunder tilbake
+Skip forward 15 seconds	15 sekunder frem
+Mute	Lyd av
+Unmute	Lyd på
+Volume	Volum
+Change volume	Endre volumet
+Change progress	Endre posisjon
+Change speed	Endre hastighet
+Sleep timer	Innsovningstimer
+End of track	Slutten av sangen
+End of song	Slutten av sangen
+End of episode	Slutten av episoden
+End of chapter	Slutten av kapittelet
+Turn off timer	Slå av timeren
+Enable shuffle	Slå på shuffle
+Enable Shuffle	Slå på shuffle
+Disable Shuffle	Slå av shuffle
+Enable Smart Shuffle	Slå på Smart Shuffle
+Disable Smart Shuffle	Slå av Smart Shuffle
+Enable Shuffle for {0}	Slå på shuffle for {0}
+Disable Shuffle for {0}	Slå av shuffle for {0}
+Enable Smart Shuffle for {0}	Slå på Smart Shuffle for {0}
+Disable Smart Shuffle for {0}	Slå av Smart Shuffle for {0}
+Enable repeat	Slå på gjentakelse
+Enable repeat one	Gjenta én sang
+Disable repeat	Slå av gjentakelse
+Smart Shuffle	Smart Shuffle
+Smart Shuffle recommendation	Anbefalt av Smart Shuffle
+Lyrics	Sangtekst
+Lyrics preview	Fra sangteksten
+Show lyrics	Vis sangteksten
+Show artwork	Vis coveret
+Show artist image	Vis artistbildet
+Queue	Kø
+Open queue	Åpne køen
+Clear queue	Tøm køen
+Clear queue?	Vil du tømme køen?
+Next in queue	Neste i køen
+Next up	Neste
+Next from: 	Neste fra: 
+Your queue is empty	Køen din er tom
+Search for something new	Søk etter noe nytt
+Add to your queue	Fyll opp køen din
+Tap "Add to queue" from a track's menu to see it here	Velg «Legg til i køen» i menyen til en sang, så vises den her
+Tap 	Trykk på 
+ from a track's menu to see it here	 i menyen til en sang, så vises den her
+Find something to play	Finn noe å spille
+Nothing playing	Ingenting spilles
+Choose a song, an album or a playlist, and it appears here.	Velg en sang, et album eller en spilleliste, så vises det her.
+Nothing is playing. Start a song to see its lyrics.	Ingenting spilles. Start en sang for å se teksten.
+Nothing here yet	Ingenting her ennå
+Play something, and Spotify will suggest more like it.	Spill noe, så foreslår Spotify mer av det samme.
+Spotify is slow to answer. This fills in as soon as it does.	Spotify svarer sakte akkurat nå. Dette fylles ut så snart svaret kommer.
+Your session has ended. Log in again to go on.	Økten din er avsluttet. Logg inn igjen for å fortsette.
+Waiting for the password store of your system. Unlock it if it asks you to.	Venter på passordlageret i systemet. Lås det opp hvis du blir bedt om det.
+Now playing	Spilles nå
+Playing	Spilles
+Playing on {0}	Spilles på {0}
+Connecting to {0}	Kobler til {0}
+Currently playing	Spilles nå
+Now playing view	Visningen «Spilles nå»
+Show Now Playing view	Vis «Spilles nå»
+Hide Now Playing view	Skjul «Spilles nå»
+Expand Now Playing view	Utvid «Spilles nå»
+Minimize Now Playing view	Minimer «Spilles nå»
+Enter full screen	Åpne fullskjerm
+Enter Full screen	Åpne fullskjerm
+Exit full screen	Avslutt fullskjerm
+Exit fullscreen	Avslutt fullskjerm
+Expand to fullscreen	Utvid til fullskjerm
+Open in cinema mode	Åpne i kinomodus
+Open Miniplayer	Åpne minispilleren
+Close Miniplayer	Lukk minispilleren
+Miniplayer settings	Innstillinger for minispilleren
+Background color	Bakgrunnsfarge
+Audio quality	Lydkvalitet
+Playing quality	Avspillingskvalitet
+Change quality settings	Endre kvalitet
+Highest track quality available	Høyeste tilgjengelige kvalitet for sangen
+Highest quality this device can play	Høyeste kvalitet denne enheten kan spille
+Show Canvas	Vis Canvas
+Hide Canvas	Skjul Canvas
+Switch to audio	Bytt til lyd
+Switch to video	Bytt til video
+Hide song	Skjul sangen
+Based on {0}	Basert på {0}
+About the artist	Om artisten
+About the author	Om forfatteren
+About the episode	Om episoden
+About the podcast	Om podkasten
+Related tracks	Lignende sanger
+Related music videos	Lignende musikkvideoer
+Credits	Medvirkende
+On tour	På turné
+Advertisement	Reklame
+Like advertisement	Lik reklamen
+Dislike advertisement	Mislik reklamen
+Includes promotional content	Inneholder reklame
+See what you've listened to	Se hva du har lyttet til
+Your listening history will appear here	Lyttehistorikken din vises her
+Can't play the current song.	Kan ikke spille denne sangen.
+No sound output found, so nothing can be heard. Start PipeWire or PulseAudio.	Fant ingen lydutgang, så ingenting kan høres. Start PipeWire eller PulseAudio.
+No sound output found, so nothing can be heard. Connect headphones or speakers.	Fant ingen lydutgang, så ingenting kan høres. Koble til hodetelefoner eller høyttalere.
+The player didn't start, so nothing can be played.	Spilleren startet ikke, så ingenting kan spilles.
+Unable to play	Kan ikke spille
+Spotify is limiting new songs right now. Trying again in {0}.	Spotify begrenser nye sanger akkurat nå. Prøver igjen om {0}.
+Spotify is limiting new songs right now. Try again in {0}.	Spotify begrenser nye sanger akkurat nå. Prøv igjen om {0}.
+# Devices
+Connect	Koble til
+Connect to a device	Koble til en enhet
+Current device	Gjeldende enhet
+Select another device	Velg en annen enhet
+This computer	Denne datamaskinen
+Wired Connection	Kablet tilkobling
+Google Cast	Google Cast
+Spotify Connect	Spotify Connect
+Log out of this device	Logg ut av denne enheten
+No other devices found	Fant ingen andre enheter
+No devices found on this network	Fant ingen enheter på dette nettverket
+On other networks	På andre nettverk
+Don’t see your device?	Ser du ikke enheten din?
+What can I connect to?	Hva kan jeg koble til?
+Choose how to connect	Velg hvordan du vil koble til
+Check your WiFi	Sjekk Wi-Fi
+Connect the devices you’re using to the same WiFi.	Koble enhetene til samme Wi-Fi.
+Play from another device	Spill fra en annen enhet
+It will automatically appear here.	Den dukker opp her av seg selv.
+Restart your speaker	Start høyttaleren på nytt
+Or follow setup instructions if it’s a new device.	Eller følg oppsettsveiledningen hvis enheten er ny.
+Get Spotify Premium to listen	Få Spotify Premium for å lytte
+Install Spotify to listen	Installer Spotify for å lytte
+Can’t play this track	Kan ikke spille denne sangen
+Update this device and the Spotify app	Oppdater denne enheten og Spotify-appen
+Allow 'Turn On from Spotify' in Power Save Settings	Tillat «Slå på fra Spotify» i strømsparingsinnstillingene
+This ad will end soon	Reklamen er snart ferdig
+DJ segment will end soon	DJ-innslaget er snart ferdig
+Waking up...	Vekker enheten...
+Connect to WiFi and wake device	Koble til Wi-Fi og vekk enheten
+Not available for your account	Ikke tilgjengelig for kontoen din
+No longer works with Spotify	Fungerer ikke lenger med Spotify
+Try restarting this device	Prøv å starte denne enheten på nytt
+Sorry, we can’t connect to this device	Beklager, vi kan ikke koble til denne enheten
+This device is restricted, please try again later.	Enheten har begrensninger. Prøv igjen senere.
+Not available while connected to this device	Ikke tilgjengelig når du er koblet til denne enheten
+Continue on this computer	Fortsett på denne datamaskinen
+# Menus
+Add to playlist	Legg til i spilleliste
+Add to other playlist	Legg til i en annen spilleliste
+Add to queue	Legg til i køen
+Remove from queue	Fjern fra køen
+Add to Liked Songs	Legg til i Likte sanger
+Remove from Liked Songs	Fjern fra Likte sanger
+Remove from your Liked Songs	Fjern fra dine Likte sanger
+Save to your Liked Songs	Lagre i dine Likte sanger
+Add to Your Episodes	Legg til i Episodene dine
+Save to Your Episodes	Lagre i Episodene dine
+Remove from Your Episodes	Fjern fra Episodene dine
+Add to Your Library	Legg til i Biblioteket ditt
+Save to Your Library	Lagre i Biblioteket ditt
+Remove from Your Library	Fjern fra Biblioteket ditt
+Save on Spotify	Lagre på Spotify
+Remove from this playlist	Fjern fra denne spillelisten
+Remove from profile	Fjern fra profilen
+Remove from folders	Fjern fra mapper
+Remove suggestion	Fjern forslaget
+Move to folder	Flytt til mappe
+Add to folder	Legg til i mappe
+Find a folder	Finn en mappe
+Find a playlist	Finn en spilleliste
+Follow	Følg
+Unfollow	Slutt å følge
+Following	Følger
+Block	Blokker
+Unblock	Fjern blokkering
+Unhide	Vis igjen
+Hide in this playlist	Skjul i denne spillelisten
+Hide in this album	Skjul i dette albumet
+Go to artist	Gå til artisten
+Go to album	Gå til albumet
+Go to song radio	Gå til sangradio
+Go to artist radio	Gå til artistradio
+View credits	Vis medvirkende
+See Episode Description	Vis episodebeskrivelse
+Add contribution note	Legg til et notat om bidraget
+Mark as finished	Merk som fullført
+Mark as not started	Merk som ikke påbegynt
+Include in your taste profile	Ta med i smaksprofilen din
+Exclude from your taste profile	Utelat fra smaksprofilen din
+Don't play this artist	Ikke spill denne artisten
+Allow to play this artist	Tillat denne artisten igjen
+Rate show	Vurder programmet
+Rate this audiobook	Vurder denne lydboken
+Invite collaborators	Inviter bidragsytere
+Invite collaborators to {0}	Inviter bidragsytere til {0}
+Show their activity	Vis aktiviteten
+Hide their activity	Skjul aktiviteten
+Turn on mix	Slå på miks
+Turn off mix	Slå av miks
+Make public	Gjør offentlig
+Make private	Gjør privat
+Edit details	Rediger detaljer
+Edit profile	Rediger profil
+Copy link	Kopier lenke
+Copy Link	Kopier lenke
+Copy link to Song	Kopier lenke til sangen
+Copy link to Episode	Kopier lenke til episoden
+Copy link to Album	Kopier lenke til albumet
+Copy link to artist	Kopier lenke til artisten
+Copy link to playlist	Kopier lenke til spillelisten
+Copy link to Podcast	Kopier lenke til podkasten
+Copy link to Audiobook	Kopier lenke til lydboken
+Copy link to author	Kopier lenke til forfatteren
+Copy link to profile	Kopier lenke til profilen
+Copy Spotify URI	Kopier Spotify-URI
+Embed track	Bygg inn sangen
+Embed album	Bygg inn albumet
+Embed artist	Bygg inn artisten
+Embed playlist	Bygg inn spillelisten
+Embed episode	Bygg inn episoden
+Embed show	Bygg inn programmet
+Embed audiobook	Bygg inn lydboken
+When set to 100%, the player width will automatically expand to fit mobile and desktop layouts.	Med 100 % tilpasser bredden på spilleren seg automatisk til mobil og datamaskin.
+Start at	Start ved
+Show code	Vis kode
+Preview	Forhåndsvis
+By embedding a Spotify player on your site, you are agreeing to {0} and {1}	Når du bygger inn en Spotify-spiller på nettstedet ditt, godtar du {0} og {1}
+Spotify's Developer Terms	Spotifys vilkår for utviklere
+Spotify Platform Rules	Spotifys plattformregler
+# Messages
+Added to {0}	Lagt til i {0}
+Added to Playlist	Lagt til i spillelisten
+Added to Your Library	Lagt til i Biblioteket ditt
+Added to queue	Lagt til i køen
+Removed from Your Episodes	Fjernet fra Episodene dine
+Removed from Liked Songs	Fjernet fra Likte sanger
+Removed from Your Library	Fjernet fra Biblioteket ditt
+You have blocked this account.	Du har blokkert denne kontoen.
+You have unblocked this account.	Du har fjernet blokkeringen av denne kontoen.
+Added Smart Shuffle recommendations to Queue.	Anbefalinger fra Smart Shuffle er lagt til i køen.
+Removed Smart Shuffle recommendations.	Anbefalinger fra Smart Shuffle er fjernet.
+Hidden in {0}.	Skjult i {0}.
+The selected songs are still loading. Try again in a moment.	De valgte sangene lastes fortsatt inn. Prøv igjen om litt.
+Hidden from {0}	Skjult i {0}
+Removed. We won't recommend this song in this playlist.	Fjernet. Vi anbefaler ikke denne sangen i denne spillelisten igjen.
+Ok, we won’t play music from this artist again.	OK, vi spiller ikke musikk fra denne artisten igjen.
+You asked us not to play this artist.	Du har bedt oss om ikke å spille denne artisten.
+OK, your sleep timer is set.	OK, innsovningstimeren er stilt inn.
+Link copied to clipboard	Lenken er kopiert
+URI copied to clipboard	URI-en er kopiert
+Playlist has been made public.	Spillelisten er nå offentlig.
+Playlist has been made private.	Spillelisten er nå privat.
+This Mix is set to Custom order.	Denne miksen har egen rekkefølge.
+Playlist has been mixed and reordered for smooth transitions	Spillelisten er mikset og har fått ny rekkefølge for myke overganger
+Mix turned off for you	Miks er slått av for deg
+Heads up, transitions won't play on this device.	Obs! Overganger spilles ikke på denne enheten.
+Video can’t be enabled when playlist is Mixed	Video kan ikke slås på når spillelisten er mikset
+Episodes, audiobooks and certain tracks on Spotify can't be mixed. Try replacing with something else.	Episoder, lydbøker og enkelte sanger på Spotify kan ikke mikses. Prøv å bytte dem ut.
+We're having trouble playing this transition. Please check your connection and try again.	Vi får ikke spilt denne overgangen. Sjekk forbindelsen og prøv igjen.
+We're having trouble saving this transition. Please check your connection and try again.	Vi får ikke lagret denne overgangen. Sjekk forbindelsen og prøv igjen.
+{0} was made, but not all songs could be added.	{0} ble laget, men ikke alle sangene kunne legges til.
+Couldn't duplicate this mix. Please try again.	Miksen kunne ikke dupliseres. Prøv igjen.
+# Jam
+Start a Jam	Start en Jam
+Guest	Gjest
+Host	Vert
+Join	Bli med
+Join Jam	Bli med i Jam
+Invite	Inviter
+End	Avslutt
+{0}’s Jam	Jam-en til {0}
+Join {0}’s Jam	Bli med i Jam-en til {0}
+In this Jam	I denne Jam-en
+Listen with friends anywhere	Lytt med venner uansett hvor dere er
+Listen and add songs together in real time, from anywhere.	Lytt og legg til sanger sammen i sanntid, uansett hvor dere er.
+Invite others to your Jam, and listen together from anywhere.	Inviter andre til Jam-en din, og lytt sammen uansett hvor dere er.
+Remove {0} from this Jam	Fjern {0} fra denne Jam-en
+Remove all guests	Fjern alle gjester
+Are you sure you want to remove {0} from the Jam?	Vil du fjerne {0} fra Jam-en?
+People in the Jam can see your username and profile picture.	De andre i Jam-en kan se brukernavnet og profilbildet ditt.
+People in the Jam will see your username, profile picture, and suggested songs based on your taste profile.	De andre i Jam-en ser brukernavnet og profilbildet ditt og sangforslag basert på smaksprofilen din.
+You can play specific tracks, add to the Queue, and reorder songs while in the Jam.	I Jam-en kan du spille bestemte sanger, legge til i køen og endre rekkefølgen på sangene.
+You're now sharing control of {0}'s Jam	Nå er du med og styrer Jam-en til {0}
+End Jam	Avslutt Jam
+Leave Jam	Forlat Jam
+You'll no longer be listening together.	Dere slutter å lytte sammen.
+You'll no longer be listening together, and your Queue will be cleared.	Dere slutter å lytte sammen, og køen din blir tømt.
+You're no longer listening together, and the Queue has been cleared.	Dere lytter ikke lenger sammen, og køen er tømt.
+Are you sure you want to end the Jam for everyone?	Vil du avslutte Jam-en for alle?
+Are you sure you want to leave the Jam?	Vil du forlate Jam-en?
+The host has ended the Jam	Verten har avsluttet Jam-en
+This Jam is full	Denne Jam-en er full
+This Jam has the max amount of listeners right now. Try joining later, or start your own Jam.	Det er ikke plass til flere lyttere i denne Jam-en nå. Prøv igjen senere, eller start din egen Jam.
+Wait a moment and try again.	Vent litt og prøv igjen.
+Play from {0}’s speaker	Spill fra høyttaleren til {0}
+Take over this speaker	Ta over denne høyttaleren
+Choose if you're joining remotely	Velg dette hvis du er med på avstand
+Choose if you're joining in person	Velg dette hvis du er til stede
+Auto-invite people nearby to a Jam	Inviter folk i nærheten til en Jam automatisk
+Let others change what's playing	La andre endre hva som spilles
+Let others change the volume	La andre endre volumet
+You can start a Jam anytime by using the right-click menu.	Du kan starte en Jam når som helst fra høyreklikkmenyen.
+Only the host can do this. You can right click on a track to add it to the queue.	Bare verten kan gjøre dette. Du kan høyreklikke på en sang for å legge den til i køen.
+You’ve left the Jam.	Du har forlatt Jam-en.
+{0} ended the Jam	{0} avsluttet Jam-en
+Someone joined the Jam	Noen ble med i Jam-en
+{0} joined your Jam	{0} ble med i Jam-en din
+{0} others joined your Jam	{0} andre ble med i Jam-en din
+Someone left the Jam	Noen forlot Jam-en
+{0} left the Jam	{0} forlot Jam-en
+{0} + {1} left the Jam	{0} og {1} forlot Jam-en
+{0} + {1} others left your Jam	{0} og {1} andre forlot Jam-en din
+Everyone can now control what's playing and add to the Queue.	Alle kan nå styre hva som spilles, og legge til i køen.
+Only you can control what's playing now. Guests can still add to the Queue.	Nå er det bare du som kan styre hva som spilles. Gjester kan fortsatt legge til i køen.
+You can now control what's playing and add to the Queue.	Du kan nå styre hva som spilles, og legge til i køen.
+Only the host can control what's playing now. You can still add to the Queue.	Nå er det bare verten som kan styre hva som spilles. Du kan fortsatt legge til i køen.
+Everyone on this speaker can now change its volume.	Alle på denne høyttaleren kan nå endre volumet.
+Only you can change the speaker volume for this session.	I denne Jam-en er det bare du som kan endre volumet på høyttaleren.
+Only the host can change the speaker volume.	Bare verten kan endre volumet på høyttaleren.
+# Questions and forms
+Delete from Your Library?	Vil du slette fra Biblioteket ditt?
+This will delete {0} from Your Library.	Dette sletter {0} fra Biblioteket ditt.
+Do you really want to delete this folder and all playlists inside?	Vil du virkelig slette denne mappen og alle spillelistene i den?
+Remove from Your Library?	Vil du fjerne fra Biblioteket ditt?
+We'll remove this playlist from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner spillelisten fra Biblioteket ditt, men du kan fortsatt søke etter den på Spotify.
+We'll remove this album from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner albumet fra Biblioteket ditt, men du kan fortsatt søke etter det på Spotify.
+We'll remove this artist from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner artisten fra Biblioteket ditt, men du kan fortsatt søke etter artisten på Spotify.
+We'll remove this show from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner programmet fra Biblioteket ditt, men du kan fortsatt søke etter det på Spotify.
+We'll remove this author from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner forfatteren fra Biblioteket ditt, men du kan fortsatt søke etter forfatteren på Spotify.
+We'll remove this audiobook from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner lydboken fra Biblioteket ditt, men du kan fortsatt søke etter den på Spotify.
+We'll remove this from Your Library, but you'll still be able to search for it on Spotify.	Vi fjerner dette fra Biblioteket ditt, men du kan fortsatt søke etter det på Spotify.
+Clear cache	Tøm hurtigbufferen
+Clear cache?	Vil du tømme hurtigbufferen?
+Songs and pictures that gravify has kept on this device will be removed. They are loaded again when you need them.	Sanger og bilder som gravify har lagret på denne enheten, blir fjernet. De lastes inn igjen når du trenger dem.
+Block {0}?	Vil du blokkere {0}?
+{0} will no longer be able to see your profile, follow you, or see your listening activity.	{0} kan ikke lenger se profilen din, følge deg eller se lytteaktiviteten din.
+This contains explicit content	Dette har eksplisitt innhold
+To play it, go to Settings and allow explicit content.	Tillat eksplisitt innhold i innstillingene for å spille det.
+This episode is for subscribers only	Denne episoden er bare for abonnenter
+Go to Settings	Gå til innstillinger
+Go to settings	Gå til innstillinger
+Make '{0}' private?	Vil du gjøre «{0}» privat?
+Only you and people you invite will be able to view your playlist.	Bare du og de du inviterer, kan se spillelisten.
+Folder name is required	Mappen må ha et navn
+Folder name can't be longer than 100 characters.	Mappenavnet kan ha maks. 100 tegn.
+HTML isn't supported in playlist description.	HTML kan ikke brukes i beskrivelsen av spillelisten.
+Playlist name is required.	Spillelisten må ha et navn.
+Playlist name can't be longer than 100 characters.	Navnet på spillelisten kan ha maks. 100 tegn.
+Description can't be longer than 300 characters.	Beskrivelsen kan ha maks. 300 tegn.
+Line breaks aren't supported in the description.	Linjeskift kan ikke brukes i beskrivelsen.
+Image too large. Please select an image below 10MB.	Bildet er for stort. Velg et bilde under 10 MB.
+Image too small. Images must be at least 300x300.	Bildet er for lite. Det må være minst 300 x 300 piksler.
+Image too big. Size must be less than 10000 by 10000 pixels.	Bildet er for stort. Det må være mindre enn 10 000 x 10 000 piksler.
+The file you selected isn't supported. Please choose a JPG or PNG file instead.	Filen støttes ikke. Velg en JPG- eller PNG-fil i stedet.
+Failed to upload image. Please try again.	Bildet kunne ikke lastes opp. Prøv igjen.
+Press save to keep changes you've made.	Trykk på «Lagre» for å beholde endringene.
+No internet connection found. Changes to description and image will not be saved.	Fant ingen internettforbindelse. Endringer i beskrivelse og bilde blir ikke lagret.
+Add a name	Legg til et navn
+Add an optional description	Legg til en beskrivelse hvis du vil
+Description	Beskrivelse
+Choose photo	Velg bilde
+Change photo	Bytt bilde
+Remove photo	Fjern bilde
+By proceeding, you agree to give Spotify access to the image you choose to upload. Please make sure you have the right to upload the image.	Ved å fortsette gir du Spotify tilgang til bildet du laster opp. Sørg for at du har rett til å laste det opp.
+Profile details	Profildetaljer
+Add a display name	Legg til et visningsnavn
+Display name is required.	Du må ha et visningsnavn.
+Failed to save profile changes. Please try again.	Profilendringene kunne ikke lagres. Prøv igjen.
+Discard changes?	Vil du forkaste endringene?
+Discard	Forkast
+Keep editing	Fortsett å redigere
+Keyboard Shortcuts	Hurtigtaster
+Sources	Kilder
+Report error	Rapporter feil
+# Mixing
+Mix	Miks
+Turn on mixing	Slå på miks
+Turn off mixing	Slå av miks
+Turn on Mix	Slå på miks
+Duplicate Mix	Dupliser miks
+Shuffle anyway	Bruk shuffle likevel
+Turn off shuffle	Slå av shuffle
+Mixing this playlist will change the track order and turn off video	Hvis du mikser denne spillelisten, endres rekkefølgen på sangene og video slås av
+This playlist will switch to a custom track order and videos won’t play while Mix is on	Når Miks er på, får spillelisten egen rekkefølge, og videoer spilles ikke
+Mixing this playlist will turn off video	Hvis du mikser denne spillelisten, slås video av
+This playlist won’t play videos while Mix is on	Denne spillelisten spiller ikke videoer når Miks er på
+Mixing will change your current sort order	Miksing endrer sorteringen du har nå
+If you continue and mix this playlist, your sort order will be changed to custom order.	Hvis du fortsetter og mikser denne spillelisten, endres sorteringen til egen rekkefølge.
+Disconnect from {0} if you would like to edit this transition.	Koble fra {0} hvis du vil redigere denne overgangen.
+You can't edit the transitions in this playlist	Du kan ikke redigere overgangene i denne spillelisten
+Duplicate this Mix or tap Mix on your own playlists to play with transitions for yourself	Dupliser denne miksen, eller trykk på «Miks» i dine egne spillelister for å prøve overganger selv
+Editing transitions is coming to desktop soon	Snart kan du redigere overganger på datamaskinen
+To make changes, you can use the Spotify mobile app.	Du kan gjøre endringer i Spotifys mobilapp.
+Only the playlist creator can edit transitions	Bare den som laget spillelisten, kan redigere overganger
+Use the mobile app and tap Mix on your own playlist to try transitions for yourself.	Trykk på «Miks» i din egen spilleliste i mobilappen for å prøve overganger selv.
+Mixed playlists sound better in order	Miksede spillelister høres best ut i rekkefølge
+Some transitions may not play while in Shuffle.	Noen overganger spilles kanskje ikke når shuffle er på.
+If you turn Mix off now, you'll lose your changes.	Hvis du slår av Miks nå, mister du endringene.
+If you go back now, you'll lose your changes.	Hvis du går tilbake nå, mister du endringene.
+Select a transition to edit.	Velg en overgang du vil redigere.
+Edit transition	Rediger overgang
+Play transition	Spill overgang
+No transition	Ingen overgang
+Wave	Bølge
+Melt	Smelt
+Fade	Fade
+Rise	Stigning
+Slam	Hardt kutt
+Dissolve	Oppløsning
+Surge	Oppsving
+Afterglow	Etterglød
+Bass Swap Filter Out	Bassbytte, filter ut
+Bass Swap Echo	Bassbytte med ekko
+Bass And Mid Swap	Bytte av bass og mellomtone
+Filter Fade Out	Filter, fade ut
+Filter Fade In	Filter, fade inn
+Filter Fade In Out	Filter, fade inn og ut
+Reverb Cut	Klang og kutt
+Riser Cut	Riser og kutt
+Reverb Riser Cut	Klang, riser og kutt
+Echo Cut	Ekko og kutt
+Bass Swap At End	Bassbytte på slutten
+Bass Swap Low Pass Filter Out	Bassbytte, lavpassfilter ut
+Low Pass Filter Fade In Out	Lavpassfilter, fade inn og ut
+Previous transition	Forrige overgang
+Next transition	Neste overgang
+Outgoing	Utgående
+Incoming	Innkommende
+Outgoing track position	Posisjon i utgående sang
+Incoming track position	Posisjon i innkommende sang
+Beatmatching	Beatmatching
+Beatmatch unavailable	Beatmatching er ikke mulig
+Length	Lengde
+{0} bar	{0} takt
+{0} bars	{0} takter
+Ingredients	Ingredienser
+EQ	EQ
+Effects	Effekter
+Looping	Looper
+Customise	Tilpass
+Vol out	Vol. ut
+Vol in	Vol. inn
+Filter out	Filter ut
+Filter in	Filter inn
+EQ out	EQ ut
+EQ in	EQ inn
+Center cut	Kutt i midten
+Slow in fast out	Sakte inn, raskt ut
+Fast in slow out	Raskt inn, sakte ut
+Fade in fade out	Fade inn, fade ut
+Smooth crossfade	Myk crossfade
+Overlap	Overlapp
+Switcheroo	Bytte
+Fade in cut out	Fade inn, kutt ut
+Cut in fade out	Kutt inn, fade ut
+Fade in fast out	Fade inn, raskt ut
+3-band fade	Fade i 3 bånd
+Bass fade in	Bass, fade inn
+Bass crossfade	Bass, crossfade
+Center bass swap	Bassbytte i midten
+Bass and mid swap	Bytte av bass og mellomtone
+Mid swap	Mellomtonebytte
+Hi swap	Diskantbytte
+End bass swap	Bassbytte på slutten
+Start bass swap	Bassbytte i starten
+Quick bass cut	Kort basskutt
+Long bass cut	Langt basskutt
+Start fade out	Fade ut i starten
+Bass fade out	Bass, fade ut
+Echo	Ekko
+Reverb	Klang
+Riser	Riser
+Reverb Riser	Klang og riser
+High pass filter in	Høypassfilter inn
+High pass filter out	Høypassfilter ut
+High pass filter in high pass filter out	Høypassfilter inn, høypassfilter ut
+Echo At End	Ekko på slutten
+Low pass filter in	Lavpassfilter inn
+Low pass filter out	Lavpassfilter ut
+Low pass filter in low pass filter out	Lavpassfilter inn, lavpassfilter ut
+High pass filter in low pass filter out	Høypassfilter inn, lavpassfilter ut
+Low pass filter in high pass filter out	Lavpassfilter inn, høypassfilter ut
+High-pass filter half out	Høypassfilter, halvt ut
+Noise out end	Støy på slutten
+Reverb out center	Klang ut i midten
+Reverb cut end	Klang og kutt på slutten
+Reverb out end	Klang ut på slutten
+Echo ½ cut end	Ekko ½ og kutt på slutten
+Echo ½ out end	Ekko ½ ut på slutten
+Echo ¾ cut end	Ekko ¾ og kutt på slutten
+Echo ¾ out end	Ekko ¾ ut på slutten
+Delay ½ cut end	Delay ½ og kutt på slutten
+Delay ¾ cut end	Delay ¾ og kutt på slutten
+Echo 1 cut end	Ekko 1 og kutt på slutten
+Echo 1 out end	Ekko 1 ut på slutten
+1 beat loop	Loop på 1 taktslag
+2 beat loop	Loop på 2 taktslag
+4 beat loop	Loop på 4 taktslag
+8 beat loop	Loop på 8 taktslag
+16 beat loop	Loop på 16 taktslag
+Loop halving	Halvert loop
+Sine	Sinus
+Triangle	Trekant
+Ramp up	Stigende
+Ramp down	Fallende
+Square	Firkant
+BPM	BPM
+Waveform	Bølgeform
+Key	Toneart
+Camelot key	Camelot-toneart
+Standard key notation	Vanlige toneartsnavn
+# Pages
+Popular	Populært
+Popular releases	Populære utgivelser
+Singles and EPs	Singler og EP-er
+Compilations	Samlinger
+Discography	Diskografi
+See discography	Se diskografien
+Latest Release	Siste utgivelse
+Latest releases	Siste utgivelser
+Latest episodes	Siste episoder
+Filter in latest episodes	Filtrer siste episoder
+Artist pick	Artistens valg
+Artist Playlists	Artistens spillelister
+Artist badges	Artistens merker
+Artist details	Artistdetaljer
+This artist has grown an active fanbase to be eligible for review and has met Spotify's criteria for profile authenticity. {0}	Artisten har nok aktive fans til å bli vurdert og oppfyller Spotifys krav til ekte profiler. {0}
+Monthly Listeners	Månedlige lyttere
+Verified Artist	Verifisert artist
+Verified by Spotify	Verifisert av Spotify
+On Tour	På turné
+Merch	Merch
+Posted By {0}	Lagt ut av {0}
+You Liked	Du har likt
+Liked Songs by {0}	Likte sanger av {0}
+Liked releases	Likte utgivelser
+Liked releases by {0}	Likte utgivelser av {0}
+Fans also like	Fansen liker også
+Featuring {0}	Med {0}
+Appears on	Er med på
+Discovered on	Oppdaget på
+Watch more from {0}	Se mer fra {0}
+More by {0}	Mer av {0}
+Upcoming Album	Kommende album
+Upcoming Single	Kommende singel
+Upcoming EP	Kommende EP
+Release countdown	Nedtelling til utgivelsen
+Releases on {0}	Kommer {0}
+Go to audiobook	Gå til lydboken
+Pre-save	Forhåndslagre
+Pre-saved	Forhåndslagret
+Tracklist preview	Smakebit på sanglisten
+Listen now	Lytt nå
+View all upcoming concerts ({0})	Vis alle kommende konserter ({0})
+Concerts near {0}	Konserter nær {0}
+Other concerts	Andre konserter
+Change location	Endre sted
+Share concert list	Del konsertlisten
+No upcoming events.	Ingen kommende arrangementer.
+No upcoming events near this location.	Ingen kommende arrangementer nær dette stedet.
+Browse all events	Utforsk alle arrangementer
+Find more concerts near you	Finn flere konserter nær deg
+Find nearby concerts	Finn konserter i nærheten
+View event	Vis arrangementet
+We couldn't find the concert you're looking for.	Vi fant ikke konserten du leter etter.
+Narrated By {0}	Lest av {0}
+About	Om
+Save episodes to this playlist by tapping the plus icon.	Trykk på plusstegnet for å lagre episoder i denne spillelisten.
+Find podcasts	Finn podkaster
+Listen to local files	Lytt til lokale filer
+Add a source or turn off local files in Settings.	Legg til en kilde eller slå av lokale filer i innstillingene.
+Episode Description	Episodebeskrivelse
+Transcript	Transkripsjon
+Transcript provided by the creator.	Transkripsjonen kommer fra skaperen.
+This transcript was generated automatically. Its accuracy may vary.	Transkripsjonen ble laget automatisk. Den kan inneholde feil.
+See all episodes	Se alle episoder
+You're all caught up	Du er helt oppdatert
+There are no more new releases from artists you follow.	Det er ingen flere nye utgivelser fra artister du følger.
+There are no more new releases from creators you follow.	Det er ingen flere nye utgivelser fra skapere du følger.
+New episode	Ny episode
+Songs you like will appear here	Sanger du liker, vises her
+Save songs by tapping the heart icon.	Trykk på hjertet for å lagre sanger.
+Find songs	Finn sanger
+Couldn't load the lyrics for this song. Try again later.	Sangteksten kunne ikke lastes inn. Prøv igjen senere.
+Looks like we don't have the lyrics for this song.	Det ser ut til at vi ikke har teksten til denne sangen.
+These lyrics aren't synced to the song yet.	Teksten er ikke synkronisert med sangen ennå.
+Lyrics provided by {0}	Sangteksten kommer fra {0}
+Sync	Synk
+Explore {0}	Utforsk {0}
+Your Updates	Oppdateringene dine
+Public Playlist	Offentlig spilleliste
+Private Playlist	Privat spilleliste
+Public Playlists	Offentlige spillelister
+It's pretty quiet here	Det er ganske stille her
+Name & details	Navn og detaljer
+Find more	Finn mer
+Let's find something for your playlist	La oss finne noe til spillelisten din
+Search for songs or episodes	Søk etter sanger eller episoder
+Recommended	Anbefalt
+Based on your listening	Basert på det du lytter til
+Based on what's in this playlist	Basert på innholdet i spillelisten
+Followers	Følgere
+(Follows you)	(Følger deg)
+No recent activity.	Ingen aktivitet i det siste.
+Only visible to you	Bare synlig for deg
+Top artists this month	Toppartister denne måneden
+Top tracks this month	Toppsanger denne måneden
+Newest to Oldest	Nyeste først
+Oldest to Newest	Eldste først
+All Episodes	Alle episoder
+In Progress	Påbegynt
+In progress	Påbegynt
+Unplayed	Ikke spilt
+Played	Spilt
+No ratings	Ingen vurderinger
+Sample	Smakebit
+Trailer	Trailer
+You haven't followed any podcasts yet.	Du følger ingen podkaster ennå.
+Follow your favorites to stay up to date.	Følg favorittene dine for å holde deg oppdatert.
+No episodes available	Ingen episoder tilgjengelig
+Try adjusting your filters or follow more podcasts.	Endre filtrene eller følg flere podkaster.
+Browse podcasts	Utforsk podkaster
+Collapse {0}	Skjul {0}
+Expand {0}	Utvid {0}
+Looking for the latest from creators you follow? Check the Music or Podcast feeds on Home	Ser du etter det nyeste fra skapere du følger? Sjekk Musikk eller Podkaster på Hjem
+The latest releases from artists, podcasts, and shows you follow.	De nyeste utgivelsene fra artister, podkaster og programmer du følger.
+We don't have any updates for you yet	Vi har ingen oppdateringer til deg ennå
+When there's news, we'll post it here. Follow your favorite artists and podcasts to stay updated on them too.	Når det skjer noe nytt, vises det her. Følg favorittartistene og favorittpodkastene dine for å få med deg nytt fra dem også.
+Nothing new in music	Ikke noe nytt i musikken
+Follow your favorite artists and we'll keep you updated on them.	Følg favorittartistene dine, så holder vi deg oppdatert.
+Nothing new in podcasts	Ikke noe nytt i podkastene
+Follow your favorite podcasts and we'll keep you updated on them.	Følg favorittpodkastene dine, så holder vi deg oppdatert.
+Let friends and followers on Spotify see what you're listening to.	La venner og følgere på Spotify se hva du lytter til.
+Go to Settings > Listening activity and insights, and turn on Listening activity. You can turn this off at any time.	Slå på «Lytteaktivitet» i innstillingene. Du kan slå det av når som helst.
+Watch this space for news on your followers, playlists, events and more.	Her får du nytt om følgerne dine, spillelister, arrangementer og mer.
+# Signing in
+Log in to gravify	Logg inn i gravify
+Use your Spotify account to continue.	Bruk Spotify-kontoen din for å fortsette.
+Continue to Spotify	Fortsett til Spotify
+Check your code	Sjekk koden
+Opening your browser…	Åpner nettleseren…
+Open browser again	Åpne nettleseren igjen
+Make sure this code matches the one in your browser before you approve.	Sjekk at koden er den samme som i nettleseren før du godkjenner.
+This code expired. Try again to get a new one.	Koden er utløpt. Prøv igjen for å få en ny.
+You declined the login in your browser.	Du avviste innloggingen i nettleseren.
+We couldn’t log you in. Please try again.	Vi kunne ikke logge deg inn. Prøv igjen.
+Keychain is unavailable, so gravify couldn’t save your session securely. Unlock your Keychain and try again.	Nøkkelringen er ikke tilgjengelig, så gravify kunne ikke lagre økten trygt. Lås opp nøkkelringen og prøv igjen.
+No system keyring (Secret Service) is available, so gravify couldn’t save your session securely. Start or unlock a keyring service and try again.	Ingen nøkkelring (Secret Service) er tilgjengelig i systemet, så gravify kunne ikke lagre økten trygt. Start eller lås opp en nøkkelringtjeneste og prøv igjen.
+# Extensions
+Extensions	Utvidelser
+New extension	Ny utvidelse
+No extensions installed	Ingen utvidelser installert
+Install an extension from a folder or create your own.	Installer en utvidelse fra en mappe, eller lag din egen.
+Open folder	Åpne mappe
+Read your playback and queue	Lese hva som spilles, og køen din
+Control playback, volume and queue	Styre avspilling, volum og kø
+Add menu items and read items you select	Legge til menyvalg og lese det du velger
+Show notifications	Vise varsler
+Add commands, buttons and shortcuts	Legge til kommandoer, knapper og hurtigtaster
+Display pages and receive your input	Vise sider og motta det du skriver
+Change interface colors	Endre fargene i appen
+Store data on this computer	Lagre data på denne datamaskinen
+No permissions requested.	Ingen tillatelser etterspurt.
+Only allow extensions you trust.	Tillat bare utvidelser du stoler på.
+Allow this extension?	Vil du tillate denne utvidelsen?
+Folder, manifest.json or main script	Mappe, manifest.json eller hovedskript
+Paste a local path	Lim inn en lokal bane
+gravify runs the files in this folder and reloads changes.	gravify kjører filene i denne mappen og laster inn endringer på nytt.
+Install an extension	Installer en utvidelse
+Remove extension?	Vil du fjerne utvidelsen?
+This stops the extension and keeps its source files.	Utvidelsen stoppes, men kildefilene blir værende.
+This extension is disabled or unavailable.	Denne utvidelsen er slått av eller ikke tilgjengelig.
+The extension service stopped.	Utvidelsestjenesten har stoppet.
+Granted permissions · {0}	Gitte tillatelser · {0}
+Send and receive data over HTTPS with {0}	Sende og motta data over HTTPS med {0}
+The extension folder, manifest or script is invalid.	Mappen, manifestet eller skriptet til utvidelsen er ugyldig.
+Couldn't save the extension settings.	Innstillingene for utvidelsen kunne ikke lagres.
+Some playback commands were ignored because the extension sent too many.	Utvidelsen sendte for mange avspillingskommandoer. Noen ble ignorert.
+Remove an extension before installing another.	Fjern en utvidelse før du installerer en ny.
+An extension with this ID is already installed.	En utvidelse med denne ID-en er allerede installert.
+Couldn't watch the extension folder.	Kunne ikke overvåke mappen til utvidelsen.
+Couldn't open the folder.	Mappen kunne ikke åpnes.
+The extension isn't responding.	Utvidelsen svarer ikke.
+Stopped because the extension took too long.	Stoppet fordi utvidelsen brukte for lang tid.
+Stopped because the extension sent too many messages.	Stoppet fordi utvidelsen sendte for mange meldinger.
+Stopped because the extension used too much memory.	Stoppet fordi utvidelsen brukte for mye minne.
+New permissions required.	Nye tillatelser kreves.
+Stopped because the script couldn't load.	Stoppet fordi skriptet ikke kunne lastes inn.
+Stopped because the extension crashed.	Stoppet fordi utvidelsen krasjet.
+An extension action failed.	En handling i utvidelsen mislyktes.
+Couldn't reach the extension service. Try again.	Får ikke kontakt med utvidelsestjenesten. Prøv igjen.
+# About, updates, native windows
+About gravify	Om gravify
+{0} • GPL-3.0-or-later	{0} • GPL-3.0-or-later
+Its license has an exception for one module, see the third-party licenses.	Lisensen har et unntak for én modul, se tredjepartslisensene.
+Version {0}	Versjon {0}
+Copy version	Kopier versjon
+Press {0} {1} or {2} to toggle this modal.	Trykk på {0} {1} eller {2} for å åpne eller lukke dette vinduet.
+gravify is not affiliated with or endorsed by Spotify.	gravify har ingen tilknytning til Spotify og støttes ikke av Spotify.
+An update is ready.	En oppdatering er klar.
+A newer version is available.	Det finnes en nyere versjon.
+Restart to install update	Start på nytt for å oppdatere
+Update gravify now	Oppdater gravify nå
+Third-party licenses	Tredjepartslisenser
+Support on Patreon	Støtt på Patreon
+This file can't be used as an icon. Choose a PNG or ICO file.	Denne filen kan ikke brukes som ikon. Velg en PNG- eller ICO-fil.
+Choose a folder	Velg en mappe
+Choose an icon	Velg et ikon
+Choose a picture	Velg et bilde
+Icons and PNG files	Ikoner og PNG-filer
+Image files	Bildefiler
+All files	Alle filer
+Hardware Acceleration	Maskinvareakselerasjon
+&Minimize to Tray	&Minimer til systemfeltet
+&Show gravify	&Vis gravify
+&Open Miniplayer	&Åpne minispilleren
+Disable &Hardware Acceleration and Restart	Slå av mas&kinvareakselerasjon og start på nytt
+Enable &Hardware Acceleration and Restart	Slå på mas&kinvareakselerasjon og start på nytt
+&Reload	&Last inn på nytt
+Reset &App Data and Restart	Tilbakestill app&data og start på nytt
+&Troubleshooting	&Feilsøking
+E&xit	Avsl&utt
+# The menu of the window
+File	Fil
+View	Vis
+Playback	Avspilling
+Help	Hjelp
+New Playlist	Ny spilleliste
+New Playlist Folder	Ny spillelistemappe
+Private Session	Privat økt
+Private session	Privat økt
+Offline Mode	Frakoblet modus
+Log Out	Logg ut
+Log out	Logg ut
+Exit	Avslutt
+Cut	Klipp ut
+Paste	Lim inn
+Select All	Merk alt
+Select all	Merk alt
+Preferences...	Innstillinger...
+Preferences	Innstillinger
+Zoom In	Zoom inn
+Zoom Out	Zoom ut
+Reset Zoom	Tilbakestill zoom
+Seek Forward	Spol fremover
+Seek Backward	Spol bakover
+Volume Up	Skru opp
+Volume Down	Skru ned
+Shuffle	Shuffle
+Repeat	Gjenta
+Spotify Help	Spotify-hjelp
+Spotify Community	Spotify Community
+Your Account	Kontoen din
+Third-party Software	Tredjepartsprogramvare
+Troubleshooting	Feilsøking
+Report Issue...	Rapporter et problem...
+Disable Hardware Acceleration and Restart	Slå av maskinvareakselerasjon og start på nytt
+Enable Hardware Acceleration and Restart	Slå på maskinvareakselerasjon og start på nytt
+Reset App Data and Restart	Tilbakestill appdata og start på nytt
+Account	Konto
+Support	Brukerstøtte
+# Keyboard shortcuts
+Basic	Generelt
+Navigation	Navigering
+Layout	Oppsett
+Create new playlist	Lag ny spilleliste
+Create new folder	Lag ny mappe
+Open context menu	Åpne høyreklikkmenyen
+Open Quick Search	Åpne hurtigsøk
+Play / Pause	Spill av / pause
+Like	Lik
+Skip to next	Hopp til neste
+Skip to previous	Hopp til forrige
+Seek backward	Spol bakover
+Seek forward	Spol fremover
+Raise volume	Skru opp volumet
+Lower volume	Skru ned volumet
+Decrease playback speed	Spill saktere
+Increase playback speed	Spill raskere
+Back in history	Tilbake i historikken
+Forward in history	Fremover i historikken
+Liked songs	Likte sanger
+Made for you	Laget for deg
+New releases	Nye utgivelser
+Charts	Topplister
+Your playlists	Spillelistene dine
+Your podcasts	Podkastene dine
+Your artists	Artistene dine
+Your albums	Albumene dine
+Your audiobooks	Lydbøkene dine
+Your authors	Forfatterne dine
+Events	Arrangementer
+Toggle left sidebar	Vis/skjul venstre sidefelt
+Decrease left sidebar width	Gjør venstre sidefelt smalere
+Increase left sidebar width	Gjør venstre sidefelt bredere
+Toggle right sidebar	Vis/skjul høyre sidefelt
+Decrease right sidebar width	Gjør høyre sidefelt smalere
+Increase right sidebar width	Gjør høyre sidefelt bredere
+Toggle subtitles	Undertekster på/av
+# Settings: sections and rows in the order of the page
+Search settings	Søk i innstillinger
+Restart App	Start appen på nytt
+Login methods	Innloggingsmetoder
+Manage how you log in to Spotify.	Administrer hvordan du logger inn på Spotify.
+Display preferences	Visning
+App language	Appspråk
+Zoom level	Zoomnivå
+Adjust the size of text and elements.	Juster størrelsen på tekst og elementer.
+You can also zoom in or out by pressing {0} or {1}.	Du kan også zoome inn eller ut med {0} eller {1}.
+Reduce motion	Reduser bevegelse
+Pages, menus and covers change without moving, and clips do not play.	Sider, menyer og cover skifter uten bevegelse, og klipp spilles ikke.
+Compact library	Kompakt bibliotek
+Use a compact library layout.	Bruk et kompakt oppsett for biblioteket.
+Show the now playing view when you click play.	Vis «Spilles nå» når du trykker på «Spill av».
+Notification on song change	Varsel ved sangbytte
+Show a desktop notification when the track changes.	Vis et skrivebordsvarsel når sangen skifter.
+Enable notifications in your system settings to receive desktop notifications when track changes	Slå på varsler i systeminnstillingene for å få skrivebordsvarsler når sangen skifter
+Notifications settings	Varslingsinnstillinger
+Media overlay	Medieoverlegg
+Show what's playing in a desktop overlay when using your keyboard's media controls.	Vis hva som spilles, oppå skrivebordet når du bruker medietastene på tastaturet.
+See what your friends are playing	Se hva vennene dine spiller
+Enable keyboard shortcuts in context menus	Slå på hurtigtaster i høyreklikkmenyer
+Audio output	Lydutgang
+Device	Enhet
+System default	Systemstandard
+Enable exclusive mode	Slå på eksklusiv modus
+Give gravify exclusive access to your audio device for bit-perfect playback.	Gi gravify eksklusiv tilgang til lydenheten for bitperfekt avspilling.
+While on, some content may not play and other apps won’t be able to play audio.	Når dette er på, kan det hende at noe innhold ikke spilles, og andre apper kan ikke spille lyd.
+Set gravify to maximum volume	Sett gravify til maks volum
+Keeps the gravify volume at maximum to control the volume on an external device.	Holder volumet i gravify på maks, så du kan styre volumet på en ekstern enhet.
+Streaming quality	Strømmekvalitet
+Quality changes on next track	Kvaliteten endres fra neste sang
+Automatic	Automatisk
+Low	Lav
+High	Høy
+Very high	Svært høy
+Auto-adjust quality	Juster kvaliteten automatisk
+Recommended setting: On	Anbefalt innstilling: På
+We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.	Vi tilpasser lydkvaliteten når internettforbindelsen er treg. Hvis du slår av dette, kan det bli avbrudd i avspillingen.
+Volume controls	Volumkontroller
+Volume normalisation	Volumnormalisering
+Set the same volume level across everything you play.	Bruk samme volumnivå for alt du spiller.
+Volume level	Volumnivå
+Choose a volume level to suit your environment. Loud may reduce audio quality.	Velg et volumnivå som passer til omgivelsene. «Høyt» kan gi dårligere lydkvalitet.
+Quiet	Lavt
+Loud	Høyt
+Equalizer	Equalizer
+Presets	Forhåndsinnstillinger
+Save preset	Lagre forhåndsinnstilling
+Delete preset	Slett forhåndsinnstilling
+Enter preset name	Skriv inn et navn
+A preset with this name already exists	Det finnes allerede en forhåndsinnstilling med dette navnet
+Flat	Flat
+Acoustic	Akustisk
+Bass booster	Mer bass
+Bass reducer	Mindre bass
+Classical	Klassisk
+Dance	Dance
+Deep	Dyp
+Electronic	Elektronisk
+HipHop	Hiphop
+Jazz	Jazz
+Latin	Latin
+Loudness	Loudness
+Lounge	Lounge
+Piano	Piano
+Pop	Pop
+RnB	RnB
+Rock	Rock
+Small speakers	Små høyttalere
+Spoken word	Tale
+Treble booster	Mer diskant
+Treble reducer	Mindre diskant
+Vocal booster	Mer vokal
+Library preferences	Bibliotek
+Local audio files	Lokale lydfiler
+Show local audio files in library.	Vis lokale lydfiler i biblioteket.
+Show songs from	Vis sanger fra
+Add a source	Legg til en kilde
+Import	Importer
+Import library	Importer bibliotek
+Import music from other apps	Importer musikk fra andre apper
+Content preferences	Innhold
+Allow explicit content	Tillat eksplisitt innhold
+Explicit content (labeled with the {0} tag) is playable.	Eksplisitt innhold (merket med {0}) kan spilles.
+When off, explicit music and podcasts are skipped, and explicit audiobooks (where available) are hidden.	Når dette er av, hoppes eksplisitt musikk og eksplisitte podkaster over, og eksplisitte lydbøker (der de finnes) skjules.
+It may take some time for your experience to update.	Det kan ta litt tid før endringen merkes.
+Video and Canvas	Video og Canvas
+Canvas	Canvas
+Short, looping visuals when tracks are playing.	Korte visuelle looper mens sanger spilles.
+Other videos	Andre videoer
+Clips that play on Home when you point at a card or watch the feed.	Klipp som spilles på Hjem når du holder pekeren over et kort eller ser på feeden.
+Profile visibility	Synlighet for profilen
+Recently played artists	Nylig spilte artister
+Let others see artists you’ve recently listened to on your profile.	La andre se hvilke artister du nylig har lyttet til, på profilen din.
+Followers and following	Følgere og hvem du følger
+Let others see who follows you and who you follow on your profile.	La andre se hvem som følger deg, og hvem du følger, på profilen din.
+Default playlist visibility	Standard synlighet for spillelister
+New playlists you create will be visible on your profile by default.	Nye spillelister du lager, blir synlige på profilen din som standard.
+This only applies to playlists you create after changing this setting.	Dette gjelder bare spillelister du lager etter at du har endret innstillingen.
+Let others see the playlists you’ve added to your profile.	La andre se spillelistene du har lagt til på profilen din.
+Account privacy	Personvern for kontoen
+ on the Account Privacy page on the web.	 på nettsiden for kontopersonvern.
+Listening visibility	Synlighet for lytting
+Temporarily hides your listening activity everywhere, and ends after 6 hours.	Skjuler lytteaktiviteten din overalt en stund og avsluttes etter 6 timer.
+Listening activity	Lytteaktivitet
+People on Spotify can see the music you’re playing, stats on how your tastes compare and ask to Jam.	Folk på Spotify kan se musikken du spiller og statistikk over hvor lik smak dere har, og be om å bli med i en Jam.
+Who can view your activity	Hvem som kan se aktiviteten din
+All followers	Alle følgere
+People you choose	Folk du velger
+People you choose ({0})	Folk du velger ({0})
+Anyone who follows you can see your activity	Alle som følger deg, kan se aktiviteten din
+Use the mobile app to change who can see your activity and compare tastes	Bruk mobilappen til å endre hvem som kan se aktiviteten din og sammenligne musikksmak
+Connected apps	Tilkoblede apper
+Manage third-party apps with access to your listening data.	Administrer tredjepartsapper som har tilgang til lyttedataene dine.
+Listening controls	Avspilling
+Autoplay	Autoavspilling
+Similar content will play when what you're listening to ends.	Lignende innhold spilles når det du lytter til, er ferdig.
+Mono audio	Monolyd
+Left and right speakers play the same audio.	Venstre og høyre høyttaler spiller samme lyd.
+Pick your preferred Shuffle style.	Velg hvordan du vil at shuffle skal fungere.
+Fewer repeats	Færre gjentakelser
+Standard	Standard
+Include Smart Shuffle in play modes	Ta med Smart Shuffle i avspillingsmodusene
+Turning this off will remove the Smart Shuffle option. You’ll still be able to use other play modes, such as “Play in order” or “Shuffle”.	Hvis du slår av dette, forsvinner valget Smart Shuffle. Du kan fortsatt bruke andre avspillingsmoduser, som «Spill i rekkefølge» og «Shuffle».
+Track transitions	Overganger mellom sanger
+Gapless playback	Avspilling uten opphold
+Removes any gaps or pauses that may occur in between tracks.	Fjerner stillhet og pauser mellom sanger.
+Automix	Automix
+Allow seamless transitions between songs on certain playlists.	Tillat sømløse overganger mellom sanger i enkelte spillelister.
+Crossfade	Crossfade
+Adjust the length of fading and overlap in between tracks.	Juster hvor lenge sangene fades og overlapper hverandre.
+Crossfade duration	Lengde på crossfade
+Startup and window behaviour	Oppstart og vindu
+Open gravify automatically after you log into the computer	Åpne gravify automatisk når du logger inn på datamaskinen
+Minimized	Minimert
+Close button should minimize the gravify window	Lukkeknappen skal minimere gravify-vinduet
+Open spotify: links with gravify	Åpne spotify:-lenker med gravify
+Links on web pages and in other apps open here.	Lenker på nettsider og i andre apper åpnes her.
+Compatibility	Kompatibilitet
+Hardware acceleration	Maskinvareakselerasjon
+Use your computer’s graphics processor for smoother visuals. If you experience display issues, try turning this off.	Bruk grafikkprosessoren i datamaskinen for jevnere grafikk. Prøv å slå av dette hvis du har problemer med visningen.
+Changes will be applied after restarting the app	Endringene trer i kraft når appen har startet på nytt
+Storage	Lagring
+Cache:	Hurtigbuffer:
+Temporary files that gravify stores for a faster experience on slow networks.	Midlertidige filer som gravify lagrer for at alt skal gå raskere på trege nettverk.
+Cache location	Plassering av hurtigbufferen
+Cache size	Størrelse på hurtigbufferen
+Songs may take this much, pictures up to 256 MB more. What was not used for the longest time goes first.	Sanger kan ta så mye plass, bilder opptil 256 MB i tillegg. Det som har ligget ubrukt lengst, fjernes først.
+Proxy settings	Proxyinnstillinger
+Proxy type	Proxytype
+Host Port Username Password	Vert Port Brukernavn Passord
+Host name	Vertsnavn
+Port	Port
+Username	Brukernavn
+Password	Passord
+Auto-detect settings	Finn innstillinger automatisk
+No proxy	Ingen proxy
+App icon	Appikon
+gravify, Spotify or your own file	gravify, Spotify eller din egen fil
+Your own file	Din egen fil
+The Spotify logo is a trademark of Spotify AB.	Spotify-logoen er et varemerke som tilhører Spotify AB.
+Choose a PNG or ICO file	Velg en PNG- eller ICO-fil
+Check for updates automatically	Se etter oppdateringer automatisk
+Support gravify	Støtt gravify
+Turn off Private session to change how you share your listening activity.	Slå av Privat økt for å endre hvordan du deler lytteaktiviteten din.
+Turn off Private session and turn on Listening activity to choose who can view your activity.	Slå av Privat økt og slå på Lytteaktivitet for å velge hvem som kan se aktiviteten din.
+Turn off Private session to choose who can view your activity.	Slå av Privat økt for å velge hvem som kan se aktiviteten din.
+Turn off Private session to show recently played artists on your profile.	Slå av Privat økt for å vise nylig spilte artister på profilen din.
+Turn on Listening activity to choose who can view your activity.	Slå på Lytteaktivitet for å velge hvem som kan se aktiviteten din.
+Your plan manager has turned off explicit content.	Den som administrerer abonnementet ditt, har slått av eksplisitt innhold.
+Your plan manager controls this setting.	Den som administrerer abonnementet ditt, bestemmer dette.
+Turn on Volume normalization to change your volume level.	Slå på Volumnormalisering for å endre volumnivået.
+Automatic streaming quality always adjusts.	Automatisk strømmekvalitet tilpasses alltid.
+Turn on Crossfade to change the duration.	Slå på Crossfade for å endre lengden.
+This setting is unavailable on the current device.	Denne innstillingen er ikke tilgjengelig på enheten du bruker nå.
+Nothing to remove	Ingenting å fjerne
+# Translating lyrics
+Lyrics translation	Oversettelse av sangtekster
+Translate lyrics	Oversett sangteksten
+Downloading	Laster ned
+Translating…	Oversetter…
+Translating to {0}	Oversetter til {0}
+Do not translate	Ikke oversett
+Hire Me on SoundBetter	Hyr meg på SoundBetter
+WhatsApp Channel	WhatsApp-kanal
+Copy line	Kopier linje
+Copy verse	Kopier vers
+Instrumental	Instrumental
+API key	API-nøkkel
+Lyrics are too long to translate.	Sangteksten er for lang til å oversettes.
+Couldn’t read or save the translation files.	Kunne ikke lese eller lagre oversettelsesfilene.
+Couldn’t reach the translation service.	Fikk ikke kontakt med oversettelsestjenesten.
+Translation cancelled.	Oversettelsen er avbrutt.
+Check the language, service address and API key in Settings.	Sjekk språket, tjenesteadressen og API-nøkkelen i innstillingene.
+Online translation is disabled in replay.	Oversettelse på nett er slått av når et opptak spilles av.
+Translation stopped unexpectedly.	Oversettelsen stoppet uventet.
+Translation limit reached. Try again later.	Grensen for oversettelser er nådd. Prøv igjen senere.
+The translation service refused this request.	Oversettelsestjenesten avviste forespørselen.
+The downloaded translation model failed verification.	Den nedlastede oversettelsesmodellen besto ikke kontrollen.
+No offline model for these languages. Choose another service in Settings.	Det finnes ingen offline-modell for disse språkene. Velg en annen tjeneste i innstillingene.
+A line could not be translated.	En linje kunne ikke oversettes.
+This line exceeds the MyMemory limit.	Denne linjen er for lang for MyMemory.
+MyMemory is unavailable or its translation limit was reached.	MyMemory er ikke tilgjengelig, eller grensen for oversettelser er nådd.
+Translate to	Oversett til
+Downloaded models	Nedlastede modeller
+No models downloaded	Ingen modeller lastet ned
+Couldn’t identify the song language.	Kunne ikke finne ut hvilket språk sangen er på.
+Spotify translations are used first. Choose a language code and a service for songs without a translation.	Oversettelser fra Spotify brukes først. Velg en språkkode og en tjeneste for sanger uten oversettelse.
+Language code, for example en, tr or ja	Språkkode, for eksempel en, tr eller ja
+On this device · Mozilla	På denne enheten · Mozilla
+Models download when needed. Lyrics stay on this device. Some languages use English as an intermediate step.	Modeller lastes ned når de trengs. Sangtekstene blir på denne enheten. Noen språk oversettes via engelsk.
+MyMemory receives the text of each unique line and the language pair. It may store and reuse translations publicly. Daily limits apply.	MyMemory mottar teksten i hver unike linje og språkparet. Tjenesten kan lagre oversettelser og bruke dem offentlig. Det er en daglig grense.
+DeepL receives the lyric lines, languages and your API key.	DeepL mottar tekstlinjene, språkene og API-nøkkelen din.
+The server you choose receives the lyric lines, languages and any key you enter.	Serveren du velger, mottar tekstlinjene, språkene og nøkkelen du eventuelt skriver inn.
+LibreTranslate server URL	Adresse til LibreTranslate-server
+Leave fields blank to keep the saved credentials. Switching services removes them.	La feltene stå tomme for å beholde det som er lagret. Hvis du bytter tjeneste, blir det fjernet.
+# Themes
+Themes	Temaer
+Colors, shapes and backgrounds, with a picture of each	Farger, former og bakgrunner, med et bilde av hvert tema
+Rest on a theme to see the whole window in it. Preview takes it to the other pages. Click to keep it. The dots are its colors.	Hold pekeren over et tema for å se hele vinduet i det. Med Forhåndsvis kan du se det på de andre sidene. Klikk for å beholde det. Prikkene er fargene i temaet.
+Preview of {0}	Forhåndsvisning av {0}
+Keep	Behold
+End preview	Avslutt forhåndsvisning
+Your themes	Temaene dine
+After well-known looks	Etter kjente forbilder
+Make your own	Lag ditt eget
+Export	Eksporter
+Delete it for good	Slett det for godt
+Accent from the playing cover	Aksentfarge fra coveret som spilles
+This file can't be used. {0}	Denne filen kan ikke brukes. {0}
+There is no room for another theme of your own. Delete one first.	Det er ikke plass til flere egne temaer. Slett et først.
+Saved as {0}. A picture of your own is not part of the file.	Lagret som {0}. Bilder du har lagt til selv, er ikke med i filen.
+{0} color scheme taken over.	{0} fargevalg er hentet.
+{0} color schemes taken over.	{0} fargevalg er hentet.
+Left out because colors are missing: {0}.	Utelatt fordi farger mangler: {0}.
+What the theme does in its user.css can't be taken over: fonts, sizes, moved or hidden parts, animations and pictures. The editor has settings for most of that.	Det temaet gjør i sin user.css, kan ikke hentes: skrifter, størrelser, flyttede eller skjulte deler, animasjoner og bilder. I redigeringen finnes det innstillinger for det meste av dette.
+The file is too large for a theme.	Filen er for stor for et tema.
+Style sheets can't be used here. Choose the color.ini that belongs to it.	Stilark kan ikke brukes her. Velg color.ini-filen som hører til.
+No colors were found in this file.	Fant ingen farger i denne filen.
+Colors from a Spicetify theme.	Farger fra et Spicetify-tema.
+It was made for a newer version of gravify.	Det er laget for en nyere versjon av gravify.
+It has no colors.	Det har ingen farger.
+Edit theme	Rediger tema
+My {0}	Min {0}
+Every change is seen in the whole window at once. You can look at other pages and come back.	Alle endringer vises i hele vinduet med en gang. Du kan se på andre sider og komme tilbake.
+Colors	Farger
+Accent	Aksent
+Background	Bakgrunn
+Panels	Paneler
+Text	Tekst
+Color code	Fargekode
+Hue	Fargetone
+Strength	Metning
+Brightness	Lysstyrke
+Text and signs that would be hard to see are adjusted by gravify.	gravify justerer tekst og symboler som ellers ville vært vanskelige å se.
+Six digits from 0 to f.	Seks tegn fra 0 til f.
+Behind the panels	Bak panelene
+Picture	Bilde
+Choose	Velg
+See-through panels	Gjennomsiktige paneler
+Blur	Uskarphet
+Cover color on pages	Coverets farge på sider
+Shape	Form
+Space between panels	Mellomrom mellom paneler
+Corners of panels	Hjørner på paneler
+Corners of cards	Hjørner på kort
+Corners of covers	Hjørner på cover
+Player	Spiller
+Library	Bibliotek
+Rows	Rader
+Font	Skrift
+Play button	Avspillingsknapp
+Circle	Sirkel
+Grave	Grave
+What plays	Avspillingssymbol
+Bars	Stolper
+Open page	Åpen side
+Lighter	Lysere
+With a line	Med en strek
+Menu button	Menyknapp
+Dots	Prikker
+With the logo	Med logoen
+Change smoothly	Myke overganger
+Line and light	Linje og lys
+Progress line	Fremdriftslinje
+Even	Jevn
+As loud as the song	Etter lydstyrken i sangen
+Handle	Håndtak
+Ball	Kule
+Eye	Øye
+Color of the open page	Farge på åpen side
+Shortcuts	Snarveier
+Color of the cover	Coverets farge
+Plain	Enkel
+Floating	Svevende
+Outlined	Med omriss
+Full width	Full bredde
+Rounded	Avrundet
+Under the panels	Under panelene
+Panel	Panel
+No panel	Uten panel
+Open	Åpne
+To the edge	Helt ut til kanten
+Roomy	Romslig
+System	System
+Monospace	Fast bredde
+Serif	Med seriffer
+Gradient	Fargeovergang
+Playing cover	Coveret som spilles
+Light of the song	Lys fra sangen
+Own picture	Eget bilde
+One raised sheet on a tinted window, after the Fluent design of Windows.	Én hevet flate på et tonet vindu, etter Fluent-designet i Windows.
+Soft pastels in four flavours, from dark to light.	Myke pasteller i fire varianter, fra mørk til lys.
+Large round panels close together, for a long evening.	Store, runde paneler tett sammen, for en lang kveld.
+The dark theme with purple, pink and cyan. Alucard is its light half.	Det mørke temaet med lilla, rosa og cyan. Alucard er den lyse halvdelen.
+The library on the colored window, the page as a sheet on it.	Biblioteket rett på det fargede vinduet, med siden som et ark oppå.
+A warm fire in the dark: the glow comes from below the panels.	Et varmt bål i mørket: gløden kommer fra undersiden av panelene.
+Retro, warm and easy on the eyes.	Retro, varmt og behagelig for øynene.
+The playing cover, blurred, behind clear panels.	Coveret som spilles, uskarpt bak klare paneler.
+Arctic and quiet: blue greys with a frosty accent.	Arktisk og stille: blågrått med en frostig aksent.
+The look of the official client.	Utseendet til den offisielle appen.
+Ink on paper, with thin lines and a serif font.	Blekk på papir, med tynne streker og skrift med seriffer.
+All natural pine, faux fur and a bit of soho.	Naturlig furu, fuskepels og litt Soho.
+Flat and quiet, one strong color on a deep ground.	Flatt og rolig, med én sterk farge på dyp bunn.
+A night sky behind clear panels.	En nattehimmel bak klare paneler.
+A terminal: monospace, square, thin lines and no decoration.	En terminal: fast tegnbredde, rette kanter, tynne streker og ingen pynt.
+The lights of Tokyo at night, and one scheme for the day.	Lysene i Tokyo om natten, og ett fargevalg for dagen.
+Large round fields in tinted greys, with roomy lists.	Store, runde felt i tonet grått, med romslige lister.
+# What comes with gravify
+Skip rules, keyboard shortcuts, the time left in the queue and more	Regler for å hoppe over, hurtigtaster, tiden som er igjen i køen, og mer
+Come with gravify	Følger med gravify
+Written by others or you	Laget av andre eller deg
+Small programs in JavaScript. gravify asks before one may do anything.	Små programmer i JavaScript. gravify spør før et program får gjøre noe.
+Skip songs	Hopp over sanger
+Goes past live recordings, remixes, single songs or whole artists, by rules you choose.	Hopper over liveopptak, remikser, enkeltsanger eller hele artister etter regler du velger.
+A button in the player that stops the music after some minutes or at the end of the song.	En knapp i spilleren som stopper musikken etter noen minutter eller når sangen er ferdig.
+Jump to playing song	Gå til sangen som spilles
+A button in the player that opens the list that is playing, at the song that is playing.	En knapp i spilleren som åpner listen som spilles, ved sangen som spilles.
+Go to the playing song	Gå til sangen som spilles
+Find an extension	Finn en utvidelse
+No extension that comes with gravify is about this.	Ingen av utvidelsene som følger med gravify, handler om dette.
+While music plays	Mens musikken spiller
+Lists and songs	Lister og sanger
+Pages and keys	Sider og taster
+Loop a part	Gjenta en del
+A button in the player that plays a part of the song again and again, from one place to another.	En knapp i spilleren som spiller en del av sangen om og om igjen, fra ett sted til et annet.
+A part can be repeated when a song plays on this device	En del kan gjentas når en sang spilles på denne enheten
+Repeat a part: start here	Gjenta en del: start her
+Repeat a part: end here	Gjenta en del: slutt her
+Play the whole song again	Spill hele sangen igjen
+Repeat from {0}	Gjenta fra {0}
+Repeat up to {0}	Gjenta til {0}
+Marks in songs	Merker i sanger
+Named places on the progress line, kept for every song. A click on one goes there.	Steder med navn på fremdriftslinjen, lagret for hver sang. Klikk på et merke for å gå dit.
+Marks in this song	Merker i denne sangen
+Mark {0}	Sett merke ved {0}
+Name, for example: solo	Navn, for eksempel: solo
+Save the queue	Lagre køen
+A button at the top of the queue that makes a private playlist of it.	En knapp øverst i køen som gjør den om til en privat spilleliste.
+Save as playlist	Lagre som spilleliste
+Queue of {0}	Kø fra {0}
+Fair shuffle	Rettferdig shuffle
+A die beside the shuffle button that plays the open list in a random order, where every song has the same chance.	En terning ved siden av shuffle-knappen som spiller den åpne listen i tilfeldig rekkefølge, der alle sanger har samme sjanse.
+Play {0} in a fair random order	Spill {0} i rettferdig, tilfeldig rekkefølge
+Song details	Sangdetaljer
+Release date, label, ISRC, tempo and key of a song, from its menu.	Utgivelsesdato, plateselskap, ISRC, tempo og toneart for en sang, fra menyen til sangen.
+Released	Utgitt
+Label	Plateselskap
+Popularity	Popularitet
+{0} of 100	{0} av 100
+Tempo	Tempo
+Not known	Ukjent
+More ways to sort	Flere måter å sortere på
+Sorts a playlist and Liked Songs by plays, tempo or key, from the menu with the other orders.	Sorterer en spilleliste og Likte sanger etter avspillinger, tempo eller toneart, fra menyen med de andre sorteringene.
+100 songs at most	maks. 100 sanger
+Copy lyrics	Kopier sangtekst
+All lyrics of the song that plays, from its menu or with a right click on a line.	Hele teksten til sangen som spilles, fra sangens meny eller med et høyreklikk på en linje.
+Copy all lyrics	Kopier hele sangteksten
+Listening numbers	Lyttestatistikk
+What you play on this PC, counted only here: hours, songs and artists, on a page of their own.	Det du spiller på denne PC-en, telt bare her: timer, sanger og artister, på en egen side.
+Songs on this PC since {0}. This stays here and is sent nowhere.	Sanger på denne PC-en siden {0}. Dette blir værende her og sendes ingen steder.
+Songs on this PC. This stays here and is sent nowhere.	Sanger på denne PC-en. Dette blir værende her og sendes ingen steder.
+Nothing is counted while this is off.	Ingenting telles mens dette er av.
+A song counts after 30 seconds.	En sang teller etter 30 sekunder.
+Turn on	Slå på
+Last 7 days	Siste 7 dager
+Altogether	Totalt
+{0} play	{0} avspilling
+{0} plays	{0} avspillinger
+The last {0} day	Siste {0} dag
+The last {0} days	Siste {0} dager
+Forget these numbers	Glem disse tallene
+Yes, forget all of it	Ja, glem alt
+Your own keys	Dine egne taster
+Keys you choose for play, skip, volume, like and more. They work while gravify is in front.	Taster du velger for å spille, hoppe over, justere volumet, like og mer. De virker når gravify er fremst.
+Click on one and press the key for it. Backspace takes it away.	Klikk på en og trykk på tasten du vil bruke. Tilbaketasten fjerner den.
+{0} does something else already.	{0} brukes allerede til noe annet.
+Press a key	Trykk på en tast
+Music from Spotify plays on this PC only with Premium. You can choose another device of yours instead.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en. Du kan velge en annen av enhetene dine i stedet.
+Music from Spotify plays on this PC only with Premium.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en.
+Show devices	Vis enheter
+Music from Spotify plays on this PC only with Premium. Files on this PC play without it. Choose a device below and gravify controls it, as far as Spotify allows.	Du må ha Premium for å spille musikk fra Spotify på denne PC-en. Filer på PC-en kan du spille uten. Velg en enhet nedenfor, så styrer gravify den så langt Spotify tillater det.
+Spotify plays it on {0}. The music goes on afterwards.	Spotify spiller den på {0}. Musikken fortsetter etterpå.
+It comes from Spotify. The music goes on afterwards.	Den kommer fra Spotify. Musikken fortsetter etterpå.
+Queue time	Tid i køen
+Shows at the top of the queue for how long the songs in it still play.	Viser øverst i køen hvor lenge sangene i den varer.
+{0} of music in the queue	{0} musikk i køen
+Volume percentage	Volum i prosent
+The volume as a number beside its slider.	Volumet som tall ved siden av glidebryteren.
+Full release date	Hele utgivelsesdatoen
+The day an album came out instead of only the year.	Dagen et album kom ut, i stedet for bare året.
+Copy song info	Kopier sanginfo
+Copies title and artists from the menu of a song, also of many songs at once.	Kopierer tittel og artister fra menyen til en sang, også for mange sanger samtidig.
+Copy title and artist	Kopier tittel og artist
+Remove duplicates	Fjern duplikater
+Finds songs that are in a playlist or in Liked Songs more than once, from the menu of the list.	Finner sanger som ligger flere ganger i en spilleliste eller i Likte sanger, fra menyen til listen.
+Looking for duplicates	Ser etter duplikater
+The whole list is read for this.	Hele listen leses for dette.
+No duplicates	Ingen duplikater
+Every song is in this list once.	Alle sanger finnes bare én gang i denne listen.
+{0} more	{0} til
+Remove {0} duplicate?	Vil du fjerne {0} duplikat?
+Remove {0} duplicates?	Vil du fjerne {0} duplikater?
+One of each stays in the list: {0}.	Én av hver blir igjen i listen: {0}.
+Hide podcasts on Home	Skjul podkaster på Hjem
+Only music on Home: no shows, episodes or audiobooks.	Bare musikk på Hjem: ingen programmer, episoder eller lydbøker.
+Vim keys	Vim-taster
+J and K scroll, D and U by half a page, G and Shift+G to the ends, H and L go back and forward.	J og K ruller, D og U ruller en halv side, G og Skift+G går til starten og slutten, H og L går tilbake og fremover.
+Live recordings	Liveopptak
+Remixes	Remikser
+Sped up or slowed	Raskere eller saktere versjoner
+Karaoke and instrumentals	Karaoke og instrumentaler
+Explicit songs	Eksplisitte sanger
+Shorter than one minute	Kortere enn ett minutt
+Songs with these words in the title or the artist, separated by commas	Sanger med disse ordene i tittelen eller artistnavnet, atskilt med komma
+For example: choir, acoustic	For eksempel: kor, akustisk
+Single songs and artists are added from their menu. A song you choose yourself always plays.	Enkeltsanger og artister legges til fra menyen sin. En sang du velger selv, spilles alltid.
+Stop skipping {0}	Ikke hopp over {0} lenger
+Always skip {0}	Hopp alltid over {0}
+Turn off	Slå av
+# Lyrics
+Classic lyrics	Klassisk sangtekst
+Show lyrics the way the official client does	Vis sangteksten slik den offisielle appen gjør
+Progress line shows how loud the song is	Fremdriftslinjen viser lydstyrken i sangen
+Loud parts are thicker, in themes that have it, such as gravify	Kraftige partier er tykkere, i temaer som har det, for eksempel gravify
+Large Grave in the player	Stor Grave i spilleren
+He nods to the music beside the song, in themes that have him, such as gravify. The small one in lists stays.	Han nikker til musikken ved siden av sangen, i temaer som har ham, for eksempel gravify. Den lille i lister blir værende.
+Word by word	Ord for ord
+Ask LRCLIB for lyrics with word times. It receives the title, artist, album and length of your songs.	Spør LRCLIB om sangtekster med tid for hvert ord. Tjenesten får tittel, artist, album og lengde på sangene dine.
+Lyrics in Latin letters	Sangtekst med latinske bokstaver
+Shown below the line, where Spotify has them	Vises under linjen når Spotify har dem
+# Updates
+Version	Versjon
+Check for updates	Se etter oppdateringer
+Checking for updates	Ser etter oppdateringer
+Not checked yet	Ikke sjekket ennå
+Up to date, checked just now	Oppdatert, sjekket akkurat nå
+Up to date, checked {0} minute ago	Oppdatert, sjekket for {0} minutt siden
+Up to date, checked {0} minutes ago	Oppdatert, sjekket for {0} minutter siden
+Up to date, checked {0} hour ago	Oppdatert, sjekket for {0} time siden
+Up to date, checked {0} hours ago	Oppdatert, sjekket for {0} timer siden
+Last checked {0} day ago	Sist sjekket for {0} dag siden
+Last checked {0} days ago	Sist sjekket for {0} dager siden
+Check now	Sjekk nå
+Get the update	Hent oppdateringen
+Restart to update	Start på nytt for å oppdatere
+Update channel	Oppdateringskanal
+Stable	Stabil
+Nightly	Nightly
+Nightly gets every change first and can have more faults.	Nightly får alle endringer først og kan ha flere feil.
+Update automatically	Oppdater automatisk
+gravify tells you when there is a newer version. This copy can't replace itself, so you download it and put it in place.	gravify sier fra når det finnes en nyere versjon. Denne kopien kan ikke erstatte seg selv, så du laster ned den nye og legger den på plass.
+This copy doesn't look for updates. Get newer versions where you got this one.	Denne kopien ser ikke etter oppdateringer. Hent nyere versjoner der du fikk denne.
+Checks at every start and once per hour.	Sjekker ved hver oppstart og én gang i timen.
+Downloading {0}	Laster ned {0}
+Downloading gravify {0}	Laster ned gravify {0}
+Opening gravify {0}	Åpner gravify {0}
+{0} is ready	{0} er klar
+{0} is available. This copy does not replace itself.	{0} er tilgjengelig. Denne kopien erstatter ikke seg selv.
+GitHub could not be reached	Fikk ikke kontakt med GitHub
+GitHub has had too many questions from this network. The next check is in an hour.	GitHub har fått for mange forespørsler fra dette nettverket. Neste sjekk er om en time.
+GitHub gave no useful answer	GitHub ga ikke noe brukbart svar
+The download was damaged and has been deleted	Nedlastingen var skadet og er slettet
+There is not enough space for the update	Det er ikke nok plass til oppdateringen
+The update could not be written	Oppdateringen kunne ikke skrives til disken
+The newer version did not start, so this one is back	Den nyere versjonen startet ikke, så denne er tilbake
+# The window about an artist
+Other	Annet
+Listening activity is hidden.	Lytteaktiviteten er skjult.
+# The sheet with the places of a song, and what was saved
+Saved in	Lagret i
+Recently updated	Nylig oppdatert
+Alphabetical	Alfabetisk
+Creator	Skaper
+By you	Av deg
+By Spotify	Av Spotify
+No playlists in this folder	Ingen spillelister i denne mappen
+No results found for “{0}”	Fant ingen resultater for «{0}»
+Try searching again using a different spelling or keyword.	Prøv å søke igjen med en annen skrivemåte eller et annet søkeord.
+{0} folder	{0} mappe
+{0} folders	{0} mapper
+Added to {0}.	Lagt til i {0}.
+Removed from {0}.	Fjernet fra {0}.
+Added to Your Library.	Lagt til i Biblioteket ditt.
+Changes saved.	Endringene er lagret.
+Copied to clipboard	Kopiert til utklippstavlen
+Lyrics copied to clipboard	Sangteksten er kopiert til utklippstavlen
+Skipped {0}	Hoppet over {0}
+Many songs in a row matched your skip rules, so this one plays	Mange sanger på rad passet med reglene dine for å hoppe over, så denne spilles
+Key & tempo	Toneart og tempo
+Key & tempo: {0}	Toneart og tempo: {0}
+Key & tempo · {0}	Toneart og tempo · {0}
+Key & tempo (this computer only)	Toneart og tempo (bare denne datamaskinen)
+Change the musical key and playback tempo (50–200%) from the player bar or big player.	Endre toneart og avspillingstempo (50–200 %) fra spillerlinjen eller den store spilleren.
+{0} major	{0}-dur
+{0} minor	{0}-moll
+As recorded	Som innspilt
+Recorded in {0}	Innspilt i {0}
+Key not known for this song	Tonearten er ukjent for denne sangen
+Listening to the song	Lytter til sangen
+Listening to the song for its key and tempo	Lytter til sangen for å finne toneart og tempo
+Works on this computer only. Switch playback here to adjust.	Virker bare på denne datamaskinen. Flytt avspillingen hit for å justere.
+{0} st	{0} ht
+Semitone down	En halvtone ned
+Semitone up	En halvtone opp
+Fine tune down by 5 cents, with Shift by 1	Finstem 5 cent ned, med Skift 1
+Fine tune up by 5 cents, with Shift by 1	Finstem 5 cent opp, med Skift 1
+Fine tune back to 0	Tilbakestill finstemmingen til 0
+Tap	Tapp
+Tap {0}	Tapp {0}
+Slower	Saktere
+Faster	Raskere
+{0} BPM	{0} BPM
+Type the tempo	Skriv inn tempoet
+Drag horizontally or click to type	Dra vannrett, eller klikk for å skrive
+Vinyl (pitch follows tempo)	Vinyl (tonehøyden følger tempoet)
+This song	Denne sangen
+All songs	Alle sanger
+# Watch feed and viewer
+Nothing to show here yet	Ingenting å vise her ennå
+Copy Song Link	Kopier lenke til sangen
+Using your keyboard	Bruke tastaturet
+Go to previous	Gå til forrige
+Go to next	Gå til neste
+Esc	Esc
+# Live events
+Live Events	Arrangementer
+Live events	Arrangementer
+{0} event	{0} arrangement
+{0} events	{0} arrangementer
+{0} and more	{0} og flere
+{0} at {1}	{0} kl. {1}
+Select dates	Velg datoer
+This weekend	Denne helgen
+Next weekend	Neste helg
+What dates are you looking for?	Hvilke datoer ser du etter?
+Su	sø
+Mo	ma
+Tu	ti
+We	on
+Th	to
+Fr	fr
+Sa	lø
+Genres	Sjangre
+Your top genres	Toppsjangrene dine
+All genres	Alle sjangre
+Show events	Vis arrangementer
+Show {0} events	Vis {0} arrangementer
+Recommended for you	Anbefalt for deg
+Popular concerts	Populære konserter
+Discover concerts near you	Oppdag konserter nær deg
+Venues we think you'll like	Konsertsteder vi tror du vil like
+Recently viewed	Nylig sett på
+We couldn't find concerts in your location.	Vi fant ingen konserter der du er.
+We couldn't find concerts in {0}.	Vi fant ingen konserter i {0}.
+Load more	Last inn flere
+{0} concerts near {1}	{0} konserter nær {1}
+# Change location
+Location	Sted
+Your Location	Stedet ditt
+Preferred location	Foretrukket sted
+Search locations	Søk etter steder
+We could not find the location you're looking for.	Vi fant ikke stedet du leter etter.
+Your preferred location is used to recommend live events near you.	Det foretrukne stedet ditt brukes til å anbefale arrangementer nær deg.
+Browse events by location	Utforsk arrangementer etter sted
+Set radius	Velg radius
+Only show events within a certain distance	Vis bare arrangementer innenfor en viss avstand
+{0} km	{0} km
+Set location radius	Velg radius rundt stedet
+Confirm	Bekreft
+Couldn't update your location, please try again.	Stedet kunne ikke oppdateres. Prøv igjen.
+Couldn't clear your location, please try again.	Stedet kunne ikke fjernes. Prøv igjen.
+Sure you want to update your preferred location to {0}?	Vil du endre det foretrukne stedet ditt til {0}?
+This will update your recommendations for live events.	Dette oppdaterer anbefalingene dine for arrangementer.
+# One concert
+{0}+ save	{0}+ lagring
+{0}+ saves	{0}+ lagringer
+Want to save an event for later? Tap here.	Vil du lagre et arrangement til senere? Trykk her.
+Setlist	Setliste
+Cancelled	Avlyst
+Sold out	Utsolgt
+Few left	Få igjen
+On sale soon	Salg starter snart
+On sale	I salg
+Presale	Forhåndssalg
+from {0}	fra {0}
+Buy tickets	Kjøp billetter
+Find tickets	Finn billetter
+Tickets available on	Billetter tilgjengelig hos
+Event ended	Arrangementet er over
+Check out more upcoming events for more recommendations	Se flere kommende arrangementer for å få flere anbefalinger
+Spotify earns commissions from ticket sales on our platform.	Spotify får provisjon av billettsalg på plattformen vår.
+All times are local to the venue timezone.	Alle klokkeslett er lokal tid der arrangementet holdes.
+Lineup	Artister
+Next concert near {0}:	Neste konsert nær {0}:
+On tour:	På turné:
+Venue	Konsertsted
+Doors at {0}	Dørene åpner kl. {0}
+Show at {0}	Konsertstart kl. {0}
+See more events in {0}	Se flere arrangementer i {0}
+Browse more concerts	Utforsk flere konserter
+Similar events	Lignende arrangementer
+# All concerts of an artist
+{0} Tour Dates	Turnédatoer for {0}
+All events	Alle arrangementer
+Near {0}	Nær {0}
+Other locations	Andre steder
+The artist has no upcoming events.	Artisten har ingen kommende arrangementer.
+Copy link to Concert	Kopier lenke til konserten
+# Menu and messages
+Not interested in this event	Ikke interessert i dette arrangementet
+Not interested in this artist	Ikke interessert i denne artisten
+Saved to Your Library. We'll remind you about this event.	Lagret i Biblioteket ditt. Vi minner deg på dette arrangementet.
+Removed from Your Library.	Fjernet fra Biblioteket ditt.
+You won't see recommendations for this event	Du får ikke lenger anbefalt dette arrangementet
+You won't see recommendations for this artist	Du får ikke lenger anbefalt denne artisten
+There was an issue saving your preferences	Preferansene dine kunne ikke lagres
+Explicit content can't be played on this Family account	Eksplisitt innhold kan ikke spilles på denne Family-kontoen
+
+# Later texts
+{0} GB	{0} GB
+Ctrl	Ctrl
+Shift	Skift
+Alt	Alt
+Transition	Overgang
+Filters	Filtre
+Rounder and calmer, with the player in line with the panels.	Rundere og roligere, med spilleren på linje med panelene.

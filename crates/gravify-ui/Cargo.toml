@@ -1,0 +1,28 @@
+[package]
+name = "gravify-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["wgpu"]
+# Windows: another library to draw with when Direct3D 11 cannot be had. Always there elsewhere.
+wgpu = ["rust-glass/wgpu"]
+
+[dependencies]
+# As in gravify-setup.
+brotli-decompressor = "6"
+qrcodegen = "1.8"
+gravify-beat.workspace = true
+gravify-model.workspace = true
+gravify-addons = { path = "../gravify-addons" }
+gravify-ext.workspace = true
+unicode-linebreak = "0.1.5"
+unicode-segmentation = "1"
+time = { version = "0.3", features = ["parsing"] }
+gravify-state.workspace = true
+rust-glass = { path = "../../vendor/rust-glass", default-features = false }
+
+[build-dependencies]
+brotli = "9"
+png = "0.17"

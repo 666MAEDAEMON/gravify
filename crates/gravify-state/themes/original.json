@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "original",
+  "name": "Original",
+  "about": "The look of the official client.",
+  "style": {},
+  "schemes": [
+    {
+      "name": "Dark",
+      "window": "#000000",
+      "panel": "#121212",
+      "raised": "#1f1f1f",
+      "hover": "#2a2a2a",
+      "text": "#ffffff",
+      "subdued": "#b3b3b3",
+      "accent": "#1ed760"
+    }
+  ]
+}

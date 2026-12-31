@@ -1,0 +1,335 @@
+//! The surface: how it grows, where the cover and the lines stand on it, and the light behind them.
+use super::Host;
+use crate::motion::{self, Curve};
+use crate::panel::{playing, song};
+use crate::theme::{self, Text, DARK};
+use crate::view::View;
+use crate::widgets::{self, Byline, Shape};
+use crate::words::t;
+use rust_glass::context::Cursor;
+use rust_glass::geometry::smoothstep;
+use rust_glass::prelude::*;
+use std::time::Duration;
+
+/// Room for the buttons at the top of the surface.
+const HEAD: f32 = 64.;
+/// From here on the cover has a column beside the lines.
+const WIDE: Vec2 = vec2(620., 330.);
+
+/// How far the surface has come. Every value is a spring, so it can turn round at any moment.
+pub(crate) struct Growth {
+    /// Out of what was pressed, 0, over the whole view, 1.
+    pub open: Spring,
+    /// The cover in the player bar, 0, on the surface, 1.
+    pub cover: Spring,
+    /// The cover alone, 0, with the lyrics beside it, 1.
+    pub beside: Spring,
+    /// What was pressed.
+    pub from: Option<Rect>,
+    /// Where the cover stands in the player bar.
+    pub home: Option<Rect>,
+}
+
+impl Default for Growth {
+    fn default() -> Self {
+        // The first step of a spring without a place would jump.
+        let [open, cover, beside] = [Spring::new(0.); 3];
+        Self { open, cover, beside, from: None, home: None }
+    }
+}
+
+impl Growth {
+    /// One frame towards what is wanted. True while something moves.
+    pub fn step(&mut self, open: bool, cover: bool, beside: bool, dt: f32, still: bool) -> bool {
+        let fresh = self.open.value == 0. && self.open.velocity == 0.;
+        let goals = [open, cover, beside].map(|on| if on { 1. } else { 0. });
+        // On a closed surface nobody sees the cover glide.
+        if fresh && open {
+            self.beside = Spring::new(goals[2]);
+        }
+        let mut moving = false;
+        for (spring, goal) in [&mut self.open, &mut self.cover, &mut self.beside].into_iter().zip(goals) {
+            if still {
+                *spring = Spring::new(goal);
+            }
+            moving |= spring.step_within(goal, motion::FLIGHT, dt, 0.0004);
+        }
+        moving
+    }
+
+    /// The part of the view that the surface covers. When the cover flies it is the ground under it from the first moment
+    /// on, or the two would be loose movements in one window. Otherwise it grows out of what was pressed.
+    pub fn area(&self, whole: Rect) -> Rect {
+        let pressed = self.from.unwrap_or(rect(whole.min.x, whole.max.y, whole.width(), 0.));
+        // Where the cover stays behind, the way back leads to what was pressed again, without a jump.
+        let flies = if self.open.value > 0. { (self.cover.value / self.open.value).clamp(0., 1.) } else { 0. };
+        let from = self.home.map_or(pressed, |home| pressed.lerp(&home, flies));
+        // What was pressed can be in the player bar. The surface begins at the edge above it.
+        let into = |p: Vec2| p.max(whole.min).min(whole.max);
+        Rect { min: into(from.min), max: into(from.max) }.lerp(&whole, self.open.value)
+    }
+
+    pub fn rests(&self) -> bool {
+        let settled = |s: &Spring| s.velocity == 0. && (s.value == 0. || s.value == 1.);
+        settled(&self.cover) && settled(&self.beside)
+    }
+}
+
+pub(crate) struct Layout {
+    pub cover: Rect,
+    title: Rect,
+    lines: Rect,
+    wide: bool,
+}
+
+impl Layout {
+    pub fn of(a: Rect) -> Self {
+        if a.width() < WIDE.x || a.height() < WIDE.y {
+            let cover = rect(a.min.x + 24., a.min.y + HEAD - 4., 56., 56.);
+            let x = cover.max.x + 12.;
+            let top = cover.max.y + 4.;
+            return Self {
+                cover,
+                title: rect(x, cover.min.y + 5., (a.max.x - 24. - x).max(1.), 46.),
+                lines: rect(a.min.x + 24., top, (a.width() - 48.).max(1.), (a.max.y - top).max(1.)),
+                wide: false,
+            };
+        }
+        let pad = (a.width() * 0.045).clamp(24., 96.);
+        let column = a.width() * 0.36 - pad;
+        let below = 84.;
+        let side = column.min(a.height() - 2. * HEAD - below).min(a.height() * 0.56).max(1.);
+        let top = a.min.y + ((a.height() - side - below) * 0.5).max(HEAD);
+        let cover = rect(a.min.x + pad + (column - side) * 0.5, top, side, side);
+        let x = a.min.x + a.width() * 0.36 + pad;
+        Self {
+            cover,
+            title: rect(cover.min.x, cover.max.y + 20., side, below - 20.),
+            lines: rect(x, a.min.y, (a.max.x - pad - x).min(1240.), a.height()),
+            wide: true,
+        }
+    }
+}
+
+/// The light behind the lines. It stands still unless it hears the song.
+#[derive(Default)]
+pub(crate) struct Air {
+    way: f32,
+    level: Spring,
+    /// The loudest of the last seconds. The volume of the player must not matter.
+    peak: f32,
+    /// When it moved last.
+    at: f64,
+}
+
+impl Air {
+    fn breathe(&mut self, loudness: Option<f32>, dt: f32) {
+        let heard = loudness.unwrap_or(0.).clamp(0., 1.);
+        self.peak = heard.max(self.peak * (1. - dt / motion::BREATH_MEMORY));
+        // The quiet half of music is much closer to its peaks than it sounds.
+        let to = if self.peak > 0.001 { ((heard / self.peak - 0.4) / 0.6).max(0.).powf(1.5) } else { 0. };
+        let tuning = if to > self.level.value { motion::BREATH_IN } else { motion::BREATH_OUT };
+        self.level.step(to, tuning, dt);
+        if loudness.is_some() {
+            self.way += dt * (motion::DRIFT + motion::DRIFT_LOUD * self.level.value.max(0.));
+        }
+    }
+}
+
+fn cover_color(v: &View) -> Color {
+    let track = v.app.player.playing.as_ref().and_then(|p| p.item.as_track());
+    track.map_or(DARK.base, |t| theme::lyric_colors(v.app, t).0)
+}
+
+/// The darkest color of the room.
+pub(crate) fn shade(v: &View) -> Color {
+    theme::room(cover_color(v), 0.)[0]
+}
+
+pub(crate) fn background(ui: &mut Ui, v: &mut View, a: Rect) {
+    let cover = cover_color(v);
+    let id = ui.make_id("room");
+    let mut channel =
+        |i: u8, value: f32| motion::transition(ui.ctx, id.with(i), value, motion::ROOM_MS, Curve::EASE_IN_OUT);
+    let cover = Color::rgb(channel(0, cover.r), channel(1, cover.g), channel(2, cover.b));
+    let playing = v.app.player.is_playing.get() && !ui.ctx.theme.reduce_motion;
+    let loudness = v.local.loudness.filter(|_| playing);
+    let air = &mut v.local.air;
+    // Its steps are longer than what counts as one frame, but not as long as it was out of sight.
+    let dt = (ui.ctx.time - air.at).clamp(0., 2. * motion::BREATH_STEP) as f32;
+    air.at = ui.ctx.time;
+    air.breathe(loudness, dt);
+    let [dark, lights @ ..] = theme::room(cover, air.level.value.clamp(0., 1.));
+    let w = air.way;
+    let mut p = ui.painter();
+    p.fill(a, 0., dark);
+    let places = [
+        (vec2(0.2 + 0.14 * w.sin(), 0.24 + 0.12 * (w * 0.8).cos()), vec2(0.75, 0.95)),
+        (vec2(0.84 + 0.12 * (w * 0.7).cos(), 0.82 + 0.14 * (w * 1.1).sin()), vec2(0.7, 0.85)),
+    ];
+    for (light, (center, radius)) in lights.into_iter().zip(places) {
+        // Each pair is a layer of its own as large as the room, so there are no more than two.
+        let stops = [(0., light), (0.5, light.fade(0.38)), (1., light.fade(0.))];
+        p.radial_gradient(a, 0., center, radius, &stops);
+    }
+    v.mark(ui, "lyrics-room", a);
+    // Without the focus too: many people keep the lyrics on a second monitor.
+    if loudness.is_some() {
+        ui.ctx.request_repaint_after(Duration::from_secs_f64(motion::BREATH_STEP));
+    }
+}
+
+/// The cover with its title, and the lyrics. `lone` when the cover is drawn elsewhere, on its way.
+pub(crate) fn stage(ui: &mut Ui, v: &mut View, a: Rect, shown: f32, away: bool) {
+    let layout = Layout::of(a);
+    let before = ui.opacity;
+    v.mark(ui, "lyrics-page", a);
+    if let Some(now) = &v.app.player.playing {
+        let s = song(&now.item);
+        if !away {
+            let radius = if layout.wide { *theme::radius::PANEL } else { *theme::radius::BASE };
+            widgets::picture(ui, v, layout.cover, s.images, s.uri.kind(), Shape::Square(radius));
+            v.mark(ui, "lyrics-cover", layout.cover);
+        }
+        // It is gone before the cover passes over its place.
+        ui.opacity = before * smoothstep(0.4, 1., shown);
+        let (style, small) =
+            if layout.cover.width() > 280. { (Text::TitleSmall, Text::Body) } else { (Text::BodyBold, Text::Small) };
+        let r = layout.title;
+        let to = playing::destination(&now.item, now.kind);
+        let size = widgets::link(ui, v, "lyrics-title", r.min, s.title, style, Color::WHITE, r.width(), to);
+        v.mark(ui, "lyrics-title", Rect::from_min_size(r.min, size));
+        let at = vec2(r.min.x, r.min.y + size.y + 2.);
+        Byline::new(at, r.width(), small, Color::white(0.7)).links(ui, v, s.artists, |i| ("lyrics-artist", i), None);
+    }
+    // The lines come in from the side after the cover has made room for them.
+    ui.opacity = before * smoothstep(0.35, 1., shown);
+    // Without a song there is no cover that needs room.
+    let lines = if v.app.player.playing.is_some() { layout.lines } else { a };
+    let lines = lines.translate(vec2((1. - shown) * 32., 0.));
+    if ui.opacity > 0.01 {
+        let [dark, _, light] = theme::room(cover_color(v), 0.);
+        let colors = [dark.lerp(light, 0.4), Color::WHITE];
+        ui.in_rect("lyrics", lines, |ui| super::page(ui, v, Host::Stage, colors));
+    }
+    ui.opacity = before;
+}
+
+/// The cover between two places. The picture for the last one is asked for on the way.
+pub(crate) fn flight(ctx: &mut Context, v: &mut View, at: Rect, corner: f32, last: Rect) {
+    let Some(now) = &v.app.player.playing else { return };
+    let s = song(&now.item);
+    let id = Id::new("cover-flight");
+    let layer = ctx.layer(id, Order::Popup);
+    let screen = ctx.screen;
+    let ui = &mut Ui::new(ctx, layer, id, screen);
+    v.pictures.artwork(ui.ctx, last.size(), s.images, None);
+    widgets::picture(ui, v, at, s.images, s.uri.kind(), Shape::Square(corner));
+    v.mark(ui, "cover-flight", at);
+}
+
+/// A press on the cover, or on the place it left in the player bar.
+pub(crate) fn pressed(ui: &mut Ui, v: &mut View, id: &'static str, area: Rect, tip: &'static str) -> bool {
+    let id = ui.make_id(id);
+    ui.focusable(id);
+    let r = ui.interact(id, area, Sense::Click);
+    if r.hovered {
+        ui.ctx.cursor = Cursor::Pointer;
+    }
+    ui.focus_ring(id, area, *theme::radius::PANEL);
+    v.tip(ui, &r, t(tip));
+    r.clicked
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn everything_has_room_in_every_window() {
+        for (w, h) in
+            [(784., 440.), (1424., 748.), (2544., 1288.), (2544., 1432.), (620., 330.), (500., 400.), (300., 200.)]
+        {
+            let a = rect(8., 64., w, h);
+            let l = Layout::of(a);
+            let inside = |r: Rect| r.min.x >= a.min.x && r.max.x <= a.max.x && r.max.y <= a.max.y && r.is_positive();
+            assert!(inside(l.cover) && inside(l.lines), "{w}x{h}");
+            assert!(l.cover.min.y >= a.min.y + HEAD - 4., "{w}x{h}: below the buttons");
+            assert!(l.title.width() >= 100., "{w}x{h}");
+            let apart = if l.wide { l.lines.min.x > l.cover.max.x } else { l.lines.min.y > l.cover.max.y };
+            assert!(apart, "{w}x{h}");
+        }
+    }
+
+    #[test]
+    fn the_light_hears_the_music_and_not_the_volume() {
+        let run = |volume: f32| {
+            let mut air = Air::default();
+            air.breathe(None, 0.);
+            let mut levels = Vec::new();
+            for loud in [0.5, 1.0, 0.45] {
+                for _ in 0..240 {
+                    air.breathe(Some(loud * volume), 1. / 60.);
+                }
+                levels.push(air.level.value);
+            }
+            (levels, air.way)
+        };
+        let ((full, way), (low, _)) = (run(1.), run(0.05));
+        assert!(full[1] > 0.95 && full[2] < 0.2, "{full:?}");
+        assert!(full.iter().zip(&low).all(|(a, b)| (a - b).abs() < 0.01), "{low:?}");
+        let mut air = Air::default();
+        air.breathe(None, 1.);
+        assert!(way > 0. && air.way == 0., "without sound it stands still");
+    }
+
+    #[test]
+    fn the_way_back_begins_where_it_is() {
+        let whole = rect(0., 0., 1000., 600.);
+        let mut g = Growth { from: Some(rect(900., 640., 32., 32.)), ..Default::default() };
+        assert_eq!(g.area(whole).height(), 0.);
+        for _ in 0..12 {
+            assert!(g.step(true, true, true, 1. / 60., false));
+        }
+        let (there, speed) = (g.open.value, g.open.velocity);
+        assert!(there > 0.1 && there < 0.95 && speed > 0.);
+        assert!(g.step(false, false, true, 1. / 240., false));
+        assert!((g.open.value - there).abs() < 0.03, "no jump");
+        for _ in 0..240 {
+            g.step(false, false, true, 1. / 60., false);
+        }
+        assert_eq!((g.open.value, g.cover.value, g.rests()), (0., 0., true));
+        assert!(!g.step(true, true, true, 1. / 60., true), "simply there");
+        assert_eq!((g.open.value, g.area(whole)), (1., whole));
+    }
+
+    #[test]
+    fn the_surface_is_the_ground_under_the_cover_all_the_way() {
+        let whole = rect(8., 64., 1424., 748.);
+        let (home, button) = (rect(16., 826., 56., 56.), rect(1300., 838., 32., 32.));
+        let cover = rect(80., 180., 420., 420.);
+        let mut g = Growth { from: Some(button), home: Some(home), ..Default::default() };
+        let mut frames = 0;
+        for open in [true, false] {
+            for _ in 0..90 {
+                g.step(open, open, true, 1. / 60., false);
+                let (area, at) = (g.area(whole), home.lerp(&cover, g.cover.value));
+                if !(0.001..0.999).contains(&g.open.value) {
+                    continue;
+                }
+                frames += 1;
+                // What of the cover has left the bar.
+                let seen = at.intersect(whole);
+                let inside = area.expand(0.5).intersect(seen) == seen || !seen.is_positive();
+                assert!(inside, "{open} at {:.2}: {at:?} beside {area:?}", g.open.value);
+                assert!(area.min.x <= at.min.x + 0.5 && area.max.x < 1500. * g.open.value + 80., "{area:?}");
+            }
+        }
+        assert!(frames > 30, "{frames}");
+        // Without a cover that flies it is what was pressed.
+        for _ in 0..3 {
+            g.step(true, false, true, 1. / 60., false);
+        }
+        assert!(g.area(whole).min.x > 900., "{:?}", g.area(whole));
+    }
+}

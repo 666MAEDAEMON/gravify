@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "ember",
+  "name": "Ember",
+  "about": "A warm fire in the dark: the glow comes from below the panels.",
+  "style": {
+    "backdrop": "gradient",
+    "clear": 0.12,
+    "gap": 8,
+    "panel_radius": 12,
+    "card_radius": 8,
+    "control_radius": 6,
+    "cover_radius": 6,
+    "player": "floating",
+    "tint": 0.8
+  },
+  "schemes": [
+    {
+      "name": "Coal",
+      "window": "#120a07",
+      "panel": "#1a1210",
+      "raised": "#281c18",
+      "hover": "#362621",
+      "text": "#fbf1ea",
+      "subdued": "#c3aca0",
+      "accent": "#ff8a4c",
+      "glow": "#6b2410",
+      "player": "#211613"
+    },
+    {
+      "name": "Dusk",
+      "window": "#0d0a16",
+      "panel": "#161222",
+      "raised": "#231d34",
+      "hover": "#302847",
+      "text": "#f3effb",
+      "subdued": "#b4abc9",
+      "accent": "#ff9e7a",
+      "glow": "#54256b",
+      "player": "#1d182c"
+    }
+  ]
+}

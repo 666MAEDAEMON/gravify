@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "bloom",
+  "name": "Bloom",
+  "about": "One raised sheet on a tinted window, after the Fluent design of Windows.",
+  "credit": "Colors by nimsandu and the Bloom contributors.",
+  "source": "https://github.com/nimsandu/spicetify-bloom",
+  "license": "MIT",
+  "style": {
+    "font": "system",
+    "sidebar": "open",
+    "gap": 8,
+    "panel_radius": 10,
+    "card_radius": 8,
+    "control_radius": 5,
+    "cover_radius": 5,
+    "tint": 0.5
+  },
+  "schemes": [
+    {
+      "name": "Dark",
+      "window": "#121316",
+      "panel": "#14141a",
+      "raised": "#22222a",
+      "hover": "#30303a",
+      "text": "#ffffff",
+      "subdued": "#a0a0a0",
+      "accent": "#00ffa1",
+      "player": "#202330",
+      "error": "#ff99a4"
+    },
+    {
+      "name": "Light",
+      "window": "#f3f3f3",
+      "panel": "#ffffff",
+      "raised": "#f3f3f3",
+      "hover": "#e6e6e6",
+      "text": "#1b1b1b",
+      "subdued": "#6d6d6d",
+      "accent": "#006bba",
+      "error": "#c42b1c"
+    },
+    {
+      "name": "Mono",
+      "window": "#191919",
+      "panel": "#121212",
+      "raised": "#1c1c1c",
+      "hover": "#373737",
+      "text": "#ffffff",
+      "subdued": "#a0a0a0",
+      "accent": "#00ffa1",
+      "player": "#262626",
+      "error": "#ff99a4"
+    },
+    {
+      "name": "Green",
+      "window": "#161f1b",
+      "panel": "#1b2421",
+      "raised": "#2c3a35",
+      "hover": "#33433d",
+      "text": "#bfffe8",
+      "subdued": "#7ca697",
+      "accent": "#bbf1dd",
+      "player": "#101411",
+      "error": "#ff99a4"
+    },
+    {
+      "name": "Coffee",
+      "window": "#3a291d",
+      "panel": "#533a28",
+      "raised": "#6a5139",
+      "hover": "#7c634b",
+      "text": "#fff7e5",
+      "subdued": "#e0d3b8",
+      "accent": "#f0ddc2",
+      "player": "#33241a",
+      "error": "#ff99a4"
+    },
+    {
+      "name": "Violet",
+      "window": "#271f33",
+      "panel": "#362c48",
+      "raised": "#453a59",
+      "hover": "#5f517c",
+      "text": "#f1e9ff",
+      "subdued": "#cac3d9",
+      "accent": "#be98d9",
+      "player": "#2d243b",
+      "error": "#ff99a4"
+    }
+  ]
+}

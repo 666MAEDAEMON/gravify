@@ -1,0 +1,9 @@
+/target
+/STATE.md
+/GRAVIFY_PROMPT.md
+*.log
+# Personal or proprietary data never belongs here
+/snapshot
+/decomp
+session.json
+*.spa

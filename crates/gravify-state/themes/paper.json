@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "id": "paper",
+  "name": "Paper",
+  "about": "Ink on paper, with thin lines and a serif font.",
+  "style": {
+    "panels": "outlined",
+    "font": "serif",
+    "gap": 6,
+    "panel_radius": 3,
+    "card_radius": 2,
+    "control_radius": 2,
+    "cover_radius": 1,
+    "density": "roomy",
+    "tint": 0.35
+  },
+  "schemes": [
+    {
+      "name": "Day",
+      "window": "#ece5d8",
+      "panel": "#f8f4ea",
+      "raised": "#fffdf7",
+      "hover": "#ece4d4",
+      "text": "#2a241c",
+      "subdued": "#655b4d",
+      "accent": "#a4442a",
+      "line": "#d3c8b4"
+    },
+    {
+      "name": "Lamp",
+      "window": "#1b1712",
+      "panel": "#231e18",
+      "raised": "#2f2921",
+      "hover": "#3b342a",
+      "text": "#f0e6d3",
+      "subdued": "#b9ab94",
+      "accent": "#e0a458",
+      "line": "#453c30"
+    }
+  ]
+}

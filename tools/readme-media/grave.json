@@ -1,0 +1,9 @@
+[
+  {"point": [500, 300]}, {"wait": 2500},
+  {"film": 2}, {"wait": 600},
+  {"tap": "control-button-playpause"}, {"wait": 100}, {"point": [500, 300]}, {"wait": 1500},
+  {"tap": "control-button-playpause"}, {"wait": 100}, {"point": [500, 300]}, {"wait": 1500},
+  {"tap": "control-button-skip-back"}, {"wait": 100}, {"point": [500, 300]}, {"wait": 900},
+  {"tap": "control-button-skip-forward"}, {"wait": 100}, {"point": [500, 300]}, {"wait": 1100},
+  {"film": 0}
+]

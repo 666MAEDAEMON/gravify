@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "about": "The lights of Tokyo at night, and one scheme for the day.",
+  "credit": "Colors by Folke Lemaitre, after the theme by enkia.",
+  "source": "https://github.com/folke/tokyonight.nvim",
+  "license": "Apache-2.0",
+  "style": {
+    "panel_radius": 8,
+    "tint": 0.6
+  },
+  "schemes": [
+    {
+      "name": "Night",
+      "window": "#16161e",
+      "panel": "#1a1b26",
+      "raised": "#292e42",
+      "hover": "#3b4261",
+      "text": "#c0caf5",
+      "subdued": "#a9b1d6",
+      "accent": "#7aa2f7",
+      "error": "#f7768e",
+      "glow": "#bb9af7"
+    },
+    {
+      "name": "Storm",
+      "window": "#1f2335",
+      "panel": "#24283b",
+      "raised": "#292e42",
+      "hover": "#3b4261",
+      "text": "#c0caf5",
+      "subdued": "#a9b1d6",
+      "accent": "#7aa2f7",
+      "error": "#f7768e",
+      "glow": "#bb9af7"
+    },
+    {
+      "name": "Day",
+      "window": "#d0d5e3",
+      "panel": "#e1e2e7",
+      "raised": "#f0f0f3",
+      "hover": "#c4c8da",
+      "text": "#3760bf",
+      "subdued": "#6172b0",
+      "accent": "#2e7de9",
+      "error": "#f52a65"
+    }
+  ]
+}
