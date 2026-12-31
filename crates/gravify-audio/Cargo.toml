@@ -13,6 +13,7 @@ aes = "0.8"
 crc32fast = "1"
 ctr = "0.9"
 gravify-beat.workspace = true
+gravify-log.workspace = true
 gravify-pitch.workspace = true
 reqwest.workspace = true
 symphonia = { version = "0.5.5", default-features = false, features = [

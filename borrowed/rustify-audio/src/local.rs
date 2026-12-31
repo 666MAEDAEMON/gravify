@@ -200,13 +200,13 @@ impl StreamDecoder {
     pub(crate) fn seek(&mut self, frame: u64) -> Result<bool, String> {
         let began = std::time::Instant::now();
         let mut landed = guarded(|| self.seek_frame(frame));
-        let place = self.packet_frame() + (self.skip / self.channels) as u64;
+        let place = self.packet_frame().saturating_add((self.skip / self.channels) as u64);
         // The numbers in the file led to another part of it, however sure they are of themselves.
         let astray = landed == Ok(true) && place > frame + self.rate as u64 / 2;
         if astray {
             landed = guarded(|| self.count_to(frame));
         }
-        let ms = |frame: u64| frame * 1000 / self.rate as u64;
+        let ms = |frame: u64| frame.saturating_mul(1000) / self.rate as u64;
         let from = match &self.growing {
             None => "a whole file".into(),
             Some((audio, _)) => {
@@ -549,6 +549,22 @@ mod tests {
                 assert!(n > 0 && near, "{frame}");
             }
         }
+    }
+
+    /// The count waits for the rest of a file with wrong times. It has to end when the rest does not come.
+    #[test]
+    fn a_count_ends_when_the_download_fails() {
+        let audio = GrowingAudio::in_memory();
+        let data = astray();
+        audio.push(&data[..data.len() / 2]).unwrap();
+        let mut stream = StreamDecoder::growing(audio.clone()).unwrap();
+        let frame = stream.rate as u64 * 9;
+        let (tell, told) = std::sync::mpsc::channel();
+        std::thread::spawn(move || tell.send(stream.seek(frame)));
+        assert!(told.recv_timeout(std::time::Duration::from_millis(300)).is_err(), "it did not wait");
+        audio.fail("connection lost");
+        let end = told.recv_timeout(std::time::Duration::from_secs(20)).expect("it waits for ever");
+        assert!(end.unwrap_err().contains("connection lost"));
     }
 
     #[test]

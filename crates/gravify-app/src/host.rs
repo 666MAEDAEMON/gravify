@@ -64,6 +64,8 @@ pub struct Host {
     from_engine: mpsc::Receiver<Event>,
     to_us: mpsc::Sender<Event>,
     clipboard: Option<String>,
+    /// The log on its way from the disk to the clipboard.
+    log_read: (mpsc::Sender<String>, mpsc::Receiver<String>),
     invite: Option<gravify_model::jam::Invite>,
     wake: Wake,
     songs: PathBuf,
@@ -161,6 +163,7 @@ impl Host {
             from_engine,
             to_us,
             clipboard: None,
+            log_read: mpsc::channel(),
             invite: std::env::args_os().skip(1).find_map(|arg| gravify_model::jam::Invite::parse(arg.to_str()?)),
             wake,
             songs,
@@ -521,7 +524,12 @@ impl Host {
                     );
                 }
                 Effect::SettingsTask(gravify_state::SettingsTask::CopyLog) => {
-                    self.clipboard = Some(gravify_log::text());
+                    // It waits for the disk, and a frame must not.
+                    let (tx, wake) = (self.log_read.0.clone(), waker(&self.wake));
+                    std::thread::spawn(move || {
+                        let _ = tx.send(gravify_log::text());
+                        wake();
+                    });
                 }
                 Effect::SettingsTask(gravify_state::SettingsTask::LookForUpdate) => {
                     if let Some(updater) = &self.updater {
@@ -792,6 +800,9 @@ impl Window for Host {
 
     fn update(&mut self, ctx: &mut Context, info: &FrameInfo) {
         self.take_news(ctx.time);
+        if let Ok(log) = self.log_read.1.try_recv() {
+            self.clipboard = Some(log);
+        }
         if let Some(link) = self.clipboard.take() {
             ctx.copy_text(link);
         }

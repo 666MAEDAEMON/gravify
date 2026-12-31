@@ -135,7 +135,17 @@ async fn open(url: &str) -> Result<WebSocketStream<impl AsyncRead + AsyncWrite +
         .header("Upgrade", "websocket")
         .header("Sec-WebSocket-Version", "13")
         .header("Sec-WebSocket-Key", &key);
-    let answer = request.send().await.map_err(lost)?;
+    let answer = request.send().await.map_err(|e| {
+        let why = if e.is_timeout() {
+            "no answer in time"
+        } else if e.is_connect() {
+            "no connection"
+        } else {
+            "broken off"
+        };
+        gravify_log::note!("connect", "the line does not open: {why}");
+        Refused::default()
+    })?;
     let said = |name: &str| answer.headers().get(name).and_then(|v| v.to_str().ok()).map(str::trim);
     if answer.status().as_u16() != 101 {
         let seconds = said("retry-after").and_then(|v| v.parse().ok());
@@ -166,7 +176,11 @@ async fn connection(
     let socket = loop {
         let url = format!("{}/?access_token={token}", address.trim_end_matches('/'));
         let opened = tokio::time::timeout(rhythm.patience, open(&url)).await;
-        match opened.map_err(|_| Refused::default())? {
+        let late = |_| {
+            gravify_log::note!("connect", "the line does not open: no answer in time");
+            Refused::default()
+        };
+        match opened.map_err(late)? {
             Ok(socket) => {
                 *refreshed_for = None;
                 break socket;

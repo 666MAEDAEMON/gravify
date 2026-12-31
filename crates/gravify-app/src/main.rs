@@ -69,6 +69,7 @@ fn main() {
         Ok(host) => host,
         Err(e) => {
             platform::complain(&gravify_ui::words::put("gravify could not start: {0}", &e.to_string()), trial);
+            gravify_log::flush();
             std::process::exit(1);
         }
     };
@@ -99,6 +100,7 @@ fn main() {
     memory::sample("before_window");
     if let Err(e) = run(options, host) {
         platform::complain(&gravify_ui::words::put("gravify could not open its window: {0}", &e.to_string()), trial);
+        gravify_log::flush();
         std::process::exit(1);
     }
     // The window and its scripts are gone. What one of them was just storing may still be on its way to the disk.

@@ -539,7 +539,10 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
 
     /// Does what another device asks of our player.
     fn obey(&mut self, order: Order) -> bool {
-        gravify_log::note!("connect", "another device asks: {}", crate::said::order(&order));
+        // A finger on the volume of a phone sends many of these.
+        if !matches!(order, Order::Command(Command::SetVolume(_))) {
+            gravify_log::note!("connect", "another device asks: {}", crate::said::order(&order));
+        }
         match order {
             Order::Command(Command::Resume) => {
                 let ok = self.handle(Input::Command(Command::Resume));
@@ -706,11 +709,14 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
         match output {
             Output::Resolve { ticket, uri } => {
                 let answer = source.resolve(uri);
-                self.tokio.spawn(async move { send(Input::Context { ticket, answer: answer.await }) });
+                self.tokio
+                    .spawn(async move { send(Input::Context { ticket, answer: came("the list", answer.await) }) });
             }
             Output::Page { ticket, url } => {
                 let answer = source.page(url);
-                self.tokio.spawn(async move { send(Input::Page { ticket, answer: answer.await }) });
+                self.tokio.spawn(async move {
+                    send(Input::Page { ticket, answer: came("the rest of the list", answer.await) })
+                });
             }
             Output::Eligibility { ticket, context } => {
                 let answer = source.smart_shuffle_eligible(context);
@@ -727,10 +733,15 @@ impl<D: Deck, T: Fn(Event)> Run<D, T> {
             }
             Output::Names(asked) => {
                 let answer = source.names(asked.clone());
-                self.tokio.spawn(async move { send(Input::Names { asked, answer: answer.await }) });
+                self.tokio.spawn(async move {
+                    send(Input::Names { asked, answer: came("the names of songs", answer.await) })
+                });
             }
             Output::Refused => (self.tell)(Event::PlayerRefused),
-            Output::Rests { seconds, again } => (self.tell)(Event::PlayerRests { seconds, again }),
+            Output::Rests { seconds, again } => {
+                gravify_log::note!("queue", "no more songs for {seconds} s, tries again by itself: {again}");
+                (self.tell)(Event::PlayerRests { seconds, again });
+            }
             Output::Failed | Output::Taken => {}
         }
     }
@@ -781,4 +792,12 @@ fn source_of(item: &Item) -> QueueSource {
 pub(crate) fn is_list(uri: &Uri) -> bool {
     use gravify_model::UriKind::*;
     !matches!(uri.kind(), Track | Episode | Chapter | Local)
+}
+
+/// Writes down that something did not come. The answer itself says who hears what.
+fn came<T>(what: &str, answer: Option<T>) -> Option<T> {
+    if answer.is_none() {
+        gravify_log::note!("queue", "{what} did not come");
+    }
+    answer
 }

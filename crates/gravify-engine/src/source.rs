@@ -190,8 +190,27 @@ mod tokens {
     /// Our session is the only one that refreshes the login. The borrowed engine asks it for tokens.
     pub struct Tokens(pub SessionManager);
 
+    /// Without what the server said beside the number: the text is written down, and it can name the account.
     fn failed(e: gravify_api::ApiError) -> SpotifyError {
-        SpotifyError::Io(std::io::Error::other(e.to_string()))
+        use gravify_api::ApiError::{Forbidden, HttpStatus};
+        let said = match e {
+            Forbidden { .. } => "the login was refused (HTTP 403)".into(),
+            HttpStatus { status, .. } => format!("no new login (HTTP {status})"),
+            e => e.to_string(),
+        };
+        SpotifyError::Io(std::io::Error::other(said))
+    }
+
+    #[test]
+    fn what_the_server_said_about_the_login_stays_out_of_the_error() {
+        let message = || "somebody@example.com is locked".to_string();
+        for (e, status) in [
+            (gravify_api::ApiError::Forbidden { message: message() }, "403"),
+            (gravify_api::ApiError::HttpStatus { status: 500, message: message() }, "500"),
+        ] {
+            let said = failed(e).to_string();
+            assert!(said.contains(status) && !said.contains("somebody"), "{said}");
+        }
     }
 
     impl TokenSource for Tokens {

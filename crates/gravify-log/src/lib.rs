@@ -115,20 +115,32 @@ fn before(file: &Path) -> PathBuf {
 
 fn keep(file: &Path, from: &Receiver<Message>) {
     let mut out = open(file);
+    // What was said last, and how often it came again since.
+    let mut last = (String::new(), 0u32);
     while let Ok(message) = from.recv() {
         let mut text = String::new();
         let mut waits = Vec::new();
         // What came meanwhile goes to the disk in one piece.
-        for message in std::iter::once(message).chain(from.try_iter()) {
+        for message in std::iter::once(message).chain(from.try_iter()).take(WAITING) {
             match message {
                 Message::Line(at, area, words) => {
                     let lost = LOG.get().map_or(0, |log| log.lost.swap(0, Ordering::Relaxed));
                     if lost > 0 {
                         let _ = writeln!(text, "{} log      {lost} lines are missing here", time::stamp(at));
                     }
-                    let _ = writeln!(text, "{} {area:<8} {}", time::stamp(at), one_line(&words));
+                    let line = format!("{area:<8} {}", one_line(&words));
+                    if line == last.0 {
+                        last.1 += 1;
+                        continue;
+                    }
+                    again(&mut text, &mut last.1);
+                    let _ = writeln!(text, "{} {line}", time::stamp(at));
+                    last.0 = line;
                 }
-                Message::Flush(to) => waits.push(to),
+                Message::Flush(to) => {
+                    again(&mut text, &mut last.1);
+                    waits.push(to);
+                }
             }
         }
         if let Some((file_now, length)) = &mut out {
@@ -138,7 +150,10 @@ fn keep(file: &Path, from: &Receiver<Message>) {
         if out.as_ref().is_some_and(|(_, length)| *length > MOST) {
             // Windows renames no open file.
             out = None;
-            let _ = std::fs::rename(file, before(file));
+            if std::fs::rename(file, before(file)).is_err() {
+                // Somebody holds the older one. Without it this one would grow for ever.
+                let _ = File::create(file);
+            }
         }
         if out.is_none() {
             out = open(file);
@@ -147,6 +162,14 @@ fn keep(file: &Path, from: &Receiver<Message>) {
             let _ = to.send(());
         }
     }
+}
+
+/// A line that comes many times in a row is written once, with their number behind it.
+fn again(text: &mut String, times: &mut u32) {
+    if *times > 0 {
+        let _ = writeln!(text, "{} log      the same {times} times more", time::stamp(SystemTime::now()));
+    }
+    *times = 0;
 }
 
 fn open(file: &Path) -> Option<(File, u64)> {
@@ -158,8 +181,10 @@ fn open(file: &Path) -> Option<(File, u64)> {
 
 fn one_line(words: &str) -> String {
     // Long lists are cut before the work of cleaning them.
-    let words: String = words.chars().take(LONGEST_LINE * 4).collect();
-    let words = clean(&words).replace(['\r', '\n'], " ");
+    let cut = words.char_indices().nth(LONGEST_LINE * 4).map(|(at, _)| at);
+    // Half a key or half a name would no longer be known as one.
+    let words = cut.map_or(words, |at| &words[..words[..at].rfind(char::is_whitespace).unwrap_or(0)]);
+    let words = clean(words).replace(['\r', '\n'], " ");
     match words.char_indices().nth(LONGEST_LINE) {
         Some((at, _)) => format!("{}…", &words[..at]),
         None => words,
@@ -199,10 +224,57 @@ mod tests {
         assert!(text.lines().all(|l| l.starts_with("20")), "only whole lines");
     }
 
+    /// What the thread of the log writes when `say` has said everything.
+    fn kept(file: &Path, say: impl FnOnce(&dyn Fn(String))) {
+        let (to, from) = sync_channel(100_000);
+        say(&|words| to.send(Message::Line(SystemTime::now(), "test", words)).unwrap());
+        let (flush, _done) = sync_channel(1);
+        to.send(Message::Flush(flush)).unwrap();
+        drop(to);
+        keep(file, &from);
+    }
+
+    #[test]
+    fn a_line_that_comes_again_and_again_is_written_once() {
+        let dir = tempfile::tempdir().unwrap();
+        let file = dir.path().join("log.txt");
+        kept(&file, |say| {
+            (0..5000).for_each(|_| say("the device is gone".into()));
+            say("it is back".into());
+            (0..3).for_each(|_| say("it plays".into()));
+        });
+        let text = std::fs::read_to_string(&file).unwrap();
+        let said: Vec<_> = text.lines().map(|l| &l[24..]).collect();
+        let want = [
+            "test     the device is gone",
+            "log      the same 4999 times more",
+            "test     it is back",
+            "test     it plays",
+            "log      the same 2 times more",
+        ];
+        assert_eq!(said, want);
+    }
+
+    #[test]
+    fn the_file_stays_small_when_the_older_one_cannot_be_replaced() {
+        let dir = tempfile::tempdir().unwrap();
+        let file = dir.path().join("log.txt");
+        std::fs::create_dir_all(before(&file).join("held")).unwrap();
+        kept(&file, |say| (0..40_000).for_each(|i| say(format!("line {i} {}", "word ".repeat(12)))));
+        let length = std::fs::metadata(&file).unwrap().len();
+        assert!(length <= MOST + 300_000, "{length}");
+    }
+
     #[test]
     fn a_long_line_is_cut_between_letters() {
         let line = one_line(&"ş ".repeat(5000));
         assert_eq!(line.chars().count(), LONGEST_LINE + 1);
         assert!(line.ends_with('…'));
+        // What is taken out in front of it brings the place of the cut into the line.
+        let songs = "spotify:track:7xLfmCx9jcZNgzlIK7NupN".repeat(43);
+        for blanks in 0..60 {
+            let line = one_line(&format!("{songs} {}BQDf3-k2_9aZxYwVuTsRqPoNmLk", " ".repeat(blanks)));
+            assert!(!line.contains("BQ"), "{line}");
+        }
     }
 }

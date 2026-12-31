@@ -283,7 +283,8 @@ async fn decode_bytes(resp: reqwest::Response) -> Result<Vec<u8>, SpotifyError> 
     let bytes = resp.bytes().await;
     if !(200..300).contains(&status) {
         // A refusal is one, also when the connection broke behind it.
-        let body = String::from_utf8_lossy(&bytes.unwrap_or_default()).to_string();
+        // What the server says beside the number can name the account, and errors are shown and written down.
+        let body = String::new();
         if status == 429 {
             return Err(SpotifyError::RateLimited { retry_after, body });
         }
@@ -434,6 +435,16 @@ mod tests {
             assert_eq!(err.status_code().unwrap().to_string(), status[..3]);
             assert_eq!(err.retry_after(), (n == 1).then_some(Duration::from_secs(17)));
             assert_eq!(api.clone().refusals(), (n + 1).min(2));
+        }
+    }
+
+    #[tokio::test]
+    async fn an_error_does_not_repeat_what_the_server_said() {
+        for (line, said) in [("403 Forbidden", "http status 403"), ("429 Too Many Requests", "http status 429")] {
+            let (url, _server) = serve_status(line, "", br#"{"error":"somebody may not hear Some Song"}"#.to_vec());
+            let err = ApiClient::new("t").get_json(&url).await.unwrap_err();
+            assert_eq!(err.to_string(), said);
+            assert!(!format!("{err:?}").contains("somebody"), "{err:?}");
         }
     }
 

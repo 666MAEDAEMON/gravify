@@ -35,6 +35,8 @@ const TRACK_LOAD_TIMEOUT: Duration = Duration::from_secs(10);
 const PATIENCE_WITHIN: u32 = 3;
 /// A song that stands for so long while it arrives is shown as one that loads.
 const STANDS: Duration = Duration::from_millis(500);
+/// An output that takes nothing for so long is worth a line in the log.
+const MUTE: Duration = Duration::from_secs(3);
 /// How long before a blend the next song is fetched, and how long before its decoder starts.
 const BLEND_FETCH_MS: u64 = 20_000;
 const BLEND_OPEN_MS: u64 = 8_000;
@@ -61,6 +63,16 @@ pub type Files = Arc<dyn Fn(&str) -> Option<PathBuf> + Send + Sync>;
 
 /// The number of a format that is none of Spotify's.
 const OTHER_FORMAT: u32 = u32::MAX;
+
+/// `ms`, but not behind the end of a song that is `length` long. 0 is a length that nobody knows yet: the name of the song
+/// is on the way, and an Ogg file tells it only when all of it is there.
+fn within(ms: u64, length: u64) -> u64 {
+    if length == 0 {
+        ms
+    } else {
+        ms.min(length)
+    }
+}
 
 fn open_local(files: &Files, uri: &str) -> Result<(u32, StreamDecoder), String> {
     let path = files(uri).ok_or("this file is not there")?;
@@ -561,11 +573,6 @@ struct Engine {
     auto_skips: u8,
     load_timeout: Duration,
     device_losses: Vec<Instant>,
-}
-
-/// A length of 0 is one that is not known, and no reason to go to the start.
-fn within(ms: u64, length_ms: u64) -> u64 {
-    if length_ms == 0 { ms } else { ms.min(length_ms) }
 }
 
 fn transport_changed(old: &PlayerState, next: &PlayerState) -> bool {
@@ -1107,6 +1114,7 @@ impl Engine {
                     let timed_out = load_timed_out(&e);
                     if license_restricted(&e) || !track.playable || timed_out {
                         if let Some(next) = self.skip_broken(auto, &track) {
+                            note!("player", "{} is passed over: {e}", track.uri);
                             if timed_out {
                                 self.announce_skip();
                             }
@@ -1118,6 +1126,7 @@ impl Engine {
                 }
                 None => {
                     if let Some(next) = self.skip_broken(auto, &track) {
+                        note!("player", "{} is passed over: it cannot be played", track.uri);
                         track = next;
                         continue 'load;
                     }
@@ -1200,7 +1209,7 @@ impl Engine {
         self.state.audio_loading = true;
         self.state.playing = false;
         self.state.paused = false;
-        self.state.position_ms = within(self.pending_seek.unwrap_or_default(), track.duration_ms);
+        self.state.position_ms = within(at, track.duration_ms);
         self.state.duration_ms = self.display_duration(&track, track.duration_ms);
         self.state.error = None;
         self.state.stream_format = None;
@@ -1460,6 +1469,8 @@ impl Engine {
         // Since when neither the song nor its download moves.
         let mut stuck = (None, 0, Instant::now());
         let mut stands = (0, Instant::now());
+        // Since when the output takes nothing of a song that is all there, and whether that is written down.
+        let mut mute = (0, Instant::now(), false);
         loop {
             loop {
                 let cmd = match self.rx.try_recv() {
@@ -1518,7 +1529,11 @@ impl Engine {
                         let Some(player) = self.player.as_ref() else {
                             continue;
                         };
-                        note!("player", "jump from {} to {target} ms", player.position_ms());
+                        note!(
+                            "player",
+                            "jump from {} to {target} ms, asked for {ms} of {duration_ms}",
+                            player.position_ms()
+                        );
                         let result = player.seek_ms(target);
                         if !self.accept_seek(target, result, true) {
                             continue;
@@ -1634,6 +1649,12 @@ impl Engine {
             }
             if arrived.is_none() || pos != stands.0 {
                 stands = (pos, Instant::now());
+            }
+            if arrived.is_some() || !self.state.playing || pos != mute.0 {
+                mute = (pos, Instant::now(), false);
+            } else if !mute.2 && mute.1.elapsed() >= MUTE {
+                note!("player", "the output takes nothing since {pos} ms");
+                mute.2 = true;
             }
             let waits = stands.1.elapsed() >= STANDS;
             if waits != self.state.audio_loading {
@@ -2749,6 +2770,61 @@ mod tests {
         });
         engine.run_active(LENGTH_MS);
         assert_eq!(watch.join().unwrap(), [true; 4], "waits, rests in a pause, waits again, goes on");
+    }
+
+    /// The first song of a list starts before its name is known, and an Ogg file does not tell its length until all of it
+    /// is there. A length of 0 made every jump one to the start, while the interface showed the place asked for.
+    #[test]
+    fn a_jump_in_a_song_of_unknown_length_goes_where_it_was_asked_to() {
+        rustify_audio::set_silent_output(true);
+        let play = |first: PlayerCommand, then: Option<PlayerCommand>| {
+            let (mut engine, tx) = engine();
+            let song = track("nameless");
+            engine.queue.set_context(String::new(), vec![song.clone()], 0);
+            let audio = rustify_audio::GrowingAudio::in_memory();
+            audio.push(include_bytes!("../../rustify-audio/testdata/sweep.ogg")).unwrap();
+            let load = engine.loader.stalled(&song.uri);
+            load.ready(2, audio.clone());
+            engine.active = Some(load);
+            let shared = engine.shared.clone();
+            tx.send(first).unwrap();
+            let watch = std::thread::spawn(move || {
+                let start = Instant::now();
+                let until = |is: &dyn Fn(&PlayerState) -> bool| loop {
+                    let now = shared.lock().unwrap().clone();
+                    if is(&now) {
+                        return now;
+                    }
+                    assert!(start.elapsed() < Duration::from_secs(20), "it never came");
+                    std::thread::sleep(Duration::from_millis(2));
+                };
+                until(&|s| s.playing);
+                then.into_iter().for_each(|c| tx.send(c).unwrap());
+                let after = until(&|s| s.playing && s.seek_serial == 1);
+                let _ = tx.send(PlayerCommand::Stop);
+                audio.finish();
+                (after.duration_ms, after.position_ms)
+            });
+            engine.start_pending(song);
+            watch.join().unwrap()
+        };
+        let jump = || PlayerCommand::SeekMs(3000);
+        for (what, (length, at)) in [
+            ("while it plays", play(PlayerCommand::SetVolume(1.), Some(jump()))),
+            ("while it loads", play(jump(), None)),
+        ] {
+            assert_eq!(length, 0, "the test needs a song of unknown length");
+            assert!((3000..4500).contains(&at), "{what}: {at} ms");
+        }
+
+        let (mut engine, tx) = engine();
+        engine.apply_meta_command(PlayerCommand::LoadPaused { track: track("nameless"), position_ms: 1000 });
+        engine.pending = None;
+        tx.send(jump()).unwrap();
+        drop(tx);
+        let shared = engine.shared.clone();
+        engine.run();
+        assert_eq!(shared.lock().unwrap().position_ms, 3000, "in a pause");
     }
 
     #[test]

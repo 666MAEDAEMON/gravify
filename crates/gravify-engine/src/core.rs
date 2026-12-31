@@ -626,6 +626,7 @@ impl Core {
         self.now = now;
         if matches!(self.sleep, Some(Sleep::At(at)) if at <= now) {
             self.sleep = None;
+            gravify_log::note!("queue", "the sleep timer stops the music");
             self.command(Command::Pause, deck, &mut Vec::new());
         }
         if self.rests_until.is_some_and(|at| at <= now) {
@@ -1031,17 +1032,26 @@ impl Core {
         // A context that starts over may hold nothing else.
         let mut tries = self.queue.left() + self.queue.queued().len() + self.queue.similar_left() + PASSED_AT_MOST;
         let mut explicit = false;
+        let mut passed = 0;
         while let Some(item) = self.queue.current().filter(|item| self.is_filtered(item)) {
             explicit |= self.is_refused(item) && !self.is_hidden(item);
             at_ms = 0;
             tries -= 1;
+            passed += 1;
             if tries == 0 || self.queue.skip().is_none() {
+                gravify_log::note!(
+                    "queue",
+                    "nothing is left to play after {passed} that are hidden, explicit or not here"
+                );
                 (self.loaded_nothing, self.load_at) = (true, 0);
                 // The message is about explicit content only.
                 self.refused |= play && explicit;
                 deck.pause();
                 return;
             }
+        }
+        if passed > 0 {
+            gravify_log::note!("queue", "goes past {passed} that are hidden, explicit or not here");
         }
         self.load_plays = play;
         self.load_at = at_ms;
@@ -1069,6 +1079,7 @@ impl Core {
             self.rested = false;
         }
         if self.failures >= FAILURES {
+            gravify_log::note!("queue", "{} songs in a row did not play, so it stops", self.failures);
             self.failures = 0;
             self.loading = false;
             deck.pause();

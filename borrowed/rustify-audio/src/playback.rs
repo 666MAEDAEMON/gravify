@@ -1588,7 +1588,7 @@ impl Player {
         let out_ch = out_channels.max(1) as usize;
         let device = if id.is_some() { "a chosen device" } else { "the usual device" };
         let whose = if alone { ", for gravify alone" } else { "" };
-        gravify_log::note!("output", "{device}{whose}: {out_rate} Hz, {out_ch} channels, way {way:?}");
+        gravify_log::note!("output", "{device}{whose}: {out_rate} Hz, {out_ch} channels, volume {initial_volume:.2}, way {way:?}");
         let beat = eq.beat.clone();
         let song = Arc::new(Song::new(out_rate, out_ch, duration_ms, reader.gain, way).heard_by(beat.ear()));
         let shared = Arc::new(StreamShared {

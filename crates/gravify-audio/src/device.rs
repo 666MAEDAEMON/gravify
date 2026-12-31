@@ -267,6 +267,39 @@ fn own(feed: &mut Feed, first: &mut Vec<f32>, out: &mut [f32]) -> Fed {
     }
 }
 
+/// What the log knows of the device. One that breaks many times in a second, or stays away for hours, is written down once.
+#[derive(Default)]
+struct Told {
+    rate: Option<u32>,
+    fault: Option<&'static str>,
+    /// Frames since the last fault.
+    played: usize,
+}
+
+impl Told {
+    /// Says whether that is worth a line.
+    fn opens(&mut self, rate: u32) -> bool {
+        self.rate.replace(rate) != Some(rate)
+    }
+
+    fn fails(&mut self, how: &'static str) -> bool {
+        self.played = 0;
+        if self.fault.replace(how) == Some(how) {
+            return false;
+        }
+        self.rate = None;
+        true
+    }
+
+    /// After a second of sound the next fault is a new one.
+    fn plays(&mut self, frames: usize) {
+        self.played = self.played.saturating_add(frames);
+        if self.rate.is_some_and(|rate| self.played >= rate as usize) {
+            self.fault = None;
+        }
+    }
+}
+
 /// Plays until it is told to stop. `tell` hears of every change in the list of devices.
 pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Shared, tell: impl Fn(Vec<Found>)) {
     let (raw, ready, first) = (Vec::new(), Vec::new(), Vec::new());
@@ -278,6 +311,7 @@ pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Sha
     let mut target: Option<(String, bool)> = None;
     let mut stream: Option<S::Stream> = None;
     let (mut running, mut silent, mut block) = (false, 0, Vec::new());
+    let mut told = Told::default();
     while !shared.stop.load(Acquire) {
         if shared.changed.swap(false, AcqRel) {
             let (mut found, usual) = (system.list(), system.usual());
@@ -312,6 +346,10 @@ pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Sha
             if stream.is_none() {
                 stream = target.as_ref().and_then(|(id, exclusive)| system.open(id, *exclusive));
                 let Some(stream) = &mut stream else {
+                    let why = if target.is_some() { "cannot be opened" } else { "is not there" };
+                    if told.fails(why) {
+                        gravify_log::note!("output", "the device {why}");
+                    }
                     system.sleep(Some(RETRY));
                     tap.give_up_if_paused();
                     // The device may have come back without a word.
@@ -321,6 +359,10 @@ pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Sha
                 shared.label_changed.swap(false, AcqRel);
                 stream.set_label(shared.label().as_deref());
                 tap.fit(stream.rate());
+                if told.opens(stream.rate()) {
+                    let alone = target.as_ref().is_some_and(|t| t.1);
+                    gravify_log::note!("output", "the device is open: {} Hz, wanted alone: {alone}", stream.rate());
+                }
             }
         }
         let Some(open) = &mut stream else { continue };
@@ -333,6 +375,9 @@ pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Sha
         }
         let went = if ready { pass(open, &mut tap, &mut block) } else { open.room().map(|_| (0, Fed::Sound)) };
         let Some((n, fed)) = went.filter(|_| running || open.start()) else {
+            if told.fails("broke off") {
+                gravify_log::note!("output", "the device broke off");
+            }
             (stream, running, silent) = (None, false, 0);
             tap.wait_for(Duration::ZERO);
             shared.change();
@@ -341,6 +386,7 @@ pub(crate) fn play<S: System>(feed: Feed, rate: u32, mut system: S, shared: &Sha
             continue;
         };
         running = true;
+        told.plays(n);
         silent = match fed {
             // The end of the fade is still in the first of these blocks.
             Fed::Resting => match block.iter().rev().take_while(|s| **s == 0.0).count() / 2 {
@@ -827,5 +873,21 @@ mod tests {
         let first = runs[0].0;
         assert!(runs.iter().map(|r| r.1).sum::<usize>() > 44_100 * 2);
         assert!(runs.iter().all(|r| (r.0 - first).abs() <= 2), "{runs:?}");
+    }
+
+    /// The log would be nothing but these lines.
+    #[test]
+    fn a_device_that_breaks_again_and_again_is_told_once() {
+        let mut told = Told::default();
+        let mut lines = 0;
+        for _ in 0..100 {
+            lines += u32::from(told.opens(48_000)) + u32::from(told.fails("broke off"));
+            told.plays(441);
+        }
+        assert!(lines <= 3, "{lines} lines");
+        // It played well for a while. That it breaks then is news.
+        told.opens(48_000);
+        (0..200).for_each(|_| told.plays(441));
+        assert!(told.fails("broke off") && told.fails("cannot be opened") && told.opens(48_000));
     }
 }

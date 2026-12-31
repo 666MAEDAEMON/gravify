@@ -39,9 +39,11 @@ impl fmt::Display for SpotifyError {
                 "no access token: set SPOTIFY_ACCESS_TOKEN or SPOTIFY_TOKEN_FILE"
             ),
             SpotifyError::Http(e) => write!(f, "http error: {e}"),
+            SpotifyError::Status { status, body } if body.is_empty() => write!(f, "http status {status}"),
             SpotifyError::Status { status, body } => {
                 write!(f, "http status {status}: {}", body.chars().take(300).collect::<String>())
             }
+            SpotifyError::RateLimited { body, .. } if body.is_empty() => write!(f, "http status 429"),
             SpotifyError::RateLimited { body, .. } => {
                 write!(f, "http status 429: {}", body.chars().take(300).collect::<String>())
             }

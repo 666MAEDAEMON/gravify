@@ -1588,6 +1588,7 @@ dependencies = [
  "crc32fast",
  "ctr",
  "gravify-beat",
+ "gravify-log",
  "gravify-pitch",
  "h2",
  "http",
