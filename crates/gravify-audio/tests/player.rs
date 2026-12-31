@@ -1461,6 +1461,8 @@ async fn he_is_on_the_beat_at_once_when_somebody_looks_again() {
     check("at another place");
     s.player.seek(ms(85_000));
     s.follow_open(local("b", other));
+    // Most of the way in larger steps: waiting for each of the small ones takes a slow computer too long.
+    s.hear(RATE * 4);
     s.hear_until("the next song", |s| s.starts == 2);
     check("the next song");
 }

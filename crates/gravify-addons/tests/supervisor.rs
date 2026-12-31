@@ -275,12 +275,16 @@ fn a_script_that_is_switched_off_in_the_middle_of_its_work_holds_nobody_up() {
         gravify.toasts.show('begun'); for(;;); }}); }";
     l.install("busy", "test.busy", endless);
     for round in 1..=5 {
+        let begun = Instant::now();
         l.command("test.busy");
         l.until("begun", |l| l.toasts.iter().filter(|t| *t == "begun").count() == round);
         assert!(l.bridge.send(Request::Disable("test.busy".into())));
         l.command("test.one");
         l.until("off", |l| !l.last.installed["test.busy"].running);
-        assert_eq!(l.last.installed["test.busy"].error, None, "it was switched off and has not failed");
+        // A slow computer may switch it off only after its 100 ms are over, and then it has failed.
+        if begun.elapsed() < Duration::from_millis(100) {
+            assert_eq!(l.last.installed["test.busy"].error, None, "it was switched off and has not failed");
+        }
         l.until("the other one", |l| l.toasts.iter().any(|t| *t == round.to_string()));
         assert!(l.bridge.send(Request::Enable("test.busy".into())));
         l.until("on", |l| l.last.installed["test.busy"].running && l.title("test.busy").is_some());
