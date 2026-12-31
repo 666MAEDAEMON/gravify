@@ -1,6 +1,7 @@
-//! What our player asks the service for before a song can be heard, each of it once. The requests, their order and what
-//! the answers mean are in `docs/spec/audio.md`, section 3.1. [`crate::LiveTransport`] is not used here: it repeats
-//! requests by itself, and a player that is told to wait has to wait.
+//! What our player asks the service for before a song can be heard. Each request is sent once, and once more after
+//! [`PAUSE`] when it failed for a reason that passes. The requests, their order and what the answers mean are in
+//! `docs/spec/audio.md`, section 3.1. [`crate::LiveTransport`] is not used here: it repeats more, and a player that is
+//! told to wait has to wait.
 
 use crate::client::encode_uri_component;
 use crate::error::{ApiError, SecretString};
@@ -16,7 +17,7 @@ use crate::wire::{
 use crate::{parsers, wire::WireField};
 use gravify_model::Uri;
 use reqwest::header::{ACCEPT, AUTHORIZATION, CONTENT_TYPE, RETRY_AFTER, USER_AGENT};
-use reqwest::{RequestBuilder, Response, StatusCode};
+use reqwest::{RequestBuilder, Response};
 use serde_json::Value;
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, Mutex, OnceLock};
@@ -27,6 +28,8 @@ const RECORDING: u64 = 10;
 const CLIENT_TOKEN_AGE: Duration = Duration::from_secs(6 * 3600);
 /// All songs wait for the client token, so nobody may wait for it without an end.
 const PATIENCE: Duration = Duration::from_secs(30);
+/// Between a request that failed for a reason that passes and the second try. As between two tries for a file.
+pub const PAUSE: Duration = Duration::from_millis(300);
 /// Two releases of one recording can end a little earlier or later.
 const CLOSE_MS: u64 = 10_000;
 
@@ -105,14 +108,27 @@ impl SongRequests {
     }
 
     async fn send(&self, build: impl Fn(String) -> RequestBuilder) -> Result<Vec<u8>, ApiError> {
-        let ask = async |token: &SecretString| build(format!("Bearer {}", token.expose())).send().await.map_err(broken);
+        let once = async |token: &SecretString| {
+            body(build(format!("Bearer {}", token.expose())).send().await.map_err(broken)?).await
+        };
+        let ask = async |token: &SecretString| {
+            let began = Instant::now();
+            match once(token).await {
+                // Whoever waited until the time was over does not wait for the same once more.
+                Err(e) if passes(&e) && began.elapsed() < self.patience => {
+                    tokio::time::sleep(PAUSE).await;
+                    once(token).await
+                }
+                end => end,
+            }
+        };
         let first = self.tokens.token().await?;
-        let answer = ask(&first).await?;
-        if answer.status() != StatusCode::UNAUTHORIZED {
-            return body(answer).await;
+        match ask(&first).await {
+            Err(ApiError::Unauthorized) => {}
+            end => return end,
         }
         match self.tokens.replace(&first).await {
-            Ok(second) if second != first => body(ask(&second).await?).await,
+            Ok(second) if second != first => ask(&second).await,
             _ => Err(ApiError::Unauthorized),
         }
     }
@@ -218,6 +234,20 @@ pub fn retry_after(value: &str) -> Option<Duration> {
     parse_retry_after_header(&[("retry-after".into(), value.into())])
 }
 
+/// Whether the same request may work a moment later: the connection broke, or the server has a trouble of its own.
+fn passes(e: &ApiError) -> bool {
+    match e {
+        ApiError::Network(_) => true,
+        ApiError::HttpStatus { status, .. } => status_passes(*status),
+        _ => false,
+    }
+}
+
+/// The same for the number of an answer.
+pub fn status_passes(status: u16) -> bool {
+    matches!(status, 408 | 500 | 502 | 503 | 504)
+}
+
 fn broken(e: reqwest::Error) -> ApiError {
     ApiError::Network(e.without_url().to_string())
 }
@@ -225,9 +255,10 @@ fn broken(e: reqwest::Error) -> ApiError {
 async fn body(answer: Response) -> Result<Vec<u8>, ApiError> {
     let status = answer.status();
     let rest = answer.headers().get(RETRY_AFTER).and_then(|v| v.to_str().ok()).and_then(retry_after);
-    let bytes = answer.bytes().await.map_err(broken)?;
+    let bytes = answer.bytes().await;
+    // A refusal is one, also when the connection broke behind it.
     match status.as_u16() {
-        200..300 => Ok(bytes.into()),
+        200..300 => Ok(bytes.map_err(broken)?.into()),
         401 => Err(ApiError::Unauthorized),
         403 => Err(ApiError::Forbidden { message: "request denied".into() }),
         429 => Err(ApiError::RateLimited { retry_after: rest }),
@@ -431,6 +462,62 @@ mod tests {
             let why = end.unwrap_err();
             assert!(matches!(why, ApiError::Network(_)) && !why.to_string().contains("127.0.0.1"), "{why}");
         }
+    }
+
+    /// Answers with these numbers, one after the other, and 0 is a connection that ends. With 1000 more it ends within
+    /// the answer. Tells what came of a request and how many were sent.
+    async fn answered(numbers: &'static [u16]) -> (Result<Vec<u8>, ApiError>, usize) {
+        use tokio::io::{AsyncReadExt, AsyncWriteExt};
+        let door = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let url = format!("http://{}/", door.local_addr().unwrap());
+        let count = Arc::new(std::sync::atomic::AtomicUsize::new(0));
+        let asked = count.clone();
+        tokio::spawn(async move {
+            loop {
+                let (mut line, _) = door.accept().await.unwrap();
+                let mut head = Vec::new();
+                while !head.ends_with(b"\r\n\r\n") {
+                    head.push(line.read_u8().await.unwrap());
+                }
+                let n = asked.fetch_add(1, std::sync::atomic::Ordering::SeqCst);
+                let number = numbers.get(n).copied().unwrap_or(200);
+                if number != 0 {
+                    let (number, length) = if number > 1000 { (number - 1000, 9) } else { (number, 2) };
+                    let head = format!("HTTP/1.1 {number} X\r\ncontent-length: {length}\r\nretry-after: 7\r\n");
+                    let answer = head + "connection: close\r\n\r\nok";
+                    line.write_all(answer.as_bytes()).await.unwrap();
+                }
+            }
+        });
+        crate::proxy::choose(crate::proxy::Proxy { kind: crate::proxy::ProxyKind::Direct, ..Default::default() });
+        let requests = SongRequests::new(Arc::new(Always), "nobody else", Servers::default()).unwrap();
+        let end = requests.send(|_| requests.http.get(&url)).await;
+        (end, count.load(std::sync::atomic::Ordering::SeqCst))
+    }
+
+    #[tokio::test]
+    async fn a_failure_that_passes_gets_a_second_try_and_no_third() {
+        for first in [&[0][..], &[408], &[500], &[502], &[503], &[504]] {
+            let began = Instant::now();
+            let (end, asked) = answered(first).await;
+            assert_eq!((end.unwrap(), asked), (b"ok".to_vec(), 2), "{first:?}");
+            assert!(began.elapsed() >= PAUSE);
+        }
+        for both in [&[0, 0][..], &[503, 500]] {
+            let (end, asked) = answered(both).await;
+            assert!(end.is_err() && asked == 2, "{both:?}: {asked}");
+        }
+        for last in [&[400][..], &[401], &[403], &[404], &[429]] {
+            let (end, asked) = answered(last).await;
+            assert!(end.is_err() && asked == 1, "{last:?}: {asked}");
+        }
+        for cut in [&[1401][..], &[1403], &[1404], &[1429]] {
+            let (end, asked) = answered(cut).await;
+            assert!(end.is_err() && asked == 1, "{cut:?}, and the connection broke: {asked}");
+        }
+        let (end, _) = answered(&[1429]).await;
+        assert!(matches!(end, Err(ApiError::RateLimited { retry_after: Some(rest) }) if rest.as_secs() == 7));
+        assert_eq!(answered(&[1200]).await.1, 2);
     }
 
     #[test]

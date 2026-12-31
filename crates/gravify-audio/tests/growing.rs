@@ -209,6 +209,39 @@ fn other_jumps_while_one_waits() {
     }
 }
 
+/// The checksum of an Ogg page is made again.
+fn seal(page: &mut [u8]) {
+    let bit = |c: u32, _| (c << 1) ^ if c >> 31 == 0 { 0 } else { 0x04c1_1db7 };
+    page[22..26].fill(0);
+    let sum = page.iter().fold(0, |c, b| (0..8).fold(c ^ u32::from(*b) << 24, bit));
+    page[22..26].copy_from_slice(&sum.to_le_bytes());
+}
+
+/// The last page of the file has 67 frames more than the song. Some files do not mark it, or mark an empty one behind it.
+#[test]
+fn an_ogg_file_that_does_not_mark_its_last_page_ends_on_the_frame() {
+    let marked = data("sweep.ogg");
+    let want = whole(&marked, 0);
+    let last = marked.windows(4).rposition(|w| w == b"OggS").unwrap();
+    let mut bare = marked.clone();
+    bare[last + 5] = 0;
+    seal(&mut bare[last..]);
+    let mut empty = marked[last..last + 27].to_vec();
+    (empty[18], empty[26]) = (empty[18] + 1, 0);
+    seal(&mut empty);
+    for (name, file) in [("no mark", bare.clone()), ("an empty last page", [bare, empty].concat())] {
+        same(name, &whole(&file, 0), &want);
+        // The last one is in the last page.
+        for at in [0, 300_000, 750_000, 780_000] {
+            let part = Part::new(file.clone(), 0);
+            let mut more = pieces(&part, 3000);
+            let mut it = open(&part, &mut more);
+            same(name, &it.rest(Some(at), &mut more), &want[at as usize * 2..]);
+            same(name, &whole(&file, at), &want[at as usize * 2..]);
+        }
+    }
+}
+
 #[test]
 fn a_jump_behind_the_end_is_the_end() {
     for (name, data) in files() {

@@ -275,11 +275,29 @@ impl Seen {
 /// time. A busy PC can delay one of two requests that leave together until the other one is answered, so a different
 /// order only counts when it is there three times.
 async fn both(plain: &[u8], set: impl Fn(&mut World), act: impl AsyncFn(&Stage) -> Vec<Heard>) -> Seen {
+    each_way(ways(), plain, set, act).await
+}
+
+/// Those that can be compared after an answer with this status. Ours asks a second time where the borrowed one gives up.
+fn ways_after(status: u16) -> &'static [Way] {
+    if net::passes(status) {
+        &[Way::Ours]
+    } else {
+        ways()
+    }
+}
+
+async fn each_way(
+    ways: &[Way],
+    plain: &[u8],
+    set: impl Fn(&mut World),
+    act: impl AsyncFn(&Stage) -> Vec<Heard>,
+) -> Seen {
     let mut tries = 0;
     loop {
         tries += 1;
         let mut all = Vec::new();
-        for way in ways() {
+        for way in ways {
             rested().await;
             let stage = Stage::new(*way, plain, &set);
             let heard = act(&stage).await;
@@ -462,7 +480,9 @@ async fn a_refusal(kind: &str) {
             w.rule(kind, move |_| Some(if status == 429 { Answer::wait(1) } else { Answer::status(status) }));
         };
         let act = async |s: &Stage| vec![s.play("a").await];
-        let seen = both(OGG, set, act).await;
+        // A download goes on by itself in both of them.
+        let ways = if kind == "data" { ways() } else { ways_after(status) };
+        let seen = each_way(ways, OGG, set, act).await;
         let heard = &seen.heard[0];
         assert_eq!(heard.whole(), kind == "release a", "{kind} {status}: {heard:?}");
         if status == 429 && kind != "release a" {
@@ -503,6 +523,37 @@ async fn a_token_that_ran_out_is_replaced_once() {
         let expected = (if TLS && license { 3 } else { 2 }, usize::from(license));
         assert_eq!((seen.count(kind), seen.count("token")), expected, "{kind}");
     }
+}
+
+/// The address, the license, what the song is and the client token: one that fails for a reason that passes is asked for
+/// once more, and the song plays. A second failure is the last word, and so is any other answer.
+#[tokio::test(flavor = "multi_thread")]
+async fn what_fails_before_the_file_for_a_reason_that_passes_gets_a_second_try() {
+    let _alone = alone().await;
+    let cut = || Answer { cut: Some(0), ..Answer::ok(vec![0; 9]) };
+    let play = async |kind: &'static str, times, answer: fn() -> Answer| {
+        let set = move |w: &mut World| {
+            w.song("a", plain_song(&[2]));
+            if kind == "token" {
+                // Otherwise the one from before is still good. The borrowed request tries another access token first.
+                w.rule("license", |n| (n < if TLS { 2 } else { 1 }).then(|| Answer::status(401)));
+            }
+            w.rule(kind, move |n| (n < times).then(answer));
+        };
+        let act = async |s: &Stage| vec![s.play("a").await];
+        let seen = each_way(&[Way::Ours], OGG, set, act).await;
+        (seen.heard[0].whole(), seen.count(kind), seen.count("data"))
+    };
+    for kind in ["files a", "address", "license", "token"] {
+        assert_eq!(play(kind, 1, || Answer::status(503)).await, (true, 2, 1), "{kind}");
+        assert_eq!(play(kind, 1, cut).await, (true, 2, 1), "{kind}: the connection broke");
+        assert_eq!(play(kind, 9, || Answer::status(503)).await.1, 2, "{kind}: twice");
+        if kind != "token" {
+            assert_eq!(play(kind, 9, || Answer::status(404)).await.1, 1, "{kind}: it says that there is none");
+        }
+    }
+    // The other tests expect that there is a client token.
+    assert!(Stage::new(Way::Ours, OGG, |w| w.song("a", plain_song(&[2]))).play("a").await.whole());
 }
 
 /// 403 for one format, then for all of them, and other releases after that.
@@ -558,7 +609,8 @@ async fn a_refusal_after_the_file_was_begun_costs_as_much_as_today() {
                     move |n| (n < times).then(|| if status == 429 { Answer::wait(1) } else { Answer::status(status) });
                 w.rule(&format!("license {}", &file_name("b", 2)[..32]), answer);
             };
-            let seen = both(OGG, set, async |s| vec![s.play("a").await, s.play("b").await]).await;
+            let act = async |s: &Stage| vec![s.play("a").await, s.play("b").await];
+            let seen = each_way(ways_after(status), OGG, set, act).await;
             let (license, address) =
                 (format!("license {}", file_name("b", 2)), format!("address {}", file_name("b", 2)));
             let early = seen.asked.iter().any(|a| a.kind == address && !a.after.contains(&license));
@@ -579,11 +631,9 @@ async fn a_client_token_that_does_not_come_ends_the_song() {
             w.rule("license", |_| Some(Answer::status(401)));
             w.rule("token", move |_| Some(if status == 429 { Answer::wait(1) } else { Answer::status(status) }));
         };
-        let seen = both(OGG, set, async |s| {
-            // The first time it has one and has to replace it, the second time there is none.
-            vec![s.play("a").await, s.play("a").await]
-        })
-        .await;
+        // The first time it has one and has to replace it, the second time there is none.
+        let act = async |s: &Stage| vec![s.play("a").await, s.play("a").await];
+        let seen = each_way(ways_after(status), OGG, set, act).await;
         assert!(seen.heard.iter().all(|h| !h.whole()), "{status}");
         let next = format!("license {}", file_name("a", 1));
         assert_eq!(seen.count(&next), 0, "{status}: it says nothing about the format");

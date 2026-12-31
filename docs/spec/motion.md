@@ -161,12 +161,15 @@ large one and the small ones nod together.
   1.25 s of the new part are known, which is before it is heard, and stays with his beat only if it has 70 % of the proof
   of the best one.
 - **Not always the same.** With every fourth nod he leans a little further and looks there, with every eighth more so.
-- **No jumps.** When the beat is another one, after a seek or with the next song, he goes over to it with a half-life of 60 ms.
+- **No jumps.** When the beat is another one, after a seek or with the next song, he goes over to it with a half-life of 60 ms,
+  and by the next beat at the latest. A beat that is only known when its nod should have begun gets a smaller nod, and one that is
+  over gets none, so he is never late.
 - **Another device.** Its sound is not here. With a known tempo (`Query::TrackAudio`) he nods at it, half or double as
   above, but where the beat begins is not known. Without one he keeps a calm rhythm of 0.62 s.
 
 **Where the beat comes from.** Both players hand each decoded piece to `gravify-beat` before it is heard, up to one and a
-half seconds ahead in our own player and two in the shipped one, on the thread that decodes and never in the callback of the sound device. It finds where low, middle and high
+half seconds ahead in our own player and two in the shipped one, on the thread that decodes and never in the callback of the sound device. In the first 6 s of a song and after a jump ours keeps
+that ring full while he nods, so that the first beat is known before it is heard. It finds where low, middle and high
 bands get louder at once, tells kick, snare and the rest apart, and looks four times a second whether its tempo and place still
 fit the last twelve seconds. As often, or twice a second once it is sure, it tries all the others. What he expects must then come true, or he nods less. A better beat must stay better for up
 to six seconds before he changes. A tempo from the service is a hint and can be wrong. The player hands over the place

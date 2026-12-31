@@ -48,6 +48,11 @@ pub trait LocalFiles: Send + Sync {
     /// The songs that are there, each with the address that was asked for. All at once, so that the folders are read
     /// once for those that are not.
     fn about(&self, uris: &[Uri]) -> Vec<(Uri, Track)>;
+    /// Those among Liked Songs that can be played, in their order, each with the number of Spotify's songs before it.
+    /// This one does not hold up its thread.
+    fn saved(&self) -> engine::Answer<Vec<(Uri, usize)>> {
+        Box::pin(std::future::ready(None))
+    }
 }
 
 /// For who has none.

@@ -1,6 +1,7 @@
 //! The saved songs that lie on a PC. The server leaves them out of the list of Liked Songs, so they are put in
 //! here at the place their date gives them. Which songs these are is read from the collection.
 
+use futures_util::future::join_all;
 use gravify_api::genres::SavedLocal;
 use gravify_api::{ApiError, SpotifyClient};
 use gravify_model::local::{described, respelled, same, Address};
@@ -19,6 +20,11 @@ const KEPT: Duration = Duration::from_secs(30 * 60);
 const ECHO: Duration = Duration::from_secs(10);
 /// How long the list is not asked for again after a failure.
 const REST: Duration = Duration::from_secs(60);
+
+/// To find the places of all of them so many pages are asked for at once, so many times, with so many rows each.
+const AT_ONCE: usize = 6;
+const ROUNDS: usize = 6;
+const ROWS: usize = 100;
 
 /// How many songs of the server are newer than a local one: at least and at most.
 type Rank = (usize, usize);
@@ -61,6 +67,8 @@ struct Edit {
 pub struct SavedLocals {
     /// Held while the list is on its way, so that questions share the request.
     known: Mutex<Known>,
+    /// Held while the places of all of them are looked for, so that this goes on once, and when it failed last.
+    places: Mutex<Option<Instant>>,
     /// Never held for long.
     outside: Lock<Outside>,
 }
@@ -230,6 +238,47 @@ impl SavedLocals {
         Ok(rows.merged(&places, offset, limit))
     }
 
+    /// The songs, and how many of the server's stand before each in the whole list. The player gets that list without them.
+    /// The music waits for it, so it asks for several pages at once. When they do not come, only those songs are in it
+    /// whose place is known.
+    pub async fn places(&self, client: &SpotifyClient, me: &str) -> Vec<(Uri, usize)> {
+        let mut last = self.places.lock().await;
+        let (mut places, _) = self.read(client, me).await;
+        let mut rows = Rows { total: places.total, ..Default::default() };
+        let mut failed = last.is_some_and(|at| at.elapsed() < REST);
+        for _ in 0..if failed { 0 } else { ROUNDS } {
+            let asked = rows.next(&places).into_iter();
+            let pages = asked.map(|at| client.liked_songs(PageCursor::new(at as u64, ROWS as u64)));
+            let pages = join_all(pages).await;
+            if pages.is_empty() {
+                break;
+            }
+            for page in pages {
+                match page {
+                    Ok(page) => rows.take(page, &mut places),
+                    Err(e) => {
+                        failed = true;
+                        // The connection has its own way of coming back.
+                        *last = (!matches!(e, ApiError::Offline(_))).then(Instant::now).or(*last);
+                    }
+                }
+            }
+            if failed {
+                break;
+            }
+        }
+        places.total = rows.total.or(places.total);
+        self.learn(&places).await;
+        if places.listed {
+            return Vec::new();
+        }
+        let most = places.total.unwrap_or(usize::MAX);
+        let all = places.songs.into_iter().zip(places.ranks).map(|(song, (low, high))| (song.uri, low, high.min(most)));
+        // Of a place that is not known exactly the middle is nearest to it.
+        let near = |low: usize, high: usize| low.min(high) + high.saturating_sub(low) / 2;
+        all.filter(|(_, low, high)| !failed || low >= high).map(|(uri, low, high)| (uri, near(low, high))).collect()
+    }
+
     /// Keeps what the pages told, so that the next ones need one request each.
     async fn learn(&self, places: &Places) {
         let mut known = self.known.lock().await;
@@ -334,6 +383,48 @@ impl Rows {
         }
     }
 
+    /// Where the next pages begin that tell most about the places which are still open.
+    fn next(&self, places: &Places) -> Vec<usize> {
+        let mut next: Vec<usize> = Vec::new();
+        if places.listed {
+            return next;
+        }
+        // Where least is known comes first, and of the songs that lie between the same two rows some of each part.
+        let mut from = 0;
+        let gaps = places.ranks.chunk_by(|a, b| a == b).map(|same| {
+            let songs = &places.songs[from..from + same.len()];
+            from += same.len();
+            (same[0].0, same[0].1.min(self.total.unwrap_or(usize::MAX)), songs)
+        });
+        let mut gaps: Vec<_> = gaps.filter(|(low, high, _)| low < high).collect();
+        gaps.sort_by_key(|(low, high, _)| std::cmp::Reverse(high - low));
+        let some = gaps.into_iter().flat_map(|(low, high, songs)| {
+            let step = songs.len().div_ceil(AT_ONCE);
+            songs.iter().skip(step / 2).step_by(step).map(move |song| (low, high, song))
+        });
+        for (low, high, song) in some {
+            let last = high.saturating_sub(ROWS).max(low);
+            let around = |row: usize| row.saturating_sub(ROWS / 2).clamp(low, last);
+            let newer = low.checked_sub(1).and_then(|row| self.rows.get(&row));
+            let asked = match (newer, self.rows.get(&high)) {
+                // The date gives a good guess, and where the dates are uneven the middle does.
+                (Some((_, newer)), Some((_, older))) => {
+                    let part = newer.saturating_sub(song.added) as f64 / newer.saturating_sub(*older).max(1) as f64;
+                    [around(low + ((high - low) as f64 * part) as usize), around(low + (high - low) / 2)]
+                }
+                // Both ends have to be read for that. How far down the last one is says the first answer.
+                _ if self.total.is_none() => [low, low],
+                _ => [low, last],
+            };
+            for at in asked {
+                if next.len() < AT_ONCE && next.iter().all(|other| at.abs_diff(*other) >= ROWS / 2) {
+                    next.push(at);
+                }
+            }
+        }
+        next
+    }
+
     /// The rows of the server that a merged page can need.
     fn window(&self, places: &Places, offset: usize, limit: usize) -> (usize, usize) {
         let end = offset + limit;
@@ -419,6 +510,8 @@ mod tests {
         /// The requests for the list, and for the collection.
         asked: Lock<(usize, usize)>,
         refused: Lock<bool>,
+        /// The list answers 429 from this row on.
+        busy: Lock<Option<u64>>,
     }
 
     fn part(field: u8, data: &[u8]) -> Vec<u8> {
@@ -437,6 +530,8 @@ mod tests {
     #[async_trait]
     impl Transport for Server {
         async fn send(&self, request: TransportRequest) -> Result<TransportResponse, ApiError> {
+            // An answer takes time, so others get their turn.
+            tokio::task::yield_now().await;
             let mut asked = self.asked.lock().unwrap();
             let (status, body) = if request.url.contains("/collection/v2/paging") {
                 asked.1 += 1;
@@ -458,6 +553,9 @@ mod tests {
                 asked.0 += 1;
                 let asked = request.variables.unwrap();
                 let (offset, limit) = (asked["offset"].as_u64().unwrap(), asked["limit"].as_u64().unwrap());
+                if self.busy.lock().unwrap().is_some_and(|from| offset >= from) {
+                    return Err(ApiError::RateLimited { retry_after: None });
+                }
                 let all = self.listed.lock().unwrap();
                 let rows = all.iter().skip(offset as usize).take(limit as usize).map(|(uri, added)| {
                     json!({ "addedAt": { "isoString": date(*added) },
@@ -577,6 +675,106 @@ mod tests {
             assert_eq!(t.page(offset, 100).await.items.len(), 100);
         }
         assert_eq!(t.asked(), (19, 0));
+    }
+
+    #[tokio::test]
+    async fn the_player_is_told_the_same_places_with_few_requests() {
+        let listed: Vec<u64> = (0..5000).map(|n| 1_000_000 - n * 10).collect();
+        // Before the first, in the second of another one, two together in the middle, and behind the last.
+        let t = Test::new(&listed, &[1_000_005, 999_000, 970_005, 970_003, 5]);
+        let places = t.saved.places(&t.client, "me").await;
+        assert_eq!(places.iter().map(|p| p.1).collect::<Vec<_>>(), [0, 100, 3000, 3000, 5000]);
+        let mut whole: Vec<_> = t.server.listed.lock().unwrap().iter().map(|(uri, _)| uri.clone()).collect();
+        for (i, (uri, before)) in places.iter().enumerate() {
+            whole.insert(before + i, uri.as_str().into());
+        }
+        assert_eq!(whole, t.whole());
+        let asked = t.asked().0;
+        assert!(asked <= 12, "{asked}");
+        assert_eq!(t.saved.places(&t.client, "me").await, places);
+        assert_eq!(t.asked(), (0, 0), "they are known now");
+        // An empty list, and one that has them itself.
+        let empty = Test::new(&[], &[7]);
+        assert_eq!(empty.saved.places(&empty.client, "me").await, [(song(0), 0)]);
+        let own = Test::new(&[50, 40], &[45]);
+        own.server.listed.lock().unwrap().insert(1, (song(0).as_str().into(), 45));
+        assert!(own.saved.places(&own.client, "me").await.is_empty());
+    }
+
+    /// Many saved in one minute and then none for weeks, and the list was just opened, which shows only its beginning.
+    #[tokio::test]
+    async fn the_places_are_found_where_the_dates_are_uneven() {
+        let mut at = 1_700_000_000;
+        let listed: Vec<u64> = (0..10_000_u64)
+            .map(|n| {
+                at -= if n % 40 == 0 { n * 7919 % 3_000_000 } else { n * 31 % 60 };
+                at
+            })
+            .collect();
+        let local = [900, 2345, 4711, 7003, 9120].map(|n| listed[n] + 1);
+        let t = Test::new(&listed, &local);
+        t.page(0, 100).await;
+        t.asked();
+        let places = t.saved.places(&t.client, "me").await;
+        let right = local.map(|at| listed.iter().filter(|other| **other > at).count());
+        assert_eq!(places.iter().map(|p| p.1).collect::<Vec<_>>(), right);
+        let asked = t.asked().0;
+        assert!(asked <= 25, "{asked}");
+    }
+
+    /// They cannot all be found with so few pages. What is left is not far from its place.
+    #[tokio::test]
+    async fn many_local_songs_are_all_near_their_places() {
+        let mut at = 1_700_000_000;
+        let dates = (0..10_000_u64).map(|n| {
+            at -= if n % 40 == 0 { n * 7919 % 3_000_000 } else { n * 31 % 60 };
+            at
+        });
+        let listed: Vec<u64> = dates.collect();
+        for many in [100, 900] {
+            let mut right: Vec<usize> = (0..many).map(|n| n * 7919 % 10_000).collect();
+            right.sort_unstable();
+            let t = Test::new(&listed, &right.iter().map(|n| listed[*n] + 1).collect::<Vec<_>>());
+            t.page(0, 100).await;
+            t.asked();
+            let places = t.saved.places(&t.client, "me").await;
+            let newer = |n: &usize| listed.partition_point(|at| *at > listed[*n] + 1);
+            let off = places.iter().zip(&right).map(|(place, n)| place.1.abs_diff(newer(n))).max();
+            assert!(places.len() == many && off < Some(500), "{many}: {off:?}");
+            let asked = t.asked().0;
+            assert!(asked <= AT_ONCE * ROUNDS, "{asked}");
+        }
+    }
+
+    /// Who presses play again and again starts one search.
+    #[tokio::test]
+    async fn the_places_are_looked_for_once_at_a_time() {
+        let listed: Vec<u64> = (0..5000).map(|n| 1_000_000 - n * 10).collect();
+        let t = Test::new(&listed, &[999_995, 970_005]);
+        let one = t.saved.places(&t.client, "me").await;
+        let alone = t.asked();
+        t.saved.unsure();
+        let ask = || t.saved.places(&t.client, "me");
+        let (a, b, c) = tokio::join!(ask(), ask(), ask());
+        assert!(a == one && b == one && c == one);
+        assert_eq!(t.asked(), alone, "as many as for one");
+    }
+
+    #[tokio::test(start_paused = true)]
+    async fn the_places_are_not_looked_for_again_right_after_a_failure() {
+        let listed: Vec<u64> = (0..5000).map(|n| 1_000_000 - n * 10).collect();
+        let t = Test::new(&listed, &[999_995, 970_005]);
+        let ask = || t.saved.places(&t.client, "me");
+        let one = ask().await;
+        t.saved.unsure();
+        *t.server.busy.lock().unwrap() = Some(100);
+        assert_eq!(ask().await, [one[0].clone()], "the place of the other one is not known");
+        t.asked();
+        assert_eq!(ask().await, [one[0].clone()]);
+        assert_eq!(t.asked(), (0, 0));
+        *t.server.busy.lock().unwrap() = None;
+        tokio::time::advance(REST).await;
+        assert_eq!(ask().await, one);
     }
 
     #[tokio::test]

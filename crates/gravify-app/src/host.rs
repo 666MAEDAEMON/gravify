@@ -46,6 +46,10 @@ impl gravify_engine::LocalFiles for Here {
     fn about(&self, uris: &[gravify_model::Uri]) -> Vec<(gravify_model::Uri, gravify_model::Track)> {
         self.0.about(uris)
     }
+    fn saved(&self) -> gravify_engine::engine::Answer<Vec<(gravify_model::Uri, usize)>> {
+        let songs = self.0.clone();
+        Box::pin(async move { songs.saved().await })
+    }
 }
 
 pub struct Host {

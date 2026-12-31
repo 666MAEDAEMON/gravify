@@ -4,6 +4,8 @@ use gravify_audio::download::{download, Failure, Http};
 use reqwest::header::{ACCEPT, ACCEPT_ENCODING, AUTHORIZATION, RETRY_AFTER, USER_AGENT};
 use reqwest::Method;
 use serde_json::Value;
+use std::sync::atomic::{AtomicUsize, Ordering};
+use std::sync::Arc;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 pub const SPOTIFY_DESKTOP_VERSION: &str = "1.3.14.3042";
@@ -16,6 +18,8 @@ pub struct ApiClient {
     files: Http,
     token: String,
     session: Option<AuthSession>,
+    /// Answers that said no or asked for a pause, also those that nobody was told of.
+    refusals: Arc<AtomicUsize>,
 }
 
 impl ApiClient {
@@ -29,7 +33,7 @@ impl ApiClient {
         let http = build().expect("build reqwest client");
         // Requests and files share connections until one of them falls silent.
         let files = Http::new(http.clone(), move || build().ok());
-        Self { http, files, token, session }
+        Self { http, files, token, session, refusals: Default::default() }
     }
 
     pub fn from_session(session: &AuthSession) -> Self {
@@ -46,7 +50,27 @@ impl ApiClient {
         Ok(self.token.clone())
     }
 
+    /// How often a server answered with 403 or 429 so far.
+    pub fn refusals(&self) -> usize {
+        self.refusals.load(Ordering::Relaxed)
+    }
+
+    fn note(&self, status: u16) {
+        if matches!(status, 403 | 429) {
+            self.refusals.fetch_add(1, Ordering::Relaxed);
+        }
+    }
+
     async fn send_auth<F>(&self, build: F) -> Result<reqwest::Response, SpotifyError>
+    where
+        F: Fn(&str) -> reqwest::RequestBuilder,
+    {
+        let resp = self.send_with_token(build).await?;
+        self.note(resp.status().as_u16());
+        Ok(resp)
+    }
+
+    async fn send_with_token<F>(&self, build: F) -> Result<reqwest::Response, SpotifyError>
     where
         F: Fn(&str) -> reqwest::RequestBuilder,
     {
@@ -123,11 +147,17 @@ impl ApiClient {
     ) -> Result<(), SpotifyError> {
         let began = std::time::Instant::now();
         let done = download(&self.files, urls, give).await.map_err(|e| match e {
-            Failure::Busy(until) => SpotifyError::RateLimited {
-                retry_after: until.and_then(|s| parse_retry_after(&s, SystemTime::now())),
-                body: "the server of the file wants a rest".into(),
-            },
-            Failure::Status(status) => SpotifyError::Status { status, body: String::new() },
+            Failure::Busy(until) => {
+                self.note(429);
+                SpotifyError::RateLimited {
+                    retry_after: until.and_then(|s| parse_retry_after(&s, SystemTime::now())),
+                    body: "the server of the file wants a rest".into(),
+                }
+            }
+            Failure::Status(status) => {
+                self.note(status);
+                SpotifyError::Status { status, body: String::new() }
+            }
             Failure::WrongPart => SpotifyError::Status {
                 status: 206,
                 body: "server returned the wrong byte range".into(),
@@ -250,15 +280,16 @@ async fn decode_bytes(resp: reqwest::Response) -> Result<Vec<u8>, SpotifyError> 
     let retry_after = (status == 429)
         .then(|| retry_after_header(resp.headers()))
         .flatten();
-    let bytes = resp.bytes().await?;
+    let bytes = resp.bytes().await;
     if !(200..300).contains(&status) {
-        let body = String::from_utf8_lossy(&bytes).to_string();
+        // A refusal is one, also when the connection broke behind it.
+        let body = String::from_utf8_lossy(&bytes.unwrap_or_default()).to_string();
         if status == 429 {
             return Err(SpotifyError::RateLimited { retry_after, body });
         }
         return Err(SpotifyError::Status { status, body });
     }
-    Ok(bytes.to_vec())
+    Ok(bytes?.to_vec())
 }
 
 #[cfg(test)]
@@ -385,6 +416,25 @@ mod tests {
         let err = whole(&url).await.unwrap_err();
         assert_eq!(err.status_code(), Some(429));
         assert_eq!(err.retry_after(), Some(Duration::from_secs(9)));
+    }
+
+    /// The connection breaks within the answer. That is no trouble of the connection for which one asks again.
+    #[tokio::test]
+    async fn a_refusal_that_is_cut_off_is_still_one_and_is_counted() {
+        let api = ApiClient::new("t");
+        for (n, status) in ["403 Forbidden", "429 Too Many Requests", "503 Unavailable"].into_iter().enumerate() {
+            let listener = std::net::TcpListener::bind("127.0.0.1:0").unwrap();
+            let url = format!("http://{}/", listener.local_addr().unwrap());
+            std::thread::spawn(move || {
+                let (mut s, _) = listener.accept().unwrap();
+                let _ = s.read(&mut [0; 4096]).unwrap();
+                write!(s, "HTTP/1.1 {status}\r\nretry-after: 17\r\ncontent-length: 9\r\n\r\nno").unwrap();
+            });
+            let err = api.post_bytes_with_headers(&url, b"x".to_vec(), &[]).await.unwrap_err();
+            assert_eq!(err.status_code().unwrap().to_string(), status[..3]);
+            assert_eq!(err.retry_after(), (n == 1).then_some(Duration::from_secs(17)));
+            assert_eq!(api.clone().refusals(), (n + 1).min(2));
+        }
     }
 
     #[test]

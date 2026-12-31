@@ -988,6 +988,28 @@ impl std::ops::Deref for LocalSongs {
     }
 }
 
+impl LocalSongs {
+    /// The saved songs that can be played from this PC, each with the number of Spotify's that stand before it in Liked
+    /// Songs. It goes on when nobody waits for it any more, and is quicker the next time.
+    pub async fn saved(&self) -> Option<Vec<(Uri, usize)>> {
+        if self.folders().is_empty() {
+            return None;
+        }
+        let shared = self.0.clone();
+        let task = tokio::spawn(async move {
+            let me = crate::change::resolve_username(&shared.client, &shared.cached_username).await.ok()?;
+            let saved = shared.memory.liked.local.places(&shared.client, &me).await;
+            let there = move || {
+                let uris: Vec<Uri> = saved.iter().map(|(uri, _)| uri.clone()).collect();
+                let plays = shared.memory.local.playable(&uris);
+                saved.into_iter().zip(plays).filter(|(_, plays)| *plays).map(|(song, _)| song).collect()
+            };
+            tokio::task::spawn_blocking(there).await.ok()
+        });
+        task.await.ok()?
+    }
+}
+
 /// The limit that is chosen is for the songs. The pictures come on top, with never more than the settings page says.
 fn picture_share(mib: u32) -> u64 {
     (u64::from(mib.max(16)) << 20).min(DEFAULT_CACHE_LIMIT_BYTES)

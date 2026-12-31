@@ -76,9 +76,13 @@ Everything else fails at once with "this engine cannot play it".
 ### 3.1 The requests for one song
 
 Written down from the borrowed loader on 2026-12-30, so that ours asks for the same. `tests/loaders.rs` compares both at the socket.
-Ours asks for less in two cases and is more careful in two others. They are listed at the end of this section.
+Ours asks for less in two cases, is more careful in two others, and asks once more after a failure that passes. They are listed at the end of this section.
 Every request of the first table carries the access token. When the answer is 401 the token is replaced once, and if there is a new
-one the request is sent once more. Nothing else is repeated.
+one the request is sent once more.
+
+What the song is, its client token, its address and its license are asked for a second time after 0.3 s when there was no connection
+or it broke, and after a 408, 500, 502, 503 or 504. A second failure is the last word. Any other answer is taken as it is, and so is a
+client token that did not come within its 30 s. A 401, 403 or 429 counts as that also when the connection broke behind it. The file itself goes on by its own rules, see point 4.
 
 | Request | Headers besides the token | Body |
 | --- | --- | --- |
@@ -135,6 +139,9 @@ The order:
 - The search for other releases ends with a 429. The borrowed one goes on with the next release.
 - The 30 s for the client token. The borrowed one waits without an end.
 - A file that ends too early although the server named its length is not kept as a whole one.
+- The second try after a failure that passes. The borrowed one begins the song anew instead, once, if nothing of it came and the failure
+  took less than 10 s (`rustify-player/src/loader.rs`), so it also repeats what had worked. It does not do so when any answer to its
+  loader since the song was begun was a 403 or a 429, also one that nobody was told of, as for the release that plays.
 
 **Which release plays.** Each entry of `media` has an item, or is one, with a kind (`track_type`) and an address
 (`metadata.uri`, or else the key of the entry). An empty item makes the whole answer worthless. Videos do not count, nor does what another

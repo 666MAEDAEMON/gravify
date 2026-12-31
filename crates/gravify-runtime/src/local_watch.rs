@@ -2,12 +2,14 @@
 //! somebody shows such a song, and again when the folders, the settings or the files are different.
 
 use crate::local::{is_song, LocalFiles};
+use gravify_audio::folders;
 use gravify_state::Event as Told;
 use notify::{Event, EventKind, RecommendedWatcher, RecursiveMode, Watcher};
 use std::collections::BTreeSet;
 use std::ops::Deref;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::sync::mpsc::{channel, Receiver, RecvTimeoutError, Sender};
+use std::sync::Arc;
 use std::time::{Duration, Instant};
 
 /// Copying an album is one change, not one for every file.
@@ -17,9 +19,14 @@ const LONGEST: Duration = Duration::from_secs(5);
 /// How often it is seen whether the folders are there. Nobody tells when a disk is taken away or plugged in.
 const SEEN: Duration = if cfg!(test) { Duration::from_millis(300) } else { Duration::from_secs(30) };
 
+/// How long a folder may take to say that it is there. One that says so later is looked at then.
+const PATIENCE: Duration = Duration::from_secs(1);
+
 enum Word {
     Look,
     Changed,
+    /// A folder that did not answer is there by now.
+    There,
     Stop,
 }
 
@@ -40,7 +47,9 @@ impl LocalWatch {
         let (tx, rx) = channel();
         let words = tx.clone();
         let run = move || {
-            let mut watch = Folders { words, watcher: None, watched: BTreeSet::new() };
+            let there = folders::Folders::new(PATIENCE);
+            let is_there = |dir: &Path| dir.is_dir();
+            let mut watch = Folders { words, is_there, there, watcher: None, watched: BTreeSet::new() };
             let mut any = watch.follow(songs.folders());
             tell(Told::LocalFiles(songs.look()));
             while let Some(why) = next(&rx, any) {
@@ -77,12 +86,13 @@ fn next(rx: &Receiver<Word>, any: bool) -> Option<Why> {
         Err(RecvTimeoutError::Timeout) => return Some(Why::Waited),
         Err(RecvTimeoutError::Disconnected) => return None,
     };
-    let began = Instant::now();
+    let (began, mut changed) = (Instant::now(), false);
     loop {
         match word {
             Word::Stop => return None,
             Word::Look => return Some(Why::Told),
-            Word::Changed => {}
+            Word::There => return Some(if changed { Why::Told } else { Why::Waited }),
+            Word::Changed => changed = true,
         }
         let left = QUIET.min(LONGEST.saturating_sub(began.elapsed()));
         match rx.recv_timeout(left) {
@@ -95,15 +105,34 @@ fn next(rx: &Receiver<Word>, any: bool) -> Option<Why> {
 
 struct Folders {
     words: Sender<Word>,
+    is_there: fn(&Path) -> bool,
+    /// Whether each of them is, and whether it was not when it was asked.
+    there: Arc<folders::Folders<(bool, bool)>>,
     watcher: Option<RecommendedWatcher>,
     watched: BTreeSet<PathBuf>,
 }
 
 impl Folders {
+    fn there(&self, folders: &[PathBuf]) -> BTreeSet<PathBuf> {
+        let (began, words, is_there, before) = (Instant::now(), self.words.clone(), self.is_there, self.known());
+        // Only what is new, or a drive that always takes so long would be asked again and again without a pause.
+        let came = move |there: &[(bool, bool)]| {
+            if there == [(true, true)] && began.elapsed() > PATIENCE {
+                let _ = words.send(Word::There);
+            }
+        };
+        self.there.look(folders, move |dir, _| Some(vec![(is_there(dir), !before.contains(dir))]), came);
+        self.known()
+    }
+
+    fn known(&self) -> BTreeSet<PathBuf> {
+        self.there.found().into_iter().filter(|(_, there)| there[0].0).map(|(dir, _)| dir).collect()
+    }
+
     /// Watches those of these folders that are there, and no others. Says whether the settings name any.
     fn follow(&mut self, folders: Vec<PathBuf>) -> bool {
         let any = !folders.is_empty();
-        let there: BTreeSet<PathBuf> = folders.into_iter().filter(|dir| dir.is_dir()).collect();
+        let there = self.there(&folders);
         if there.is_empty() {
             (self.watcher, self.watched) = (None, BTreeSet::new());
             return any;
@@ -140,7 +169,7 @@ fn matters(event: &Event) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use std::sync::{Arc, Mutex};
+    use std::sync::Mutex;
 
     /// A song, a renamed one, one that is deleted, and another folder arrive without anybody asking for a page.
     #[test]
@@ -174,6 +203,57 @@ mod tests {
         drop(watch);
         // The thread ends and lets go of the files, and with them of the last sender.
         assert_eq!(told(), Err(RecvTimeoutError::Disconnected));
+    }
+
+    /// The first look does not wait for a folder that does not answer, and it is followed as soon as it does.
+    #[test]
+    fn a_folder_that_does_not_answer_is_followed_when_it_does() {
+        let (dead, live) = (tempfile::tempdir().unwrap(), tempfile::tempdir().unwrap());
+        let folders = [dead.path().to_path_buf(), live.path().to_path_buf()];
+        let (words, told) = channel();
+        let there = folders::Folders::new(PATIENCE);
+        let (answer, waits) = channel::<()>();
+        let (waits, late) = (Mutex::new(waits), words.clone());
+        let search = move |_: &std::path::Path, _: &folders::Sign| {
+            waits.lock().unwrap().recv().ok()?;
+            Some(vec![(true, true)])
+        };
+        there.look(&folders[..1], search, move |_| _ = late.send(Word::There));
+        let is_there = |dir: &Path| dir.is_dir();
+        let mut watch = Folders { words, is_there, there, watcher: None, watched: BTreeSet::new() };
+        assert!(watch.follow(folders.to_vec()));
+        assert_eq!(watch.watched, BTreeSet::from([folders[1].clone()]));
+        answer.send(()).unwrap();
+        assert!(matches!(told.recv_timeout(Duration::from_secs(20)), Ok(Word::There)));
+        watch.follow(folders.to_vec());
+        assert_eq!(watch.watched, BTreeSet::from(folders));
+    }
+
+    /// Its first answer is news. After that it is asked every 30 s like the others, and not without a pause.
+    #[test]
+    fn a_drive_that_always_takes_long_is_not_asked_without_a_pause() {
+        let folder = tempfile::tempdir().unwrap();
+        let (words, told) = channel();
+        let is_there = |_: &Path| {
+            std::thread::sleep(PATIENCE + PATIENCE / 5);
+            true
+        };
+        let there = folders::Folders::new(PATIENCE);
+        let mut watch = Folders { words, is_there, there, watcher: None, watched: BTreeSet::new() };
+        watch.follow(vec![folder.path().to_path_buf()]);
+        assert!(matches!(told.recv_timeout(Duration::from_secs(20)), Ok(Word::There)));
+        watch.follow(vec![folder.path().to_path_buf()]);
+        assert_eq!(watch.watched.len(), 1);
+        assert!(told.recv_timeout(PATIENCE * 2).is_err());
+    }
+
+    #[test]
+    fn a_change_is_not_forgotten_when_a_folder_answers_meanwhile() {
+        let (words, told) = channel();
+        for (all, why) in [(vec![Word::Changed, Word::There], Why::Told), (vec![Word::There], Why::Waited)] {
+            all.into_iter().for_each(|word| words.send(word).unwrap());
+            assert!(next(&told, true) == Some(why));
+        }
     }
 
     /// As when a disk is unplugged: the folder is gone at once and the system says nothing about it.

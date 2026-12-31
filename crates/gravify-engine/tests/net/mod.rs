@@ -8,7 +8,7 @@
 use gravify_api::wire::{write_bytes_field as bytes, write_string_field as text, write_varint_field as number};
 use gravify_api::{AccessTokens, ApiError, SecretString, Servers, SongRequests};
 use gravify_audio::stream::Later;
-use gravify_engine::loader::{BorrowedLicense, License, Loader, Opener};
+use gravify_engine::loader::{BorrowedLicense, License, Loader, Opener, Refusal};
 use gravify_engine::service::LoadError;
 use rustify_audio::GrowingAudio;
 use rustify_core::auth::{TokenAnswer, TokenSource};
@@ -585,6 +585,11 @@ impl TokenSource for Login {
     }
 }
 
+/// After these our loader asks once more. The borrowed one does not.
+pub fn passes(status: u16) -> bool {
+    matches!(status, 408 | 500 | 502 | 503 | 504)
+}
+
 /// Stands in for the borrowed one where that cannot be reached. The files are not locked then.
 struct MadeUp {
     http: reqwest::Client,
@@ -592,24 +597,26 @@ struct MadeUp {
 }
 
 impl License for MadeUp {
-    fn ask(&self, file: String, token: SecretString) -> Later<Result<Opener, LoadError>> {
+    fn ask(&self, file: String, token: SecretString) -> Later<Result<Opener, Refusal>> {
+        let last = |why| Refusal { why, passes: false };
+        let broken = |e: reqwest::Error| Refusal { why: LoadError::Network(e.to_string()), passes: true };
         let request = self.http.post(format!("http://spclient.wg.spotify.com/key/{file}"));
         let (request, rest) = (request.header("client-token", token.expose()).send(), self.rest.clone());
         Box::pin(async move {
-            let answer = request.await.map_err(|e| LoadError::Network(e.to_string()))?;
+            let answer = request.await.map_err(broken)?;
             match answer.status().as_u16() {
                 200 => {}
-                401 => return Err(LoadError::Unauthorized("401".into())),
-                403 => return Err(LoadError::Restricted("403".into())),
+                401 => return Err(last(LoadError::Unauthorized("401".into()))),
+                403 => return Err(last(LoadError::Restricted("403".into()))),
                 429 => {
                     let seconds = answer.headers()["retry-after"].to_str().unwrap().parse().unwrap();
                     let wait = Duration::from_secs(seconds);
                     *rest.lock().unwrap() = Some(Instant::now() + wait);
-                    return Err(LoadError::RateLimited { rest: wait, message: "429".into() });
+                    return Err(last(LoadError::RateLimited { rest: wait, message: "429".into() }));
                 }
-                other => return Err(LoadError::Other(other.to_string())),
+                other => return Err(Refusal { why: LoadError::Other(other.to_string()), passes: passes(other) }),
             }
-            answer.bytes().await.map_err(|e| LoadError::Network(e.to_string()))?;
+            answer.bytes().await.map_err(broken)?;
             let open: Opener = Box::new(|mut chunks: Chunks, audio: &GrowingAudio| loop {
                 match chunks.blocking_recv() {
                     Some(Chunk::Data(data)) => audio.push(&data).map_err(|e| LoadError::Network(e.to_string()))?,

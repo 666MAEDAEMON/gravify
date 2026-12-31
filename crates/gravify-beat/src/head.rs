@@ -19,6 +19,8 @@ const DOWN: (f64, f64) = (0.17, 0.36);
 const UP: (f64, f64) = (0.52, 0.62);
 /// Seconds in which half of a jump of the beat is made up for.
 const EASES: f64 = 0.06;
+/// So much further down he can get in a second. A nod that is known too late for that is a smaller one.
+const FALLS: f64 = 7.0;
 /// Seconds until the clock follows what the player says, and how far off that may be before it is another place.
 const CLOCK: f64 = 0.35;
 const JUMP: f64 = 0.09;
@@ -72,8 +74,10 @@ pub struct Head {
     next: Turn,
     /// Nods so far.
     count: u64,
-    /// How far he was from where the nods put him when they changed, and when that was.
-    off: (Bow, f64),
+    /// How far he was from where the nods put him when they changed, when that was, and until when it is made up for.
+    off: (Bow, f64, f64),
+    /// A nod that was known too late, with what is left of it.
+    late: Option<Turn>,
     /// How much there is to nod to, 0 to 1, and whether that changes.
     pub groove: f32,
     changes: bool,
@@ -122,6 +126,11 @@ impl Head {
         let next = next.unwrap_or(Turn { at: far, force: 0.0 });
         // The nod that was on its way is the last one now, or it is not for him any more.
         let last = last.unwrap_or(Turn { at: self.last.at.min(now), force: 0.0 });
+        let left = |turn: Turn| match self.late.filter(|l| (l.at - turn.at).abs() < JUMP) {
+            Some(late) => Turn { force: turn.force.min(late.force), ..turn },
+            None => turn,
+        };
+        let (last, next) = (left(last), left(next));
         if (last.at - self.last.at).abs() > 0.2 {
             self.count += 1;
         }
@@ -133,11 +142,27 @@ impl Head {
         // What changed is made up for softly.
         let jump = before.plus(&self.bow(now), -1.0);
         if begins {
-            self.off = (Bow::default(), now);
+            self.off = (Bow::default(), now, now);
         } else if jump.down.abs() > 0.004
             || [jump.trail, jump.side, jump.more, jump.sway].iter().any(|j| j.abs() > 0.05)
         {
-            self.off = (before.plus(&self.led(now), -1.0), now);
+            self.catch_up(before.down, now);
+            self.off = (before.plus(&self.led(now), -1.0), now, self.next.at);
+        }
+    }
+
+    /// Makes the nods smaller for which it is too late, so that he does not go down when the beat is over.
+    fn catch_up(&mut self, down: f32, now: f64) {
+        let (way, back) = self.ways();
+        let can = f64::from(down.max(0.0)) + FALLS * (self.next.at - now).max(0.0);
+        if self.next.at - now < way && can < f64::from(self.next.force) {
+            self.next.force = can as f32;
+            self.late = Some(self.next);
+        }
+        let up = 1.0 - smooth((now - self.last.at) / back) as f32;
+        if up > 0.05 && self.last.force * up > down.max(0.0) {
+            self.last.force = down.max(0.0) / up;
+            self.late = Some(self.last);
         }
     }
 
@@ -161,7 +186,11 @@ impl Head {
 
     /// How he is at a moment up to the next nod.
     pub fn bow(&self, at: f64) -> Bow {
-        self.led(at).plus(&self.off.0, 0.5f64.powf((at - self.off.1).max(0.0) / EASES) as f32)
+        let (off, from, to) = &self.off;
+        let since = (at - from).max(0.0);
+        // On the beat nothing of it is left.
+        let left = 1.0 - smooth(since / (to - from).max(1e-3));
+        self.led(at).plus(off, (0.5f64.powf(since / EASES) * left) as f32)
     }
 
     /// The same as the nods alone want it.
@@ -280,6 +309,28 @@ mod tests {
             assert!(now < 12.8, "he comes to rest soon");
         }
         assert!(head.bow(now).sway.abs() < 0.01);
+    }
+
+    /// The beat of a song may be found at any moment, also a little before it is due or a little after.
+    #[test]
+    fn a_beat_that_is_found_late_is_never_nodded_to_late() {
+        for before in [None, Some(0.22), Some(0.41)] {
+            for found in (100..160).map(|n| f64::from(n) / 100.0) {
+                let mut head = Head::default();
+                let all = run(&mut head, 0.0, 4.0, |now| match before {
+                    _ if now >= found => Some(heard(now, 0.6)),
+                    Some(off) => Some(heard(now + off, 0.6)),
+                    None => Some(Heard { plan: Plan::default(), ..heard(now, 0.6) }),
+                });
+                let lows = all.windows(3).filter(|w| w[1].0 > found + 0.02 && w[1].1.down > 0.1);
+                let lows = lows.filter(|w| w[1].1.down > w[0].1.down && w[1].1.down >= w[2].1.down).map(|w| w[1].0);
+                let lows: Vec<f64> = lows.collect();
+                let right = lows.iter().all(|t| (t / 0.6 - (t / 0.6).round()).abs() * 0.6 < 0.03);
+                assert!(right && lows.len() >= 3, "{before:?}, found at {found}: {lows:?}");
+                let jump = all.windows(2).map(|w| (w[1].1.down - w[0].1.down).abs()).fold(0.0, f32::max);
+                assert!(jump < 0.25, "{before:?}, found at {found}: a jump by {jump}");
+            }
+        }
     }
 
     #[test]

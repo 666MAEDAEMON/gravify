@@ -31,9 +31,16 @@ const REST: Duration = Duration::from_secs(30);
 /// Opens a file while it arrives. Runs on a thread that may wait.
 pub type Opener = Box<dyn FnOnce(Chunks, &GrowingAudio) -> Result<(), LoadError> + Send>;
 
+/// Why there is no license.
+pub struct Refusal {
+    pub why: LoadError,
+    /// The same question may be answered a moment later.
+    pub passes: bool,
+}
+
 /// Who is asked before a file can be opened.
 pub trait License: Send + Sync + 'static {
-    fn ask(&self, file_id: String, client_token: SecretString) -> Later<Result<Opener, LoadError>>;
+    fn ask(&self, file_id: String, client_token: SecretString) -> Later<Result<Opener, Refusal>>;
     /// How long nobody may be asked.
     fn rest(&self) -> Option<Duration>;
 }
@@ -47,10 +54,13 @@ impl BorrowedLicense {
 }
 
 impl License for BorrowedLicense {
-    fn ask(&self, file_id: String, client_token: SecretString) -> Later<Result<Opener, LoadError>> {
+    fn ask(&self, file_id: String, client_token: SecretString) -> Later<Result<Opener, Refusal>> {
         let service = self.0.clone();
         Box::pin(async move {
-            let open = service.open_file(&file_id, client_token.expose()).await.map_err(refusal)?;
+            let open = service.open_file(&file_id, client_token.expose()).await.map_err(|e| {
+                let passes = e.status_code().map_or(matches!(e, SpotifyError::Http(_)), loading::status_passes);
+                Refusal { why: refusal(e), passes }
+            })?;
             let open: Opener = Box::new(move |chunks, audio| open(chunks, audio).map_err(refusal));
             Ok(open)
         })
@@ -419,6 +429,20 @@ impl Inner {
         Ok(false)
     }
 
+    /// Asks a second time when that may help. A download beside it goes on meanwhile.
+    async fn ask_license(&self, file_id: &str, token: &SecretString) -> Result<Opener, LoadError> {
+        let ask = || self.license.ask(file_id.to_owned(), token.clone());
+        let end = match ask().await {
+            Err(Refusal { passes: true, .. }) => {
+                tokio::time::sleep(loading::PAUSE).await;
+                self.may_ask()?;
+                ask().await
+            }
+            end => end,
+        };
+        end.map_err(|refusal| refusal.why)
+    }
+
     /// `None` when there is no license for this file.
     async fn licensed<'a>(&'a self, file: &'a FileEntry, pass: &mut Pass) -> Result<Option<Allowed<'a>>, LoadError> {
         loop {
@@ -426,7 +450,7 @@ impl Inner {
             self.may_ask()?;
             let (to, chunks) = mpsc::channel(WAITING);
             let mut download = Download::new(self.load(file, to));
-            let asking = self.license.ask(file.file_id.clone(), pass.token.clone());
+            let asking = self.ask_license(&file.file_id, &pass.token);
             // A license that will most likely come does not have to be waited for.
             let answer = match self.formats.granted(file.format) {
                 true => download.beside(asking).await,

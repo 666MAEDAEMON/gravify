@@ -9,7 +9,7 @@ use rustify_core::{ApiClient, AudioCache, SpClient, SpotifyError};
 use std::collections::HashMap;
 use std::future::Future;
 use std::sync::{Arc, Condvar, Mutex, MutexGuard};
-use std::time::Duration;
+use std::time::{Duration, Instant};
 use tokio::sync::{Notify, Semaphore};
 
 /// What a finished wait gives the player: audio to stream now, or the name of
@@ -125,6 +125,69 @@ fn forget(loads: &Loads, load: &Arc<Load>) {
     }
 }
 
+/// Fetches a song into the cache and tells `load` when it can be played.
+async fn fetch(sp: &SpClient, cache: &AudioCache, load: &Arc<Load>) -> Result<(), SpotifyError> {
+    let cache_uri = load.uri.clone();
+    if cache.open(&cache_uri).is_some() {
+        load.set(Progress::Cached(cache_uri));
+        return Ok(());
+    }
+    // Relinked tracks keep the requested URI as the cache key, so a
+    // prefetch and playback of the same track share one download.
+    // The relink lookup and the audio files are asked for together;
+    // for a track that needs no relink the files are used as they are.
+    let files = sp.audio_files_for_track(&cache_uri);
+    let resolved = crate::resolve_track_uri(sp, &cache_uri);
+    let (resolved, files) = tokio::join!(resolved, files);
+    if cache.open(&cache_uri).is_some() {
+        load.set(Progress::Cached(cache_uri));
+        return Ok(());
+    }
+    let files = if resolved == cache_uri { Some(files) } else { None };
+    let ready = {
+        let load = load.clone();
+        move |format, audio| load.set(Progress::Ready(format, audio))
+    };
+    sp.stream_audio_under_with(&resolved, &cache_uri, Some(cache), ready, files)
+        .await
+        .map(|_| ())
+}
+
+/// How long after a failure that passes everything is asked for once more, and how quick that failure must have been:
+/// whoever waited for long does not wait for the same again.
+const PAUSE: Duration = Duration::from_millis(300);
+const QUICK: Duration = Duration::from_secs(10);
+
+/// Tries a second time when nothing of the song came yet and the same requests may work a moment later. Not when one of
+/// them was refused or a server asked for a pause: a second try would ask that again too.
+async fn twice<F>(load: &Load, refusals: impl Fn() -> usize, fetch: impl Fn() -> F) -> Result<(), SpotifyError>
+where
+    F: Future<Output = Result<(), SpotifyError>>,
+{
+    let (began, before) = (Instant::now(), refusals());
+    match fetch().await {
+        Err(e)
+            if passes(&e)
+                && began.elapsed() < QUICK
+                && matches!(&*load.progress(), Progress::Waiting) =>
+        {
+            tokio::time::sleep(PAUSE).await;
+            if refusals() != before {
+                return Err(e);
+            }
+            fetch().await
+        }
+        end => end,
+    }
+}
+
+fn passes(e: &SpotifyError) -> bool {
+    match e.status_code() {
+        Some(status) => matches!(status, 408 | 500 | 502 | 503 | 504),
+        None => matches!(e, SpotifyError::Http(_)),
+    }
+}
+
 /// Test-only stream provider for running `rustify-player` against made-up files without live requests.
 #[cfg(feature = "lab")]
 pub enum LabStream {
@@ -194,30 +257,7 @@ impl Loader {
         let sp = self.sp.clone();
         let cache = self.cache.clone();
         self.open_with(uri, urgent, move |load| async move {
-            let cache_uri = load.uri.clone();
-            if cache.open(&cache_uri).is_some() {
-                load.set(Progress::Cached(cache_uri));
-                return Ok(());
-            }
-            // Relinked tracks keep the requested URI as the cache key, so a
-            // prefetch and playback of the same track share one download.
-            // The relink lookup and the audio files are asked for together;
-            // for a track that needs no relink the files are used as they are.
-            let files = sp.audio_files_for_track(&cache_uri);
-            let resolved = crate::resolve_track_uri(&sp, &cache_uri);
-            let (resolved, files) = tokio::join!(resolved, files);
-            if cache.open(&cache_uri).is_some() {
-                load.set(Progress::Cached(cache_uri));
-                return Ok(());
-            }
-            let files = if resolved == cache_uri { Some(files) } else { None };
-            let ready = {
-                let load = load.clone();
-                move |format, audio| load.set(Progress::Ready(format, audio))
-            };
-            sp.stream_audio_under_with(&resolved, &cache_uri, Some(&cache), ready, files)
-                .await
-                .map(|_| ())
+            twice(&load, || sp.refusals(), || fetch(&sp, &cache, &load)).await
         })
     }
 
@@ -294,7 +334,6 @@ impl Loader {
 mod tests {
     use super::*;
     use std::sync::atomic::{AtomicUsize, Ordering};
-    use std::time::Instant;
 
     const LONG: Duration = Duration::from_secs(20);
 
@@ -390,6 +429,71 @@ mod tests {
         assert!(load.wait(LONG).unwrap().is_ok());
         loader.cancel(&load);
         assert!(!loader.loading("a"));
+    }
+
+    #[test]
+    fn a_failure_that_passes_gets_one_more_try_as_long_as_nothing_came() {
+        let loader = loader();
+        // The answers one after the other, 200 is a song that plays. The last one says whether some of it came before.
+        let tries = |statuses: &'static [u16], came: bool| {
+            let runs = Arc::new(AtomicUsize::new(0));
+            let count = runs.clone();
+            let load = loader.open_with(&format!("{statuses:?}{came}"), true, move |load| async move {
+                twice(&load, || 0, || async {
+                    if came {
+                        play(&load);
+                    }
+                    match statuses[count.fetch_add(1, Ordering::SeqCst)] {
+                        200 => {
+                            play(&load);
+                            Ok(())
+                        }
+                        status => Err(SpotifyError::Status { status, body: String::new() }),
+                    }
+                })
+                .await
+            });
+            let plays = load.wait(LONG).unwrap().is_ok();
+            std::thread::sleep(if came { PAUSE * 2 } else { Duration::ZERO });
+            (plays, runs.load(Ordering::SeqCst))
+        };
+        assert_eq!(tries(&[503, 200], false), (true, 2));
+        assert_eq!(tries(&[500, 502, 200], false), (false, 2));
+        for last in [&[404, 200], &[403, 200], &[429, 200]] {
+            assert_eq!(tries(last, false), (false, 1), "{last:?}");
+        }
+        assert_eq!(tries(&[503, 200], true), (true, 1), "the audio carries the error");
+    }
+
+    /// The release that plays, or a format before the one that failed: nobody hears of these answers.
+    #[test]
+    fn nothing_is_asked_again_when_a_part_of_it_was_refused() {
+        let loader = loader();
+        // When that is: before the failure, or while the second try waits, as another song may be told to wait then.
+        for late in [false, true] {
+            let (runs, refused) = (Arc::new(AtomicUsize::new(0)), Arc::new(AtomicUsize::new(7)));
+            let (count, answers) = (runs.clone(), refused.clone());
+            let load = loader.open_with(&format!("{late}"), true, move |load| async move {
+                let refusals = || answers.load(Ordering::SeqCst);
+                twice(&load, refusals, || async {
+                    count.fetch_add(1, Ordering::SeqCst);
+                    let answers = answers.clone();
+                    let refuse = move || _ = answers.fetch_add(1, Ordering::SeqCst);
+                    if late {
+                        tokio::spawn(async move {
+                            tokio::time::sleep(PAUSE / 6).await;
+                            refuse();
+                        });
+                    } else {
+                        refuse();
+                    }
+                    Err(SpotifyError::Status { status: 503, body: String::new() })
+                })
+                .await
+            });
+            assert!(matches!(load.wait(LONG), Some(Err(e)) if e.status_code() == Some(503)));
+            assert_eq!(runs.load(Ordering::SeqCst), 1, "late: {late}");
+        }
     }
 
     #[test]

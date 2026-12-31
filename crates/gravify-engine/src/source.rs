@@ -17,6 +17,9 @@ const MIX_WAIT: Duration = Duration::from_millis(800);
 /// The same for the transitions of a list that is mixed. This answer has every row of the list.
 const LENS_WAIT: Duration = Duration::from_secs(2);
 
+/// Liked Songs start without those on this PC when it takes longer than this to say where they stand.
+const SAVED_WAIT: Duration = Duration::from_secs(2);
+
 pub struct ApiSource(pub SpotifyClient);
 
 fn songs(c: ContextSongs) -> Songs {
@@ -103,8 +106,37 @@ pub struct Everything {
     pub local: Arc<dyn LocalFiles>,
 }
 
+/// Puts the songs on this PC where Liked Songs show them. The server leaves them out, and so far always did.
+fn put_local(found: &mut Songs, saved: Vec<(Uri, usize)>) {
+    if found.songs.iter().any(|(uri, _)| uri.kind() == UriKind::Local) {
+        return;
+    }
+    let mut saved = saved.into_iter().peekable();
+    let mut all = Vec::with_capacity(found.songs.len() + saved.len());
+    for (i, song) in std::mem::take(&mut found.songs).into_iter().enumerate() {
+        while let Some((uri, _)) = saved.next_if(|(_, before)| *before <= i) {
+            all.push((uri, None));
+        }
+        all.push(song);
+    }
+    // With more pages to come their place is not here.
+    if found.more.is_empty() {
+        all.extend(saved.map(|(uri, _)| (uri, None)));
+    }
+    found.songs = all;
+}
+
 impl Source for Everything {
     fn resolve(&self, context: Uri) -> Answer<Songs> {
+        if context.is_liked_songs() {
+            let (found, saved) = (self.api.resolve(context), self.local.saved());
+            return Box::pin(async move {
+                let (found, saved) = tokio::join!(found, timeout(SAVED_WAIT, saved));
+                let mut found = found?;
+                put_local(&mut found, saved.ok().flatten().unwrap_or_default());
+                Some(found)
+            });
+        }
         if context.as_str() != LOCAL {
             return self.api.resolve(context);
         }
@@ -251,6 +283,55 @@ mod tests {
             let mine = Track { name: "Mine".into(), duration_ms: 3000, ..Track::default() };
             uris.iter().map(|uri| (uri.clone(), mine.clone())).collect()
         }
+    }
+
+    /// Saved songs on this PC, which are known after some seconds.
+    struct Saved(u64, Vec<(Uri, usize)>);
+
+    impl LocalFiles for Saved {
+        fn all(&self) -> Vec<PlaylistItem> {
+            Vec::new()
+        }
+        fn find(&self, _: &Uri) -> Option<std::path::PathBuf> {
+            None
+        }
+        fn about(&self, _: &[Uri]) -> Vec<(Uri, Track)> {
+            Vec::new()
+        }
+        fn saved(&self) -> Answer<Vec<(Uri, usize)>> {
+            let (takes, songs) = (Duration::from_secs(self.0), self.1.clone());
+            Box::pin(async move {
+                tokio::time::sleep(takes).await;
+                Some(songs)
+            })
+        }
+    }
+
+    #[tokio::test(start_paused = true)]
+    async fn liked_songs_play_with_those_on_this_pc_where_the_list_has_them() {
+        let song = |name: &str| Uri::parse(&format!("spotify:local:::{name}:3")).unwrap();
+        let resolve = async |takes, context: Uri| {
+            let saved = vec![(song("New"), 0), (song("X"), 1), (song("Y"), 1), (song("Old"), 9)];
+            let server = Slow { lens: Duration::ZERO, told: false };
+            let api = ApiSource(SpotifyClient::new(Arc::new(server)));
+            let source = Everything { api, local: Arc::new(Saved(takes, saved)) };
+            let songs = source.resolve(context).await.unwrap().songs;
+            songs.into_iter().map(|(uri, _)| uri).collect::<Vec<_>>()
+        };
+        let liked = || Uri::parse("spotify:collection:tracks").unwrap();
+        let (a, b) = (Uri::track("a"), Uri::track("b"));
+        let whole = [song("New"), a.clone(), song("X"), song("Y"), b.clone(), song("Old")];
+        assert_eq!(resolve(1, liked()).await, whole);
+        assert_eq!(resolve(1, Uri::playlist("p")).await, [a.clone(), b.clone()], "no other list");
+        let began = tokio::time::Instant::now();
+        assert_eq!(resolve(60, liked()).await, [a.clone(), b.clone()], "the music does not wait for long");
+        assert!(began.elapsed() < Duration::from_secs(3));
+        // Another page would come between, and a list that has them itself stays as it is.
+        let mut part = Songs { songs: vec![(a.clone(), None)], more: vec!["next".into()], ..Songs::default() };
+        put_local(&mut part, vec![(song("X"), 0), (song("Old"), 9)]);
+        assert_eq!(part.songs, [(song("X"), None), (a, None)]);
+        put_local(&mut part, vec![(song("New"), 0)]);
+        assert_eq!(part.songs.len(), 2);
     }
 
     fn blank() -> PlaylistItem {

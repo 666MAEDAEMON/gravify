@@ -31,6 +31,10 @@ const PATIENCE_WITHIN: u32 = 3;
 const RING: usize = 1 << 16;
 /// Decoding goes on when less than this is left.
 const LOW: usize = RING / 2;
+/// The same for whoever nods, in so many seconds from the start of a song or from a jump: his beat takes 1.25 s of sound
+/// to be found and up to 6 s to be clear, and it has to be known before it is heard.
+const LOW_NEW: usize = RING - 2 * BLOCK;
+const NEW: f64 = 6.0;
 /// The next song is loaded when this much of the current one is still to be decoded.
 const EARLY: Duration = Duration::from_secs(30);
 /// The same for one that is costly, and what is added when the two overlap.
@@ -723,6 +727,16 @@ impl Run {
         }
     }
 
+    /// Decoding goes on when less than this waits to be heard.
+    fn low(&self) -> usize {
+        let new = |n: &Voice| n.track.ear.is_some() && self.feeder.end() < n.start + self.frames(NEW);
+        if self.beat.is_asked() && self.now.as_ref().is_some_and(new) {
+            LOW_NEW
+        } else {
+            LOW
+        }
+    }
+
     /// Until when nothing happens by itself.
     fn sleep(&self) -> Option<Duration> {
         let unsent = self.sent < self.ready.len();
@@ -740,7 +754,7 @@ impl Run {
         let supply = match &self.old {
             _ if b.starving => (waiting > 0).then_some(waiting),
             Some(old) if self.filling && !unsent => Some(old.until().saturating_sub(heard)),
-            _ if !done => Some(waiting.saturating_sub(LOW as u64)),
+            _ if !done => Some(waiting.saturating_sub(self.low() as u64)),
             _ if self.ended || self.now.is_none() => None,
             Some(old) => Some(old.until().saturating_sub(heard)),
             None => Some(waiting.saturating_sub(self.frames(LATE))),
@@ -1097,7 +1111,7 @@ impl Run {
 
     /// `true` if it is worth another try at once, which only the `first` may ask for.
     fn pump_once(&mut self, first: bool) -> bool {
-        if self.feeder.waiting() < LOW {
+        if self.feeder.waiting() < self.low() {
             self.filling = true;
         }
         self.prepare_next();

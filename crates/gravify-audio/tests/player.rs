@@ -1408,12 +1408,17 @@ async fn he_is_on_the_beat_at_once_when_somebody_looks_again() {
     beat(None);
     s.player.load(local("a", kicks), Duration::ZERO, true);
     let (mut head, mut now) = (gravify_beat::Head::default(), 0.0);
-    // The seconds from now until his first nods, by what comes out of the player.
+    // The seconds from now until his first nods, by what comes out of the player, and until one is known.
     let mut look = |seconds: usize| {
         let began_at = Instant::now();
         let (began, mut last, mut nods, mut sound) = (now, [0.0f32; 2], vec![], vec![]);
+        let mut known = None;
         for _ in 0..seconds * 100 {
-            head.hear(beat(None).as_ref(), now);
+            let heard = beat(None);
+            if heard.as_ref().is_some_and(|h| h.plan.around(h.place).1.is_some()) {
+                known.get_or_insert(now - began);
+            }
+            head.hear(heard.as_ref(), now);
             let down = head.bow(now).down;
             if last[1] > 0.4 && last[1] > last[0] && down <= last[1] {
                 nods.push(now - began - 0.01);
@@ -1427,22 +1432,18 @@ async fn he_is_on_the_beat_at_once_when_somebody_looks_again() {
             );
         }
         now += 60.0;
-        (nods, kicks_in(&sound, RATE))
+        (nods, kicks_in(&sound, RATE), known.unwrap_or(99.0))
     };
     let mut check = |what: &str| {
-        let (nods, heard) = look(4);
+        let (nods, heard, known) = look(4);
+        // Later than this the nod would have begun.
+        assert!(known < 0.3, "{what}: a nod is known after {known:.2} s");
         let first = nods.first().copied().unwrap_or(99.0);
         assert!(first < 0.5 + 0.6, "{what}: the first of {nods:?}");
         let off = |t: f64| heard.iter().map(|k| (t - k).abs()).fold(f64::MAX, f64::min);
-        // The first kick may have begun before, and his first nod may still swing over to the beat.
-        assert!(
-            nods.len() >= 5
-                && nods
-                    .iter()
-                    .filter(|t| **t > 0.1)
-                    .all(|t| off(*t) < if what == "the next song" && *t < 0.7 { 0.09 } else { 0.04 }),
-            "{what}: {nods:?} to {heard:?}"
-        );
+        // The first kick may have begun before.
+        let right = nods.iter().filter(|t| **t > 0.1).all(|t| off(*t) < 0.03);
+        assert!(nods.len() >= 5 && right, "{what}: {nods:?} to {heard:?}");
     };
     s.hear(RATE * 8);
     check("at first");

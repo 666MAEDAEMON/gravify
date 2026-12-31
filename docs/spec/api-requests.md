@@ -380,9 +380,14 @@ Tried live once with a made-up address, which was saved, looked for and removed,
   stands before it) and adds their number. Should a page ever have a local song in it, the list of the server is shown as it is.
 - `count` of Liked Songs in `libraryV3` did not change with it either.
 - `areEntitiesInLibrary` answers nothing for a local address, not even "no". gravify does not ask it and looks into the collection.
-- `context-resolve` for Liked Songs gave all songs in one page, without the local ones. A local song that is started from the list plays, but
-  gravify does not come to it by itself while Liked Songs plays, and goes on with the top of the list after it. How the official client
-  does this is in its native part, `unconfirmed`.
+- `context-resolve` for Liked Songs gave all songs in one page, without the local ones. gravify puts those that it can play from this PC
+  between them, at the place that the list gives them: so many songs of the server stand before each. That is known from the pages that
+  were shown. Otherwise requests for pages find it, six at once and six times at most, and the music waits 2 s for them at
+  most and starts without local songs then. This search goes on once at a time. When a page does not come, only the songs whose place
+  is known by then play, and unless the PC is offline no page is asked for again for 60 s. With a hundred local songs or more the pages
+  do not suffice for all of them, and those that are left play near their place.
+  That both answers have the same songs in the same order is `unconfirmed`. How the official client does this is in its native part,
+  `unconfirmed` too.
 - `POST /playlist/v2/playlist/{id}/changes` with an `ADD` accepts a local address with `addLast` and with `addFirst`, and `fetchPlaylist`
   shows the rows there. With `fromIndex` and no base revision the answer was 400. gravify adds at the end then and moves the new rows with
   `moveItemsInPlaylist`. That moving and `removeFromPlaylist` take the row of a local song is `unconfirmed`, both go by the id of the row.
@@ -502,7 +507,9 @@ the address and takes only what is missing there from the file, with its length 
 
 The folders are looked through once a list has such a song, on a thread of its own, and again when the system tells of a change in them or
 the settings name others (`gravify-runtime/src/local_watch.rs`). Nobody tells of a disk that is unplugged, so every 30 s it is seen whether
-the folders are still there. The rows on screen change in place, and only those whose title has other files than before. A cover is read from its file when it
+the folders are still there. Each folder is looked through on a thread of its own, here and where our player looks for the file: one that
+says nothing for 3 s, as on a network drive that is gone, holds up no other. What it had before stays listed until it answers, and no second
+look at it begins meanwhile (`gravify-audio/src/folders.rs`). The rows on screen change in place, and only those whose title has other files than before. A cover is read from its file when it
 is drawn, is kept in memory only in the size it is shown in, and is never written to the disk or named to another device.
 
 How local files reach the other devices of the user: [local-files-sync.md](./local-files-sync.md).

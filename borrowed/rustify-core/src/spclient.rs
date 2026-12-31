@@ -434,6 +434,11 @@ impl SpClient {
         Self { api, device_id }
     }
 
+    /// See [`ApiClient::refusals`].
+    pub fn refusals(&self) -> usize {
+        self.api.refusals()
+    }
+
     fn license_cooldown_remaining(&self) -> Option<Duration> {
         license_rest()
     }

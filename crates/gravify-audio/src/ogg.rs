@@ -117,6 +117,12 @@ impl Pages {
         }
         Ok(None)
     }
+
+    /// Whether nothing but an empty last page follows.
+    fn over(&mut self) -> Result<bool, Fault> {
+        let w = &mut self.0;
+        Ok(!w.fill(HEADER)? || &w.buf[..4] == b"OggS" && w.buf[5] & 4 != 0 && w.buf[26] == 0)
+    }
 }
 
 /// Puts packets together that go over several pages.
@@ -204,6 +210,8 @@ pub(crate) struct Vorbis {
     total: Option<u64>,
     /// Decoded, but the page that says where it belongs has not come yet.
     hold: Vec<f32>,
+    /// What that page says, and whether it is marked as the last one.
+    count: Option<(u64, bool)>,
     /// The frame behind the last one that was given away. Unknown after a jump.
     pos: Option<u64>,
     /// Frames ready to be given away, and the place of the first one.
@@ -252,6 +260,7 @@ impl Vorbis {
             origin: 0,
             total: None,
             hold: Vec::new(),
+            count: None,
             pos: None,
             ready: None,
             ended: false,
@@ -278,7 +287,7 @@ impl Vorbis {
             let Some(granule) = granule else { continue };
             let mut frames = std::mem::take(&mut self.hold);
             let n = frames.len() as u64 / 2;
-            if last {
+            if last || granule < n && self.pages.over()? {
                 frames.truncate(granule as usize * 2);
                 self.ended = true;
                 self.total = Some(granule.min(n));
@@ -336,19 +345,27 @@ impl Vorbis {
             return Ok(Some(ready));
         }
         while !self.ended {
-            let Some(page) = self.pages.next_of(self.serial)? else {
-                // Cut off. What was decoded has no count, but it follows what came before.
-                self.ended = true;
-                let rest = std::mem::take(&mut self.hold);
-                return Ok(self.pos.filter(|_| !rest.is_empty()).map(|p| (p, rest)));
-            };
-            let (granule, last) = (page.granule, page.last);
-            self.decode(page);
-            self.ended = last;
-            let Some(granule) = granule else { continue };
+            if self.count.is_none() {
+                let Some(page) = self.pages.next_of(self.serial)? else {
+                    // Cut off. What was decoded has no count, but it follows what came before.
+                    self.ended = true;
+                    let rest = std::mem::take(&mut self.hold);
+                    return Ok(self.pos.filter(|_| !rest.is_empty()).map(|p| (p, rest)));
+                };
+                self.count = page.granule.map(|granule| (granule, page.last));
+                self.ended = page.last;
+                self.decode(page);
+            }
+            let Some((granule, marked)) = self.count else { continue };
             let end = granule.saturating_sub(self.origin);
+            let n = self.hold.len() as u64 / 2;
+            // Some files do not mark their last page. It matters where the count is short or has to tell the place.
+            let last = marked
+                || self.pos.is_none_or(|pos| end < pos + n)
+                    && self.total.map_or_else(|| self.pages.over(), |total| Ok(end >= total))?;
+            self.ended = last;
+            self.count = None;
             let mut frames = std::mem::take(&mut self.hold);
-            let n = frames.len() as u64 / 2;
             let start = match self.pos {
                 Some(pos) => {
                     if last {
@@ -380,6 +397,7 @@ impl Vorbis {
         self.codec.reset();
         self.joiner.0.clear();
         self.hold.clear();
+        self.count = None;
         (self.pos, self.ready, self.ended) = (None, None, false);
         Ok(())
     }

@@ -6,6 +6,7 @@ pub mod decode;
 pub mod device;
 pub mod download;
 pub mod effects;
+pub mod folders;
 pub mod levels;
 mod line;
 pub mod loudness;

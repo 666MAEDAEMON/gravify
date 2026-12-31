@@ -2,6 +2,7 @@
 //! somebody asks for their tempo and key.
 
 use crate::by_ear::{self, ByEar};
+use gravify_audio::folders::{self, Sign};
 use gravify_model::key_tempo::{tempo_of_tag, PitchKey};
 use gravify_model::{
     AlbumRef, ArtistRef, ImageSet, LocalSongs, Page, PageCursor, PlaylistItem, PlaylistItemContent, ThreeBandWaveform,
@@ -11,9 +12,9 @@ use std::collections::HashMap;
 use std::fs::{File, Metadata};
 use std::hash::{Hash, Hasher};
 use std::path::{Path, PathBuf};
-use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex, OnceLock, RwLock, Weak};
-use std::time::{Instant, SystemTime};
+use std::time::{Duration, Instant, SystemTime};
 use symphonia::core::meta::{MetadataOptions, MetadataRevision, StandardTagKey as Key, StandardVisualKey, Visual};
 use symphonia::core::probe::{Hint, ProbeResult};
 use symphonia::core::{formats::FormatOptions, io::MediaSourceStream};
@@ -24,6 +25,11 @@ const KINDS: [&str; 8] = ["mp3", "m4a", "aac", "adts", "wav", "flac", "aif", "ai
 const SILENT: [&str; 2] = ["aif", "aiff"];
 /// How the address of a picture inside a file begins. It says nothing about the folders of this PC.
 pub const COVER: &str = "local-cover:";
+
+/// A folder that says nothing for so long, as on a network drive that is gone, is not waited for.
+const PATIENCE: Duration = Duration::from_secs(3);
+/// After so long the songs of one folder are shown before those of another are there.
+const SOON: Duration = Duration::from_millis(500);
 
 /// Gives the folders to look into. Asked again for every look.
 pub type Folders = Arc<dyn Fn() -> Vec<PathBuf> + Send + Sync>;
@@ -57,52 +63,66 @@ type Listing = Arc<Files>;
 type Look = (Instant, Weak<Files>);
 type Tell = Box<dyn Fn(Arc<LocalSongs>) + Send + Sync>;
 
-/// The newest that is known, with the number of its look.
-#[derive(Default)]
+/// The newest that is known.
 struct Known {
-    files: RwLock<(u64, Listing)>,
-    looks: AtomicU64,
+    files: RwLock<Listing>,
+    folders: Arc<folders::Folders<Arc<Found>>>,
+    /// One after the other, so that nobody is told of an older look after a newer one.
+    shows: Mutex<()>,
     tell: OnceLock<Tell>,
+}
+
+impl Default for Known {
+    fn default() -> Self {
+        let (files, shows, tell) = Default::default();
+        Self { files, folders: folders::Folders::new(PATIENCE), shows, tell }
+    }
 }
 
 impl Known {
     fn files(&self) -> Listing {
-        self.files.read().unwrap_or_else(|e| e.into_inner()).1.clone()
+        self.files.read().unwrap_or_else(|e| e.into_inner()).clone()
     }
 
-    fn look(&self, folders: &[PathBuf], stop: &AtomicBool) -> Listing {
-        let number = self.looks.fetch_add(1, Ordering::Relaxed) + 1;
-        let old = self.files();
-        let all = look(folders, &old, stop);
-        let same = all.len() == old.len() && all.iter().zip(old.iter()).all(|(new, old)| Arc::ptr_eq(new, old));
-        // Before the lock, for which the window may be waiting.
-        let new = if same {
-            old
-        } else {
-            let mut songs = LocalSongs::after(&old.songs, all.iter().map(|f| f.track.clone()));
-            // The same names, but it may be another recording.
-            let before: HashMap<&Path, &Arc<Found>> = old.iter().map(|f| (&*f.path, f)).collect();
-            let changed = |f: &&Arc<Found>| before.get(&*f.path).is_some_and(|old| !Arc::ptr_eq(old, f));
-            songs.touch(all.iter().filter(changed).map(|f| &f.track));
-            Arc::new(Files { all, songs: Arc::new(songs) })
+    fn look(self: &Arc<Self>, folders: &[PathBuf], stop: &Arc<AtomicBool>) -> Listing {
+        let (old, stopped, began, this) = (self.files(), stop.clone(), Instant::now(), self.clone());
+        let search = move |folder: &Path, sign: &Sign| look(folder, &old, &stopped, sign);
+        let came = move |_: &[Arc<Found>]| {
+            if began.elapsed() > SOON {
+                this.show();
+            }
         };
-        let mut known = self.files.write().unwrap_or_else(|e| e.into_inner());
-        // One that nobody waits for has not seen everything, and one that began earlier is older than what is known.
-        if stop.load(Ordering::Relaxed) || number < known.0 {
-            return known.1.clone();
+        self.folders.look(folders, search, came);
+        // One that nobody waits for has not seen everything.
+        if stop.load(Ordering::Relaxed) {
+            return self.files();
         }
-        known.0 = number;
-        if Arc::ptr_eq(&known.1, &new) {
-            return new;
+        self.show()
+    }
+
+    /// Puts together what is known of the folders.
+    fn show(&self) -> Listing {
+        let _one = self.shows.lock().unwrap_or_else(|e| e.into_inner());
+        let old = self.files();
+        let mut all: Vec<_> = self.folders.found().iter().flat_map(|(_, songs)| songs.iter().cloned()).collect();
+        all.sort_by(|a, b| a.path.cmp(&b.path));
+        // One of the folders may be inside another.
+        all.dedup_by(|a, b| a.path == b.path);
+        if all.len() == old.len() && all.iter().zip(old.iter()).all(|(new, old)| Arc::ptr_eq(new, old)) {
+            return old;
         }
-        let songs = new.songs.clone();
-        known.1 = new;
-        let files = known.1.clone();
-        // Still locked, so that nobody is told of an older look after a newer one.
+        let mut songs = LocalSongs::after(&old.songs, all.iter().map(|f| f.track.clone()));
+        // The same names, but it may be another recording.
+        let before: HashMap<&Path, &Arc<Found>> = old.iter().map(|f| (&*f.path, f)).collect();
+        let changed = |f: &&Arc<Found>| before.get(&*f.path).is_some_and(|old| !Arc::ptr_eq(old, f));
+        songs.touch(all.iter().filter(changed).map(|f| &f.track));
+        let songs = Arc::new(songs);
+        let new = Arc::new(Files { all, songs: songs.clone() });
+        *self.files.write().unwrap_or_else(|e| e.into_inner()) = new.clone();
         if let Some(tell) = self.tell.get() {
             tell(songs);
         }
-        files
+        new
     }
 }
 
@@ -147,7 +167,7 @@ impl LocalFiles {
 
     /// Looks through the folders. For a thread that may wait.
     pub fn look(&self) -> Arc<LocalSongs> {
-        self.known.look(&self.folders(), &AtomicBool::new(false)).songs.clone()
+        self.known.look(&self.folders(), &Arc::default()).songs.clone()
     }
 
     /// The picture inside a file, by the address that a look gave it. Reads the file.
@@ -252,6 +272,17 @@ impl LocalFiles {
         by_ear::aside(move || work(&files, &*files.here(&uri)?, &stop)).await.flatten()
     }
 
+    /// Which of these songs can be played, by the last look. Only without one so far it looks.
+    pub fn playable(&self, uris: &[Uri]) -> Vec<bool> {
+        let folders = self.folders();
+        if !folders.is_empty() && self.known.folders.found().is_empty() {
+            self.look();
+        }
+        let files = self.listing();
+        let plays = |f: Arc<Found>| f.track.playable && folders.iter().any(|dir| f.path.starts_with(dir));
+        uris.iter().map(|uri| closest(&files, uri).into_iter().any(plays)).collect()
+    }
+
     /// What their tags say about songs, each with the address that was asked for. Those that are not there are left out.
     pub fn about(&self, uris: &[Uri]) -> Vec<(Uri, Track)> {
         let mut missing: Vec<&Uri> = uris.iter().collect();
@@ -281,20 +312,24 @@ impl LocalFiles {
         if enough(&known) {
             return;
         }
-        let mut last = self.last.lock().unwrap_or_else(|e| e.into_inner());
+        let last = self.last.lock().unwrap_or_else(|e| e.into_inner());
         // Another look may have ended in the meantime. The song may be in it, also when it began too early to say that
         // one is missing.
         let now = self.listing();
+        drop(last);
+        // Without the lock: it may be a file on a drive that does not answer.
         if !Arc::ptr_eq(&known, &now) && enough(&now) {
             return;
         }
+        let mut last = self.last.lock().unwrap_or_else(|e| e.into_inner());
         let shared = last.as_ref().filter(|(began, _)| *began > asked).and_then(|(_, files)| files.upgrade());
         let new = shared.unwrap_or_else(|| {
             let began = Instant::now();
-            let new = self.known.look(&self.folders(), &AtomicBool::new(false));
+            let new = self.known.look(&self.folders(), &Arc::default());
             *last = Some((began, Arc::downgrade(&new)));
             new
         });
+        drop(last);
         if !Arc::ptr_eq(&new, &now) {
             enough(&new);
         }
@@ -349,16 +384,19 @@ fn is_elsewhere(_: &Metadata) -> bool {
     false
 }
 
-fn look(folders: &[PathBuf], old: &[Arc<Found>], stop: &AtomicBool) -> Vec<Arc<Found>> {
-    let old: HashMap<&Path, &Arc<Found>> = old.iter().map(|f| (&*f.path, f)).collect();
+/// The songs of a folder and of those in it. `None` when nobody waits for them any more.
+fn look(folder: &Path, old: &[Arc<Found>], stop: &AtomicBool, sign: &Sign) -> Option<Vec<Arc<Found>>> {
+    let old = old.iter().filter(|f| f.path.starts_with(folder));
+    let old: HashMap<&Path, &Arc<Found>> = old.map(|f| (&*f.path, f)).collect();
     let mut out: Vec<Arc<Found>> = Vec::new();
-    let mut open = folders.to_vec();
+    let mut open = vec![folder.to_path_buf()];
     while let Some(folder) = open.pop() {
         // A folder that is gone or closed to us has no songs.
         for entry in std::fs::read_dir(folder).into_iter().flatten().flatten() {
             if stop.load(Ordering::Relaxed) {
-                return out;
+                return None;
             }
+            sign.alive();
             // Links are not followed, so the way cannot lead in circles.
             let (path, Ok(kind)) = (entry.path(), entry.file_type()) else {
                 continue;
@@ -387,10 +425,7 @@ fn look(folders: &[PathBuf], old: &[Arc<Found>], stop: &AtomicBool) -> Vec<Arc<F
             }
         }
     }
-    out.sort_by(|a, b| a.path.cmp(&b.path));
-    // One of the folders may be inside another.
-    out.dedup_by(|a, b| a.path == b.path);
-    out
+    Some(out)
 }
 
 #[derive(Default)]
@@ -621,12 +656,12 @@ mod tests {
         let local = Arc::new(LocalFiles::new(Arc::new(move || vec![folder.clone()])));
         let song = songs(local.page(0, 10).await).remove(0).uri;
         assert_eq!(local.audio(&song).await.unwrap().bpm, Some(99.0));
-        let before = local.known.files.read().unwrap().1.songs.clone();
+        let before = local.known.files.read().unwrap().songs.clone();
         fs::write(&path, mp3(&[("TIT2", "Fern"), ("TBPM", "101.5"), ("TKEY", "Am")])).unwrap();
         local.page(0, 10).await;
         assert_eq!(local.audio(&song).await.unwrap().bpm, Some(101.5));
         // Whoever has the old value hears of it, although the song has the same name and length.
-        assert!(local.known.files.read().unwrap().1.songs.concern(Some(&before), &song));
+        assert!(local.known.files.read().unwrap().songs.concern(Some(&before), &song));
     }
 
     fn songs(page: Page<PlaylistItem>) -> Vec<Track> {
@@ -873,11 +908,57 @@ mod tests {
         }
     }
 
+    /// As a network drive that is gone: whoever asks for the folder waits for a long time.
+    #[tokio::test(flavor = "multi_thread")]
+    async fn a_folder_that_does_not_answer_holds_up_no_other() {
+        let (dead, live) = (tempfile::tempdir().unwrap(), tempfile::tempdir().unwrap());
+        fs::write(dead.path().join("Away.wav"), wav(1, &[])).unwrap();
+        fs::write(live.path().join("Here.wav"), wav(1, &[])).unwrap();
+        let folders = vec![dead.path().to_path_buf(), live.path().to_path_buf()];
+        let (gone, all) = (folders[..1].to_vec(), folders.clone());
+        let local = Arc::new(LocalFiles::new(Arc::new(move || folders.clone())));
+        let (answer, waits) = std::sync::mpsc::channel::<()>();
+        let waits = Mutex::new(waits);
+        let search = move |_: &Path, _: &Sign| {
+            let _ = waits.lock().unwrap().recv();
+            None
+        };
+        let known = local.known.folders.clone();
+        tokio::task::spawn_blocking(move || known.look(&gone, search, |_| {})).await.unwrap();
+        let began = Instant::now();
+        let names = |page| songs(page).into_iter().map(|t| t.name.to_string()).collect::<Vec<_>>();
+        assert_eq!(names(local.page(0, 9).await), ["Here"]);
+        assert!(began.elapsed() < Duration::from_secs(2), "{:?}", began.elapsed());
+        // It is there again.
+        answer.send(()).unwrap();
+        let others = local.clone();
+        tokio::task::spawn_blocking(move || while others.known.look(&all, &Arc::default()).len() < 2 {}).await.unwrap();
+        assert_eq!(local.page(0, 9).await.total, Some(2));
+    }
+
+    #[test]
+    fn what_can_be_played_is_known_from_the_last_look() {
+        let home = tempfile::tempdir().unwrap();
+        fs::write(home.path().join("Song.wav"), wav(1, &[])).unwrap();
+        fs::write(home.path().join("Damaged.mp3"), "no music").unwrap();
+        let folders = Arc::new(Mutex::new(vec![home.path().to_path_buf()]));
+        let now = folders.clone();
+        let local = LocalFiles::new(Arc::new(move || now.lock().unwrap().clone()));
+        let asked = [uri("Song", 1), uri("Damaged", 0), uri("Gone", 1)];
+        assert_eq!(local.playable(&asked), [true, false, false]);
+        fs::write(home.path().join("Gone.wav"), wav(1, &[])).unwrap();
+        assert_eq!(local.playable(&asked), [true, false, false], "it does not look each time");
+        folders.lock().unwrap().clear();
+        assert_eq!(local.playable(&asked), [false; 3], "local files are switched off");
+    }
+
     #[test]
     fn a_look_nobody_waits_for_ends() {
         let home = tempfile::tempdir().unwrap();
         fs::write(home.path().join("a.wav"), wav(1, &[])).unwrap();
-        assert!(look(&[home.path().into()], &[], &AtomicBool::new(true)).is_empty());
+        let local = LocalFiles::new(Arc::new(move || vec![home.path().to_path_buf()]));
+        assert!(local.known.look(&local.folders(), &Arc::new(AtomicBool::new(true))).is_empty());
+        assert_eq!(local.look().len(), 1);
     }
 
     /// Only reads. Says how many songs there are and whether this one is, never which.
