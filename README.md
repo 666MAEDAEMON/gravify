@@ -91,9 +91,9 @@ If something is different for you, please [tell us](https://github.com/LoreanXav
 
 ## Install
 
-The downloads are on the [releases page](https://github.com/LoreanXavier/gravify/releases). For Windows they are ready.
-Those for Linux and macOS are coming, and until then you are welcome to [build gravify there yourself](#build-it-yourself):
-it takes a few commands. At the first start you sign in with your Spotify account in the browser.
+The downloads are on the [releases page](https://github.com/LoreanXavier/gravify/releases). For Windows and Linux
+they are ready. The one for macOS is coming, and until then you are welcome to
+[build gravify there yourself](#build-on-macos): it takes a few commands. At the first start you sign in with your Spotify account in the browser.
 
 ### Windows
 
@@ -107,8 +107,11 @@ The files are not signed, so Windows may warn before the first start.
 
 ### Linux
 
-For now you [build it yourself](#build-on-linux). The script there makes an archive with an `install.sh`, which puts gravify into
-`~/.local` and the menu of your desktop. The downloads will be for x86-64 PCs.
+For x86-64 PCs. The files are built on Ubuntu 22.04 and need a system that is as new or newer.
+
+- `gravify-0.9.0-x86_64.AppImage` is one file: make it executable and start it.
+- `gravify-0.9.0-x86_64-linux.tar.gz` has an `install.sh`, which puts gravify into `~/.local` and the menu of your
+  desktop.
 
 gravify stores your sign-in encrypted. The key for it is in the keyring of the desktop, such as GNOME Keyring or KWallet.
 Without a keyring you sign in again at each start.
