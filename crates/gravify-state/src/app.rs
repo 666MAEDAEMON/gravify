@@ -242,6 +242,12 @@ pub enum Dialog {
     Jam(crate::jam::Prompt),
     /// Asks before the change is made.
     Confirm(Change),
+    /// The same for songs that are cut out. Their links are copied when the answer is yes, so that a no leaves what was
+    /// copied before.
+    Cut {
+        change: Change,
+        links: Text,
+    },
     ConfirmClearQueue,
     /// Gives a place in a song a name.
     Mark {
@@ -971,6 +977,10 @@ impl App {
             }
             Action::Confirmed => match self.dialog.take() {
                 Some(Dialog::Confirm(change)) if self.may_fetch() => self.start(change, out),
+                Some(Dialog::Cut { change, links }) if self.may_fetch() => {
+                    self.apply(Action::Copy { text: links.to_string(), is_link: true }, now, out);
+                    self.start(change, out);
+                }
                 Some(Dialog::BlockUser { user, .. }) if self.may_fetch() && self.online => {
                     self.start(Change::Block { user, to: true }, out)
                 }
