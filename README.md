@@ -20,9 +20,7 @@ its window itself, without a browser inside.
 
 After a minute on Home, Task Manager shows 33 MB for gravify and 530 MB for Spotify on my PC. [All numbers](#numbers)
 
-**You need Spotify Premium to play songs from Spotify on your PC.** With a free account you should be able to use
-gravify for the rest: controlling your phone or another device as far as Spotify allows, files on your PC, Search, your
-library, lyrics, themes and extensions. Nobody has tried that with a free account yet, see
+**gravify is made for Spotify Premium.** It has not been tested with a free account yet, see
 [With a free account](#with-a-free-account).
 
 gravify is not affiliated with or endorsed by Spotify.
@@ -81,15 +79,15 @@ gravify is not affiliated with or endorsed by Spotify.
 
 ## With a free account
 
-gravify has not been tried with a free account yet. This is what we expect from how it is built:
+gravify has not been tested with a free account yet. This is what I expect from how it is built:
 
 - **Your PC:** Home, Search, your library, playlists, lyrics, themes and extensions are there. Files on your PC play, with
-  key and tempo too. Songs from Spotify do not play on this PC. If you try, gravify says so and offers to show your
-  devices.
+  key and tempo too. I expect Spotify to refuse its own songs on this PC, but that is not confirmed. If it does, gravify
+  says so and offers to show your devices.
 - **Your phone or the Spotify app:** gravify shows what plays there and controls it as far as Spotify allows. When an
   advertisement plays there, gravify says so. It does not skip or mute any.
 
-If something is different for you, please [tell us](https://github.com/LoreanXavier/gravify/issues/new/choose).
+If something is different for you, please [tell me](https://github.com/LoreanXavier/gravify/issues/new/choose).
 
 ## Install
 
@@ -130,7 +128,6 @@ gravify is new on Linux and macOS and has been tried much less there than on Win
 
 - Download music for listening offline.
 - Show music videos. Where Spotify has the song without the video, it plays that.
-- Play music from Spotify without Premium, see [With a free account](#with-a-free-account).
 - Update itself on macOS. It tells you about a new version, and you put it in place.
 - On Linux and macOS: show moving covers or the miniplayer, or use a sound device exclusively.
 - On macOS: stay in the menu bar when you close the window.
