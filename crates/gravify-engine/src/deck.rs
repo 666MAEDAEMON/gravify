@@ -80,6 +80,8 @@ pub trait Deck {
     fn load(&mut self, item: &Item, about: Option<&PlaylistItemContent>, at_ms: u64, play: bool);
     /// What goes on without a gap when the current song ends.
     fn follow(&mut self, next: Option<(&Item, Option<&PlaylistItemContent>)>);
+    /// The name and length of a song that was handed over without them have arrived.
+    fn named(&mut self, _: &Item, _: &PlaylistItemContent) {}
     fn play(&mut self);
     fn pause(&mut self);
     fn seek(&mut self, ms: u64);

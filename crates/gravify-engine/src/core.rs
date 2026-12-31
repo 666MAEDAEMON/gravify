@@ -605,6 +605,9 @@ impl Core {
                     self.answered();
                     let lost = |item: &PlaylistItemContent| item.as_track().is_some_and(|track| track.incomplete);
                     let (lost, names): (Vec<_>, Vec<_>) = names.into_iter().partition(lost);
+                    for item in self.queue.current().into_iter().chain(&self.following) {
+                        names.iter().filter(|name| *name.uri() == item.uri).for_each(|name| deck.named(item, name));
+                    }
                     self.names.extend(names.into_iter().map(|item| (item.uri().clone(), item)));
                     self.unclear.retain(|uri, _| !self.names.contains_key(uri));
                     let asked = self.set_aside(asked, lost);

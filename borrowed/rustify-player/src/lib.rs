@@ -228,6 +228,8 @@ pub enum PlayerCommand {
     AdaptQuality(bool),
     ClearQueue,
     PlayNext(Track),
+    /// The length of a song that was asked for before anybody knew it.
+    Length { uri: String, ms: u64 },
     /// How fast podcasts are played.
     SetPace(f32),
     /// The key and tempo of each song.
@@ -1340,6 +1342,15 @@ impl Engine {
                     self.publish();
                 }
             }
+            PlayerCommand::Length { uri, ms } => {
+                let queued = self.queue.context_tracks.iter_mut().chain(&mut self.queue.up_next);
+                let coming = self.coming.iter_mut().map(|coming| &mut coming.track);
+                let songs = queued.chain(coming).chain(&mut self.state.now_playing);
+                songs.filter(|t| t.uri == uri && t.duration_ms == 0).for_each(|t| t.duration_ms = ms);
+                if self.refresh_duration() {
+                    self.publish();
+                }
+            }
             PlayerCommand::ClearQueue => {
                 self.queue.up_next.clear();
                 self.sync_queue_state();
@@ -1544,6 +1555,7 @@ impl Engine {
                             self.fade_player();
                             return;
                         }
+                        duration_ms = self.full_duration(duration_ms);
                     }
                 }
             }

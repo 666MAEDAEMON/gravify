@@ -215,6 +215,18 @@ impl Deck for BorrowedDeck {
         }
     }
 
+    fn named(&mut self, item: &Item, about: &PlaylistItemContent) {
+        let Track { uri, duration_ms: ms, .. } = track(item, Some(about));
+        let mut new = false;
+        for (_, length) in self.songs.iter_mut().flatten().filter(|(song, length)| *song == uri && *length == 0) {
+            (*length, new) = (ms, ms > 0);
+        }
+        if new {
+            self.player.send(PlayerCommand::Length { uri, ms });
+            self.blend();
+        }
+    }
+
     fn play(&mut self) {
         self.player.send(PlayerCommand::SetPaused(false));
     }

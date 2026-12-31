@@ -1710,6 +1710,11 @@ impl Player {
         let (song_ms, channels) = (mix.song.duration_ms, mix.channels);
         let pace = mix.song.queue.lock().map_or(1., |q| q.way.speed());
         drop(mix);
+        // Whoever chose the moment knew the length, also when the file did not tell it.
+        let song_ms = match song_ms {
+            0 => blend.leave_ms + (blend.length_ms as f64 * pace).ceil() as u64,
+            ms => ms,
+        };
         let Some(blend) = blend.fit(song_ms, duration_ms, [pace, way.speed()]) else { return false };
         let frames = |ms: u64| ms * self.out_rate as u64 / 1000;
         let length = frames(blend.length_ms);

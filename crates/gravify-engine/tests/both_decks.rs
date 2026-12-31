@@ -700,20 +700,14 @@ async fn both_decks_crossfade_before_the_end_of_the_first_song() {
         rig.service.put_ready(a.as_str(), data("sweep.ogg"), 2);
         rig.service.put_ready(b.as_str(), data("sweep.ogg"), 2);
 
-        rig.play_items(&[a.clone(), b.clone()]);
-        // Wait for names/duration to arrive first (BorrowedDeck computes crossfade from metadata duration,
-        // whereas OwnDeck computes it from the decoded file's actual length).
-        rig.until(&format!("{kind:?} a plays with metadata"), |id, r| {
-            id == a.as_str() && r.is_playing && !r.is_buffering && r.duration_ms > 0
-        });
-        // Re-load once names are cached so BorrowedDeck receives `about` on `load` + `follow`.
         rig.engine.options(Options {
             playback: Playback { crossfade_ms: 3_000, gapless: true, ..Playback::default() },
             ..Options::default()
         });
+        // Played at once, so the deck gets both songs before their names and lengths are here.
         rig.play_items(&[a.clone(), b.clone()]);
-        rig.until(&format!("{kind:?} a plays with crossfade"), |id, r| {
-            id == a.as_str() && r.is_playing && !r.is_buffering
+        rig.until(&format!("{kind:?} a plays with metadata"), |id, r| {
+            id == a.as_str() && r.is_playing && !r.is_buffering && r.duration_ms > 0
         });
 
         // Seek to 4 s before end: with a 3 s crossfade, B must start in ~1 s, well before 4 s elapse.
@@ -727,6 +721,29 @@ async fn both_decks_crossfade_before_the_end_of_the_first_song() {
         });
         let took = began.elapsed();
         assert!(took < Duration::from_millis(2_800), "{kind:?}: expected crossfade entry before end, took {took:?}");
+    }
+}
+
+/// An Ogg file that still arrives does not tell how long it is, and the name of a clicked song comes later.
+#[tokio::test(flavor = "multi_thread")]
+async fn both_decks_jump_in_a_song_that_was_just_clicked_and_still_arrives() {
+    let _q = QUALITY_LOCK.read().unwrap_or_else(|e| e.into_inner());
+    for kind in DeckKind::BOTH {
+        let rig = Rig::new(kind);
+        let a = Uri::track("arriving_a");
+        let (bytes, audio) = (data("sweep.ogg"), GrowingAudio::in_memory());
+        audio.push(&bytes[..bytes.len() * 9 / 10]).unwrap();
+        rig.service.put_growing(a.as_str(), audio.clone(), 2);
+        rig.play_items(std::slice::from_ref(&a));
+        rig.until(&format!("{kind:?} a plays"), |id, r| id == a.as_str() && r.is_playing && !r.is_buffering);
+        for ms in [3_000, 1_500] {
+            rig.engine.command(Command::SeekTo(ms));
+            // The place is told when it is another one than the clock says.
+            rig.until(&format!("{kind:?} goes on at {ms}"), |_, r| {
+                r.is_playing && !r.is_buffering && (ms..ms + 500).contains(&r.position_ms)
+            });
+        }
+        audio.finish();
     }
 }
 
