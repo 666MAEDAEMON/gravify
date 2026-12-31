@@ -333,6 +333,10 @@ mod tests {
             );
             s.write_all(reply.as_bytes()).unwrap();
             s.write_all(&body).unwrap();
+            // Closed with something unread, Windows takes the answer back.
+            let _ = s.shutdown(std::net::Shutdown::Write);
+            let _ = s.set_read_timeout(Some(Duration::from_secs(5)));
+            let _ = s.read_to_end(&mut Vec::new());
             String::from_utf8_lossy(&buf[..n]).to_lowercase()
         });
         (url, server)
