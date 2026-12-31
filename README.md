@@ -18,6 +18,8 @@ A Spotify client for Windows, Linux and macOS that is a native program, not a we
 gravify has the pages and controls of the Spotify desktop client in the places you know. It is written in Rust and draws
 its window itself, without a browser inside.
 
+After a minute on Home, Task Manager shows 33 MB for gravify and 530 MB for Spotify on my PC. [All numbers](#numbers)
+
 **You need Spotify Premium to play songs from Spotify on your PC.** With a free account you should be able to use
 gravify for the rest: controlling your phone or another device as far as Spotify allows, files on your PC, Search, your
 library, lyrics, themes and extensions. Nobody has tried that with a free account yet, see
