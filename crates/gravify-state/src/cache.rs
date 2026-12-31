@@ -36,6 +36,9 @@ pub(crate) fn rest(failure: Failure) -> f64 {
     }
 }
 
+/// Everything that one frame shows is asked for within this time.
+const FRAME: f64 = 1.0;
+
 /// How long an answer counts as fresh, and how long it is kept after its page was last shown. In seconds.
 #[derive(Clone, Copy, Debug)]
 pub struct Keep {
@@ -126,7 +129,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
     /// The page shows `key`. True when a request has to be sent for it.
     pub fn want(&mut self, key: &K, now: f64) -> bool {
         if !self.entries.contains_key(key) {
-            self.make_room(now);
+            self.make_room();
         }
         let e = self.entries.entry(key.clone()).or_insert_with(|| Entry {
             value: None,
@@ -187,7 +190,7 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
             }
             return;
         }
-        self.make_room(now);
+        self.make_room();
         self.entries.insert(
             key.clone(),
             Entry {
@@ -317,14 +320,15 @@ impl<K: Eq + Hash + Clone, V> Cache<K, V> {
         self.entries.get_mut(key).filter(|e| e.value.is_some()).map(|e| e.used_at = now).is_some()
     }
 
-    /// Drops what has not been shown for a while.
-    pub fn sweep(&mut self, now: f64) {
+    /// Drops what has not been shown for a while. What the last frame showed, at `drawn_at`, is still on the screen,
+    /// or comes back with the window: nothing is drawn while that is minimized or stands still.
+    pub fn sweep(&mut self, now: f64, drawn_at: f64) {
         let unused = self.keep.unused;
-        self.entries.retain(|_, e| e.loading || now - e.used_at < unused);
+        let shown = drawn_at - FRAME..=drawn_at;
+        self.entries.retain(|_, e| e.loading || now - e.used_at < unused || shown.contains(&e.used_at));
     }
 
-    fn make_room(&mut self, now: f64) {
-        self.sweep(now);
+    fn make_room(&mut self) {
         while self.entries.len() >= self.keep.most.max(1) {
             let oldest = self
                 .entries
@@ -438,7 +442,7 @@ mod tests {
         c.fill(&2, Ok("late"), 4.0);
         assert_eq!(c.len(), 2, "an answer for a page that is gone is not kept");
         c.fill(&3, Ok("x"), 4.0);
-        c.sweep(102.5);
+        c.sweep(102.5, 50.0);
         assert_eq!((c.view(&1).ready().is_some(), c.view(&3).ready().is_some()), (false, true));
     }
 

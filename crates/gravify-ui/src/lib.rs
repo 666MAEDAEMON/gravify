@@ -419,6 +419,9 @@ impl Interface {
                 self.local.extensions.seek |= matches!(command, gravify_state::Command::SeekTo(_));
             }
         }
+        if !mini {
+            self.app.drew(now);
+        }
         if let Some(at) = self.app.next_change(now) {
             ctx.request_repaint_after(std::time::Duration::from_secs_f64((at - now).max(0.0)));
         }

@@ -647,7 +647,7 @@ impl Default for Store {
             liked_length: Cache::new(keep(1800.0, 15.0, 1)),
             hidden: Cache::new(keep(1800.0, 1e6, 1)),
             no_taste: Cache::new(keep(1800.0, 1e6, 1)),
-            library: Cache::new(keep(30.0, 5.0, 6)),
+            library: Cache::new(keep(30.0, 120.0, 6)),
             recent_artists: Cache::new(keep(60.0, 30.0, 4)),
             profile_actions: Cache::new(keep(30.0, 10.0, 8)),
             profile_privacy: Cache::new(keep(30.0, 10.0, 1)),
@@ -1363,9 +1363,9 @@ impl Store {
     }
 
     /// Frees what no page has shown for a while. Called now and then.
-    pub fn sweep(&mut self, now: f64) {
-        each_cache!(self, c => c.sweep(now));
-        self.concerts.sweep(now);
+    pub fn sweep(&mut self, now: f64, drawn_at: f64) {
+        each_cache!(self, c => c.sweep(now, drawn_at));
+        self.concerts.sweep(now, drawn_at);
     }
 
     pub fn lyrics_of(&self, track: &Uri) -> View<'_, Lyrics> {

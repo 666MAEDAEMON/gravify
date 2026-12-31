@@ -405,15 +405,15 @@ impl Concerts {
         self.tours.outdate_all();
     }
 
-    pub(crate) fn sweep(&mut self, now: f64) {
-        self.events.sweep(now);
-        self.places.sweep(now);
-        self.genres.sweep(now);
-        self.feeds.sweep(now);
-        self.home.sweep(now);
-        self.found.sweep(now);
-        self.counts.sweep(now);
-        self.tours.sweep(now);
+    pub(crate) fn sweep(&mut self, now: f64, drawn_at: f64) {
+        self.events.sweep(now, drawn_at);
+        self.places.sweep(now, drawn_at);
+        self.genres.sweep(now, drawn_at);
+        self.feeds.sweep(now, drawn_at);
+        self.home.sweep(now, drawn_at);
+        self.found.sweep(now, drawn_at);
+        self.counts.sweep(now, drawn_at);
+        self.tours.sweep(now, drawn_at);
     }
 
     /// Everything loaded here that has a name and leads to a page.

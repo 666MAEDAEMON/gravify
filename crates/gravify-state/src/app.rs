@@ -612,6 +612,8 @@ pub struct App {
     /// Where the page on screen is scrolled to. The page writes it, the history reads it.
     pub scroll_top: f32,
     swept_at: f64,
+    /// When the last frame was drawn.
+    drawn_at: f64,
     playlist_edits: HashMap<Uri, PendingPlaylistEdit>,
     mix_edits: HashMap<Uri, MixEdit>,
     /// Shuffle warnings already shown for `(playlist, referrer)` (`6918`).
@@ -699,6 +701,7 @@ impl App {
             show_canvas: true,
             scroll_top: 0.0,
             swept_at: 0.0,
+            drawn_at: 0.0,
             playlist_edits: HashMap::new(),
             mix_edits: HashMap::new(),
             mix_shuffle_warned: HashSet::new(),
@@ -1506,6 +1509,11 @@ impl App {
         }
     }
 
+    /// The window was drawn. What it shows is kept until it shows something else, however long it is minimized.
+    pub fn drew(&mut self, now: f64) {
+        self.drawn_at = now;
+    }
+
     /// When the window has to be drawn again although nothing happens. Called once at the end of each frame: what this
     /// frame wanted is what is on the screen. The return of the connection asks for everything at once, without a time.
     pub fn next_change(&mut self, now: f64) -> Option<f64> {
@@ -1565,7 +1573,7 @@ impl App {
         self.toasts.tick(now);
         if now - self.swept_at >= SWEEP_EVERY {
             self.swept_at = now;
-            self.store.sweep(now);
+            self.store.sweep(now, self.drawn_at);
         }
         out
     }
@@ -4584,6 +4592,44 @@ mod tests {
         // What another device saves counts too.
         assert!(a.handle(Event::LibraryChanged, 1.0).contains(&Effect::LibraryNews));
         assert!(a.act(Action::Want(query.clone()), 1.1).contains(&Effect::Fetch(query)));
+    }
+
+    /// Songs go by and their events arrive while nothing is drawn.
+    #[test]
+    fn a_window_that_was_minimized_for_long_comes_back_with_what_it_showed() {
+        let mut a = app();
+        let list = Uri::playlist("p1");
+        let page = Query::Playlist(list.clone(), 0);
+        let (library, other) = (Query::Library(Default::default(), 0), Query::Lyrics(Uri::track("old")));
+        let answers = [
+            (&other, Answer::Lyrics(Default::default())),
+            (&library, Answer::Library(Default::default())),
+            (&page, Answer::Playlist(Default::default())),
+        ];
+        for (n, (query, answer)) in answers.into_iter().enumerate() {
+            let now = n as f64;
+            a.act(Action::Want(query.clone()), now);
+            a.handle(Event::Answer(query.clone(), Ok(answer)), now);
+        }
+        let shows = |a: &App| {
+            (
+                a.store.library.view(&Default::default()).ready().is_some(),
+                a.store.playlists.view(&list).ready().is_some(),
+                a.store.lyrics.view(&Uri::track("old")).ready().is_some(),
+            )
+        };
+        a.act(Action::Want(library), 10.);
+        a.act(Action::Want(page), 10.);
+        a.drew(10.);
+        assert_eq!(shows(&a), (true, true, true));
+        for minutes in 1..600 {
+            a.handle(Event::Online(true), 10. + 60. * f64::from(minutes));
+        }
+        assert_eq!(shows(&a), (true, true, false));
+        // The window is back and shows something else.
+        a.drew(36_100.);
+        a.handle(Event::Online(true), 36_200.);
+        assert_eq!(shows(&a), (false, false, false));
     }
 
     #[test]
