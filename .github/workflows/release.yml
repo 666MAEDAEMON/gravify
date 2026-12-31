@@ -115,6 +115,7 @@ jobs:
           hdiutil attach -nobrowse -readonly -mountpoint "$RUNNER_TEMP/image" dist/*.dmg
           cp -R "$RUNNER_TEMP/image/gravify.app" "$RUNNER_TEMP"
           hdiutil detach "$RUNNER_TEMP/image"
+          codesign --verify --deep --strict --verbose=2 "$RUNNER_TEMP/gravify.app"
           python3 tools/start-check.py "$RUNNER_TEMP/gravify.app/Contents/MacOS/gravify" started macos
 
       - name: Keep the pictures of the start

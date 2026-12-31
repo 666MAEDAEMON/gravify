@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Packages an unsigned macOS release of gravify: gravify.app inside a .dmg disk image.
-# Nothing is signed or uploaded.
+# Packages a macOS release of gravify: gravify.app inside a .dmg disk image.
+# It is sealed, but not signed with a certificate of Apple. Nothing is uploaded.
 #
 # Usage:
 #   tools/release-macos.sh [--out <dir>] [--target <triple>] [--universal] [--no-build]
@@ -131,6 +131,11 @@ cat > "$APP/Contents/Info.plist" <<EOF
 EOF
 
 cp "$ROOT/LICENSE" "$ROOT/NOTICE.md" "$ROOT/THIRD_PARTY.md" "$APP/Contents/Resources"
+
+# The linker signs only the program for Apple silicon and not the folder around it. A Mac that loaded such an app from
+# the internet calls it damaged and offers no way to open it. With a seal it can be allowed in the settings.
+codesign --force --sign - "$APP"
+codesign --verify --deep --strict --verbose=2 "$APP"
 
 ln -s /Applications "$STAGE/Applications"
 
