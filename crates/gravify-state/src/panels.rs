@@ -402,7 +402,7 @@ impl Panels {
         self.coordinate(Some(&before), &now);
         self.last = Some(now);
         self.settle();
-        self.chosen = Some(chosen).filter(|_| width < chosen.window);
+        self.chosen = (width < chosen.window).then_some(chosen);
     }
 
     pub fn set_left_state(&mut self, state: LeftState) {
