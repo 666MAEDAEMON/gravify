@@ -221,6 +221,16 @@ struct Snapshot {
     right_remembered: Option<RightPanel>,
 }
 
+/// The widths of the sidebars before a narrower window took something from them, and the window they belong to.
+#[derive(Clone, Copy, Debug)]
+struct Chosen {
+    window: i32,
+    screen: Screen,
+    left_default: i32,
+    left_expanded: i32,
+    right_width: i32,
+}
+
 #[derive(Clone, Debug)]
 pub struct Panels {
     pub remaining: bool,
@@ -243,6 +253,7 @@ pub struct Panels {
     /// The room between the panels, which the theme decides.
     gap: i32,
     last: Option<Snapshot>,
+    chosen: Option<Chosen>,
 }
 
 impl Panels {
@@ -268,26 +279,44 @@ impl Panels {
             may_grow: true,
             gap: GAP,
             last: None,
+            chosen: None,
         };
         if panels.left == LeftState::Expanded && !panels.can_expand() {
             panels.left = LeftState::Default;
         }
+        let (chosen, missing) = (panels.chosen(), MAIN_MIN - panels.page_width());
         panels.settle();
+        if missing > 0 {
+            // A window that is maximized begins with its other width.
+            panels.chosen = Some(Chosen { window: chosen.window + missing, ..chosen });
+        }
         panels
     }
 
+    /// Widths that only a narrow window asks for are not what the user chose.
     pub fn save(&self) -> SavedPanels {
+        let chosen = self.chosen();
         SavedPanels {
             remaining: self.remaining,
             shuffle_menu_count: self.shuffle_menu_count,
             jam_dismissed: self.jam_dismissed,
             library: self.library.clone(),
             left: self.left,
-            left_default: Some(self.left_default),
-            left_expanded: Some(self.left_expanded),
+            left_default: Some(chosen.left_default),
+            left_expanded: Some(chosen.left_expanded),
             right: self.right_panel.open(),
-            right_width: Some(self.right_width),
+            right_width: Some(chosen.right_width),
         }
+    }
+
+    fn chosen(&self) -> Chosen {
+        self.chosen.unwrap_or(Chosen {
+            window: self.window,
+            screen: self.screen,
+            left_default: self.left_default,
+            left_expanded: self.left_expanded,
+            right_width: self.right_width,
+        })
     }
 
     pub fn gap(&self) -> i32 {
@@ -356,10 +385,24 @@ impl Panels {
         self.may_expand && self.window >= LEFT_EXPANDED_MIN + self.chrome() + MAIN_MIN
     }
 
+    /// The window also becomes narrow without the user, for a moment: when a monitor sleeps, when a game changes the
+    /// screen, or on its way from the taskbar. So what the sidebars give is always counted from what they had, on any
+    /// screen, and they get it back with the room. Only a window that is wider than that lets them grow.
     pub fn set_window(&mut self, width: i32, scale_percent: u32, screen: (i32, i32)) {
-        self.window = width.clamp(MIN_WINDOW, MAX_WINDOW);
+        let width = width.clamp(MIN_WINDOW, MAX_WINDOW);
+        let chosen = self.chosen();
+        (self.left_default, self.left_expanded) = (chosen.left_default, chosen.left_expanded);
+        self.right_width = chosen.right_width;
+        (self.window, self.screen) = (chosen.window, chosen.screen);
+        let before = self.snapshot();
+        self.window = width;
         self.screen = Screen { scale_percent, width: screen.0, height: screen.1 };
+        // Also when it is back at the old width: a sidebar that made room comes back then.
+        let now = self.snapshot();
+        self.coordinate(Some(&before), &now);
+        self.last = Some(now);
         self.settle();
+        self.chosen = Some(chosen).filter(|_| width < chosen.window);
     }
 
     pub fn set_left_state(&mut self, state: LeftState) {
@@ -391,6 +434,7 @@ impl Panels {
     }
 
     fn set_left_width(&mut self, width: i32) {
+        self.chosen = None;
         if width < SIDE_MIN {
             self.left = LeftState::Collapsed;
         } else if width <= SIDE_MAX {
@@ -420,6 +464,7 @@ impl Panels {
 
     pub fn drag_right(&mut self, width: i32) {
         let (lo, hi) = self.right_range();
+        self.chosen = None;
         self.right_width = width.clamp(lo, hi);
         self.settle();
     }
@@ -476,7 +521,7 @@ impl Panels {
         } else if main < MAIN_MIN {
             MAIN_MIN - main
         } else {
-            shrink
+            shrink.min(MAIN_ROOMY - main)
         };
         let mut left_slack = if !left_grew || entered(now.left) && now.left != LeftState::Collapsed {
             now.left_width - left_min
@@ -759,6 +804,53 @@ mod tests {
         assert_eq!((p.left_width(), p.right_width()), (320, 320));
         p.set_window(1600, 150, (3840, 2100));
         assert_eq!((p.left_width(), p.right_width()), (320, 320));
+    }
+
+    #[test]
+    fn a_window_that_is_small_for_a_moment_leaves_the_sidebars_as_they_were() {
+        // A monitor that sleeps, a game with another resolution, and the way from the taskbar over the normal size.
+        for (narrow, screen) in [(1024, (1024, 728)), (1280, (1280, 680)), (1600, SCREEN), (MIN_WINDOW, SCREEN)] {
+            for right in [Some(NowPlaying), None] {
+                let mut p = panels(2560, right);
+                p.drag_left(390);
+                p.drag_right(350);
+                let before = p.save();
+                p.set_window(narrow, 100, screen);
+                assert!(p.main_width() >= MAIN_MIN);
+                p.set_window(narrow + 60, 100, screen);
+                let saved = p.save();
+                assert_eq!((saved.left_default, saved.right_width), (Some(390), Some(350)), "closed meanwhile");
+                p.set_window(2560, 100, SCREEN);
+                assert_eq!(p.save(), before);
+                assert_eq!((p.left_width(), p.right_width()), (390, 350), "after {narrow}");
+            }
+        }
+    }
+
+    #[test]
+    fn a_width_chosen_in_a_narrow_window_counts_from_then_on() {
+        let mut p = panels(2560, Some(Queue));
+        p.drag_right(400);
+        p.set_window(1300, 100, SCREEN);
+        p.drag_right(310);
+        p.set_window(1200, 100, SCREEN);
+        p.set_window(1300, 100, SCREEN);
+        assert_eq!(p.right_width(), 310);
+    }
+
+    #[test]
+    fn a_start_in_a_window_that_is_maximized_a_moment_later_keeps_the_widths() {
+        let saved = SavedPanels {
+            left_default: Some(400),
+            right: Some(NowPlaying),
+            right_width: Some(410),
+            ..Default::default()
+        };
+        let mut p = Panels::new(900, &saved);
+        p.set_window(900, 100, SCREEN);
+        assert_eq!((p.save().left_default, p.save().right_width), (Some(400), Some(410)));
+        p.set_window(2560, 100, (3840, 2100));
+        assert_eq!((p.left_width(), p.right_width(), p.right_panel.open()), (400, 410, Some(NowPlaying)));
     }
 
     #[test]
