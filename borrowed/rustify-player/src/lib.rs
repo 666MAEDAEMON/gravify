@@ -561,6 +561,11 @@ struct Engine {
     device_losses: Vec<Instant>,
 }
 
+/// A length of 0 is one that is not known, and no reason to go to the start.
+fn within(ms: u64, length_ms: u64) -> u64 {
+    if length_ms == 0 { ms } else { ms.min(length_ms) }
+}
+
 fn transport_changed(old: &PlayerState, next: &PlayerState) -> bool {
     old.playback_generation != next.playback_generation
         || old.seek_serial != next.seek_serial
@@ -1176,7 +1181,7 @@ impl Engine {
         self.state.error = None;
         let notify_seek = std::mem::take(&mut self.pending_seek_notify);
         if let Some(ms) = self.pending_seek.take() {
-            let target = ms.min(duration_ms);
+            let target = within(ms, duration_ms);
             let _ = self.accept_seek(target, player.seek_ms(target), notify_seek);
         }
         self.publish();
@@ -1193,7 +1198,7 @@ impl Engine {
         self.state.audio_loading = true;
         self.state.playing = false;
         self.state.paused = false;
-        self.state.position_ms = self.pending_seek.unwrap_or_default().min(track.duration_ms);
+        self.state.position_ms = within(self.pending_seek.unwrap_or_default(), track.duration_ms);
         self.state.duration_ms = self.display_duration(&track, track.duration_ms);
         self.state.error = None;
         self.state.stream_format = None;
@@ -1482,7 +1487,7 @@ impl Engine {
                         self.publish();
                     }
                     PlayerCommand::SeekMs(ms) => {
-                        let target = ms.min(self.state.duration_ms).min(duration_ms);
+                        let target = within(within(ms, self.state.duration_ms), duration_ms);
                         if target == self.state.duration_ms && target < duration_ms {
                             if let Some((_, blend)) = self
                                 .state
@@ -1683,7 +1688,7 @@ impl Engine {
                 match command {
                     PlayerCommand::SeekMs(ms) if self.state.paused => {
                         if self.state.now_playing.is_some() {
-                            let position = ms.min(self.state.duration_ms);
+                            let position = within(ms, self.state.duration_ms);
                             let _ = self.accept_seek(position, Ok(()), true);
                             self.defer_seek(Some(position), false);
                             self.publish();
@@ -2648,6 +2653,50 @@ mod tests {
         assert!(engine.pending_seek.is_some_and(|at| at > 500), "it goes on there: {:?}", engine.pending_seek);
         let paused = watch.join().unwrap();
         assert!(paused.paused && paused.error.is_none());
+    }
+
+    /// A song that was just clicked has no name yet, so its length is not known, and a file that still arrives does
+    /// not tell it either.
+    #[test]
+    fn a_song_of_unknown_length_goes_on_where_it_is_told_to() {
+        const SONG: &[u8] = include_bytes!("../../rustify-audio/testdata/sweep.ogg");
+        rustify_audio::set_silent_output(true);
+        let (mut engine, tx, load) = loading();
+        let audio = rustify_audio::GrowingAudio::in_memory();
+        audio.push(&SONG[..SONG.len() * 9 / 10]).unwrap();
+        load.ready(2, audio.clone());
+        let song = Track { duration_ms: 0, ..track("b") };
+        let decoder = StreamDecoder::growing(audio.clone()).unwrap();
+        assert_eq!(decoder.duration_ms(), 0);
+        let output = AudioOutput::play_decoder(decoder, Way::PLAIN, 0, None, engine.eq.clone(), 1., "dry").unwrap();
+        // It was at this place when the program was closed.
+        engine.defer_seek(Some(1500), false);
+        let song = engine.begin_track(song);
+        assert_eq!(engine.state.position_ms, 1500, "shown while it loads");
+        assert!(song.duration_ms == 0 && engine.state.duration_ms == 0);
+        let shared = engine.shared.clone();
+        let watch = std::thread::spawn(move || {
+            let until = |is: &dyn Fn(&PlayerState) -> bool| {
+                let start = Instant::now();
+                loop {
+                    let now = shared.lock().unwrap().clone();
+                    if is(&now) || start.elapsed() > Duration::from_secs(20) {
+                        return now.position_ms;
+                    }
+                    std::thread::sleep(Duration::from_millis(2));
+                }
+            };
+            let begun = until(&|s| s.playing);
+            tx.send(PlayerCommand::SeekMs(3000)).unwrap();
+            let jumped = until(&|s| s.seek_serial > 0);
+            let _ = tx.send(PlayerCommand::Stop);
+            [begun, jumped]
+        });
+        engine.start_output(Ok(output), 0, 2, 44_100);
+        let [begun, jumped] = watch.join().unwrap();
+        assert!((1500..2900).contains(&begun), "it begins at {begun}");
+        assert!((3000..4500).contains(&jumped), "it goes on at {jumped}");
+        audio.finish();
     }
 
     #[test]
