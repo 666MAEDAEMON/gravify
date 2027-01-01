@@ -32,8 +32,14 @@ fn discover_shortcut_opens_the_category_and_can_be_removed() {
     let mut l = page("/");
     assert!(!has(&l, "Discover"));
     on(&mut l, BuiltIn::DiscoverShortcut);
-    click(&mut l, "Discover");
-    assert_eq!(l.app().page().route, Route::Genre("discover".into()));
+    for (language, label) in [("da", "Opdag"), ("tr", "Keşfet"), ("en", "Discover")] {
+        l.act(Action::Set(Setting::Language(language.into())));
+        l.wait(400);
+        click(&mut l, label);
+        assert_eq!(l.app().page().route, Route::Genre("0JQ5DAtOnAEpjOgUKwXyxj".into()));
+        l.act(Action::Go(Route::Home.into()));
+        l.wait(400);
+    }
     l.built_in("discover-shortcut", false).unwrap();
     assert!(!has(&l, "Discover"));
 }

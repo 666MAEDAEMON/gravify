@@ -260,12 +260,7 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
         && key.filters.is_empty()
         && key.text.is_empty()
         && key.folder.is_none();
-    let shortcut = !full && v.app.has(gravify_state::builtin::BuiltIn::DiscoverShortcut);
-    let rail_shortcut = rail && shortcut && area.height() >= 223.;
-    if rail_shortcut {
-        controls::discover(ui, v, rect(area.min.x + 8., area.min.y + 60., area.width() - 16., 44.), true);
-    }
-    sidebar.header(ui, v, area, rail, empty_root, rail_shortcut);
+    sidebar.header(ui, v, area, rail, full, empty_root);
     if rail {
         sidebar.picker = None;
         if sidebar.linger(ui, id, area) {
@@ -274,7 +269,7 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
     }
     let mut body = area;
     body.min.y += if rail {
-        if rail_shortcut { 163. } else { 115. }
+        115.
     } else if empty_root {
         60.
     } else if full {
@@ -288,12 +283,9 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
     }
     // Beside a page the search and the order scroll away with the list. The full library keeps them in its header.
     let head = if rail || full || empty_root { 0. } else { TOOLBAR };
-    // Outside the scroll matrix so library indices, selection and drag targets stay unchanged.
-    if shortcut && !rail {
-        // In a folder with no filter buttons, take their 48-point row.
-        if key.folder.is_some() && key.filters.is_empty() {
-            body.min.y -= 48.;
-        }
+    // Start below the native header, including folder navigation and any filter chips.
+    // Reserve space before scrolling so the shortcut cannot cover a library item.
+    if !full && v.app.has(gravify_state::builtin::BuiltIn::DiscoverShortcut) {
         let y = body.min.y - head;
         if area.max.y - y >= 108. {
             controls::discover(ui, v, rect(area.min.x + 8., y, area.width() - 16., 44.), rail);

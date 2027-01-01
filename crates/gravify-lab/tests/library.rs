@@ -25,6 +25,30 @@ fn bounds(lab: &Lab, label: &str) -> [f32; 4] {
 }
 
 #[test]
+fn discover_shortcut_preserves_folder_filters_and_back_navigation() {
+    let mut lab = Lab::new(&Setup::default()).unwrap();
+    lab.built_in("discover-shortcut", true).unwrap();
+    lab.act(Action::DragLeft(480));
+    lab.wait(400);
+    walk(&mut lab, &[click("library-item#2"), Step::Wait(600)]);
+    assert!(found(&lab, "Rename Folder"));
+    assert!(found(&lab, "Playlists") && found(&lab, "Albums"));
+    let [_, y, _, h] = bounds(&lab, "carousel-scroller");
+    assert!(y + h <= bounds(&lab, "Discover")[1]);
+    lab.act(Action::SetLeft(LeftState::Collapsed));
+    lab.wait(600);
+    let [_, top, _, height] = bounds(&lab, "Discover");
+    let [_, create, _, size] = bounds(&lab, "Create");
+    let [_, back, _, arrow] = bounds(&lab, "Back");
+    assert!(back + arrow <= create);
+    assert!(create + size <= top);
+    assert!(top + height <= bounds(&lab, "library-item")[1]);
+    walk(&mut lab, &[click("Back"), Step::Wait(500)]);
+    assert!(!found(&lab, "Back"));
+    assert!(bounds(&lab, "Discover")[1] < top);
+}
+
+#[test]
 fn filters_search_and_rail() {
     let mut lab = Lab::new(&Setup::default()).unwrap();
     assert_eq!(bounds(&lab, "entity-image"), [24., 221., 48., 48.]);
