@@ -265,7 +265,7 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
     if rail_shortcut {
         controls::discover(ui, v, rect(area.min.x + 8., area.min.y + 60., area.width() - 16., 44.), true);
     }
-    sidebar.header(ui, v, area, rail, full, empty_root, rail_shortcut);
+    sidebar.header(ui, v, area, rail, empty_root, rail_shortcut);
     if rail {
         sidebar.picker = None;
         if sidebar.linger(ui, id, area) {

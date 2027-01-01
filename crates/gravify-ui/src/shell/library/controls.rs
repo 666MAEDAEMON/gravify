@@ -139,7 +139,8 @@ impl Sidebar {
         v.local.menu = Some(Open { at, entries, since: ui.ctx.time });
     }
 
-    pub(super) fn header(&mut self, ui: &mut Ui, v: &mut View, a: Rect, rail: bool, full: bool, empty: bool, rail_shortcut: bool) {
+    pub(super) fn header(&mut self, ui: &mut Ui, v: &mut View, a: Rect, rail: bool, empty: bool, rail_shortcut: bool) {
+        let full = v.app.panels.library_fullscreen;
         let x = a.min.x;
         let y = a.min.y;
         let right = a.max.x - 16.;
