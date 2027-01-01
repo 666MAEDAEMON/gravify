@@ -314,8 +314,7 @@ pub struct Mpris {
 
 impl Mpris {
     pub async fn start(ask: Asker) -> zbus::Result<Self> {
-        let shared =
-            Shared { current: Arc::new(Mutex::new((Now::nothing(), None))), ask: ask.clone() };
+        let shared = Shared { current: Arc::new(Mutex::new((Now::nothing(), None))), ask: ask.clone() };
         let conn = zbus::connection::Builder::session()?
             .serve_at(PATH, Root { ask })?
             .serve_at(PATH, Player { shared: shared.clone() })?

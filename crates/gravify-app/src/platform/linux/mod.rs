@@ -164,7 +164,6 @@ pub struct Native {
     pending: Option<Uri>,
     now: Now,
     cover: Option<PictureRequest>,
-    ahead: [Option<Arc<str>>; 3],
     wishes: Option<Wishes>,
     last_focused: Option<bool>,
 }
@@ -211,7 +210,6 @@ impl Native {
             pending: program.start.uri.clone(),
             now: Now::nothing(),
             cover: None,
-            ahead: Default::default(),
             wishes: None,
             last_focused: None,
         };
@@ -390,29 +388,6 @@ impl Native {
                 }
             }
         }
-        // The queue can be delivered after the playback event. Warm only newly seen URLs.
-        if self.now.is_playing && !self.now.is_ad() && self.wishes.as_ref().is_some_and(|w| w.controls || w.toasts) {
-            use gravify_model::PlaylistItemContent;
-            let rows = app.player.upcoming();
-            let next: [Option<&str>; 3] = std::array::from_fn(|i| {
-                let images = match &rows.get(i)?.item {
-                    PlaylistItemContent::Track(t) => &t.images,
-                    PlaylistItemContent::Episode(e) => &e.images,
-                };
-                images.pick(COVER)
-            });
-            if next.iter().zip(&self.ahead).any(|(a, b)| *a != b.as_deref()) {
-                for (i, url) in next.iter().enumerate() {
-                    if let Some(url) = *url {
-                        if self.now.cover(COVER) != Some(url) && !next[..i].contains(&Some(url))
-                            && !self.ahead.iter().any(|old| old.as_deref() == Some(url)) {
-                            runtime.prefetch_picture_url(url.into());
-                        }
-                    }
-                }
-                self.ahead = next.map(|url| url.map(Arc::<str>::from));
-            }
-        }
     }
 
     pub fn wants_miniplayer(&mut self) -> bool {
@@ -483,8 +458,12 @@ impl Native {
 }
 
 // Materialise the original cached bytes, or use the decoded image if disk caching is off.
-fn local_art(dir: &Path, covers: &gravify_runtime::PictureService, url: &str,
-             decoded: Option<gravify_state::Picture>) -> Option<PathBuf> {
+fn local_art(
+    dir: &Path,
+    covers: &gravify_runtime::PictureService,
+    url: &str,
+    decoded: Option<gravify_state::Picture>,
+) -> Option<PathBuf> {
     let key = DiskCache::key_for_url(url);
     let bytes = covers.cache().get(&key);
     std::fs::create_dir_all(dir).ok()?;
@@ -496,7 +475,8 @@ fn local_art(dir: &Path, covers: &gravify_runtime::PictureService, url: &str,
             let pic = decoded?;
             let mut data = Vec::new();
             image::codecs::png::PngEncoder::new(&mut data)
-                .write_image(&pic.rgba, pic.width, pic.height, image::ExtendedColorType::Rgba8).ok()?;
+                .write_image(&pic.rgba, pic.width, pic.height, image::ExtendedColorType::Rgba8)
+                .ok()?;
             ("png", data)
         }
     };
@@ -532,6 +512,7 @@ async fn run_dbus_worker(
     let mut toast = artwork::Toast::default();
     let mut recent = artwork::Recent::default();
     let mut cover_file: Option<PathBuf> = None;
+    let mut waiting_for_cover = false;
     let mut icon_file: Option<PathBuf> = None;
     let mut focused = false;
 
@@ -584,14 +565,19 @@ async fn run_dbus_worker(
             }
             Tell::Now(next, seeked) => {
                 let changed = next.cover(COVER) != now.cover(COVER);
+                // Match the request in Native::publish, including consecutive tracks on the same album.
+                let requested = changed || !next.same_item(&now);
                 now = *next;
                 if changed {
-                    cover_file = now.cover(COVER).and_then(|url| {
-                        recent.get(url).or_else(|| local_art(&dir, &covers, url, None))
-                    });
+                    cover_file = now
+                        .cover(COVER)
+                        .and_then(|url| recent.get(url).or_else(|| local_art(&dir, &covers, url, None)));
                     if let (Some(url), Some(path)) = (now.cover(COVER), &cover_file) {
                         recent.remember(url, path);
                     }
+                }
+                if requested {
+                    waiting_for_cover = now.cover(COVER).is_some() && cover_file.is_none();
                 }
                 if let Some(m) = &mpris {
                     let art = artwork::media_uri(cover_file.as_deref(), now.cover(COVER));
@@ -603,6 +589,8 @@ async fn run_dbus_worker(
             }
             Tell::Cover(url, picture) => {
                 if cover_file.is_none() && now.cover(COVER) == Some(url.as_ref()) {
+                    // A failed answer also ends the wait. A stale answer must not release the next track.
+                    waiting_for_cover = false;
                     cover_file = local_art(&dir, &covers, &url, picture);
                     if let Some(path) = &cover_file {
                         recent.remember(&url, path);
@@ -626,9 +614,16 @@ async fn run_dbus_worker(
                 break;
             }
         }
-        let eligible = !focused && now.is_playing && !now.is_ad() && !now.title().is_empty()
-            && wishes.as_ref().is_some_and(|w| w.toasts);
-        if toast.update(fresh, eligible, cover_file.is_some(), std::time::Instant::now()) {
+        let status = if focused || now.is_ad() || now.title().is_empty() || !wishes.as_ref().is_some_and(|w| w.toasts) {
+            artwork::Status::Suppressed
+        } else if !now.is_playing {
+            artwork::Status::Paused
+        } else if waiting_for_cover {
+            artwork::Status::Waiting
+        } else {
+            artwork::Status::Ready
+        };
+        if toast.update(fresh, status, std::time::Instant::now()) {
             if let Some(n) = &notifier {
                 n.show(&now, cover_file.as_deref()).await;
             }

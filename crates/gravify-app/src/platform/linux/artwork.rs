@@ -9,8 +9,7 @@ pub(super) struct Recent(std::collections::VecDeque<(String, std::path::PathBuf)
 
 impl Recent {
     pub fn get(&self, url: &str) -> Option<std::path::PathBuf> {
-        self.0.iter().find(|(key, _)| key == url)
-            .and_then(|(_, path)| path.is_file().then(|| path.clone()))
+        self.0.iter().find(|(key, _)| key == url).and_then(|(_, path)| path.is_file().then(|| path.clone()))
     }
 
     pub fn remember(&mut self, url: &str, path: &Path) {
@@ -32,6 +31,13 @@ impl Drop for Recent {
     }
 }
 
+pub(super) enum Status {
+    Suppressed,
+    Paused,
+    Waiting,
+    Ready,
+}
+
 #[derive(Default)]
 pub(super) struct Toast {
     pub deadline: Option<Instant>,
@@ -41,10 +47,19 @@ pub(super) struct Toast {
 }
 
 impl Toast {
-    pub fn update(&mut self, fresh: bool, eligible: bool, art_ready: bool, at: Instant) -> bool {
-        if !eligible {
-            *self = Self::default();
-            return false;
+    pub fn update(&mut self, fresh: bool, status: Status, at: Instant) -> bool {
+        match status {
+            Status::Suppressed => {
+                *self = Self::default();
+                return false;
+            }
+            Status::Paused => {
+                // The notifier already recorded this track. Keep its original deadline for resume,
+                // but disarm the timer so it cannot fire or spin while paused.
+                self.deadline = None;
+                return false;
+            }
+            Status::Waiting | Status::Ready => {}
         }
         if fresh {
             let burst = self.last.is_some_and(|prev| at.saturating_duration_since(prev) < Duration::from_millis(350));
@@ -52,7 +67,7 @@ impl Toast {
             self.earliest = Some(if burst { at + Duration::from_millis(90) } else { at });
             self.limit = Some(at + Duration::from_secs(3));
         }
-        self.deadline = if art_ready { self.earliest } else { self.limit };
+        self.deadline = if matches!(status, Status::Waiting) { self.limit } else { self.earliest };
         if self.deadline.is_some_and(|end| at >= end) {
             self.earliest = None;
             self.limit = None;
@@ -89,43 +104,79 @@ pub(super) fn media_uri(file: Option<&Path>, url: Option<&str>) -> Option<String
 #[cfg(test)]
 mod tests {
     use super::*;
+    use Status::*;
 
     #[test]
     fn cached_and_late_art_each_send_once() {
         let mut t = Toast::default();
         let now = Instant::now();
-        assert!(t.update(true, true, true, now));
-        assert!(!t.update(false, true, true, now));
+        assert!(t.update(true, Ready, now));
+        assert!(!t.update(false, Ready, now));
         let later = now + Duration::from_secs(1);
-        assert!(!t.update(true, true, false, later));
-        assert!(t.update(false, true, true, later));
-        assert!(!t.update(false, true, false, now + Duration::from_secs(2)));
+        assert!(!t.update(true, Waiting, later));
+        assert!(t.update(false, Ready, later));
+        assert!(!t.update(false, Waiting, now + Duration::from_secs(2)));
     }
 
     #[test]
-    fn skip_resets_wait_and_pause_cancels() {
+    fn skip_resets_wait_and_timeout_sends_once() {
         let mut t = Toast::default();
         let now = Instant::now();
-        assert!(!t.update(true, true, false, now));
-        assert!(!t.update(true, true, false, now + Duration::from_secs(1)));
-        assert!(!t.update(false, true, false, now + Duration::from_secs(2)));
-        assert!(t.update(false, true, false, now + Duration::from_secs(4)));
-        assert!(!t.update(true, true, false, now));
-        assert!(!t.update(false, false, true, now));
-        assert!(!t.update(false, true, true, now));
+        assert!(!t.update(true, Waiting, now));
+        assert!(!t.update(true, Waiting, now + Duration::from_secs(1)));
+        assert!(!t.update(false, Waiting, now + Duration::from_secs(3)));
+        assert!(t.update(false, Waiting, now + Duration::from_secs(4)));
+        assert!(!t.update(false, Ready, now + Duration::from_secs(5)));
+    }
+
+    #[test]
+    fn pause_disarms_timer_and_resume_sends_once() {
+        let mut t = Toast::default();
+        let now = Instant::now();
+        assert!(!t.update(true, Waiting, now));
+        assert!(!t.update(false, Paused, now + Duration::from_millis(50)));
+        assert!(t.deadline.is_none());
+        // A cover answer during the pause must not send a notification.
+        assert!(!t.update(false, Paused, now + Duration::from_millis(100)));
+        assert!(t.update(false, Ready, now + Duration::from_millis(200)));
+        assert!(!t.update(false, Paused, now + Duration::from_secs(1)));
+        assert!(!t.update(false, Ready, now + Duration::from_secs(2)));
+    }
+
+    #[test]
+    fn resume_keeps_original_timeout() {
+        let mut t = Toast::default();
+        let now = Instant::now();
+        assert!(!t.update(true, Waiting, now));
+        assert!(!t.update(false, Paused, now));
+        assert!(!t.update(false, Waiting, now + Duration::from_secs(1)));
+        assert_eq!(t.deadline, Some(now + Duration::from_secs(3)));
+        assert!(!t.update(false, Paused, now + Duration::from_secs(2)));
+        assert!(t.update(false, Waiting, now + Duration::from_secs(4)));
+    }
+
+    #[test]
+    fn suppression_discards_even_a_paused_notification() {
+        let mut t = Toast::default();
+        let now = Instant::now();
+        assert!(!t.update(true, Waiting, now));
+        assert!(!t.update(false, Paused, now));
+        assert!(!t.update(false, Suppressed, now));
+        assert!(!t.update(false, Ready, now));
+        assert!(t.deadline.is_none());
     }
 
     #[test]
     fn burst_only_shows_the_last_pending_cover() {
         let mut t = Toast::default();
         let now = Instant::now();
-        assert!(!t.update(true, true, false, now));
+        assert!(!t.update(true, Waiting, now));
         for i in 1..=100 {
-            assert!(!t.update(true, true, true, now + Duration::from_millis(i * 40)));
+            assert!(!t.update(true, Ready, now + Duration::from_millis(i * 40)));
         }
-        assert!(!t.update(false, true, true, now + Duration::from_millis(4089)));
-        assert!(t.update(false, true, true, now + Duration::from_millis(4090)));
-        assert!(!t.update(false, true, true, now + Duration::from_secs(5)));
+        assert!(!t.update(false, Ready, now + Duration::from_millis(4089)));
+        assert!(t.update(false, Ready, now + Duration::from_millis(4090)));
+        assert!(!t.update(false, Ready, now + Duration::from_secs(5)));
     }
 
     #[test]
