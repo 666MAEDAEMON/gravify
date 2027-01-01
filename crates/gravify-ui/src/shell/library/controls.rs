@@ -62,6 +62,66 @@ fn icon(ui: &mut Ui, v: &mut View, name: &'static str, area: Rect, glyph: Icon) 
     r
 }
 
+fn discover_route(items: &[gravify_model::BrowseCategory]) -> Route {
+    // Browse tiles can carry opaque page IDs. Never match the Discover Weekly playlist.
+    let id = items.iter().find(|item| {
+        let uri = item.uri.as_str();
+        (uri.starts_with("spotify:page:") || uri.starts_with("spotify:genre:"))
+            && (item.title.trim().eq_ignore_ascii_case("Discover") || item.uri.id() == "discover")
+    }).map(|item| item.uri.id()).unwrap_or("discover");
+    Route::Genre(id.into())
+}
+
+pub(super) fn discover(ui: &mut Ui, v: &mut View, area: Rect, rail: bool) {
+    let pending = ui.make_id("discover-pending");
+    let previous: Option<(Route, f64)> = ui.ctx.take(pending);
+    let mut waiting = false;
+    let target = match v.app.store.browse.view(&()) {
+        Stored::Ready(items) => discover_route(items),
+        Stored::Waiting => {
+            waiting = true;
+            v.act(Action::Want(Query::Browse));
+            discover_route(&[])
+        }
+        Stored::Failed(_) => discover_route(&[]),
+    };
+    let active = v.app.page().route == target;
+    let r = button(ui, v, "Discover", area);
+    if active || r.hovered {
+        ui.painter().fill(area, *radius::BASE, if r.held || active { TINTED.press } else { ELEVATED.highlight });
+    }
+    let middle = area.center().y;
+    let x = if rail { area.center().x } else { area.min.x + 32. };
+    ui.painter().icon(vec2(x, middle), 24., Icon::DiscoverCompass, *GREEN);
+    if rail {
+        hint(ui, v, &r, "Discover", motion::LIBRARY_TIP);
+    } else {
+        let text = rect(area.min.x + 64., area.min.y, area.width() - 72., area.height());
+        label(ui, v, text, "Discover", Text::BodyBold, if active { *GREEN } else { DARK.text });
+    }
+    let mut request = previous.filter(|(route, until)| {
+        route == &v.app.page().route && ui.ctx.time < *until && v.app.dialog.is_none()
+    });
+    if r.clicked {
+        request = Some((v.app.page().route.clone(), ui.ctx.time + 8.));
+    }
+    if waiting {
+        ui.ctx.set(pending, request);
+    } else if request.is_some() && !active {
+        v.act(Action::Go(target.into()));
+    }
+}
+
+#[test]
+fn discover_prefers_the_live_page_over_a_playlist() {
+    let tile = |uri: &str, title: &str| gravify_model::BrowseCategory {
+        uri: Uri::from_api(uri).unwrap(), title: title.into(), ..Default::default()
+    };
+    let tiles = [tile("spotify:page:weekly", "Discover Weekly"), tile("spotify:page:opaque", "Discover")];
+    assert_eq!(discover_route(&tiles), Route::Genre("opaque".into()));
+    assert_eq!(discover_route(&[]), Route::Genre("discover".into()));
+}
+
 fn menu_item(name: &'static str, icon: Icon, action: Action) -> Entry {
     Entry::Item { label: t(name).into(), icon: Some(icon), enabled: true, action }
 }
@@ -79,14 +139,14 @@ impl Sidebar {
         v.local.menu = Some(Open { at, entries, since: ui.ctx.time });
     }
 
-    pub(super) fn header(&mut self, ui: &mut Ui, v: &mut View, a: Rect, rail: bool, full: bool, empty: bool) {
+    pub(super) fn header(&mut self, ui: &mut Ui, v: &mut View, a: Rect, rail: bool, full: bool, empty: bool, rail_shortcut: bool) {
         let x = a.min.x;
         let y = a.min.y;
         let right = a.max.x - 16.;
         let pill = !rail && create_label(a.width());
         let end = if empty && !full { right } else { right - 43. };
         let create = if rail {
-            rect(x + 18.5, y + 64., 35., 35.)
+            rect(x + 18.5, y + if rail_shortcut { 112. } else { 64. }, 35., 35.)
         } else if pill {
             rect(end - 100., y + 16., 100., 36.)
         } else {
@@ -241,7 +301,11 @@ impl Sidebar {
             if full { (start - a.min.x - 16.).min(410.) } else { a.width() - 16. },
             48.,
         );
-        self.chips(ui, v, chips, key, available);
+        let folder_shortcut = !full && key.folder.is_some() && key.filters.is_empty()
+            && v.app.has(gravify_state::builtin::BuiltIn::DiscoverShortcut);
+        if !folder_shortcut {
+            self.chips(ui, v, chips, key, available);
+        }
         let clip = ui.clip;
         if !full {
             ui.clip = clip.intersect(pane);
