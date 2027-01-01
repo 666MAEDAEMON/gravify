@@ -265,7 +265,9 @@ pub fn draw(ui: &mut Ui, v: &mut View) {
     sidebar.header(ui, v, area, rail, full, empty_root);
     if rail {
         sidebar.picker = None;
-        if sidebar.linger(ui, id, area) {
+        // What is held over the arrow is meant for the arrow.
+        let arrow = !sidebar.folders.is_empty() && ui.pointer_in(controls::rail_arrow(area));
+        if !arrow && sidebar.linger(ui, id, area) {
             v.act(Action::SetLeft(LeftState::Default));
         }
     }

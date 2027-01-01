@@ -340,6 +340,15 @@ fn an_arrow_leads_out_of_a_folder_in_the_narrow_sidebar() {
 }
 
 #[test]
+fn what_is_held_over_the_arrow_of_the_narrow_sidebar_leads_out_of_the_folder() {
+    let mut lab = Lab::new(&Setup::default()).unwrap();
+    walk(&mut lab, &[click("Collapse Your Library"), click("library-item#2"), Step::Wait(500)]);
+    walk(&mut lab, &[Step::Carry(name("library-item"), name("Back")), Step::Wait(600)]);
+    assert!(!found(&lab, "Back"));
+    assert_eq!(lab.app().panels.left_state(), LeftState::Collapsed, "the arrow is meant, not the sidebar");
+}
+
+#[test]
 fn escape_clears_the_search_and_then_gives_the_focus_to_its_button() {
     let mut lab = Lab::new(&Setup::default()).unwrap();
     let title = bounds(&lab, "Your Library")[0];

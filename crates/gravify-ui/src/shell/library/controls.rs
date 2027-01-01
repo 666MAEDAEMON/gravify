@@ -175,7 +175,7 @@ impl Sidebar {
                 v.act(Action::SetLeft(LeftState::Default));
             }
             if let Some((folder, _)) = self.folders.last().cloned() {
-                self.back_button(ui, v, rect(x + 20., y + 64., 32., 32.), &folder);
+                self.back_button(ui, v, rail_arrow(a), &folder);
             }
             return;
         }
@@ -515,11 +515,20 @@ impl Sidebar {
     }
 }
 
+/// Where the arrow that leads out of a folder stands in the narrow sidebar.
+pub(super) fn rail_arrow(sidebar: Rect) -> Rect {
+    rect(sidebar.min.x + 20., sidebar.min.y + 64., 32., 32.)
+}
+
 fn filter_label(f: Filter) -> &'static str {
     t(if f == Filter::PodcastsAndShows { "Podcasts" } else { f.as_api_str() })
 }
 fn sort_label(s: Sort) -> &'static str {
-    t(if s == Sort::RecentlyAdded { "Recently added" } else { s.as_api_str() })
+    t(match s {
+        Sort::RecentlyAdded => "Recently added",
+        Sort::Custom => "Custom order",
+        _ => s.as_api_str(),
+    })
 }
 fn view_icon(layout: Layout) -> Icon {
     match layout {
@@ -632,5 +641,13 @@ impl Sidebar {
             }
         }
         self.creating = Some(cursor);
+    }
+}
+
+/// The server and gravify write some of them differently.
+#[test]
+fn every_order_has_a_name_that_is_translated() {
+    for sort in [Sort::Recents, Sort::RecentlyAdded, Sort::Alphabetical, Sort::Creator, Sort::Custom] {
+        assert!(crate::words::ours(sort_label(sort)), "{}", sort_label(sort));
     }
 }

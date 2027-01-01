@@ -739,7 +739,9 @@ async fn invitation(
 
 /// The library in the order of the user, the way the sidebar asks for it.
 async fn order(client: &SpotifyClient) -> Outcome {
-    for (filters, limit) in [(vec![LibraryFilter::Playlists], 50), (vec![], 50)] {
+    for (filters, limit) in
+        [(vec![LibraryFilter::Playlists], 50), (vec![LibraryFilter::Playlists, LibraryFilter::ByYou], 50)]
+    {
         let query = LibraryQuery {
             order: Some(LibrarySortOrder::Custom),
             cursor: PageCursor::first(limit),
