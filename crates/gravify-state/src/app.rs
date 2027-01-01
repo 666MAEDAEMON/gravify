@@ -1184,6 +1184,7 @@ impl App {
                 }
                 let ended = self.phase == Phase::Ready && !self.logging_out;
                 (info.explicit_locked, info.private_session_seconds, info.activity_known) = (false, None, false);
+                info.lossless = false;
                 let listening = self.listening.at_rest();
                 *self = Self {
                     listening,
@@ -3073,12 +3074,14 @@ mod tests {
                 new_playlists_public: Some(false),
                 private_session_seconds: None,
                 jam: gravify_model::jam::Tier::Premium,
+                lossless: true,
             };
             Event::Answer(Query::AccountSettings, Ok(Answer::AccountSettings(found)))
         };
         assert!(!a.jam.can_start(true));
         assert_eq!(a.handle(answer(false, true), 0.0), [Effect::SaveSettings]);
         assert!(a.jam.can_start(true), "the server says that this account may start one");
+        assert!(a.settings_info.lossless);
         let s = &a.settings;
         assert!(!s.allow_explicit && !s.autoplay && !s.publish_listening_activity && !s.new_playlists_public);
         assert!(s.all_followers, "what the server does not say stays");
@@ -3118,6 +3121,7 @@ mod tests {
             new_playlists_public: Some(true),
             private_session_seconds: None,
             jam: gravify_model::jam::Tier::Premium,
+            lossless: false,
         };
         let answered = |share, all| {
             let mut a = app();
@@ -3174,6 +3178,7 @@ mod tests {
             new_playlists_public: Some(true),
             private_session_seconds: Some(21600),
             jam: gravify_model::jam::Tier::Premium,
+            lossless: false,
         };
         assert_eq!(
             b.handle(Event::Answer(Query::AccountSettings, Ok(Answer::AccountSettings(found))), 10.0),

@@ -1238,6 +1238,7 @@ pub(super) const WORDS: &[(&str, &str)] = &[
     ("Low", "Düşük"),
     ("High", "Yüksek"),
     ("Very high", "Çok yüksek"),
+    ("Lossless", "Kayıpsız"),
     ("Auto-adjust quality", "Kaliteyi otomatik ayarla"),
     ("Recommended setting: On", "Önerilen ayar: Açık"),
     ("We adjust your audio quality when your internet bandwidth is slow. Turning this off may cause interruptions to your listening.", "İnternetin yavaşladığında ses kalitesini düşürürüz. Kapatırsan dinlerken kesintiler olabilir."),

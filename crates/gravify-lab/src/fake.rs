@@ -1300,6 +1300,7 @@ pub(crate) fn answer_with_library(query: &Query, count: usize) -> Answer {
             new_playlists_public: Some(true),
             private_session_seconds: Some(21600),
             jam: gravify_model::jam::Tier::Premium,
+            lossless: false,
         }),
         Query::ProfileActions(_) => Answer::ProfileActions(gravify_state::store::ProfileActions {
             blocked: Some(false),

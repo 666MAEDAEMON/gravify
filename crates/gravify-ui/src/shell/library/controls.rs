@@ -79,6 +79,24 @@ impl Sidebar {
         v.local.menu = Some(Open { at, entries, since: ui.ctx.time });
     }
 
+    /// How far the arrow that leads out of a folder moves the rest of the narrow sidebar down.
+    pub(super) fn rail_back(&self) -> f32 {
+        if self.folders.is_empty() {
+            0.
+        } else {
+            40.
+        }
+    }
+
+    fn back_button(&mut self, ui: &mut Ui, v: &mut View, area: Rect, folder: &Uri) {
+        let r = icon(ui, v, "Back", area, Icon::ChevronLeft);
+        self.drop_back(ui, v, area, folder);
+        if r.clicked || self.linger(ui, r.id, area) {
+            self.back();
+            ui.ctx.request_repaint();
+        }
+    }
+
     pub(super) fn header(&mut self, ui: &mut Ui, v: &mut View, a: Rect, rail: bool, full: bool, empty: bool) {
         let x = a.min.x;
         let y = a.min.y;
@@ -86,7 +104,7 @@ impl Sidebar {
         let pill = !rail && create_label(a.width());
         let end = if empty && !full { right } else { right - 43. };
         let create = if rail {
-            rect(x + 18.5, y + 64., 35., 35.)
+            rect(x + 18.5, y + 64. + self.rail_back(), 35., 35.)
         } else if pill {
             rect(end - 100., y + 16., 100., 36.)
         } else {
@@ -156,17 +174,15 @@ impl Sidebar {
             if icon(ui, v, "Open Your Library", rect(x + 16., y + 16., 40., 40.), Icon::Library).clicked {
                 v.act(Action::SetLeft(LeftState::Default));
             }
+            if let Some((folder, _)) = self.folders.last().cloned() {
+                self.back_button(ui, v, rect(x + 20., y + 64., 32., 32.), &folder);
+            }
             return;
         }
         let mut left = x + 20.;
         if let Some((folder, name)) = self.folders.last().cloned() {
             let back = rect(x + 12., y + 18., 32., 32.);
-            let r = icon(ui, v, "Back", back, Icon::ChevronLeft);
-            self.drop_back(ui, v, back, &folder);
-            if r.clicked || self.linger(ui, r.id, back) {
-                self.back();
-                ui.ctx.request_repaint();
-            }
+            self.back_button(ui, v, back, &folder);
             let more = rect(create.min.x - 36., back.min.y, 32., 32.);
             let title = rect(back.max.x, back.min.y, more.min.x - back.max.x, 32.);
             let r = button(ui, v, "Rename Folder", title);
